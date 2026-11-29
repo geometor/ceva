@@ -56,10 +56,3 @@ autoapi_add_toctree_entry = False
 if "modules/api/geometor/ceva/index.rst" not in exclude_patterns:  # noqa: F405
     exclude_patterns.append("modules/api/geometor/ceva/index.rst")  # noqa: F405
 suppress_warnings = ["autoapi.python_import_resolution", "toc.not_included"]
-
-mathjax3_config = {
-    "tex": {
-        "inlineMath": [["\\(", "\\)"], ["$", "$"]],
-        "displayMath": [["\\[", "\\]"], ["$$", "$$"]],
-    }
-}
