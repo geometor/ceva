@@ -17,26 +17,9 @@ Giovanni Ceva
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: de_lineis_rectis/liber_primus/prop_02/0103.g5.png
-         :alt: Giovanni Ceva 1678 copperplate Figure 5 of Ceva's Theorem with vertex weights G, H, I
-         :target: de_lineis_rectis/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Editio Princeps · Milan, 1678 · 4 Units · 4 Synchronized Tracks
-
-      **On Straight Lines Mutually Intersecting** (*De lineis rectis se invicem secantibus statica constructio*) — The complete 1678 Milan quarto across *Statica Prolegomena*, *Liber Primus*, *Liber Secundus*, and *Appendix Geometrica*, featuring **101 cropped copperplate figures**, **22 calibrated interactive SVGs**, and parallel **English · Latin · Summary · Notes** tracks.
-
-      .. container:: home-actions
-
-         * :doc:`Open De Lineis Rectis → <de_lineis_rectis/index>`
-         * :doc:`Book I (Ceva's Theorem) → <de_lineis_rectis/liber_primus/index>`
-         * :doc:`Prop. II (Interior Concurrency) → <de_lineis_rectis/liber_primus/prop_02/index>`
-         * :doc:`Symbolic Demos → <demos/index>`
+.. card:: de_lineis_rectis/index
+   :layout: hero
+   :highlights: Book I (Ceva's Theorem) <de_lineis_rectis/liber_primus/index>, Prop. II (Interior Concurrency) <de_lineis_rectis/liber_primus/prop_02/index>, Symbolic Demos <demos/index>
 
 Key Features
 ------------
