@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_05
 :breadcrumb_title: Prop. V (Elem. V) (Notes)
 :folio: 0023
+:folios: 0023
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-05-notes:
 
 Proposition V: Fifth Element (Planar & Skew Quadrilateral) — Notes
 ==================================================================
-
-.. folio:: 0023
-   :page: p. 6
 
 **Archival & Symbolic Notes**:
 

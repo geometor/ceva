@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_14
 :breadcrumb_title: Prop. XIV (Notes)
 :folio: 0066
+:folios: 0066
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-14-notes:
 
 Proposition XIV: Concurrency on Three Tangents to a Circle or Ellipse — Notes
 =============================================================================
-
-.. folio:: 0066
-   :page: p. 49
 
 **Archival Notes**:
 

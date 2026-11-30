@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_01
 :breadcrumb_title: Prop. I (Converse & Conics) (Notes)
 :folio: 0055
+:folios: 0055
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-01-notes:
 
 Proposition I: Inscribed Conic Concurrency & Converse of Ceva's Theorem — Notes
 ===============================================================================
-
-.. folio:: 0055
-   :page: p. 38
 
 **Archival & Mathematical Notes**:
 

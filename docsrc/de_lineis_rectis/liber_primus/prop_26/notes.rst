@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_26
 :breadcrumb_title: Prop. XXVI (Notes)
 :folio: 0051
+:folios: 0051
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-26-notes:
 
 Proposition XXVI: Concurrent Lines in a Double Pyramid — Notes
 ==============================================================
-
-.. folio:: 0051
-   :page: p. 34
 
 **Archival Notes**:
 

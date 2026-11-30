@@ -66,7 +66,7 @@ def _assert_no_floats_in_model(model: Model) -> None:
 
 def test_version_and_cli(capsys: pytest.CaptureFixture[str]) -> None:
     """Verify package version and Rich CLI summary output."""
-    assert __version__ == "0.2.0"
+    assert __version__ == "0.2.1"
     cli_main()
     captured = capsys.readouterr().out
     assert "GEOMETOR" in captured
@@ -264,8 +264,11 @@ def test_codex_tracks_apparatus_and_picture_directives() -> None:
 
 
 def test_atomic_leaves_complete_folio_coverage_and_paired_plates() -> None:
-    """Verify all 71 atomic leaves, 100% 126-folio coverage, 101 archival PNGs, and 85 leaf SVGs."""
+    """Verify all 71 atomic leaves, 100% 126-folio coverage, 16 inverted art PNGs, and 85 SVGs."""
     import re
+    from statistics import median
+
+    from PIL import Image
 
     expected_leaf_counts = {
         "statica_prolegomena": 3,
@@ -273,8 +276,8 @@ def test_atomic_leaves_complete_folio_coverage_and_paired_plates() -> None:
         "liber_secundus": 22,
         "appendix_geometrica": 19,
     }
-    folio_re = re.compile(r"^\.\.\s+folio::\s+(\d{4})\b", re.MULTILINE)
     badge_re = re.compile(r"^:folio:\s+(\d{4})\b", re.MULTILINE)
+    folios_re = re.compile(r"^:folios:\s+(.+)$", re.MULTILINE)
 
     total_leaves = 0
     referenced_folios: set[int] = set()
@@ -290,12 +293,18 @@ def test_atomic_leaves_complete_folio_coverage_and_paired_plates() -> None:
                 rst_file = leaf_dir / fname
                 assert rst_file.is_file(), f"Missing leaf track: {rst_file}"
                 text = rst_file.read_text(encoding="utf-8")
-                assert badge_re.search(text), f"Missing :folio: badge in {rst_file}"
-                folios_here = folio_re.findall(text)
-                assert folios_here, f"Missing .. folio:: directive in {rst_file}"
+                m_badge = badge_re.search(text)
+                assert m_badge, f"Missing :folio: badge in {rst_file}"
+                assert ".. folio::" not in text, (
+                    f"Inline .. folio:: should live in :folios: frontmatter in {rst_file}"
+                )
                 assert ".. py_file::" not in text
-                for fid in folios_here:
-                    referenced_folios.add(int(fid))
+                referenced_folios.add(int(m_badge.group(1)))
+                m_list = folios_re.search(text)
+                if m_list:
+                    for tok in re.split(r"[\s,]+", m_list.group(1).strip()):
+                        if re.fullmatch(r"\d{4}", tok):
+                            referenced_folios.add(int(tok))
 
     assert total_leaves == 71
     # Verify complete 100% coverage of all 126 digitized scans (0001..0126)
@@ -303,12 +312,25 @@ def test_atomic_leaves_complete_folio_coverage_and_paired_plates() -> None:
         f"Missing folios: {sorted(set(range(1, 127)) - referenced_folios)}"
     )
 
-    # Verify all 101 extracted 1678 archival bitmaps exist and are non-empty PNGs
+    # Verify exact 16 curated inverted art PNGs in docsrc/ and all 101 original crops in resources/
     archival_pngs = sorted(CODEX_DIR.rglob("*.g*.png"))
-    assert len(archival_pngs) == 101, f"Expected 101 archival PNGs, found {len(archival_pngs)}"
+    assert len(archival_pngs) == 16, f"Expected 16 curated art PNGs, found {len(archival_pngs)}"
     for png in archival_pngs:
         header = png.read_bytes()[:8]
         assert header == b"\x89PNG\r\n\x1a\n", f"Invalid PNG header in {png}"
+        with Image.open(png) as im:
+            g = im.convert("L")
+            w, h = g.size
+            corners = [
+                g.getpixel((0, 0)),
+                g.getpixel((w - 1, 0)),
+                g.getpixel((0, h - 1)),
+                g.getpixel((w - 1, h - 1)),
+            ]
+            assert median(corners) < 50, f"Expected dark-theme inverted plate in {png}, corners={corners}"
+
+    res_crops = sorted((REPO_ROOT / "resources" / "de_lineis_rectis" / "folios").glob("*.g*.png"))
+    assert len(res_crops) == 101, f"Expected all 101 original crops in resources/, found {len(res_crops)}"
 
     # Verify all 85 calibrated 5-layer .euclid-graphic SVGs inside leaf directories
     svg_ns = "{http://www.w3.org/2000/svg}"

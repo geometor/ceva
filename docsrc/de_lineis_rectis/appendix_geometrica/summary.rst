@@ -3,6 +3,7 @@
 :canonical_id: appendix_geometrica
 :breadcrumb_title: Appendix Geometrica (Summary)
 :folio: 0078
+:folios: 0078
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-4-appendix-geometrica-summary:
@@ -10,9 +11,6 @@
 
 Appendix Geometrica — Summary
 =============================
-
-.. folio:: 0078
-   :page: p. 61
 
 The *Appendix Geometrica* and backmatter (folios ``0078``–``0126``) comprise 19 atomic leaves:
 

@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_14
 :breadcrumb_title: Prop. XIV
 :folio: 0039
+:folios: 0039
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-14:
@@ -10,9 +11,6 @@
 
 Proposition XIV: Dual Pyramid Theorem of Element III
 ====================================================
-
-.. folio:: 0039
-   :page: p. 22
 
 **Proposition XIV · Theorem V** (`Tab. 2, Fig. 16`)
 

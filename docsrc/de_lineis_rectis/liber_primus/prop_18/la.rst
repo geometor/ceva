@@ -2,16 +2,14 @@
 :order: 19
 :canonical_id: liber_primus_prop_18
 :breadcrumb_title: Prop. XVIII (Latine)
-:folio: 0043
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0043
+:folios: 0043
 
 .. _liber-primus-prop-18-la:
 
 Propositio XVIII · Theorema VIII
 ================================
-
-.. folio:: 0043
-   :page: p. 26
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. XVIII. THEOR. VIII.
 
 .. picture:: 0105.g20.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 20: Prop. XVIII
-
-.. picture:: 0105.g20.png
-   :alt: 1678 copperplate Tabula II Fig. 20: First pyramid ratio of Element IV
 
 *Posita eadem elementi quarti figura ducantur insuper lineae* :g:`EA`, :g:`FC`, *dico* :g:`GF` *ad* :g:`GE`, *esse vt est pyramis, cuius basis triangulum* :g:`FDC`, *altitudo verò* :g:`AB` *ad pyramidem, cuius basis triangulum* :g:`ADE`, *& altitudo* :g:`CB`.
 

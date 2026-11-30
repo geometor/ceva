@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_25
 :breadcrumb_title: Prop. XXV
 :folio: 0050
+:folios: 0050, 0051
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-25:
@@ -11,14 +12,8 @@
 Proposition XXV: Concurrent Lines in a Pyramidal Frustum
 ========================================================
 
-.. folio:: 0050
-   :page: p. 33
-
 .. picture:: 0107.g30.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 30: Prop. XXV
-
-.. picture:: 0107.g30.png
-   :alt: 1678 copperplate Tabula III Fig. 30: Truncated triangular pyramid (frustum) concurrency
 
 **Proposition XXV · Theorem XIV** (pp. 33–34, `Tab. 3, Fig. 30`)
 
@@ -29,12 +24,7 @@ Proposition XXV: Concurrent Lines in a Pyramidal Frustum
 Next, as :g:`MK` to :g:`KC`, so let weight :g:`Q` to :g:`V` be made, and as M✠ to ✠E, so :g:`R` to :g:`X`; and similarly point :g:`L` will be the center of gravity of heavy bodies :g:`R`, :g:`Q`, :g:`V`, :g:`X`;
 finally, as :g:`MH` to :g:`HA`, so let weight :g:`S` to :g:`Z` and :g:`P` to :g:`T` be placed, and :g:`G` will likewise be the center of gravity of heavy bodies :g:`R`, :g:`X`, :g:`Z`, :g:`S`,
 :g:`I` of heavy bodies :g:`P`, :g:`T`, :g:`V`, :g:`Q`, and :g:`H` of heavy bodies :g:`S`, :g:`Z`, :g:`T`, :g:`P`; wherefore it is clear that on each of the balance-beams :g:`HL`, :g:`IG`, :g:`MO` exists the center of gravity of all suspended heavy bodies,
-which since it is unique, it is necessary
-
-.. folio:: 0051
-   :page: p. 34
-
-that they intersect one another at the same point, such as ℞; and of this kind is that center also of the same balance-beams; therefore the proposition is established.
+which since it is unique, it is necessary that they intersect one another at the same point, such as ℞; and of this kind is that center also of the same balance-beams; therefore the proposition is established.
 
 .. toctree::
    :hidden:

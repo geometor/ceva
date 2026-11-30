@@ -2,16 +2,14 @@
 :order: 15
 :canonical_id: appendix_geometrica_prop_15
 :breadcrumb_title: App. Prop. XV (Infinite Solid) (Latine)
-:folio: 0096
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0096
+:folios: 0096, 0097
 
 .. _appendix-geometrica-prop-15-la:
 
 Propositio XV · Theorema XV (Solidum Hyperbolicum Infinite Latum)
 =================================================================
-
-.. folio:: 0096
-   :page: p. 79
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. XV. THEOR. XV.
 
 .. picture:: 0121.g82.svg
    :alt: Calibrated interactive SVG of Ceva's Infinite Hyperbolic Solid of Finite Volume (Tab. X Fig. 82)
-
-.. picture:: 0121.g82.png
-   :alt: 1678 copperplate Tabula X Fig. 82: Infinitely extended hyperbolic solid equal to finite cylinder
 
 *Solidum rotundum hyperbolicum infinitè latum aequale est cylindro, cuius oppositae bases sunt communes, vnà cum alio cylindro recto, cuius altitudo est semiaxis solidi, semidiameter verò basis est linea aequalis mediae proportionali inter totum axem, eiusque dimidium oppositarum sectionum, quae coniugatae appellantur, eaeque sunt, quae in eodem plano per solidi axem immisso cernuntur.*
 
@@ -35,6 +30,3 @@ erunt etiam ipsorum quadrupla, nempè rectangula :g:`LIB`, :g:`MNH`, :g:`OPQ` ae
 erit dicta superficies cylindrica :g:`GLIB` aequalis circulo, cuius radius :g:`XZ`; eademque ratione superficies cylindrica :g:`MH` aequalis erit circulo, cuius radius :g:`NH`; itemque superficies :g:`QO` circulo, cuius radius :g:`TV` aequalis erit; & hoc semper verificatur vbicunque accepta sint puncta :g:`INP`.
 Cum igitur omnes cylindricae superficies :g:`GLIB`, :g:`HM`, :g:`QO`, &c. aequales sint omnibus circulis, quorum semidiametri :g:`XZ`, :g:`NH`, :g:`TV`, &c. patet vniuersum solidum rotundum infinitè latum :g:`EFKC` aequale esse cylindro recto, cuius altitudo est :g:`DC`, solidi nempe semiaxis,
 & basis circulus, cuius radius :g:`SR`, seu :g:`NM` est media proportionalis inter totum axem :g:`HM`, eiusque dimidium :g:`MD` &c. vnà cum cylindro :g:`GLIB`, circa axem :g:`FC`, quod &c.
-
-.. folio:: 0097
-   :page: p. 80

@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_prop_04
 :breadcrumb_title: App. Prop. IV (Lune) (Notes)
 :folio: 0082
+:folios: 0082
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-04-notes:
 
 Proposition IV: Hippocrates' Lune on an Isosceles Right Triangle — Notes
 ========================================================================
-
-.. folio:: 0082
-   :page: p. 65
 
 **Archival & Symbolic Notes**:
 

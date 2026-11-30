@@ -2,16 +2,14 @@
 :order: 15
 :canonical_id: liber_primus_prop_14
 :breadcrumb_title: Prop. XIV (Latine)
-:folio: 0039
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0039
+:folios: 0039
 
 .. _liber-primus-prop-14-la:
 
 Propositio XIV · Theorema V
 ===========================
-
-.. folio:: 0039
-   :page: p. 22
 
 .. rst-class:: latin-source
 

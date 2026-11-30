@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_16
 :breadcrumb_title: Prop. XVI (Incenter)
 :folio: 0068
+:folios: 0068, 0069
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-16:
@@ -11,32 +12,17 @@
 Proposition XVI & Lemma VI: Concurrency of Angle Bisectors (Incenter)
 =====================================================================
 
-.. folio:: 0068
-   :page: p. 51
-
 .. picture:: 0115.g57.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. XVI Angle Bisectors and Incenter (Tab. VII Fig. 57)
-
-.. picture:: 0115.g57.png
-   :alt: 1678 copperplate Tabula VII Fig. 57: Concurrency of angle bisectors at Incenter
 
 .. picture:: 0115.g58.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 58: Prop. XVI Equal Circles
 
-.. picture:: 0115.g58.png
-   :alt: 1678 copperplate Tabula VII Fig. 58: Lemma VI equal circles common tangents
-
 .. picture:: 0115.g60.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 60: Prop. XVI Internal Tangent
 
-.. picture:: 0115.g60.png
-   :alt: 1678 copperplate Tabula VII Fig. 60: Lemma VI internal common tangent
-
 .. picture:: 0115.g61.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 61: Prop. XVI External Tangent
-
-.. picture:: 0115.g61.png
-   :alt: 1678 copperplate Tabula VII Fig. 61: Lemma VI external common tangent
 
 **Proposition XVI · Theorem XIV** (pp. 51–52, `Tab. 7, Fig. 57`)
 
@@ -44,12 +30,7 @@ Proposition XVI & Lemma VI: Concurrency of Angle Bisectors (Incenter)
 
 Let :g:`AIE` be a triangle, and from the bisected angles :g:`I`, :g:`A`, :g:`E` let the lines :g:`IC`, :g:`AG`, :g:`EN` be drawn meeting the opposite sides at :g:`C`, :g:`G`, :g:`N`: I say that these lines are cut at the same point :g:`B`, 
 that is, :g:`EC` to :g:`CA` is compounded from the ratios :g:`IN` to :g:`NA` and :g:`EG` to :g:`GI`; and therefore the figure composed of these lines belongs to the Second Element. 
-For the ratio :g:`EC` to :g:`CA`, that is :g:`EI` to :g:`IA` (since angle :g:`I` is bisected), is compounded from the ratios :g:`IE` to :g:`EA` to :g:`AI`;
-
-.. folio:: 0069
-   :page: p. 52
-
-and as :g:`IF` [:g:`IE`] is to :g:`EA`, so :g:`IN` is to :g:`NA`; and as :g:`EA` is to :g:`AI`, so :g:`EG` is to :g:`GI`; therefore :g:`EC` to :g:`CA` is compounded from the ratios :g:`IN` to :g:`NA` and :g:`EG` to :g:`GI`, Q.E.D.
+For the ratio :g:`EC` to :g:`CA`, that is :g:`EI` to :g:`IA` (since angle :g:`I` is bisected), is compounded from the ratios :g:`IE` to :g:`EA` to :g:`AI`; and as :g:`IF` [:g:`IE`] is to :g:`EA`, so :g:`IN` is to :g:`NA`; and as :g:`EA` is to :g:`AI`, so :g:`EG` is to :g:`GI`; therefore :g:`EC` to :g:`CA` is compounded from the ratios :g:`IN` to :g:`NA` and :g:`EG` to :g:`GI`, Q.E.D.
 
 **Lemma VI** (p. 52, `Tab. 7, Figs. 58, 60, 61`)
 

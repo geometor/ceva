@@ -14,8 +14,8 @@
 :excerpt: Giovanni Ceva's landmark 1678 Milan treatise applying Archimedean statics and the law of the lever to geometric concurrency and ratio geometry.
 :kicker: Editio Princeps · Milan, 1678 · 4 Units · 4 Synchronized Tracks
 :description: On Straight Lines Mutually Intersecting (De lineis rectis se invicem secantibus statica constructio).
-:card_image: de_lineis_rectis/liber_primus/prop_02/0103.g5.png
-:media_style: inverted-plate
+:card_image: de_lineis_rectis/liber_primus/prop_02/0103.g5.svg
+:media_style: vector
 
 .. _de-lineis-rectis-codex:
 

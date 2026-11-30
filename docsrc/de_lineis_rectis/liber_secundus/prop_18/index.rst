@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_18
 :breadcrumb_title: Prop. XVIII
 :folio: 0070
+:folios: 0070
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-18:
@@ -11,14 +12,8 @@
 Proposition XVIII: Equal Rectangles on Two Circles Tangent to Two Lines
 =======================================================================
 
-.. folio:: 0070
-   :page: p. 53
-
 .. picture:: 0115.g59.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 59: Prop. XVIII
-
-.. picture:: 0115.g59.png
-   :alt: 1678 copperplate Tabula VII Fig. 59: Two circles tangent to two intersecting lines
 
 **Proposition XVIII · Theorem XVI** (p. 53, `Tab. 7, Fig. 59`)
 

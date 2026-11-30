@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_19
 :breadcrumb_title: Prop. XIX
 :folio: 0071
+:folios: 0071, 0072, 0073, 0074
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-19:
@@ -11,32 +12,17 @@
 Proposition XIX: Fifteen Cases of Reciprocally Inscribed Triangles
 ==================================================================
 
-.. folio:: 0071
-   :page: p. 54
-
 .. picture:: 0117.g63.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 63: Prop. XIX Case I
-
-.. picture:: 0117.g63.png
-   :alt: 1678 copperplate Tabula VIII Fig. 63: Reciprocally inscribed triangles I
 
 .. picture:: 0117.g64.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 64: Prop. XIX Case II
 
-.. picture:: 0117.g64.png
-   :alt: 1678 copperplate Tabula VIII Fig. 64: Reciprocally inscribed triangles II
-
 .. picture:: 0117.g65.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 65: Prop. XIX Case III
 
-.. picture:: 0117.g65.png
-   :alt: 1678 copperplate Tabula VIII Fig. 65: Reciprocally inscribed triangles III
-
 .. picture:: 0117.g66.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 66: Prop. XIX Case IV
-
-.. picture:: 0117.g66.png
-   :alt: 1678 copperplate Tabula VIII Fig. 66: Reciprocally inscribed triangles IV
 
 **Proposition XIX · Problem III** (pp. 54–57, `Tab. 8, Figs. 63–66`)
 
@@ -57,9 +43,6 @@ likewise :g:`GE` to :g:`EF` is compounded from the ratios :g:`GE` to :g:`EI` to 
 and likewise in another figure of the same Element, whose weights are :g:`B`, :g:`I`, :g:`E` and their center is :g:`D`, the two ratios :g:`ED` to :g:`DC` and :g:`FD` to :g:`DB` are given; we shall disclose in the first figure the remaining two :g:`AB` to :g:`BI` and :g:`GE` to :g:`EI`; 
 and in the second figure the remaining two :g:`BI` to :g:`BC` and :g:`EI` to :g:`EF`; therefore the ratios :g:`AB` to :g:`BI` to :g:`BC`, that is :g:`AB` to :g:`BC`, are given; and likewise the ratios :g:`GE` to :g:`EI` to :g:`EF`, that is :g:`GE` to :g:`EF`, Q.E.F.
 
-.. folio:: 0072
-   :page: p. 55
-
 **IV.** Suppose we must now show the two ratios :g:`ED` to :g:`DC` and :g:`FD` to :g:`DB`, the remaining four being supposed. If the two :g:`AC`, :g:`GF` are parallel, what is proposed is already clear; if they are not, let us produce them as before so that they meet at :g:`I`; 
 and since in the First Element, whose weights are :g:`A`, :g:`I`, :g:`G` and center is :g:`H`, the two ratios :g:`AH` to :g:`HE` and :g:`GH` to :g:`HB` are given, we shall show (from *Problem VI, Part I*) the remaining two :g:`AB` to :g:`BI` and :g:`GE` to :g:`EI`; 
 but the ratios :g:`AB` to :g:`BC` and :g:`GE` to :g:`EF` are given; therefore, having taken away the known ratios :g:`AB` to :g:`BI` from :g:`AB` to :g:`BC`, and :g:`GE` to :g:`EI` from the aforesaid :g:`GE` to :g:`EF`, the remaining ratios :g:`BI` to :g:`BC` and :g:`IE` to :g:`EF` will be known: 
@@ -78,9 +61,6 @@ But if :g:`AC`, :g:`GF` are not parallel, let them meet produced at :g:`I`; and 
 we shall also render the remaining :g:`CB` to :g:`BI` and :g:`EI` to :g:`FE` known; and therefore since the known ratio :g:`CB` to :g:`BA` is compounded from the ratios :g:`CB` to :g:`BI`, which is known, and :g:`IB` to :g:`BA`, this too will be given; 
 and therefore since in the First Element, whose weights are :g:`A`, :g:`I`, :g:`G` and center is :g:`H`, the two ratios :g:`IB` to :g:`BA` and :g:`BH` to :g:`HG` are given, we shall also display the remaining :g:`AH` to :g:`HE` and :g:`GE` to :g:`EI` as known: 
 wherefore since :g:`GE` to :g:`EF` is compounded from the given ratios :g:`GE` to :g:`EI` to :g:`EF`, this too will be clear.
-
-.. folio:: 0073
-   :page: p. 56
 
 **VII.** We shall show the two ratios :g:`GH` to :g:`HB` and :g:`AB` to :g:`BC` in the same way; for the case is similar to the preceding.
 
@@ -101,12 +81,7 @@ but from these is compounded the ratio :g:`GE` to :g:`EF`; therefore it too will
 
 **XII.** Let it now be required to find the two ratios :g:`AB` to :g:`BC` and :g:`CD` to :g:`DE`; and if :g:`AC`, :g:`GF` are parallel we shall use the same reasoning as we used in the sixth case; if not, let :g:`CA`, :g:`FG` produced meet at :g:`I`. 
 Given the two ratios :g:`GH` to :g:`HB` and :g:`AH` to :g:`HE`, we shall give the remaining two :g:`AB` to :g:`BI` and :g:`GE` to :g:`EI`; and given the two :g:`GE` to :g:`EF` and :g:`GE` to :g:`EI`, we shall make known the remaining :g:`EI` to :g:`EF`; 
-wherefore, having the two :g:`EI` to :g:`EF` and :g:`BD` to :g:`DF`, we shall likewise know
-
-.. folio:: 0074
-   :page: p. 57
-
-the two :g:`CD` to :g:`DE` and :g:`BI` to :g:`BC`; and having the two :g:`AB` to :g:`BI` to :g:`BC`, from which is made the ratio :g:`AB` to :g:`BC`, this will likewise be given.
+wherefore, having the two :g:`EI` to :g:`EF` and :g:`BD` to :g:`DF`, we shall likewise know the two :g:`CD` to :g:`DE` and :g:`BI` to :g:`BC`; and having the two :g:`AB` to :g:`BI` to :g:`BC`, from which is made the ratio :g:`AB` to :g:`BC`, this will likewise be given.
 
 **XIII.** But if the two ratios to be made known are :g:`GE` to :g:`EF` and :g:`FD` to :g:`DB`, this case will be similar to the preceding.
 

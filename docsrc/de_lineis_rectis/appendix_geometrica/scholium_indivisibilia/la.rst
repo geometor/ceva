@@ -2,16 +2,14 @@
 :order: 17
 :canonical_id: appendix_geometrica_scholium_indivisibilia
 :breadcrumb_title: Scholium & Errata (Latine)
-:folio: 0098
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0098
+:folios: 0098, 0099, 0100
 
 .. _appendix-geometrica-scholium-indivisibilia-la:
 
 Scholium de Methodo Indiuisibilium, FINIS & Errata
 ==================================================
-
-.. folio:: 0098
-   :page: p. 81
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ SCHOLIVM.
 
 .. picture:: 0121.g84.svg
    :alt: Calibrated interactive SVG of Ceva's Sphere Surface Indivisibles Counterexample (Tab. X Fig. 84)
-
-.. picture:: 0121.g84.png
-   :alt: 1678 copperplate Tabula X Fig. 84: Sphere surface paradox refuting naive indivisibles
 
 *Haec ego Theoremata, quorum nonnulla ex principijs geometricis deduxeram, Caualleriana methodo expeditius demonstraui, quamquam hemisphaerij, & conoidis parabolici centra grauitatis rimatus iampridem fuerit geometricè subtilissimus nostri aeui Archimedes Lucas Valerius. Fateor methodum indiuisibilium magnum esse in geometria compendium, praesertim in dimensionibus solidorum, quantumuis irregularium, opus plenum ambagibus si geometricis rationibus velimus vti. Incedendum tamen est cautè, contingit enim non rarò, vt ratiocinatio illa Cauallerij minimè succedat, praesertim vbi de superficiebus solidorum rotundorum agitur: en exemplum.*
 
@@ -35,13 +30,7 @@ vel rursus vt quadratum :g:`AB` ad quadratum :g:`BE`, imò vt aggregatum quadrat
 & coniunctim duo segmenta :g:`AEC`, :g:`EBG` ad segmentum :g:`EBG` maiorem etiam proportionem habebunt, quam duo quadrata :g:`AE`, :g:`EB` simul, hoc est ipsum :g:`AB` ad quadratum :g:`EB`, vel quam triangulum :g:`AEB` ad ipsum :g:`EBI`; quare & duae simul antecedentes ad duas simul consequentes, hoc est semicirculus ad trilineum :g:`AGBI`,
 seu duplum ad duplum, circulus nimirum ad sui segmentum :g:`EBF` maiorem habebit rationem, quam triangulum :g:`AEB` ad ipsum :g:`EBI`, vel maiorem quam quadratum :g:`AB` ad :g:`BE`, quod &c.
 
-.. folio:: 0099
-   :page: p. 82
-
 *E contra si conum pro sphaera praedicto ratiocinio subijcias, verum deduces, ita vt tota superficies conica ad sui partem intra verticem coni, & planum eius basi aequidistans intersectam sit vt triangulum per axem ad triangulum illud inter dictum verticem, & praedictum planum interceptum, quod* *pars est eiusdem per axem trianguli.*
-
-.. folio:: 0100
-   :page: p. 83
 
 *Hinc vides, in solidorum rotundorum superficiebus dimetiendis, quam incerta sit methodus caeteroquin ingeniosissima indiuisibilium.*
 

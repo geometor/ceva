@@ -2,24 +2,19 @@
 :order: 3
 :canonical_id: liber_primus_prop_02
 :breadcrumb_title: Prop. II (Elem. II) (Latine)
-:folio: 0020
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0020
+:folios: 0020, 0021
 
 .. _liber-primus-prop-02-la:
 
 Propositio II · Problema II · Elementum II
 ==========================================
 
-.. folio:: 0020
-   :page: p. 3
-
 .. rst-class:: latin-source
 
 .. picture:: 0103.g5.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. II Elementum II (Tab. I Fig. 5)
-
-.. picture:: 0103.g5.png
-   :alt: 1678 copperplate Tabula I Fig. 5: Elementum II Interior Ceva Theorem
 
 **PROP. II. PROB. II. ELEM. II.**
 
@@ -30,9 +25,6 @@ Fiat [#f_0020_m2]_ vt CB ad BA, ita pondus :g:`G` ad :g:`H`, & vt ED ad DA, ita 
 Quoniam igitur figura EDBACF est illa primi elementi, estque CB ad BA, vt :g:`G` ad :g:`H`, recta verò ED ad DA, vt :g:`G` ad :g:`I`; etiam DF ad FC, erit vt pondus :g:`H` ad duo pondera :g:`I` :g:`G`; itemque BF ad FE, vt pondus :g:`I` ad duo :g:`G` :g:`H`.
 
 Insuper quia :g:`F` est centrum grauitatis, in quo est pondus grauium :g:`I` :g:`G` :g:`H` [#f_0020_m3]_, producta :g:`AF <AK>` transibit per :g:`K` centrum reliqui ponderis :g:`I` :g:`H`, ergo [#f_0021_m1]_ vt pondus :g:`I` ad :g:`H`, ita CK ad KE.
-
-.. folio:: 0021
-   :page: p. 4
 
 Rursus, quia :g:`AK` est quaedam libra, in cuius extremis :g:`A` :g:`K` sunt pondera :g:`G`, & :g:`I` :g:`H`, erit in eadem libra :g:`AK` centrum grauitatis praedictorum ponderum :g:`I` :g:`G` :g:`H`, quod cum sit vnicum, sitque [#f_0021_m2]_ in vtraque libra :g:`DC <CD>`, :g:`EB` vt superius ostendimus erit necessariò in :g:`F`; ergo erit vt KF ad FA, ita pondus :g:`G` ad duo simul :g:`I` :g:`H`, quod erat faciendum.
 

@@ -2,24 +2,19 @@
 :order: 6
 :canonical_id: liber_primus_prop_05
 :breadcrumb_title: Prop. V (Elem. V) (Latine)
-:folio: 0023
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0023
+:folios: 0023, 0024
 
 .. _liber-primus-prop-05-la:
 
 Propositio V · Problema V · Elementum V
 =======================================
 
-.. folio:: 0023
-   :page: p. 6
-
 .. rst-class:: latin-source
 
 .. picture:: 0103.g8.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. V Elementum V (Tab. I Fig. 8)
-
-.. picture:: 0103.g8.png
-   :alt: 1678 copperplate Tabula I Fig. 8: Elementum V quadrilateral and 3D skew corollary
 
 **PROP. V. PROB. V. ELEM. V.**
 
@@ -32,9 +27,6 @@ Nam pondus :g:`N` ad :g:`K` componitur ex rationibus ponderum :g:`N` ad :g:`M`, 
 **COROLLARIVM.**
 
 *Elicitur ex hac propositione, quod licet praedictum sic sectum* *quadrilaterum non in eodem plano iaceat, semper tamen iunctae* :g:`ED`, :g:`BG` *in vnico plano sunt; & vlterius ea omnia contingunt, quae supra ostendimus. Cum enim demonstratum sit in vtraque libra* :g:`ED`, :g:`GB <BG>` *existere centrum grauitatis omnium grauium* :g:`N` :g:`M` :g:`L` :g:`K`, *necesse est vt habeant aliquod punctum commune, in quo se inuicem secent, quod cum ita sit, in eodem plano existent.*
-
-.. folio:: 0024
-   :page: p. 7
 
 **SCHOLIVM.**
 

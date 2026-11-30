@@ -2,24 +2,19 @@
 :order: 21
 :canonical_id: liber_secundus_prop_20
 :breadcrumb_title: Prop. XX (Latine)
-:folio: 0075
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0075
+:folios: 0075
 
 .. _liber-secundus-prop-20-la:
 
 Propositio XX · Theorema XVII
 =============================
 
-.. folio:: 0075
-   :page: p. 58
-
 .. rst-class:: latin-source
 
 .. picture:: 0117.g67.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 67: Prop. XX
-
-.. picture:: 0117.g67.png
-   :alt: 1678 copperplate Tabula VIII Fig. 67: Parallel segments DC and EK cut by transversal CIB
 
 **PROP. XX. THEOR. XVII.**
 

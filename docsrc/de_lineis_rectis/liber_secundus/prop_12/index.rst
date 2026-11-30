@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_12
 :breadcrumb_title: Prop. XII (Cubic Ratio)
 :folio: 0065
+:folios: 0065, 0066
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-12:
@@ -10,9 +11,6 @@
 
 Proposition XII: Cubic Area Ratio on Three Parabola Tangents
 ============================================================
-
-.. folio:: 0065
-   :page: p. 48
 
 **Proposition XII · Theorem XI** (pp. 48–49, `Tab. 6, Fig. 50`)
 
@@ -32,12 +30,7 @@ since triangle :g:`FHA` to :g:`DHC` is likewise compounded from these same ratio
 
 **Scholium**
 
-*This too should be known, that if in the Second Element, whose center is* :g:`H` *and suspended weights are* :g:`G`, :g:`A`, :g:`C`, *only two ratios*
-
-.. folio:: 0066
-   :page: p. 49
-
-*are known out of those six of which I have already treated, especially in Problem VII of Book I, I shall give not only the remaining four, but also all the others visible in the figure above, and this indeed from Problems VI, VII, IX, and X of Book I.*
+*This too should be known, that if in the Second Element, whose center is* :g:`H` *and suspended weights are* :g:`G`, :g:`A`, :g:`C`, *only two ratios* *are known out of those six of which I have already treated, especially in Problem VII of Book I, I shall give not only the remaining four, but also all the others visible in the figure above, and this indeed from Problems VI, VII, IX, and X of Book I.*
 
 .. toctree::
    :hidden:

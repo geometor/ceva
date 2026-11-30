@@ -3,6 +3,7 @@
 :canonical_id: liber_primus
 :breadcrumb_title: Book I (Summary)
 :folio: 0018
+:folios: 0018
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-2-liber-primus-ceva-menelaus-summary:
@@ -10,9 +11,6 @@
 
 Book I — Summary
 ================
-
-.. folio:: 0018
-   :page: p. 1
 
 *Liber Primus* (pp. 1–34, folios ``0018``–``0051``) develops the full static calculus of intersecting lines across 27 atomic sections:
 

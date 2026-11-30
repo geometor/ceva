@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_02
 :breadcrumb_title: Prop. II (Elem. II) (Notes)
 :folio: 0020
+:folios: 0020
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-02-notes:
 
 Proposition II: Second Element (Interior Ceva Concurrency) — Notes
 ==================================================================
-
-.. folio:: 0020
-   :page: p. 3
 
 **Archival & Mathematical Commentary**:
 

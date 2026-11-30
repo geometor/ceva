@@ -11,7 +11,9 @@
         970,
         1310
       ],
-      "caption": "1678 folding copperplate Tabula II (Figs. 13–24): Liber Primus Props. X–XXI & Cossic Fig. 23"
+      "caption": "1678 folding copperplate Tabula II (Figs. 13–24): Liber Primus Props. X–XXI & Cossic Fig. 23",
+      "publish_png": true,
+      "invert_png": true
     },
     {
       "id": "g13",
@@ -22,7 +24,9 @@
         320,
         320
       ],
-      "caption": "1678 copperplate Tabula II Fig. 13: Lemma V parallel-line construction"
+      "caption": "1678 copperplate Tabula II Fig. 13: Lemma V parallel-line construction",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g14",
@@ -33,7 +37,9 @@
         260,
         325
       ],
-      "caption": "1678 copperplate Tabula II Fig. 14: Lemma V auxiliary triangle"
+      "caption": "1678 copperplate Tabula II Fig. 14: Lemma V auxiliary triangle",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g15",
@@ -44,7 +50,9 @@
         290,
         320
       ],
-      "caption": "1678 copperplate Tabula II Fig. 15: Element III combinatorial cases"
+      "caption": "1678 copperplate Tabula II Fig. 15: Element III combinatorial cases",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g16",
@@ -55,7 +63,9 @@
         315,
         305
       ],
-      "caption": "1678 copperplate Tabula II Fig. 16: First pyramid theorem of Element III"
+      "caption": "1678 copperplate Tabula II Fig. 16: First pyramid theorem of Element III",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g17",
@@ -66,7 +76,9 @@
         310,
         290
       ],
-      "caption": "1678 copperplate Tabula II Fig. 17: Secant ratio in Element III"
+      "caption": "1678 copperplate Tabula II Fig. 17: Secant ratio in Element III",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g18",
@@ -77,7 +89,9 @@
         335,
         285
       ],
-      "caption": "1678 copperplate Tabula II Fig. 18: Element IV crossed lines"
+      "caption": "1678 copperplate Tabula II Fig. 18: Element IV crossed lines",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g19",
@@ -88,7 +102,9 @@
         305,
         310
       ],
-      "caption": "1678 copperplate Tabula II Fig. 19: Projective folding equivalence of Elements III and IV"
+      "caption": "1678 copperplate Tabula II Fig. 19: Projective folding equivalence of Elements III and IV",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g20",
@@ -99,7 +115,9 @@
         305,
         295
       ],
-      "caption": "1678 copperplate Tabula II Fig. 20: First pyramid ratio of Element IV"
+      "caption": "1678 copperplate Tabula II Fig. 20: First pyramid ratio of Element IV",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g21",
@@ -110,7 +128,9 @@
         310,
         300
       ],
-      "caption": "1678 copperplate Tabula II Fig. 21: Second pyramid ratio of Element IV"
+      "caption": "1678 copperplate Tabula II Fig. 21: Second pyramid ratio of Element IV",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g22",
@@ -121,7 +141,9 @@
         320,
         300
       ],
-      "caption": "1678 copperplate Tabula II Fig. 22: Element V quadrilateral cases"
+      "caption": "1678 copperplate Tabula II Fig. 22: Element V quadrilateral cases",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g23",
@@ -132,7 +154,9 @@
         320,
         295
       ],
-      "caption": "1678 copperplate Tabula II Fig. 23: Case XIX algebraic solution with cossic notation"
+      "caption": "1678 copperplate Tabula II Fig. 23: Case XIX algebraic solution with cossic notation",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g24",
@@ -143,7 +167,9 @@
         295,
         325
       ],
-      "caption": "1678 copperplate Tabula II Fig. 24: Interior cevian AK cut by chord DB at L"
+      "caption": "1678 copperplate Tabula II Fig. 24: Interior cevian AK cut by chord DB at L",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

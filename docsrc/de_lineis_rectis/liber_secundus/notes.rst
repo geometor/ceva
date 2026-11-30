@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus
 :breadcrumb_title: Book II (Notes)
 :folio: 0052
+:folios: 0052
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-3-liber-secundus-polygons-solids-notes:
@@ -10,9 +11,6 @@
 
 Book II — Scholarly & Symbolic Notes
 ====================================
-
-.. folio:: 0052
-   :page: p. 35
 
 **Archival Provenance**: Printed pp. 35–60 (folios ``0052``–``0077``), illustrated across `Tabulae IV–VIII` (`0109`–`0117`, Figs. 32–67) and `Tabula X` (`0121`, Fig. 85 for the Prop. XXI Scholium rangefinder).
 

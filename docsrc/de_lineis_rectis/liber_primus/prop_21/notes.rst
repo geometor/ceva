@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_21
 :breadcrumb_title: Prop. XXI (Notes)
 :folio: 0047
+:folios: 0047
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-21-notes:
 
 Proposition XXI: Ratio Along an Interior Cevian Cut by a Chord — Notes
 ======================================================================
-
-.. folio:: 0047
-   :page: p. 30
 
 **Archival & Mathematical Notes**:
 

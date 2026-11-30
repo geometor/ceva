@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_08
 :breadcrumb_title: Prop. VIII
 :folio: 0061
+:folios: 0061
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-08:
@@ -11,14 +12,8 @@
 Proposition VIII: Segment Ratio on a Cevian Intersecting a Chord
 ================================================================
 
-.. folio:: 0061
-   :page: p. 44
-
 .. picture:: 0111.g46.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 46: Prop. VIII
-
-.. picture:: 0111.g46.png
-   :alt: 1678 copperplate Tabula V Fig. 46: Cevian segment ratio cut by side chord
 
 **Proposition VIII · Theorem VIII** (p. 44, `Tab. 5, Fig. 46`)
 

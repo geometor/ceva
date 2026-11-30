@@ -2,16 +2,14 @@
 :order: 7
 :canonical_id: liber_primus_prop_06
 :breadcrumb_title: Prop. VI & Lemma III (Latine)
-:folio: 0024
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0024
+:folios: 0024, 0025, 0026, 0027
 
 .. _liber-primus-prop-06-la:
 
 Lemma III & Propositio VI · Problema VI
 =======================================
-
-.. folio:: 0024
-   :page: p. 7
 
 .. rst-class:: latin-source
 
@@ -20,12 +18,6 @@ Lemma III & Propositio VI · Problema VI
 
 .. picture:: 0103.g9.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 9: Prop. VI Collinear Balance
-
-.. picture:: 0103.g9.png
-   :alt: 1678 copperplate Tabula I Fig. 9: Lemma III ratio construction on line ABC
-
-.. picture:: 0103.g10.png
-   :alt: 1678 copperplate Tabula I Fig. 10: Caravaggio Jr. pure Euclidean proof
 
 **LEMMA III.**
 
@@ -36,9 +28,6 @@ Sit [#f_0024_m1]_ B centrum grauitatis ponderum A C. Dico pondus B, aggregatum v
 *Exposita primi elementi figura* :g:`A` :g:`E` :g:`C` :g:`F`, *intelligantur in* :g:`A` :g:`E` :g:`C` *pondera disposita* :g:`A` :g:`E` :g:`C` *eo modo, quo ibi exposita fuere pondera G I H, ita vt* :g:`D` *sit centrum grauitatis ponderum* :g:`A` :g:`E`; :g:`B` *ponderum* :g:`A` :g:`C`, :g:`F` *omnium; erunt itaque quatuor rationes AB ad BC, AD ad DE, EF ad FB, & CF ad FD, quarum duae quaelibet si secundùm numeros dentur, reliquas duas inuestigabimus.*
 
 Huius problematis sunt sex casus; etenim (vt ex arte combinatoria) ductis quatuor (quot videlicet rationes sunt datae) in tria, numerum scilicet vnitate deficientem exurgit 12, cuius medietas 6 praebet nobis numerum binariorum in quos distribui potest praedictus numerus 4.
-
-.. folio:: 0025
-   :page: p. 8
 
 Dentur [#f_0025_m1]_ igitur primò duae rationes EF ad FB, & CF ad FD, prior sit vt 2 ad 1, altera autem vt 3 ad 2; debemus modo manifestare reliquas duas rationes CB ad BA, & ED ad DA.
 
@@ -51,9 +40,6 @@ Ratio rectae AC ad CB, ponderis videlicet :g:`B` ad :g:`A` componitur ex rationi
 Similiter, quia CD ad CF, hoc est pondus :g:`F` ad :g:`D` componitur ex rationibus ponderum :g:`F` ad :g:`E`, & :g:`E` ad :g:`D`, rectarum videlicet EB ad BF, & DA ad AE, ex rationibus nempè 9 ad 5, & 9 ad 16; haec autem ratio eadem est, ac illa, quam habet 9 ad :math:`8\tfrac{8}{9}`, seu vt 81 ad 80, erit diuidendo DF ad FC, vt 1 ad 80.
 
 III. quòd si datis duabus rationibus CF ad FD, vt 4 ad 5, & CB ad BA, vt 7 ad 9; dabimus etiam eo pacto, quo supra AD ad DE, vt 1 ad 35; & BF ad FE, vt 1 ad 80.
-
-.. folio:: 0026
-   :page: p. 9
 
 IV. Sit ratio ED ad DA, vt 20 ad 21, & CB ad BA, vt 99 ad 25, & oporteat notificare duas rationes EF ad FB, & CF ad FD. Componitur ratio rectae CF ad FD, ponderis nempe :g:`D` ad :g:`C`, ex rationibus ponderum :g:`D` ad :g:`A`, & :g:`A` ad :g:`C`, hoc est rectarum EA ad ED, & CB ad BA, videlicet ex rationibus 41 ad 20, & 99 ad 25: sed 41 ad :math:`5\tfrac{5}{99}` componitur ex eisdem rationibus; ergo CF ad DF est vt 41 ad :math:`5\tfrac{5}{99}`, hoc est vt 4059 ad 500.
 
@@ -68,9 +54,6 @@ VI. & vltimo. Quòd si datae proportiones fuerint CB ad BA, vt 2 ad 1, & EF ad F
 **SCHOLIVM.**
 
 *Quoties autem problema fuerit impossibile ex ipsa operatione dignoscetur; si enim data fuerit ratio DF ad FC aequalitatis, & similiter BF ad FE aequalitatis, dico esse impossibilem quaestionem. Cum enim pondus* :g:`C` *ad* :g:`B`, *hoc est recta AB ad AC componatur ex rationibus ponderum* :g:`C` *ad* :g:`F`, *&* :g:`F` *ad* :g:`B`, *rectarum videlicet DF ad DC, & EB ad EF, hoc est rationum 1 ad 2, & 2 ad 1 erit pars AB ad totum AC, vt 1 ad 1 pars aequalis toti, quod est absurdum. Hoc aut non dissimile absurdum semper sequitur quoties quaestio proposita est impossibilis.*
-
-.. folio:: 0027
-   :page: p. 10
 
 *Huius propositionis primam partem, seu casum primum, cuius titulum transmiseram amico meo, nulla adiecta, aut indicata solutione, demonstrauit geometricè nobilis adolescens multitudine linguarum, artium, & scientiarum varietate conspicuus Petrus Paulus Carauaggius Petri Pauli filius praeceptoris sui. Eius demonstrationem appono, quae methodum hanc staticam geometrica in luce collocabit.*
 

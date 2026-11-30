@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_05
 :breadcrumb_title: Prop. V
 :folio: 0057
+:folios: 0057, 0058
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-05:
@@ -11,14 +12,8 @@
 Proposition V: Iterated Nested Ceva Triangles
 =============================================
 
-.. folio:: 0057
-   :page: p. 40
-
 .. picture:: 0111.g41.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. V Nested Ceva Triangles (Tab. V Fig. 41)
-
-.. picture:: 0111.g41.png
-   :alt: 1678 copperplate Tabula V Fig. 41: Iterated nested Ceva concurrency
 
 **Proposition V · Theorem V** (pp. 40–41, `Tab. 5, Fig. 41`)
 
@@ -27,12 +22,7 @@ Proposition V: Iterated Nested Ceva Triangles
 *we draw three other lines, these, if produced, will meet at the same point.*
 
 Let there be triangle :g:`ADG`, whose three sides :g:`GA`, :g:`AD`, :g:`DG` are so divided at :g:`H`, :g:`C`, :g:`E` that :g:`GH` to :g:`HA` is compounded of the ratios :g:`DC` to :g:`CA`, :g:`GE` to :g:`ED`. 
-Let lines :g:`HC`, :g:`CE`, :g:`EH` be joined, and let them be so cut at points :g:`N`, :g:`L`, :g:`K` that likewise :g:`EL` to :g:`LC` is compounded of the ratios :g:`HN` to :g:`NC`, and :g:`EK` to :g:`KH`. Lastly let us join lines
-
-.. folio:: 0058
-   :page: p. 41
-
-:g:`DL`, :g:`GK`, :g:`AN`. I say that these, when produced, cut one another at the same point. Let them therefore be produced, and let line :g:`GK` meet side :g:`DA` at :g:`B`; let :g:`DL` itself meet side :g:`AG` at :g:`I`, and lastly let straight line :g:`AN` cut :g:`DG` at :g:`F`. 
+Let lines :g:`HC`, :g:`CE`, :g:`EH` be joined, and let them be so cut at points :g:`N`, :g:`L`, :g:`K` that likewise :g:`EL` to :g:`LC` is compounded of the ratios :g:`HN` to :g:`NC`, and :g:`EK` to :g:`KH`. Lastly let us join lines :g:`DL`, :g:`GK`, :g:`AN`. I say that these, when produced, cut one another at the same point. Let them therefore be produced, and let line :g:`GK` meet side :g:`DA` at :g:`B`; let :g:`DL` itself meet side :g:`AG` at :g:`I`, and lastly let straight line :g:`AN` cut :g:`DG` at :g:`F`. 
 Since in the third element, whose weights are :g:`A`, :g:`C-A`, :g:`E-G`, :g:`G`, and whose center is :g:`L`, straight line :g:`GI` to :g:`IA`, that is weight :g:`A` to :g:`G`, is compounded of the ratios of weights :g:`A` to :g:`C` to :g:`E` to :g:`G`, 
 namely of straight lines :g:`CD` to :g:`DA`, :g:`EL` to :g:`LC`, and :g:`DG` to :g:`ED`; but the ratio :g:`EL` to :g:`LC` is compounded of the ratios :g:`HN` to :g:`NC`, and :g:`EK` to :g:`KH`; therefore :g:`GI` to :g:`IA` will be compounded of the ratios :g:`CD` to :g:`DA`, 
 :g:`HN` to :g:`NC`, :g:`EK` to :g:`KH`, and :g:`DG` to :g:`ED`; or of the ratios :g:`CD` to :g:`CA` to :g:`AD`, :g:`HN` to :g:`NC`, :g:`EK` to :g:`KH`, :g:`DG` to :g:`GE` to :g:`ED`; but of the two ratios :g:`DC` to :g:`CA`, and :g:`GE` to :g:`ED`, is compounded :g:`HG` to :g:`AH`, 

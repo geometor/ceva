@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_20
 :breadcrumb_title: Prop. XX (Notes)
 :folio: 0044
+:folios: 0044
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-20-notes:
 
 Proposition XX: Twenty Combinatorial Cases of Element V — Notes
 ===============================================================
-
-.. folio:: 0044
-   :page: p. 27
 
 **Archival & Errata Notes**:
 

@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_prop_12
 :breadcrumb_title: App. Prop. XII (Notes)
 :folio: 0093
+:folios: 0093
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-12-notes:
 
 Proposition XII: Hyperbolic Conoid Inscribed in a Conical Frustum — Notes
 =========================================================================
-
-.. folio:: 0093
-   :page: p. 76
 
 **Archival Notes**:
 

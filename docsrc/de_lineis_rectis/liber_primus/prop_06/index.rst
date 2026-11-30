@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_06
 :breadcrumb_title: Prop. VI & Lemma III
 :folio: 0024
+:folios: 0024, 0025, 0026, 0027
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-06:
@@ -11,20 +12,11 @@
 Lemma III & Proposition VI: Six Cases of Element I (Caravaggio Proof)
 =====================================================================
 
-.. folio:: 0024
-   :page: p. 7
-
 .. picture:: 0103.g10.svg
    :alt: Calibrated interactive SVG of Caravaggio Jr. pure geometric parallel-line proof (Tab. I Fig. 10)
 
 .. picture:: 0103.g9.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 9: Prop. VI Collinear Balance
-
-.. picture:: 0103.g9.png
-   :alt: 1678 copperplate Tabula I Fig. 9: Lemma III ratio construction on line ABC
-
-.. picture:: 0103.g10.png
-   :alt: 1678 copperplate Tabula I Fig. 10: Caravaggio Jr. pure Euclidean proof
 
 **Lemma III.**
 
@@ -39,9 +31,6 @@ Since :math:`B` is the center of gravity of weights :math:`A, C`, :math:`A` will
 
 Of this problem there are six cases; for (as from the combinatorial art)
 multiplying four (that is, how many ratios are given) by three, namely the number deficient by unity, there arises :math:`12`, half of which, :math:`6`, furnishes us the number of pairs into which the aforesaid number :math:`4` can be distributed.
-
-.. folio:: 0025
-   :page: p. 8
 
 (`Tab. 1, Fig. 4`) Let there be given first two ratios :math:`EF` to :math:`FB` and :math:`CF` to :math:`FD`, let the former be as :math:`2` to :math:`1`, and the latter as :math:`3` to :math:`2`; we must now make manifest the remaining two ratios :math:`CB` to :math:`BA` and :math:`ED` to :math:`DA`.
 
@@ -64,12 +53,7 @@ Similarly, since :math:`CD` to :math:`CF`—that is, weight :g:`F` to :g:`D`—i
 namely of straight lines :math:`EB` to :math:`BF` and :math:`DA` to :math:`AE`, that is, of the ratios :math:`9` to :math:`5` and :math:`9` to :math:`16`; now this ratio is the same as that which :math:`9` has to :math:`8\tfrac{8}{9}`, or as :math:`81` to :math:`80`;
 by dividing, :math:`DF` to :math:`FC` will be as :math:`1` to :math:`80`.
 
-III. But if two ratios be given, :math:`CF` to :math:`FD` as :math:`4` to :math:`5`, and :math:`CB` to :math:`BA` as :math:`7` to :math:`9`, we shall likewise give, in the same way as above, :math:`AD`
-
-.. folio:: 0026
-   :page: p. 9
-
-to :math:`DE` as :math:`1` to :math:`35`; and :math:`BF` to :math:`FE` as :math:`1` to :math:`80`.
+III. But if two ratios be given, :math:`CF` to :math:`FD` as :math:`4` to :math:`5`, and :math:`CB` to :math:`BA` as :math:`7` to :math:`9`, we shall likewise give, in the same way as above, :math:`AD` to :math:`DE` as :math:`1` to :math:`35`; and :math:`BF` to :math:`FE` as :math:`1` to :math:`80`.
 
 IV. Let the ratio :math:`ED` to :math:`DA` be as :math:`20` to :math:`21`, and :math:`CB` to :math:`BA` as :math:`99` to :math:`25`, and let it be required to make known the two ratios :math:`EF` to :math:`FB` and :math:`CF` to :math:`FD`.
 The ratio of straight line :math:`CF` to :math:`FD`—namely of weight :g:`D` to :g:`C`—is compounded of the ratios of weights :g:`D` to :g:`A` and :g:`A` to :g:`C`, that is, of straight lines :math:`EA` to :math:`ED` and :math:`CB` to :math:`BA`, namely of the ratios :math:`41` to :math:`20` and :math:`99` to :math:`25`:
@@ -94,12 +78,7 @@ and :math:`CF` to :math:`FD` as :math:`5` to :math:`1`.
 
 *As often as a problem is impossible, it will be discerned from the operation itself; for if the ratio* :math:`DF` *to* :math:`FC` *be given as a ratio of equality, and likewise* :math:`BF` *to* :math:`FE` *of equality, I say that the question is impossible.*
 *For since weight* :g:`C` *to* :g:`B`, *that is, straight line* :math:`AB` *to* :math:`AC`, *is compounded of the ratios of weights* :g:`C` *to* :g:`F` *and* :g:`F` *to* :g:`B`, *namely of straight lines* :math:`DF` *to* :math:`DC` *and* :math:`EB` *to* :math:`EF`, *that is, of the ratios* :math:`1` *to* :math:`2` *and* :math:`2` *to* :math:`1`,
-*the part* :math:`AB` *to the whole* :math:`AC` *will be as* :math:`1` *to* :math:`1`, *the part equal to the whole, which is absurd. This, or a not dissimilar absurdity, always*
-
-.. folio:: 0027
-   :page: p. 10
-
-*follows whenever the proposed question is impossible.*
+*the part* :math:`AB` *to the whole* :math:`AC` *will be as* :math:`1` *to* :math:`1`, *the part equal to the whole, which is absurd. This, or a not dissimilar absurdity, always* *follows whenever the proposed question is impossible.*
 
 *The first part of this proposition, or the first case, whose title I had transmitted to my friend without adding or indicating any solution, was demonstrated geometrically by a noble youth, conspicuous for his multitude of languages, arts, and sciences,*
 *Pietro Paolo Caravaggio, son of my teacher Pietro Paolo. I set down his demonstration, which will place this static method in a geometric light.*

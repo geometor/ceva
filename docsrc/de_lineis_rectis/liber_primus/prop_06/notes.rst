@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_06
 :breadcrumb_title: Prop. VI & Lemma III (Notes)
 :folio: 0024
+:folios: 0024
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-06-notes:
 
 Lemma III & Proposition VI: Six Cases of Element I (Caravaggio Proof) — Notes
 =============================================================================
-
-.. folio:: 0024
-   :page: p. 7
 
 **Archival & Errata Notes**:
 

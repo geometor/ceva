@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_prop_09
 :breadcrumb_title: App. Prop. IX (Notes)
 :folio: 0088
+:folios: 0088
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-09-notes:
 
 Proposition IX: General Oblique Cylindrical Portions via Prisms and Pyramid — Notes
 ===================================================================================
-
-.. folio:: 0088
-   :page: p. 71
 
 **Archival & Errata Notes**:
 

@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_04
 :breadcrumb_title: Prop. IV
 :folio: 0057
+:folios: 0057
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-04:
@@ -11,14 +12,8 @@
 Proposition IV: Proportionally Divided Quadrilateral
 ====================================================
 
-.. folio:: 0057
-   :page: p. 40
-
 .. picture:: 0111.g40.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 40: Prop. IV
-
-.. picture:: 0111.g40.png
-   :alt: 1678 copperplate Tabula V Fig. 40: Quadrilateral with proportionally divided opposite pairs
 
 **Proposition IV · Theorem IV** (p. 40, `Tab. 5, Fig. 40`)
 

@@ -3,6 +3,7 @@
 :canonical_id: appendix_geometrica_prop_08
 :breadcrumb_title: App. Prop. VIII
 :folio: 0087
+:folios: 0087, 0088
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-08:
@@ -11,14 +12,8 @@
 Proposition VIII: Ratio of Oblique Cylindrical Hooves
 =====================================================
 
-.. folio:: 0087
-   :page: p. 70
-
 .. picture:: 0119.g75.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 75: Appendix Prop. VIII Cylindrical Ungula
-
-.. picture:: 0119.g75.png
-   :alt: 1678 copperplate Tabula IX Fig. 75: Three oblique planes cutting a semicylinder along ED
 
 **Proposition VIII · Theorem VIII** (pp. 70–71, `Tab. 9, Fig. 75`)
 
@@ -32,12 +27,7 @@ I say that the portion of the cylinder enclosed by the two semi-sections :g:`EBD
 and the section of this cutting plane and parallelogram :g:`LG`, namely line :g:`ON`, will be parallel to axis :g:`LK`, and therefore also to the sides of the cylinder which are together in the cutting plane, whence it comes about that all lines drawn within 
 these three parallels, namely :g:`ST`, :g:`XY`, :g:`VZ`, :g:`PQR`, are similarly divided by line :g:`ON` (for they are the common sections of the said cutting plane and of the said semi-sections) and since the said cutting plane is parallel to parallelogram :g:`AH`, lines :g:`XY`, :g:`VZ`, :g:`PR` will be parallel 
 to the same :g:`ED`, while line :g:`ST` is parallel to :g:`AC`; and therefore just as :g:`TS` is bisected at :g:`N` by :g:`BL` itself, or rather by :g:`NO`, so too line :g:`PR` will be bisected at :g:`Q` by the same :g:`NO`, that is by :g:`FG` itself; 
-say the same of the remaining lines :g:`XY`, :g:`PR`, wherefore it is evident that lines :g:`BF`, :g:`MF`, :g:`GF` are conjugate semidiameters to the diameter :g:`ED`
-
-.. folio:: 0088
-   :page: p. 71
-
-common to semi-ellipses or semicircles :g:`EBD`, :g:`EMD`, :g:`EGD`; and therefore it is clear that points :g:`B`, :g:`M`, :g:`G` are the vertices of those same semi-sections. Therefore (to show at length what was proposed) since portion :g:`EGDB` of the cylinder is to portion :g:`EMDB` as the 
+say the same of the remaining lines :g:`XY`, :g:`PR`, wherefore it is evident that lines :g:`BF`, :g:`MF`, :g:`GF` are conjugate semidiameters to the diameter :g:`ED` common to semi-ellipses or semicircles :g:`EBD`, :g:`EMD`, :g:`EGD`; and therefore it is clear that points :g:`B`, :g:`M`, :g:`G` are the vertices of those same semi-sections. Therefore (to show at length what was proposed) since portion :g:`EGDB` of the cylinder is to portion :g:`EMDB` as the 
 prism circumscribed about the former portion, whose base is equal to triangle :g:`BFG`, is to another prism circumscribed about the other portion having as its base a triangle equal to :g:`BFM`; and both prisms have a common altitude, namely twice the perpendicular which would be 
 drawn from point :g:`E` to the plane of parallelogram :g:`LG`; the inscribed portions will be to each other as triangle :g:`BFG` is to triangle :g:`BFM`, indeed as straight line :g:`GB` is to :g:`BM`, Q.E.D.
 

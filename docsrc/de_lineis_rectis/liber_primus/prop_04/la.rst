@@ -2,24 +2,19 @@
 :order: 5
 :canonical_id: liber_primus_prop_04
 :breadcrumb_title: Prop. IV (Elem. IV) (Latine)
-:folio: 0022
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0022
+:folios: 0022
 
 .. _liber-primus-prop-04-la:
 
 Propositio IV · Problema IV · Elementum IV
 ==========================================
 
-.. folio:: 0022
-   :page: p. 5
-
 .. rst-class:: latin-source
 
 .. picture:: 0103.g7.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. IV Elementum IV (Tab. I Fig. 7)
-
-.. picture:: 0103.g7.png
-   :alt: 1678 copperplate Tabula I Fig. 7: Elementum IV crossed bowtie configuration
 
 **PROP. IV. PROB. IV. ELEM. IV.**
 

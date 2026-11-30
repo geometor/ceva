@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_09
 :breadcrumb_title: Prop. IX & Lemmas IV–V
 :folio: 0061
+:folios: 0061, 0062, 0063
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-09:
@@ -11,39 +12,21 @@
 Proposition IX & Lemmas IV–V: Inscribing an Ellipse Given Two Contact Points
 ============================================================================
 
-.. folio:: 0061
-   :page: p. 44
-
 .. picture:: 0111.g44.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. IX Inscribing an Ellipse in a Triangle (Tab. V Fig. 44)
-
-.. picture:: 0111.g44.png
-   :alt: 1678 copperplate Tabula V Fig. 44: Construction of ellipse inscribed in triangle BAC
 
 .. picture:: 0113.g47.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VI Fig. 47: Prop. IX Case I
 
-.. picture:: 0113.g47.png
-   :alt: 1678 copperplate Tabula VI Fig. 47: Lemma IV inscribed conic diameter construction
-
 .. picture:: 0113.g48.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VI Fig. 48: Prop. IX Case II
-
-.. picture:: 0113.g48.png
-   :alt: 1678 copperplate Tabula VI Fig. 48: Lemma V auxiliary conic chords I
 
 .. picture:: 0113.g49.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VI Fig. 49: Prop. IX Case III
 
-.. picture:: 0113.g49.png
-   :alt: 1678 copperplate Tabula VI Fig. 49: Lemma V auxiliary conic chords II
-
 **Proposition IX · Problem I** (pp. 44–46, `Tab. 5, Fig. 44`)
 
 *To a proposed triangle, to inscribe an ellipse, or when it is possible, a circle, so that out of the three points of contact any two be given.*
-
-.. folio:: 0062
-   :page: p. 45
 
 Let there be triangle :g:`ABC`, 
 and in it the given points :g:`F`, :g:`E`, through which the ellipse to be drawn must touch lines :g:`AB`, :g:`CB`. Let the problem be supposed as done, and let the inscribed ellipse be :g:`FED`, touching the remaining side :g:`AC` at :g:`D`. 
@@ -57,12 +40,7 @@ and produced until it meets :g:`FO` at :g:`O`. This being placed, point :g:`O` w
 and has for its breadth :g:`FM` intercepted between ordinate :g:`EM` and contact :g:`F`, and falls short by a figure similar and similarly placed to that which is contained by diameter :g:`FL` and line :g:`FO`; 
 wherefore diameter :g:`FL` will be the transverse side of the figure, and :g:`FO` the upright side. If therefore, given two terminated straight lines :g:`FO`, :g:`FL` at right angles to one another, we find an ellipse about diameter :g:`FL`, 
 so that the vertex is point :g:`F` at a right angle, and the ordinates in angle :g:`BFL` are equal in square, as :g:`ME`, to the rectangles applied to :g:`FO` 
-having as breadth the line intercepted between the vertex :g:`F` of the section and the ordinates themselves, and falling short by a figure similar and similarly placed to that which is contained by lines :g:`FO` and :g:`FL`, this ellipse will touch line :g:`BA` at :g:`F` and will pass through point :g:`E`. I say moreover that such an ellipse will so pass through :g:`E` that it does not
-
-.. folio:: 0063
-   :page: p. 46
-
-cut, but touches :g:`BC` and :g:`AC`, and therefore that the problem has been satisfied.
+having as breadth the line intercepted between the vertex :g:`F` of the section and the ordinates themselves, and falling short by a figure similar and similarly placed to that which is contained by lines :g:`FO` and :g:`FL`, this ellipse will touch line :g:`BA` at :g:`F` and will pass through point :g:`E`. I say moreover that such an ellipse will so pass through :g:`E` that it does not cut, but touches :g:`BC` and :g:`AC`, and therefore that the problem has been satisfied.
 
 These things, however, will become clear by two lemmas, retaining the same letters and hypothesis.
 

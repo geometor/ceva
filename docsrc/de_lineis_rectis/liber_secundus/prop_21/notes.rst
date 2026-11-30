@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_21
 :breadcrumb_title: Prop. XXI (Rangefinder) (Notes)
 :folio: 0076
+:folios: 0076
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-21-notes:
 
 Proposition XXI & Scholium: Optical Rangefinder & End of Static Construction — Notes
 ====================================================================================
-
-.. folio:: 0076
-   :page: p. 59
 
 **Archival & Historical Discovery**:
 

@@ -2,16 +2,14 @@
 :order: 4
 :canonical_id: liber_secundus_prop_03
 :breadcrumb_title: Prop. III (Latine)
-:folio: 0056
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0056
+:folios: 0056
 
 .. _liber-secundus-prop-03-la:
 
 Propositio III · Theorema III
 =============================
-
-.. folio:: 0056
-   :page: p. 39
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. III. THEOR. III.
 
 .. picture:: 0111.g39.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 39: Prop. III
-
-.. picture:: 0111.g39.png
-   :alt: 1678 copperplate Tabula V Fig. 39: Triangle with proportionally divided sides and bisected base
 
 *Si in triangulo duo latera angulum comprehendentia similiter secentur, basi verò bifariam secta, ab angulis ad opposita sectionum puncta lineae ducantur, istae se inuicem in eodem puncto secabunt; ita vt figura ex ijsdem lineis composita sit illa secundi elementi.*
 

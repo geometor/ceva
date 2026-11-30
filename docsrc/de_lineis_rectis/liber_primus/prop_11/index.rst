@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_11
 :breadcrumb_title: Prop. XI
 :folio: 0034
+:folios: 0034, 0035
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-11:
@@ -10,9 +11,6 @@
 
 Proposition XI: Side Ratio via Triangles and Rectangles
 =======================================================
-
-.. folio:: 0034
-   :page: p. 17
 
 **Proposition XI · Theorem III** (`Tab. 1, Fig. 5`)
 
@@ -27,12 +25,7 @@ therefore the ratio :g:`AE` to :g:`AC` is compounded of the ratios :g:`CF` to :g
 of which the two :g:`EK` to :g:`KC` and :g:`KC` to :g:`KE` constitute a single ratio :g:`KE` to :g:`KE` of equality, which neither increases nor diminishes the composition of ratios, 
 so it is necessary that :g:`AE` to :g:`AC` be compounded of the four ratios :g:`CF` to :g:`FD`, :g:`ED` to :g:`CB`, :g:`EK` to :g:`KC`, and :g:`BF` to :g:`FE`, 
 or of the same with their order perturbed, namely of :g:`CF` to :g:`FD`, :g:`BF` to :g:`FE`, :g:`ED` to :g:`CB`, and :g:`EK` to :g:`KC`; 
-now the former two ratios :g:`CF` to :g:`FD` and :g:`BF` to :g:`FE` are those which compound the ratio which triangle :g:`CFB` has to
-
-.. folio:: 0035
-   :page: p. 18
-
-:g:`DFE`, since the two vertical angles at :g:`F` are equal; 
+now the former two ratios :g:`CF` to :g:`FD` and :g:`BF` to :g:`FE` are those which compound the ratio which triangle :g:`CFB` has to :g:`DFE`, since the two vertical angles at :g:`F` are equal; 
 and the latter two :g:`ED` to :g:`CB`, and :g:`EK` to :g:`KC` compound the rectangle :g:`DEK` to the rectangle :g:`BCK`; therefore :g:`AE` to :g:`AC` is compounded of the ratios of triangle :g:`CFB` to triangle :g:`DFE`, and of rectangle :g:`DEK` to rectangle :g:`BCK`, which was to be shown.
 
 .. toctree::

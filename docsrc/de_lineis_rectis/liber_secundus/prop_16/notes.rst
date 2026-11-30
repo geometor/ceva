@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_16
 :breadcrumb_title: Prop. XVI (Incenter) (Notes)
 :folio: 0068
+:folios: 0068
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-16-notes:
 
 Proposition XVI & Lemma VI: Concurrency of Angle Bisectors (Incenter) — Notes
 =============================================================================
-
-.. folio:: 0068
-   :page: p. 51
 
 **Archival & Errata Verification**:
 

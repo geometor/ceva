@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_23
 :breadcrumb_title: Prop. XXIII (Tetrahedron)
 :folio: 0048
+:folios: 0048, 0049
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-23:
@@ -11,14 +12,8 @@
 Proposition XXIII: Seven Concurrent Lines in a Tetrahedron
 ==========================================================
 
-.. folio:: 0048
-   :page: p. 31
-
 .. picture:: 0107.g28.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. XXIII 3D Tetrahedron 7-Line Concurrency (Tab. III Fig. 28)
-
-.. picture:: 0107.g28.png
-   :alt: 1678 copperplate Tabula III Fig. 28: 3D Tetrahedron seven-line concurrency
 
 **Proposition XXIII · Theorem XII**
 
@@ -36,12 +31,7 @@ Likewise in the Second Element whose heavy bodies are :g:`R`, :g:`Q`, :g:`T`, an
 therefore since :g:`EF` to :g:`FA` is as :g:`R` to :g:`S`, :g:`CD` to :g:`DE` as :g:`S` to :g:`T`, and :g:`AB` to :g:`BC` as :g:`T` to :g:`R`, the lines :g:`EB`, :g:`AD`, :g:`CF` will intersect one another at the same point, such as :g:`P`: 
 and out of them together with triangle :g:`AEC` will be formed a Second Element, whose heavy bodies are :g:`R`, :g:`S`, :g:`T`, and center :g:`P`; wherefore on line :g:`GP` will be the center of gravity of all the heavy bodies :g:`R`, :g:`S`, :g:`T`, :g:`Q`: 
 and likewise because :g:`H` is the center of gravity of heavy bodies :g:`R`, :g:`S`, :g:`Q`, :g:`K` of heavy bodies :g:`S`, :g:`Q`, :g:`T`, and :g:`M` of heavy bodies :g:`R`, :g:`Q`, :g:`T`, 
-the same center of heavy bodies :g:`R`, :g:`S`, :g:`T`, :g:`Q` will be on
-
-.. folio:: 0049
-   :page: p. 32
-
-each of the balance-beams :g:`AK`, :g:`EM`, :g:`CH`; but because this center is unique, the lines :g:`GP`, :g:`AK`, :g:`EM`, :g:`CH` will meet one another at the same point :g:`O`, 
+the same center of heavy bodies :g:`R`, :g:`S`, :g:`T`, :g:`Q` will be on each of the balance-beams :g:`AK`, :g:`EM`, :g:`CH`; but because this center is unique, the lines :g:`GP`, :g:`AK`, :g:`EM`, :g:`CH` will meet one another at the same point :g:`O`, 
 namely at the center of gravity of all the heavy bodies :g:`R`, :g:`S`, :g:`T`, :g:`Q`. Next, because :g:`L` is the center of gravity of heavy bodies :g:`Q`, :g:`T`, and :g:`F` of heavy bodies :g:`R`, :g:`S`, point :g:`O`, inasmuch as it is the center of gravity of heavy bodies :g:`R`, :g:`S`, :g:`T`, :g:`Q`, 
 will lie on balance-beam :g:`FL`; say the same of balance-beams :g:`IB`, :g:`DN`; therefore all the balance-beams, or lines :g:`GP`, :g:`AK`, :g:`EM`, :g:`CH`, :g:`FL`, :g:`IB`, :g:`DN`, will meet one another at the same point :g:`O`, their common center; 
 and hence as :g:`CO` to :g:`OH`, so the three heavy bodies :g:`R`, :g:`Q`, :g:`S`, that is, weight :g:`H` to :g:`C`; as :g:`EO` to :g:`OM`, so weight :g:`M`, namely the three heavy bodies :g:`R`, :g:`Q`, :g:`T`, to :g:`S`; 

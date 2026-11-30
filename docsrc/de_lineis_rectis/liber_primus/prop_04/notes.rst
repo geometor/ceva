@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_04
 :breadcrumb_title: Prop. IV (Elem. IV) (Notes)
 :folio: 0022
+:folios: 0022
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-04-notes:
 
 Proposition IV: Fourth Element (Crossed Lines & the Sign ✠) — Notes
 ===================================================================
-
-.. folio:: 0022
-   :page: p. 5
 
 **Archival & Typographical Note**:
 

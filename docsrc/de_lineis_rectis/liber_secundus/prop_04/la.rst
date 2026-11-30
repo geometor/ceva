@@ -2,16 +2,14 @@
 :order: 5
 :canonical_id: liber_secundus_prop_04
 :breadcrumb_title: Prop. IV (Latine)
-:folio: 0057
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0057
+:folios: 0057
 
 .. _liber-secundus-prop-04-la:
 
 Propositio IV · Theorema IV
 ===========================
-
-.. folio:: 0057
-   :page: p. 40
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. IV. THEOR. IV.
 
 .. picture:: 0111.g40.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 40: Prop. IV
-
-.. picture:: 0111.g40.png
-   :alt: 1678 copperplate Tabula V Fig. 40: Quadrilateral with proportionally divided opposite pairs
 
 *Si in quadrilatero ductae fuerint duae se inuicem secantes lineae, quarum vnaquaeque duo opposita latera in eadem ratione diuidat, figura resultans erit quintum elementum.*
 

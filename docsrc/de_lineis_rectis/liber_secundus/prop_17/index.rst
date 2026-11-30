@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_17
 :breadcrumb_title: Prop. XVII
 :folio: 0070
+:folios: 0070
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-17:
@@ -11,14 +12,8 @@
 Proposition XVII: Concurrency from Three Inscribed Pairwise Tangent Circles
 ===========================================================================
 
-.. folio:: 0070
-   :page: p. 53
-
 .. picture:: 0117.g62.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 62: Prop. XVII Three Circles
-
-.. picture:: 0117.g62.png
-   :alt: 1678 copperplate Tabula VIII Fig. 62: Three circles inside a triangle touching sides pairwise
 
 **Proposition XVII · Theorem XV** (p. 53, `Tab. 8, Fig. 62`)
 

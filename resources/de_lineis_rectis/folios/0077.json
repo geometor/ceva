@@ -6,12 +6,14 @@
       "id": "g1",
       "file": "0077.g1.png",
       "svg_file": "",
-      "type": "ornament",
+      "type": "woodcut",
       "size": [
         465,
         185
       ],
-      "caption": "1678 floral basket woodcut tailpiece marking FINIS CONSTRUCTIONIS STATICAE on p. 60"
+      "caption": "1678 floral basket woodcut tailpiece marking FINIS CONSTRUCTIONIS STATICAE on p. 60",
+      "publish_png": true,
+      "invert_png": true
     }
   ]
 }

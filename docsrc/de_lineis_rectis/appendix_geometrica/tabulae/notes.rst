@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_tabulae
 :breadcrumb_title: Tabulae I–X (Plates) (Notes)
 :folio: 0103
+:folios: 0103
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-tabulae-notes:
 
 Ten Folding Copperplate Plates (Tabulae I–X, Figs. 1–85) — Notes
 ================================================================
-
-.. folio:: 0103
-   :page: Tabula I (Figs. 1–12)
 
 **Archival Plate Inventory**:
 

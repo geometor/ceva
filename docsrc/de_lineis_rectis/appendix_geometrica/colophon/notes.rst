@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_colophon
 :breadcrumb_title: Imprimatur & Colophon (Notes)
 :folio: 0101
+:folios: 0101
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-colophon-notes:
 
 Imprimatur and Ludovico Monza Colophon — Notes
 ==============================================
-
-.. folio:: 0101
-   :page: Imprimatur & Colophon
 
 **Archival Notes**:
 

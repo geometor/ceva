@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_12
 :breadcrumb_title: Prop. XII
 :folio: 0035
+:folios: 0035, 0036, 0037, 0038
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-12:
@@ -11,14 +12,8 @@
 Proposition XII: Ten Combinatorial Cases of Element III
 =======================================================
 
-.. folio:: 0035
-   :page: p. 18
-
 .. picture:: 0105.g15.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 15: Prop. XII
-
-.. picture:: 0105.g15.png
-   :alt: 1678 copperplate Tabula II Fig. 15: Element III combinatorial cases
 
 **Proposition XII · Problem IX** (`Tab. 2, Fig. 15`)
 
@@ -36,9 +31,6 @@ therefore :g:`CD` to :g:`DI` is compounded of the ratios :g:`CD` to :g:`DE` and 
 and :g:`ID` to :g:`IE`, that is, :g:`AF` to :g:`FE`, is as 3 to 7; therefore by equality, as :g:`CI` to :g:`IE`, so 2 to 7; since therefore in the figure of the First Element, whose vertex is :g:`C` and center :g:`H`, 
 the two ratios :g:`CI` to :g:`IE` as 2 to 7 and :g:`BH` to :g:`HE` as 1 to 7 are given, the remaining two also become clear, that is, :g:`IH` to :g:`HA` as 7 to 9 and :g:`CB` to :g:`BA` of equality; 
 and as :g:`IH` to :g:`HA`, so :g:`DG` to :g:`GF`; therefore we have given the remaining two ratios :g:`FG` to :g:`GD` as 9 to 7, and :g:`CB` to :g:`BA` as 1 to 1, namely of equality.
-
-.. folio:: 0036
-   :page: p. 19
 
 II. In the lower figure of the same Third Element let there be given three ratios :g:`CD` to :g:`DE` as 7 to 4; :g:`CB` to :g:`BA` as 2 to 4; and :g:`DG` to :g:`GF` as 5 to 11; 
 it is necessary to lay open the remaining two ratios :g:`AF` to :g:`FE` and :g:`EG` to :g:`GB`.
@@ -63,12 +55,7 @@ V. But if the known ratios shall be :g:`BG` to :g:`GE` as 8 to 15;
 
 VI. Having the three ratios :g:`EG` to :g:`GB` of equality, :g:`FG` to :g:`GD` as 7 to 3; and :g:`AB` to :g:`BC` as 3 to 2, we must find the remaining two :g:`AF` to :g:`FE` and :g:`CD` to :g:`DE`. 
 Compounded is :g:`EC` to :g:`ED`, namely weight :g:`D` to :g:`C`, of the ratios of weights :g:`D` to :g:`G`, :g:`G` to :g:`B`, and :g:`B` to :g:`C`, that is, of the ratios 7 to 10 to 5 to 3; 
-therefore :g:`EC` to :g:`ED` is as 7 to 3, and by dividing :g:`CD` to :g:`DE` as 4 to 3; thus having given the three ratios :g:`BG` to :g:`GE` of equality, :g:`CD` to :g:`DE` as 4 to 3; and :g:`FG` to :g:`GD` as
-
-.. folio:: 0037
-   :page: p. 20
-
-7 to 3; from the first part of the second case will also be given the ratio :g:`AF` to :g:`FE`, and it will be as 1 to 2.
+therefore :g:`EC` to :g:`ED` is as 7 to 3, and by dividing :g:`CD` to :g:`DE` as 4 to 3; thus having given the three ratios :g:`BG` to :g:`GE` of equality, :g:`CD` to :g:`DE` as 4 to 3; and :g:`FG` to :g:`GD` as 7 to 3; from the first part of the second case will also be given the ratio :g:`AF` to :g:`FE`, and it will be as 1 to 2.
 
 VII. Let there be given three ratios :g:`AF` to :g:`FE` as 1 to 6; :g:`ED` to :g:`DC` as 5 to 4; 
 and :g:`AB` to :g:`BC` as 5 to 6; we must make known the remaining two, namely :g:`FG` to :g:`GD` and :g:`EG` to :g:`GB`.
@@ -90,12 +77,7 @@ therefore by equality :g:`E` to :g:`G`, that is, :g:`BG` to :g:`BE`, will be as 
 IX. Let there be proposed three ratios :g:`CD` to :g:`DE` as 4 to 5; :g:`EG` to :g:`GB` as 11 to 5; and :g:`AB` to :g:`BC` as 5 to 6; and let it be required to search out the remaining two. 
 Compounded is :g:`AF` to :g:`FE`, namely weight ``F - A`` to :g:`A`, of the ratios of heavy bodies ``F - A`` to :g:`E`, :g:`E` to :g:`B`, and :g:`B` to :g:`A`, 
 and because :g:`E` to ``D - C`` is constituted of the ratios of heavy bodies :g:`E` to :g:`B`, :g:`B` to :g:`C`, and :g:`C` to ``D - C``, namely of straight lines :g:`BG` to :g:`GE`, :g:`AC` to :g:`AB`, and :g:`ED` to :g:`DC`; 
-that is, of the ratios of the numbers 5 to 11 to 5 to 4; weight :g:`E` to ``D - C`` will be as 5 to 4; but by conversion of ratio, and thence
-
-.. folio:: 0038
-   :page: p. 21
-
-by converting, ``F - A`` to :g:`E` will be as 1 to 5; but the ratios of weights :g:`E` to :g:`B` and :g:`B` to :g:`A`, namely of straight lines :g:`BG` to :g:`GE` and :g:`AC` to :g:`AB`, are in sequence as 5 to 11 to 6; 
+that is, of the ratios of the numbers 5 to 11 to 5 to 4; weight :g:`E` to ``D - C`` will be as 5 to 4; but by conversion of ratio, and thence by converting, ``F - A`` to :g:`E` will be as 1 to 5; but the ratios of weights :g:`E` to :g:`B` and :g:`B` to :g:`A`, namely of straight lines :g:`BG` to :g:`GE` and :g:`AC` to :g:`AB`, are in sequence as 5 to 11 to 6; 
 therefore by equality :g:`AF` to :g:`FE` will be as 1 to 6.
 
 Similarly, because :g:`FD` to :g:`GF`, that is, heavy body :g:`G` to :g:`D`, is compounded of the ratios of heavy bodies :g:`G` to :g:`B`, :g:`B` to :g:`C`, and :g:`C` to :g:`D`, 

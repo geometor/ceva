@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_23
 :breadcrumb_title: Prop. XXIII (Tetrahedron) (Notes)
 :folio: 0048
+:folios: 0048
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-23-notes:
 
 Proposition XXIII: Seven Concurrent Lines in a Tetrahedron — Notes
 ==================================================================
-
-.. folio:: 0048
-   :page: p. 31
 
 **Archival, Errata & Symbolic Notes**:
 
