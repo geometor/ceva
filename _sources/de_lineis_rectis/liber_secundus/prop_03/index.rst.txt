@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_03
 :breadcrumb_title: Prop. III
 :folio: 0056
+:folios: 0056
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-03:
@@ -11,14 +12,8 @@
 Proposition III: Proportional Side Divisions and Bisected Base
 ==============================================================
 
-.. folio:: 0056
-   :page: p. 39
-
 .. picture:: 0111.g39.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 39: Prop. III
-
-.. picture:: 0111.g39.png
-   :alt: 1678 copperplate Tabula V Fig. 39: Triangle with proportionally divided sides and bisected base
 
 **Proposition III · Theorem III** (p. 39, `Tab. 5, Fig. 39`)
 

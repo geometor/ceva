@@ -2,16 +2,14 @@
 :order: 20
 :canonical_id: liber_secundus_prop_19
 :breadcrumb_title: Prop. XIX (Latine)
-:folio: 0071
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0071
+:folios: 0071, 0072, 0073, 0074
 
 .. _liber-secundus-prop-19-la:
 
 Propositio XIX · Problema III
 =============================
-
-.. folio:: 0071
-   :page: p. 54
 
 .. rst-class:: latin-source
 
@@ -21,26 +19,14 @@ PROP. XIX. PROB. III.
 .. picture:: 0117.g63.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 63: Prop. XIX Case I
 
-.. picture:: 0117.g63.png
-   :alt: 1678 copperplate Tabula VIII Fig. 63: Reciprocally inscribed triangles I
-
 .. picture:: 0117.g64.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 64: Prop. XIX Case II
-
-.. picture:: 0117.g64.png
-   :alt: 1678 copperplate Tabula VIII Fig. 64: Reciprocally inscribed triangles II
 
 .. picture:: 0117.g65.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 65: Prop. XIX Case III
 
-.. picture:: 0117.g65.png
-   :alt: 1678 copperplate Tabula VIII Fig. 65: Reciprocally inscribed triangles III
-
 .. picture:: 0117.g66.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 66: Prop. XIX Case IV
-
-.. picture:: 0117.g66.png
-   :alt: 1678 copperplate Tabula VIII Fig. 66: Reciprocally inscribed triangles IV
 
 *Sint inter se duo sic aptata triangula, vt reciprocè vertex vnius desinat in alterius basim, atque adeò eorum latera se inuicem secent: distinguemus in huiusmodi figura sex rectarum rationes, ex quibus, datis quatuor quibuslibet, sit nobis propositum duas reliquas inuestigare.*
 
@@ -52,9 +38,6 @@ Huius problematis sunt quindecim casus [#f_0071_m1]_; totidem sunt enim numeri b
 
 **III.** Rationes, quas debemus patefacere sint duae :g:`AB` ad :g:`BC`; :g:`GE` ad :g:`EF` [#f_0071_m2]_, habitis quatuor reliquis (caue tamen in hoc casu ne :g:`AC`, :g:`GF` sint parallelae) Producantur :g:`AC`, :g:`GF`, quae conuenient in :g:`I`. Cum igitur :g:`AB` ad :g:`BC` componatur ex rationibus :g:`AB` ad :g:`BI`, & :g:`BI` ad :g:`BC`; item :g:`GE` ad :g:`EF` componatur ex rationibus :g:`GE` ad :g:`EI` ad :g:`EF`; & in elemento primo, cuius grauia :g:`AIG`, & centrum :g:`H`, datae sint duae rationes :g:`GH` ad :g:`HB`, & :g:`EH` ad :g:`HA`; & pariter in alia figura eiusdem elementi, cuius grauia :g:`BIE`, & eorum centrum :g:`D`, datae sint duae rationes :g:`ED` ad :g:`DC`, & :g:`FD` ad :g:`DB`; aperiemus in prima figura reliquas duas :g:`AB` ad :g:`BI`; :g:`GE` ad :g:`EI`; atque in secunda figura duas reliquas :g:`BI` ad :g:`BC`; & :g:`EI` ad :g:`EF`; datae sunt igitur rationes :g:`AB` ad :g:`BI` ad :g:`BC`, hoc est :g:`AB` ad :g:`BC`; itemque rationes :g:`GE` ad :g:`EI` ad :g:`EF`, hoc est :g:`GE` ad :g:`EF`, quod erat propositum.
 
-.. folio:: 0072
-   :page: p. 55
-
 **IV.** Debeamus modò manifestare duas rationes :g:`ED` ad :g:`DC`, atque :g:`FD` ad :g:`DB`, suppositis reliquis quatuor. Si duae :g:`AC`, :g:`GF`, sint parallelae iam patet propositum; si verò non sint producamus illas vt prius, adeout conueniant in :g:`I`; & quia in elemento primo, cuius grauia :g:`AIG`, & centrum :g:`H`, dantur duae rationes :g:`AH` ad :g:`HE`, :g:`GH` ad :g:`HB`, manifestabimus (ex *6. probl. 1. p.*) duas reliquas :g:`AB` ad :g:`BI`, & :g:`GE` ad :g:`EI`; sunt autem datae rationes :g:`AB` ad :g:`BC`, & :g:`GE` ad :g:`EF`; ergo ablatis notis rationibus :g:`AB` ad :g:`BI`, videlicet :g:`AB` ad :g:`BC`, & :g:`GE` ad :g:`EI`, à praedicta :g:`GE` ad :g:`EF`; erunt reliquae rationes :g:`BI` ad :g:`BC`, atque :g:`IE` ad :g:`EF` notae: quare his duabus datis rationibus in primo elemento, cuius grauia :g:`BIE`, & centrum :g:`D`, palam fient reliquae duae :g:`BD` ad :g:`DF`, & :g:`DE` ad :g:`DC`, quod erat propositum.
 
 **V.** Quod si inuestigandae rationes sint :g:`AH` ad :g:`HE`, & :g:`BH` ad :g:`HG`, consimili ferè ratiocinio absoluemus problema; datis enim duabus :g:`BD` ad :g:`DF`, :g:`ED` ad :g:`DC` in elemento primo, cuius grauia :g:`BIE`, & centrum :g:`D`, fiunt notae duae reliquae :g:`BC` ad :g:`BI`, & :g:`EF` ad :g:`EI`; cumque supponantur datae etiam :g:`CB` ad :g:`BA`, & :g:`FE` ad :g:`EG`, dabuntur etiam duae reliquae :g:`IB` ab [ad] :g:`BA`, :g:`IE` ad :g:`EG`. Itaque quoniam in primo elemento, cuius grauia :g:`AIC` [:g:`AIG`], centrumque :g:`H`, notae sunt duae rationes :g:`IB` ad :g:`BA`, & :g:`IE` ad :g:`EG`, reliquas item duas manifestabimus :g:`AH` ad :g:`HE`, & :g:`GH` ad :g:`HB`.
@@ -62,9 +45,6 @@ Huius problematis sunt quindecim casus [#f_0071_m1]_; totidem sunt enim numeri b
 **VI.** Sint aperiendae duae rationes :g:`AH` ad :g:`HE`, & :g:`GE` ad :g:`EF`, habitis reliquis. Si :g:`AC`, :g:`GF` fuerint parallelae, constat :g:`AH` ad :g:`HE` esse in eadem ratione, in qua :g:`BH` ad :g:`HG`, & ideo datam esse. Deinde quia :g:`GE` ad :g:`EF` componitur ex rationibus :g:`GE` ad :g:`AB`, :g:`AB` ad :g:`BC`, & :g:`BC` ad :g:`EF`; vt autem :g:`GE` ad :g:`AB`, ita data :g:`GH` ad :g:`HB`; :g:`AB` verò ad :g:`BC` est data, & vt :g:`BC` ad :g:`EF`, ita data :g:`CD` ad :g:`DE`; ergo etiam :g:`EF` ad :g:`EG`, quae componitur ex datis rationibus, erit data.
 
 Quod si :g:`AC`, :g:`GF` parallelae non sint, conueniant productae in :g:`I`; & quia in elemento primo, cuius grauia :g:`BIE`, & centrum :g:`D`, sunt datae duae rationes :g:`BD` ad :g:`DF`, & :g:`ED` ad :g:`DC`; reliquas quoque :g:`CB` ad :g:`BI`, & :g:`EI` ad :g:`FE` notas reddemus; & ideo cum ratio nota :g:`CB` ad :g:`BA` componatur ex rationibus :g:`CB` ad :g:`BI`, quae nota est, & :g:`IB` ad :g:`BA`; haec etiam data erit; ideoque cum in elemento primo, cuius grauia :g:`AIG`, & centrum :g:`H`, datae sint duae rationes :g:`IB` ad :g:`BA`, & :g:`BH` ad :g:`HG`, reliquas etiam :g:`AH` ad :g:`HE`, & :g:`GE` ad :g:`EI` notas exhibebimus: quare cum :g:`GE` ad :g:`EF` componatur ex datis rationibus :g:`GE` ad :g:`EI` ad :g:`EF`; erit quoque ipsa manifesta.
-
-.. folio:: 0073
-   :page: p. 56
 
 **VII.** Duas rationes :g:`GH` ad :g:`HB`, & :g:`AB` ad :g:`BC` manifestabimus eodem modo; nam casus est similis antecedenti.
 
@@ -77,9 +57,6 @@ Quod si :g:`AC`, :g:`GF` parallelae non sint, conueniant productae in :g:`I`; & 
 **XI.** At si rationes, quas manifestare debemus fuerint :g:`AB` ad :g:`BC`, & :g:`BD` ad :g:`DF`, hanc partem problematis superiori dicto modo monstrabimus.
 
 **XII.** Oporteat modò indagare duas rationes :g:`AB` ad :g:`BC`, & :g:`CD` ad :g:`DE`; & siquidem :g:`AC`, :g:`GF` parallelae sint eadem vtemur ratione, qua in sexto casu vsi sumus; si verò non sint, conueniant productae :g:`CA`, :g:`FG` in :g:`I`. Datis duabus rationibus :g:`GH` ad :g:`HB`, :g:`AH` ad :g:`HE`, dabimus reliquas duas :g:`AB` ad :g:`BI`, & :g:`GE` ad :g:`EI`; & datis duabus :g:`GE` ad :g:`EF`, :g:`GE` ad :g:`EI`, notificabimus reliquam :g:`EI` ad :g:`EF`; quare habitis duabus :g:`EI` ad :g:`EF`, & :g:`BD` ad :g:`DF`, cognoscemus item duas :g:`CD` ad :g:`DE`, & :g:`BI` ad :g:`BC`; habitisque duabus :g:`AB` ad :g:`BI` ad :g:`BC`, ex quibus fit ratio :g:`AB` ad :g:`BC`, haec similiter dabitur.
-
-.. folio:: 0074
-   :page: p. 57
 
 **XIII.** Quod si notificandae sint duae rationes :g:`GE` ad :g:`EF`, & :g:`FD` ad :g:`DB` erit hic casus similis priori.
 

@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_prop_03
 :breadcrumb_title: App. Prop. III (Notes)
 :folio: 0081
+:folios: 0081
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-03-notes:
 
 Proposition III: Twelfth-Semicircle Arcs from Squared Side Ratios — Notes
 =========================================================================
-
-.. folio:: 0081
-   :page: p. 64
 
 **Archival Notes**:
 

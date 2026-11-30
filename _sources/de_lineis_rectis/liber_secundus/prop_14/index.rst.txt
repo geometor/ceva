@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_14
 :breadcrumb_title: Prop. XIV
 :folio: 0066
+:folios: 0066, 0067, 0068
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-14:
@@ -11,32 +12,17 @@
 Proposition XIV: Concurrency on Three Tangents to a Circle or Ellipse
 =====================================================================
 
-.. folio:: 0066
-   :page: p. 49
-
 .. picture:: 0113.g53.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VII Fig. 53: Prop. XIV Case I
-
-.. picture:: 0113.g53.png
-   :alt: 1678 copperplate Tabula VI Fig. 53: Exterior tangents to circle/ellipse I
 
 .. picture:: 0113.g54.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VII Fig. 54: Prop. XIV Case II
 
-.. picture:: 0113.g54.png
-   :alt: 1678 copperplate Tabula VI Fig. 54: Exterior tangents to circle/ellipse II
-
 .. picture:: 0115.g55.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 55: Prop. XIV Third Tangent
 
-.. picture:: 0115.g55.png
-   :alt: 1678 copperplate Tabula VII Fig. 55: Three tangents to ellipse concurrency
-
 .. picture:: 0115.g56.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 56: Prop. XIV Circle Tangent
-
-.. picture:: 0115.g56.png
-   :alt: 1678 copperplate Tabula VII Fig. 56: Three tangents to circle concurrency
 
 **Proposition XIV · Theorem XII** (pp. 49–51, `Tab. 6, Figs. 52–54` & `Tab. 7, Figs. 55–56`)
 
@@ -44,12 +30,7 @@ Proposition XIV: Concurrency on Three Tangents to a Circle or Ellipse
 *and their points of contact and points of division be joined by two mutually intersecting lines; and then from the point of intersection a line be drawn to the meeting point of the first tangents,*
 *this line produced (when need be) will pass through the remaining point of contact, so that the resulting figure resolves into at least two figures of the First Element.*
 
-Let :g:`ABC` be the circumference of an ellipse or circle touched by two lines :g:`AF` and :g:`CD`, which produced meet at :g:`E`;
-
-.. folio:: 0067
-   :page: p. 50
-
-and having drawn another tangent :g:`FBD` cutting tangent :g:`AE` at :g:`F` and :g:`CE` at :g:`D`, let the two lines :g:`AD` and :g:`CF` be joined, dividing one another at :g:`G`. Now having drawn :g:`EG` and produced it (when need be), I say it passes through the remaining contact point :g:`B`.
+Let :g:`ABC` be the circumference of an ellipse or circle touched by two lines :g:`AF` and :g:`CD`, which produced meet at :g:`E`; and having drawn another tangent :g:`FBD` cutting tangent :g:`AE` at :g:`F` and :g:`CE` at :g:`D`, let the two lines :g:`AD` and :g:`CF` be joined, dividing one another at :g:`G`. Now having drawn :g:`EG` and produced it (when need be), I say it passes through the remaining contact point :g:`B`.
 
 For if the three tangents form a triangle circumscribed about the proposed ellipse or circle, I have already shown this in the first proposition of this Second Book. But if the tangent :g:`FBD` cuts the other two :g:`AFE` and :g:`CDE` between their contacts :g:`A`, :g:`C` and their meeting point :g:`E`,
 I shall show this also by reduction to what cannot be. For let :g:`EG` joined not pass (if possible) through contact :g:`B`, but through :g:`N`; and having drawn another tangent :g:`KIL` produced both ways together with :g:`EAK` and :g:`ECL` to form triangle :g:`EKL` touching the circle or ellipse at :g:`A`, :g:`I`, :g:`C`,
@@ -61,9 +42,6 @@ Moreover (by *Book II, Prop. I*), :g:`KI` to :g:`IL` is compounded from the rati
 and likewise :g:`KA` to :g:`AE` is compounded from the ratios :g:`KA` to :g:`AF` and :g:`AF` to :g:`AE`; therefore the ratio compounded from :g:`EC` to :g:`DC` to :g:`CL` and :g:`KA` to :g:`AF` to :g:`AE` will equal that compounded from :g:`DC` to :g:`CL`, :g:`FB` to :g:`BD`, and :g:`KA` to :g:`AF`.
 Taking away therefore on both sides the ratios :g:`DC` to :g:`CL` and :g:`KA` to :g:`AF`, the remaining ratio :g:`FB` to :g:`BD` will be compounded from the ratios :g:`EC` to :g:`DC` and :g:`AF` to :g:`AE`. But, as I have shown, :g:`FN` to :g:`ND` is also compounded from these same ratios;
 therefore as :g:`FN` to :g:`ND`, so :g:`FB` to :g:`BD`; and by composition, :g:`FD` to :g:`ND` will be as the same :g:`FD` to :g:`BD`, and therefore :g:`ND` will equal :g:`BD`—the whole equal to the part—which is absurd; therefore :g:`ENG` will pass through contact :g:`B`, Q.E.D.
-
-.. folio:: 0068
-   :page: p. 51
 
 **Corollary** (`Tab. 7, Figs. 55 & 56`)
 

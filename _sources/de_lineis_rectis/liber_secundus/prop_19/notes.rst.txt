@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_19
 :breadcrumb_title: Prop. XIX (Notes)
 :folio: 0071
+:folios: 0071
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-19-notes:
 
 Proposition XIX: Fifteen Cases of Reciprocally Inscribed Triangles — Notes
 ==========================================================================
-
-.. folio:: 0071
-   :page: p. 54
 
 **Archival Notes**:
 

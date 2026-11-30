@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_01
 :breadcrumb_title: Prop. I (Converse & Conics)
 :folio: 0055
+:folios: 0055
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-01:
@@ -11,14 +12,8 @@
 Proposition I: Inscribed Conic Concurrency & Converse of Ceva's Theorem
 =======================================================================
 
-.. folio:: 0055
-   :page: p. 38
-
 .. picture:: 0109.g38.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. I Inscribed Ellipse & Converse of Ceva (Tab. IV Fig. 38)
-
-.. picture:: 0109.g38.png
-   :alt: 1678 copperplate Tabula IV Fig. 38: Triangle circumscribed about ellipse and Converse of Ceva
 
 **Proposition I · Theorem I** (p. 38, `Tab. 4, Fig. 38`)
 
@@ -31,7 +26,6 @@ and likewise from the conic section straight line :g:`CB` to :g:`BA` is compound
 therefore :g:`AH` will equal :g:`AB`, the whole to a part, which is absurd. It is therefore necessary that the joined line :g:`GE`, if produced, fall upon the point of contact :g:`B`.
 
 **Corollary**
-
 
 *Hence it is manifest that if the ratio* :g:`CB` *to* :g:`BA` *be compounded of the ratios* :g:`GF` *to* :g:`FA` *and* :g:`CI` *to* :g:`IG`, *and* :g:`AI`, :g:`CF`, :g:`GB` *be joined, they will meet at* :g:`E`. *For if, for example,* :g:`GB` *does not pass through* :g:`E`,
  *where* :g:`AI` *and* :g:`CF` *intersect, let* :g:`GE` *be joined and produced, and it will fall on another point* :g:`H`. *Therefore* :g:`CH` *to* :g:`HA` *will be, as has been shown by the second element, compounded of the ratios* :g:`GF` *to* :g:`FA` *and* :g:`CI` *to* :g:`IG`:

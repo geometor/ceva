@@ -2,16 +2,14 @@
 :order: 2
 :canonical_id: liber_secundus_prop_01
 :breadcrumb_title: Prop. I (Converse & Conics) (Latine)
-:folio: 0055
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0055
+:folios: 0055
 
 .. _liber-secundus-prop-01-la:
 
 Propositio I · Theorema I & Corollarium (Conuersa Ceuae)
 ========================================================
-
-.. folio:: 0055
-   :page: p. 38
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. I. THEOR. I.
 
 .. picture:: 0109.g38.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. I Inscribed Ellipse & Converse of Ceva (Tab. IV Fig. 38)
-
-.. picture:: 0109.g38.png
-   :alt: 1678 copperplate Tabula IV Fig. 38: Triangle circumscribed about ellipse and Converse of Ceva
 
 *Si circulo, vel ellipsi fuerit circumscriptum quodlibet triangulum; rectae lineae à contactibus deductae ad oppositos angulos eiusdem trianguli, se inuicem in eodem puncto secabunt, & insurget, ablato circulo, figura illa, quam in secundo elemento considerauimus.*
 

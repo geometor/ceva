@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_18
 :breadcrumb_title: Prop. XVIII (Notes)
 :folio: 0070
+:folios: 0070
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-18-notes:
 
 Proposition XVIII: Equal Rectangles on Two Circles Tangent to Two Lines — Notes
 ===============================================================================
-
-.. folio:: 0070
-   :page: p. 53
 
 **Archival Notes**:
 

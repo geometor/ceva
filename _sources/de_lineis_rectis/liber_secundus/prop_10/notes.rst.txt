@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_10
 :breadcrumb_title: Prop. X (Parabola) (Notes)
 :folio: 0064
+:folios: 0064
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-10-notes:
 
 Proposition X: Squared Segment Ratios on Three Parabola Tangents — Notes
 ========================================================================
-
-.. folio:: 0064
-   :page: p. 47
 
 **Archival Notes**:
 

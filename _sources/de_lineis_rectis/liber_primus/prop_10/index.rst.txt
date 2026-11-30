@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_10
 :breadcrumb_title: Prop. X & Lemma V
 :folio: 0032
+:folios: 0032, 0033, 0034
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-10:
@@ -11,20 +12,11 @@
 Proposition X & Lemma V: Third Perimeter Ratio (Caravaggio Proof)
 =================================================================
 
-.. folio:: 0032
-   :page: p. 15
-
 .. picture:: 0105.g13.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 13: Prop. X
 
-.. picture:: 0105.g13.png
-   :alt: 1678 copperplate Tabula II Fig. 13: Lemma V parallel-line construction
-
 .. picture:: 0105.g14.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 14: Prop. X Variant
-
-.. picture:: 0105.g14.png
-   :alt: 1678 copperplate Tabula II Fig. 14: Lemma V auxiliary triangle
 
 **Proposition X · Problem VIII** (`Tab. 1, Fig. 5`)
 
@@ -42,12 +34,7 @@ namely as the product of :g:`DA` into :g:`CB` to the product of :g:`BA` into :g:
 
 For since as :g:`AD` is to :g:`DE`, so is triangle :g:`ACD` to triangle :g:`DCE`, 
 and as :g:`AD` is to :g:`DE`, so is triangle :g:`AFD` to triangle :g:`DFE`; therefore as :g:`AD` is to :g:`DE`, so will triangle :g:`ACF` be to triangle :g:`FCE`. Similarly, as :g:`CB` is to :g:`BA`, so will triangle :g:`EFC` be to triangle :g:`EFA`; 
-therefore triangle :g:`AFC` to triangle :g:`AFE` has the ratio compounded of :g:`AD` to :g:`DE`, and :g:`CB` to :g:`BA`; but as triangle :g:`AFC` is to triangle :g:`AFE`, so is :g:`CK` to :g:`KE`; therefore :g:`CK` to :g:`KE` has the ratio compounded
-
-.. folio:: 0033
-   :page: p. 16
-
-of :g:`AD` to :g:`DE`, and :g:`CB` to :g:`BA`; but of the same ratios is compounded the ratio which the rectangle of :g:`AD` into :g:`BC` has to the rectangle of :g:`DE` into :g:`BA`; therefore as the rectangle of :g:`AD` into :g:`BC` is to the rectangle of :g:`DE` into :g:`BA`, 
+therefore triangle :g:`AFC` to triangle :g:`AFE` has the ratio compounded of :g:`AD` to :g:`DE`, and :g:`CB` to :g:`BA`; but as triangle :g:`AFC` is to triangle :g:`AFE`, so is :g:`CK` to :g:`KE`; therefore :g:`CK` to :g:`KE` has the ratio compounded of :g:`AD` to :g:`DE`, and :g:`CB` to :g:`BA`; but of the same ratios is compounded the ratio which the rectangle of :g:`AD` into :g:`BC` has to the rectangle of :g:`DE` into :g:`BA`; therefore as the rectangle of :g:`AD` into :g:`BC` is to the rectangle of :g:`DE` into :g:`BA`, 
 so is :g:`CK` to :g:`KE`, which was to be shown.
 
 *I myself accomplished the same geometrically when Caravaggio's solution had not yet been imparted to me, having premised the following lemma.*
@@ -68,12 +55,7 @@ but as :g:`LA` to :g:`AK`, so is also :g:`AE` to :g:`EK`; therefore as :g:`AF` i
 Let a straight line :g:`BC` be drawn from point :g:`A` parallel to :g:`HE`; 
 and let the straight lines :g:`FB`, :g:`FC` drawn from point :g:`F` through :g:`K`, :g:`D` cut :g:`BC` at points :g:`B`, :g:`C`, and finally from :g:`A` let the straight line :g:`AG` be drawn parallel to :g:`CF` meeting :g:`EH` produced at :g:`G`.
 
-Since :g:`GA` is parallel to :g:`FC`, and :g:`AC` is parallel to :g:`GF`, :g:`AF` will be a parallelogram, and :g:`GF` will be equal to :g:`AC`, that is, to :g:`AB`; since
-
-.. folio:: 0034
-   :page: p. 17
-
-therefore the ratio :g:`EF` to :g:`FH` is compounded of the two ratios :g:`EF` to :g:`FG`, and :g:`FG` to :g:`FH`, 
+Since :g:`GA` is parallel to :g:`FC`, and :g:`AC` is parallel to :g:`GF`, :g:`AF` will be a parallelogram, and :g:`GF` will be equal to :g:`AC`, that is, to :g:`AB`; since therefore the ratio :g:`EF` to :g:`FH` is compounded of the two ratios :g:`EF` to :g:`FG`, and :g:`FG` to :g:`FH`, 
 and as :g:`EF` is to :g:`FG`, so is :g:`ED` to :g:`DA`, and as :g:`FG`, that is :g:`AB`, is to :g:`FH`, so is :g:`AK` to :g:`KH`, the ratio :g:`EF` to :g:`FH` will be compounded of the two ratios :g:`ED` to :g:`DA`, and :g:`AK` to :g:`KH`; 
 but of the same is compounded the ratio of the rectangle of :g:`AK` into :g:`DE` to the rectangle of :g:`KH` into :g:`AD`, or of these other two :g:`KA` to :g:`AD`, and :g:`DE` to :g:`HK`; 
 therefore :g:`EF` to :g:`FH` is also compounded of the same ratios :g:`KA` to :g:`AD`, and :g:`DE` to :g:`KH`, which since they are given, the ratio :g:`EF` to :g:`FH` will be manifest, which was to be shown.

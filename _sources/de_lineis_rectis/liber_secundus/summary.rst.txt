@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus
 :breadcrumb_title: Book II (Summary)
 :folio: 0052
+:folios: 0052
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-3-liber-secundus-polygons-solids-summary:
@@ -10,9 +11,6 @@
 
 Book II — Summary
 =================
-
-.. folio:: 0052
-   :page: p. 35
 
 *Liber Secundus* (pp. 35–60, folios ``0052``–``0077``) spans 22 atomic leaves across four major themes:
 

@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_05
 :breadcrumb_title: Prop. V (Notes)
 :folio: 0057
+:folios: 0057
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-05-notes:
 
 Proposition V: Iterated Nested Ceva Triangles — Notes
 =====================================================
-
-.. folio:: 0057
-   :page: p. 40
 
 **Archival & Errata Notes**:
 

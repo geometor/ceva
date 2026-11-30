@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_prop_14
 :breadcrumb_title: App. Prop. XIV (Paraboloid 2:1) (Notes)
 :folio: 0095
+:folios: 0095
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-14-notes:
 
 Proposition XIV: Center of Gravity of a Parabolic Conoid (2:1) — Notes
 ======================================================================
-
-.. folio:: 0095
-   :page: p. 78
 
 **Archival & Symbolic Notes**:
 

@@ -2,16 +2,14 @@
 :order: 17
 :canonical_id: liber_primus_prop_16
 :breadcrumb_title: Prop. XVI (Latine)
-:folio: 0040
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0040
+:folios: 0040
 
 .. _liber-primus-prop-16-la:
 
 Propositio XVI · Theorema VII
 =============================
-
-.. folio:: 0040
-   :page: p. 23
 
 .. rst-class:: latin-source
 

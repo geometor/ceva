@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_21
 :breadcrumb_title: Prop. XXI (Rangefinder)
 :folio: 0076
+:folios: 0076, 0077
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-21:
@@ -11,17 +12,12 @@
 Proposition XXI & Scholium: Optical Rangefinder & End of Static Construction
 ============================================================================
 
-.. folio:: 0076
-   :page: p. 59
-
 .. picture:: 0121.g85.svg
    :alt: Calibrated interactive SVG of Ceva's Single-Station Optical Distance Rangefinder (Tab. X Fig. 85)
 
-.. picture:: 0121.g85.png
-   :alt: 1678 copperplate Tabula X Fig. 85: Ceva's new optical instrument for measuring distances
-
 .. picture:: 0077.g1.png
    :alt: 1678 floral basket woodcut tailpiece marking FINIS CONSTRUCTIONIS STATICAE on p. 60
+   :class: archival-plate
 
 **Proposition XXI · Theorem XVIII** (p. 59, `Tab. 8, Fig. 67`)
 
@@ -44,12 +40,7 @@ About :g:`DE` let there be two parallel rules, :g:`EL` immovable about :g:`E`, a
 and from point :g:`C` let another immovable line be drawn which cuts line :g:`DE` anywhere, provided the point of section lies between the endpoints :g:`DE`, of which sort is line :g:`CB`. Let therefore the proposed object be :g:`K`.
 
 With the eye placed at :g:`E`, let the instrument be raised or lowered until the visual line be in a straight line with rule :g:`EL`, which will happen when through the sights of :g:`EL` we see object :g:`K`; then let the instrument be fixed and secured in that position,
-lest it be able to be moved in
-
-.. folio:: 0077
-   :page: p. 60
-
-any direction; and let the eye be placed at :g:`D`, and let rule :g:`DM` be moved about center :g:`D` until through the sights of :g:`DM` we look at the same point :g:`K` along visual line :g:`DK`;
+lest it be able to be moved in any direction; and let the eye be placed at :g:`D`, and let rule :g:`DM` be moved about center :g:`D` until through the sights of :g:`DM` we look at the same point :g:`K` along visual line :g:`DK`;
 having observed which, let point :g:`I`, namely the intersection of lines :g:`BC`, :g:`DM`, be diligently noted.
 
 These things laid down, since the two ratios :g:`BD` to :g:`DE`, and :g:`IC` to :g:`BI`, can be had at least very nearly according to numbers,

@@ -2,16 +2,14 @@
 :order: 16
 :canonical_id: liber_secundus_prop_15
 :breadcrumb_title: Prop. XV (Latine)
-:folio: 0068
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0068
+:folios: 0068
 
 .. _liber-secundus-prop-15-la:
 
 Propositio XV · Theorema XIII
 =============================
-
-.. folio:: 0068
-   :page: p. 51
 
 .. rst-class:: latin-source
 

@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_scholium_indivisibilia
 :breadcrumb_title: Scholium & Errata (Notes)
 :folio: 0098
+:folios: 0098
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-scholium-indivisibilia-notes:
 
 Closing Scholium on Indivisibles, Errata & Printer's Note on ✠ — Notes
 ======================================================================
-
-.. folio:: 0098
-   :page: p. 81
 
 **Archival & Methodological Milestone**:
 

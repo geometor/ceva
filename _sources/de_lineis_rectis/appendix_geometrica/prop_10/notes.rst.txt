@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_prop_10
 :breadcrumb_title: App. Prop. X (Annulus) (Notes)
 :folio: 0091
+:folios: 0091
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-10-notes:
 
 Proposition X: Hyperbolic Annulus as Two-Thirds of Asymptotic Cylinder — Notes
 ==============================================================================
-
-.. folio:: 0091
-   :page: p. 74
 
 **Archival & Errata Notes**:
 

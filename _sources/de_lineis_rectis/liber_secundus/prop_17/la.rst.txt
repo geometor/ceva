@@ -2,16 +2,14 @@
 :order: 18
 :canonical_id: liber_secundus_prop_17
 :breadcrumb_title: Prop. XVII (Latine)
-:folio: 0070
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0070
+:folios: 0070
 
 .. _liber-secundus-prop-17-la:
 
 Propositio XVII · Theorema XV
 =============================
-
-.. folio:: 0070
-   :page: p. 53
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. XVII. THEOR. XV.
 
 .. picture:: 0117.g62.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 62: Prop. XVII Three Circles
-
-.. picture:: 0117.g62.png
-   :alt: 1678 copperplate Tabula VIII Fig. 62: Three circles inside a triangle touching sides pairwise
 
 *Si triangulum tres circulos comprehendat, cuius singula latera duos ex suppositis circulis contingant; ab vnoquoque verò angulo ad centrum sibi proximioris circuli lineae ducantur: istae si vlterius producantur, sibi inuicem in idem punctum occurrent.*
 

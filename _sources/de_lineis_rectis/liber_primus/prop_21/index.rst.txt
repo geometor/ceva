@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_21
 :breadcrumb_title: Prop. XXI
 :folio: 0047
+:folios: 0047
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-21:
@@ -11,14 +12,8 @@
 Proposition XXI: Ratio Along an Interior Cevian Cut by a Chord
 ==============================================================
 
-.. folio:: 0047
-   :page: p. 30
-
 .. picture:: 0105.g24.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. XXI (Tab. II Fig. 24)
-
-.. picture:: 0105.g24.png
-   :alt: 1678 copperplate Tabula II Fig. 24: Interior cevian AK cut by chord DB at L
 
 **Proposition XXI · Theorem X**
 

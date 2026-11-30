@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_13
 :breadcrumb_title: Prop. XIII (Notes)
 :folio: 0066
+:folios: 0066
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-13-notes:
 
 Proposition XIII: Tangent-Diameter Ratio in a Conic Section — Notes
 ===================================================================
-
-.. folio:: 0066
-   :page: p. 49
 
 **Archival Notes**:
 

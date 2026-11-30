@@ -2,16 +2,14 @@
 :order: 22
 :canonical_id: liber_primus_prop_21
 :breadcrumb_title: Prop. XXI (Latine)
-:folio: 0047
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0047
+:folios: 0047
 
 .. _liber-primus-prop-21-la:
 
 Propositio XXI · Theorema X
 ===========================
-
-.. folio:: 0047
-   :page: p. 30
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. XXI. THEOR. X.
 
 .. picture:: 0105.g24.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. XXI (Tab. II Fig. 24)
-
-.. picture:: 0105.g24.png
-   :alt: 1678 copperplate Tabula II Fig. 24: Interior cevian AK cut by chord DB at L
 
 *Exposita secundi elementi figura iungatur insuper* :g:`DB`, *quae secet* :g:`AK` *in* :g:`L`. *Dico* :g:`BL` *ad* :g:`LD` *esse vt pondus* :g:`D` *ad* :g:`B`; :g:`KL` *verò ad* :g:`LA` *vt duplum ponderis* :g:`G` *ad pondus* :g:`K`.
 

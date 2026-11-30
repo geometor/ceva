@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_02
 :breadcrumb_title: Prop. II (Elem. II)
 :folio: 0020
+:folios: 0020, 0021
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-02:
@@ -11,14 +12,8 @@
 Proposition II: Second Element (Interior Ceva Concurrency)
 ==========================================================
 
-.. folio:: 0020
-   :page: p. 3
-
 .. picture:: 0103.g5.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. II Elementum II (Tab. I Fig. 5)
-
-.. picture:: 0103.g5.png
-   :alt: 1678 copperplate Tabula I Fig. 5: Elementum II Interior Ceva Theorem
 
 **Proposition II · Problem II · Element II**
 
@@ -31,12 +26,7 @@ Proposition II: Second Element (Interior Ceva Concurrency)
 Since therefore the figure :math:`EDBACF` is that of the First Element, and :math:`CB` is to :math:`BA` as :g:`G` to :g:`H`, and
 the straight line :math:`ED` to :math:`DA` as :g:`G` to :g:`I`, also :math:`DF` to :math:`FC` will be as weight :g:`H` to the two weights :g:`I`, :g:`G`, and likewise :math:`BF` to :math:`FE` as weight :g:`I` to the two :g:`G`, :g:`H`.
 
-(*Corol. Prop. 1, Lem. 1*) Moreover, because :g:`F` is the center of gravity in which is the weight of the heavy bodies :g:`I`, :g:`G`, :g:`H`, the produced line :g:`AF <AK>` will pass through :g:`K`, the center of the remaining weight :g:`I`, :g:`H`,
-
-.. folio:: 0021
-   :page: p. 4
-
-(*Lem. 2*) therefore as weight :g:`I` to :g:`H`, so :math:`CK` to :math:`KE`.
+(*Corol. Prop. 1, Lem. 1*) Moreover, because :g:`F` is the center of gravity in which is the weight of the heavy bodies :g:`I`, :g:`G`, :g:`H`, the produced line :g:`AF <AK>` will pass through :g:`K`, the center of the remaining weight :g:`I`, :g:`H`, (*Lem. 2*) therefore as weight :g:`I` to :g:`H`, so :math:`CK` to :math:`KE`.
 
 Again, because :g:`AK` is a certain balance-beam at whose extremities :g:`A`, :g:`K` are the weights :g:`G` and :g:`I`, :g:`H`, (*Ax. 2, Lem. 2*)
 the center of gravity of the aforesaid weights :g:`I`, :g:`G`, :g:`H` will lie on the same balance-beam :g:`AK`; and since this center is unique and lies on both balance-beams :g:`DC <CD>` and :g:`EB`, as we showed above, it will necessarily be at :g:`F`;

@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_prop_15
 :breadcrumb_title: App. Prop. XV (Infinite Solid) (Notes)
 :folio: 0096
+:folios: 0096
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-15-notes:
 
 Proposition XV: Finite Volume of an Infinite Hyperbolic Solid — Notes
 =====================================================================
-
-.. folio:: 0096
-   :page: p. 79
 
 **Archival Notes**:
 

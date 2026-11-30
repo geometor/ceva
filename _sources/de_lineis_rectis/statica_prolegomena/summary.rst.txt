@@ -3,6 +3,7 @@
 :canonical_id: statica_prolegomena
 :breadcrumb_title: Prolegomena (Summary)
 :folio: 0010
+:folios: 0010
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-1-statica-foundations-summary:
@@ -10,9 +11,6 @@
 
 Prolegomena — Summary
 =====================
-
-.. folio:: 0010
-   :page: Title Page
 
 The *Statica Prolegomena* (unnumbered frontmatter, scans ``0001``–``0017``) comprise three atomic sections:
 

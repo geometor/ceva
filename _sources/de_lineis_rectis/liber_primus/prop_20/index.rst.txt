@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_20
 :breadcrumb_title: Prop. XX
 :folio: 0044
+:folios: 0044, 0045, 0046
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-20:
@@ -11,20 +12,11 @@
 Proposition XX: Twenty Combinatorial Cases of Element V
 =======================================================
 
-.. folio:: 0044
-   :page: p. 27
-
 .. picture:: 0105.g22.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 22: Prop. XX
 
-.. picture:: 0105.g22.png
-   :alt: 1678 copperplate Tabula II Fig. 22: Element V quadrilateral cases
-
 .. picture:: 0105.g23.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 23: Prop. XX Weighted Quadrants
-
-.. picture:: 0105.g23.png
-   :alt: 1678 copperplate Tabula II Fig. 23: Case XIX algebraic solution with cossic notation
 
 **Proposition XX · Problem XI**
 
@@ -47,9 +39,6 @@ V. Let the three ratios be given: :g:`AB` to :g:`BC` as 5 to 6; :g:`BI` to :g:`I
 and let it be required to make known the remaining ones. Let us suspend from the angles the heavy bodies :g:`C`, :g:`E`, :g:`G`, :g:`A`, as the Fifth Element teaches; therefore as :g:`AB` is to :g:`BC`, that is as 5 to 6, so is heavy body :g:`C` to :g:`A`; 
 if therefore :g:`C` weighs 5, :g:`A` will weigh 6. Next, because as :g:`FI` is to :g:`IB`, that is as 1 to 1, so is weight :g:`B` 11 to :g:`F`, :g:`F` will also be 11; 
 now :g:`GF` is to :g:`FE` as 8 to 3; and by composition :g:`GE` to :g:`FE` as 11 to 3, in
-
-.. folio:: 0045
-   :page: p. 28
 
 which proportion is also weight :g:`F` to :g:`G`; therefore since :g:`F` weighs 11, :g:`G` will weigh 3, and the remaining weight :g:`E` 8; 
 and so the remaining ones are at once had, that is :g:`HI` to :g:`ID` as weight :g:`D` 13 to weight :g:`H` 9; and likewise :g:`AH` to :g:`HG` as heavy body :g:`G` 3 to heavy body :g:`A` 6, 
@@ -76,9 +65,6 @@ Likewise since :g:`EF` to :g:`FG`, that is 17 to 15, is as weight :g:`G` to :g:`
 and finally :g:`HI` to :g:`ID` will be as :g:`D` 24 to :g:`H` 22.
 
 XII. XIII. XIV. XV. XVI. XVII. XVIII. Seven other cases similar to the aforesaid are solved in the same manner.
-
-.. folio:: 0046
-   :page: p. 29
 
 XIX. (`Tab. 2, Fig. 23`) Let the ratios be given: :g:`GF` to :g:`FE` as 8 to 9, :g:`HI` to :g:`ID` as 15 to 19, and :g:`AB` to :g:`BC` as 7 to 10.
 Care must be taken, however, if the three :g:`GE`, :g:`HD`, :g:`AC` be parallel, 

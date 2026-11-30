@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_20
 :breadcrumb_title: Prop. XX
 :folio: 0075
+:folios: 0075
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-20:
@@ -11,14 +12,8 @@
 Proposition XX: Parallel Segments Cut by a Transversal
 ======================================================
 
-.. folio:: 0075
-   :page: p. 58
-
 .. picture:: 0117.g67.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 67: Prop. XX
-
-.. picture:: 0117.g67.png
-   :alt: 1678 copperplate Tabula VIII Fig. 67: Parallel segments DC and EK cut by transversal CIB
 
 **Proposition XX · Theorem XVII** (p. 58, `Tab. 8, Fig. 67`)
 

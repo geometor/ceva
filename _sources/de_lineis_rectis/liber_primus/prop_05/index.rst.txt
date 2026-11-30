@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_05
 :breadcrumb_title: Prop. V (Elem. V)
 :folio: 0023
+:folios: 0023, 0024
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-05:
@@ -11,14 +12,8 @@
 Proposition V: Fifth Element (Planar & Skew Quadrilateral)
 ==========================================================
 
-.. folio:: 0023
-   :page: p. 6
-
 .. picture:: 0103.g8.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. V Elementum V (Tab. I Fig. 8)
-
-.. picture:: 0103.g8.png
-   :alt: 1678 copperplate Tabula I Fig. 8: Elementum V quadrilateral and 3D skew corollary
 
 **Proposition V · Problem V · Element V**
 
@@ -40,12 +35,7 @@ and thus as the two weights :g:`M`, :g:`L` together to :g:`N`, :g:`K`, so will :
 
 **Corollary.**
 
-*It is elicited from this proposition that although the aforesaid quadrilateral, thus cut,*
-
-.. folio:: 0024
-   :page: p. 7
-
-*may not lie in the same plane, yet always the joins* :g:`ED`, :g:`BG` *are in a single plane; and further all those things happen which we showed above. For since it has been demonstrated that on both balance-beams* :g:`ED`, :g:`GB <BG>` *there exists the center of gravity*
+*It is elicited from this proposition that although the aforesaid quadrilateral, thus cut,* *may not lie in the same plane, yet always the joins* :g:`ED`, :g:`BG` *are in a single plane; and further all those things happen which we showed above. For since it has been demonstrated that on both balance-beams* :g:`ED`, :g:`GB <BG>` *there exists the center of gravity*
 *of all the heavy bodies* :g:`N`, :g:`M`, :g:`L`, :g:`K`, *it is necessary that they have some common point in which they intersect each other, and since this is so, they will exist in the same plane.*
 
 **Scholium.**

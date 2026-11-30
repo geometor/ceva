@@ -3,6 +3,7 @@
 :canonical_id: appendix_geometrica_prop_04
 :breadcrumb_title: App. Prop. IV (Lune)
 :folio: 0082
+:folios: 0082, 0083
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-04:
@@ -11,14 +12,8 @@
 Proposition IV: Hippocrates' Lune on an Isosceles Right Triangle
 ================================================================
 
-.. folio:: 0082
-   :page: p. 65
-
 .. picture:: 0117.g71.svg
    :alt: Calibrated interactive SVG of Hippocrates Lune on Isosceles Right Triangle (Tab. VIII Fig. 71)
-
-.. picture:: 0117.g71.png
-   :alt: 1678 copperplate Tabula VIII Fig. 71: Hippocrates Lune equal to isosceles right triangle ABC
 
 **Proposition IV · Theorem IV** (`Tab. 8, Fig. 71`)
 
@@ -27,12 +22,7 @@ Proposition IV: Hippocrates' Lune on an Isosceles Right Triangle
 
 Let there be circle :g:`ABCD <circle_AC>`, and let :g:`AB`, :g:`BC` be sides of an inscribed square applied to semicircle :g:`ABC`,
 so that from these and diameter :g:`AC` is formed the isosceles right triangle :g:`ABC`; then with center :g:`B` and radius :g:`BA`, or :g:`BC` equal to it, let arc :g:`ADC <arc_ADC>` be described.
-I say that triangle :g:`ABC` is equal to lune :g:`D`, namely to that space which between the concave circumference of the supposed circle and the convex circumference of the described arc
-
-.. folio:: 0083
-   :page: p. 66
-
-is interposed.
+I say that triangle :g:`ABC` is equal to lune :g:`D`, namely to that space which between the concave circumference of the supposed circle and the convex circumference of the described arc is interposed.
 For it has been shown in the second proposition of this appendix that quadrant :g:`BAC` is equal to semicircle :g:`ACD <circle_AC>`; if therefore the common space be taken away, triangle :g:`ABC` will remain equal to lune :g:`D`, Q.E.D.
 
 .. toctree::

@@ -2,16 +2,14 @@
 :order: 27
 :canonical_id: liber_primus_prop_26
 :breadcrumb_title: Prop. XXVI (Latine)
-:folio: 0051
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0051
+:folios: 0051
 
 .. _liber-primus-prop-26-la:
 
 Propositio XXVI · Theorema XV
 =============================
-
-.. folio:: 0051
-   :page: p. 34
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. XXVI. THEOR. XV.
 
 .. picture:: 0107.g31.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 31: Prop. XXVI
-
-.. picture:: 0107.g31.png
-   :alt: 1678 copperplate Tabula III Fig. 31: Double opposite pyramid (bipyramid) concurrency
 
 *Sit pyramis, cuius vertex* :g:`H`, *& basis triangulum* :g:`AEC`; *productis verò planis triangulorum* :g:`AHE`, :g:`EHC`, :g:`CHA` *vltra punctum* :g:`H` *secentur haec alio plano; sintque horum planorum communes sectiones lineae* :g:`AHI`, :g:`CHN`, :g:`EHL`, :g:`NL`, :g:`NI`, :g:`IL`; *& constructa in basi propositae pyramidis figura elementi secundi* :g:`AFEDCBG`, *iungantur lineae* :g:`FH`, :g:`DH`, :g:`BH`, *quae productae occurrent lateribus oppositi trianguli; itaque occurrant in punctis deinceps* :g:`K`, :g:`M`, :g:`O`, *& iungantur lineae* :g:`NK`, :g:`IM`, :g:`LO`; *Dico has in eodem puncto* :g:`P` *se inuicem secare, & insuper, si iuncta* :g:`GH` *producatur, occurrere triangulo opposito, in praedicto puncto* :g:`P`. *Hoc verò, vt manifestum fiat suspendemus ex angulis duorum triangulorum* :g:`NLI`, :g:`AEC` *in ratione reciproca longitudinum, pondera* :g:`Q`, :g:`S`, :g:`R`, :g:`X`, :g:`V`, :g:`T`, *quae ita sibi inuicem pulcherrimè respondebunt, vt vnum ad vnum, vel duo ad vnum, aut duo ad duo, vel tria ad tria, sint inter sese, vt sunt reciprocè longitudines ex quibus pendent.*
 

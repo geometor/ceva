@@ -3,6 +3,7 @@
 :canonical_id: liber_primus
 :breadcrumb_title: Liber Primus (Latine)
 :folio: 0018
+:folios: 0018
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-2-liber-primus-ceva-menelaus-la:
@@ -10,9 +11,6 @@
 
 Liber Primus · Axiomata, Elementa Quinque & Statica Solidorum
 =============================================================
-
-.. folio:: 0018
-   :page: p. 1
 
 .. rst-class:: latin-source
 

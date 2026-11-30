@@ -2,16 +2,14 @@
 :order: 17
 :canonical_id: liber_secundus_prop_16
 :breadcrumb_title: Prop. XVI (Incenter) (Latine)
-:folio: 0068
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0068
+:folios: 0068, 0069
 
 .. _liber-secundus-prop-16-la:
 
 Propositio XVI · Theorema XIV & Lemma VI
 ========================================
-
-.. folio:: 0068
-   :page: p. 51
 
 .. rst-class:: latin-source
 
@@ -21,15 +19,9 @@ PROP. XVI. THEOR. XIV.
 .. picture:: 0115.g57.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. XVI Angle Bisectors and Incenter (Tab. VII Fig. 57)
 
-.. picture:: 0115.g57.png
-   :alt: 1678 copperplate Tabula VII Fig. 57: Concurrency of angle bisectors at Incenter
-
 *Si ab angulis trianguli ad opposita vsque latera tres rectae lineae bifariam angulos secantes ductae sint, in eodem puncto se mutuò diuident; figura verò ex his lineis constans erit illa secundi elementi.*
 
 Sit triangulum :g:`AIE` [#f_0068_m3]_, & ab angulis :g:`IAE` bifariam diuisis, ducantur lineae :g:`IC`, :g:`AG`, :g:`EN` occurrentes oppositis lateribus in :g:`CGN`: dico has lineas in eodem puncto :g:`B` secari, hoc est :g:`EC` ad :g:`CA` componi ex rationibus :g:`IN` ad :g:`NA`, & :g:`EG` ad :g:`GI`; & ideo figuram ex his lineis compositam spectare ad secundum elementum. Nam ratio :g:`EC` ad :g:`CA`, hoc est :g:`EI` ad :g:`IA` (propter angulum :g:`I` bifariam sectum) componitur ex rationibus :g:`IE` ad :g:`EA` ad :g:`AI`; vtque :g:`IF` [:g:`IE`] ad :g:`EA`, ita :g:`IN` ad :g:`NA`; & vt :g:`EA` ad :g:`AI`, ita :g:`EG` ad :g:`GI`; ergo :g:`EC` ad :g:`CA` componitur ex rationibus :g:`IN` ad :g:`NA`, & :g:`EG` ad :g:`GI`, quod &c.
-
-.. folio:: 0069
-   :page: p. 52
 
 LEMMA VI.
 ---------
@@ -37,20 +29,11 @@ LEMMA VI.
 .. picture:: 0115.g58.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 58: Prop. XVI Equal Circles
 
-.. picture:: 0115.g58.png
-   :alt: 1678 copperplate Tabula VII Fig. 58: Lemma VI equal circles common tangents
-
 .. picture:: 0115.g60.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 60: Prop. XVI Internal Tangent
 
-.. picture:: 0115.g60.png
-   :alt: 1678 copperplate Tabula VII Fig. 60: Lemma VI internal common tangent
-
 .. picture:: 0115.g61.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 61: Prop. XVI External Tangent
-
-.. picture:: 0115.g61.png
-   :alt: 1678 copperplate Tabula VII Fig. 61: Lemma VI external common tangent
 
 *Datis duobus circulis lineam vtrumque contingentem ducere.*
 

@@ -3,6 +3,7 @@
 :canonical_id: statica_prolegomena
 :breadcrumb_title: Prolegomena (Notes)
 :folio: 0010
+:folios: 0010
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-1-statica-foundations-notes:
@@ -10,9 +11,6 @@
 
 Prolegomena — Archival & Historical Notes
 =========================================
-
-.. folio:: 0010
-   :page: Title Page
 
 **Primary Source Witness**: Biblioteca Nazionale Centrale di Firenze, Fondo Magliabechiano ``CFMAGL. 1.7.137`` (Internet Archive ``ita-bnc-mag-00001346-001``; 126 digitized scans).
 

@@ -2,16 +2,14 @@
 :order: 10
 :canonical_id: liber_primus_prop_09
 :breadcrumb_title: Prop. IX (Latine)
-:folio: 0030
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0030
+:folios: 0030, 0031, 0032
 
 .. _liber-primus-prop-09-la:
 
 Propositio IX · Problema VII
 ============================
-
-.. folio:: 0030
-   :page: p. 13
 
 .. rst-class:: latin-source
 
@@ -31,9 +29,6 @@ III. Si verò essent duae datae rationes :g:`CK` ad :g:`KE`, vt 6 ad 7, & :g:`ED
 
 IV. Sint datae duae rationes :g:`AF` ad :g:`FK`, vt 21 ad 13; & :g:`EK` ad :g:`KC`, vt 10 ad 11, debemus quatuor reliquas inuenire, nempè :g:`ED` ad :g:`DA`; :g:`AB` ad :g:`BC`; :g:`EF` ad :g:`FB`, & :g:`CF` ad :g:`FD`. Quoniam in primo elemento, cuius vertex :g:`C` centrum :g:`F` sunt datae duae rationes :g:`AF` ad :g:`FK`, vt 21 ad 13; :g:`EK` ad :g:`KC`, vt 10 ad 11; dabuntur duae reliquae :g:`EF` ad :g:`FB`, vt 23 ad 11, & :g:`AB` ad :g:`BC`, vt 10 ad 13; & quia rursus in primo elemento, cuius vertex :g:`E`, idemque centrum :g:`F` sunt datae duae rationes :g:`AF` ad :g:`FK`, vt 21 ad 13, & :g:`EK` ad :g:`KC`, vt 10 ad 11, reliquas item duas notificabimus; eritque :g:`ED` ad :g:`DA`, vt 13 ad 11, & :g:`CF` ad :g:`FD`, vt 24 ad 10.
 
-.. folio:: 0031
-   :page: p. 14
-
 V. Si verò datae fuerint rationes :g:`CF` ad :g:`FD`, vt 21 ad 13, & :g:`AD` ad :g:`DE`, vt 10 ad 11, erunt pariter notae quatuor rationes :g:`AF` ad :g:`FK`, vt 23 ad 11; :g:`CK` ad :g:`KE`, vt 10 ad 13; :g:`AB` ad :g:`BC`, vt 13 ad 11, & :g:`EF` ad :g:`FB`, vt 24 ad 10.
 
 VI. Et si datae duae rationes fuissent :g:`EF` ad :g:`FB`, vt 21 ad 13, & :g:`CB` ad :g:`BA`, vt 10 ad 11; eodem prorsus modo haberentur reliquae quatuor rationes; hoc est :g:`CK` ad :g:`KE`, vt 13 ad 11; :g:`AF` ad :g:`FK`, vt 24 ad 10; :g:`CF` ad :g:`FD`, vt 23 ad 11, & :g:`AB` ad :g:`BC`, vt 10 ad 13.
@@ -45,9 +40,6 @@ VIII. Et si datae rationes fuissent :g:`EF` ad :g:`FB` aequalitatis, :g:`AF` ad 
 IX. At si duae cognitae rationes fuerint :g:`CF` ad :g:`FD`, vt 1 ad 1, :g:`AF` ad :g:`FK`, vt 52 ad 18; non latebunt quatuor reliquae, eritque :g:`AD` ad :g:`DE`, vt 17 ad 18; :g:`EK` ad :g:`KC`, vt 35 ad 17; :g:`CB` ad :g:`BA`, vt 18 ad 35; & :g:`BF` ad :g:`FE`, vt 17 ad 53.
 
 X. Sint datae duae rationes :g:`ED` ad :g:`DA`, vt 39 ad 105; :g:`BF` ad :g:`FE`, vt 105 ad 69, cognoscemus etiam quatuor reliquas; nam in elemento primo, cuius vertex :g:`A`, centrum :g:`F`, dantur duae expositae rationes, ergo & duae reliquae palam fient, hoc est :g:`CF` ad :g:`FD`, vt 144 ad 30, & :g:`CB` ad :g:`BA`, vt 39 ad 30; Sed cum rursus in alio elemento primo, cuius vertex :g:`C`, idemque centrum :g:`F` sint notae duae rationes :g:`BF` ad :g:`FE`, vt 105 ad 69; & :g:`CB` ad :g:`BA`, vt 39 ad 30;
-
-.. folio:: 0032
-   :page: p. 15
 
 dabuntur item residuae rationes :g:`AF` ad :g:`FK`, vt 135 ad 39, & :g:`EK` ad :g:`KC`, vt 30 ad 105.
 

@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_10
 :breadcrumb_title: Prop. X (Parabola)
 :folio: 0064
+:folios: 0064
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-10:
@@ -11,14 +12,8 @@
 Proposition X: Squared Segment Ratios on Three Parabola Tangents
 ================================================================
 
-.. folio:: 0064
-   :page: p. 47
-
 .. picture:: 0113.g50.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Props. X–XII Three Tangents to a Parabola (Tab. VI Fig. 50)
-
-.. picture:: 0113.g50.png
-   :alt: 1678 copperplate Tabula VI Fig. 50: Three tangents to a parabola
 
 **Proposition X · Theorem IX** (p. 47, `Tab. 6, Fig. 50`)
 

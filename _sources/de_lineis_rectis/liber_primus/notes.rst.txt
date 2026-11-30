@@ -3,6 +3,7 @@
 :canonical_id: liber_primus
 :breadcrumb_title: Book I (Notes)
 :folio: 0018
+:folios: 0018
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-2-liber-primus-ceva-menelaus-notes:
@@ -10,9 +11,6 @@
 
 Book I — Scholarly & Symbolic Notes
 ===================================
-
-.. folio:: 0018
-   :page: p. 1
 
 **Archival Provenance**: Printed pp. 1–34 (folios ``0018``–``0051``), accompanied by folding copperplate plates `Tabula I` (``0103``, Figs. 1–12), `Tabula II` (``0105``, Figs. 13–24), and `Tabula III` (``0107``, Figs. 25–31).
 

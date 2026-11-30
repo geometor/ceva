@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_09
 :breadcrumb_title: Prop. IX
 :folio: 0030
+:folios: 0030, 0031, 0032
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-09:
@@ -10,9 +11,6 @@
 
 Proposition IX: Fifteen Combinatorial Cases of Element II
 =========================================================
-
-.. folio:: 0030
-   :page: p. 13
 
 **Proposition IX · Problem VII** (`Tab. 1, Fig. 5`)
 
@@ -35,12 +33,7 @@ the four ratios would likewise be given: :g:`BF` to :g:`FE` as 16 to 39, :g:`AF`
 and :g:`CB` to :g:`BA` as 16 to 21.
 
 **IV.** Let the two given ratios be :g:`AF` to :g:`FK` as 21 to 13 and :g:`EK` to :g:`KC` as 10 to 11; we must find the remaining four, namely :g:`ED` to :g:`DA`, :g:`AB` to :g:`BC`, :g:`EF` to :g:`FB`, 
-and :g:`CF` to :g:`FD`. Since in the First Element whose vertex is :g:`C` and center :g:`F` the two ratios :g:`AF` to :g:`FK` as 21 to 13 and :g:`EK` to :g:`KC` as 10 to 11 are given, the remaining two
-
-.. folio:: 0031
-   :page: p. 14
-
-:g:`EF` to :g:`FB` as 23 to 11 and :g:`AB` to :g:`BC` as 10 to 13 will be given; and because again in the First Element whose vertex is :g:`E` and the same center :g:`F` the two ratios :g:`AF` to :g:`FK` as 21 to 13 
+and :g:`CF` to :g:`FD`. Since in the First Element whose vertex is :g:`C` and center :g:`F` the two ratios :g:`AF` to :g:`FK` as 21 to 13 and :g:`EK` to :g:`KC` as 10 to 11 are given, the remaining two :g:`EF` to :g:`FB` as 23 to 11 and :g:`AB` to :g:`BC` as 10 to 13 will be given; and because again in the First Element whose vertex is :g:`E` and the same center :g:`F` the two ratios :g:`AF` to :g:`FK` as 21 to 13 
 and :g:`EK` to :g:`KC` as 10 to 11 are given, we shall likewise make known the remaining two: :g:`ED` to :g:`DA` will be as 13 to 11, and :g:`CF` to :g:`FD` as 24 to 10.
 
 **V.** But if the given ratios are :g:`CF` to :g:`FD` as 21 to 13 
@@ -61,12 +54,7 @@ and :g:`AD` to :g:`DE` as 35 to 17. Therefore the two ratios :g:`EF` to :g:`FB` 
 and :g:`AF` to :g:`FK` as 52 to 18, the remaining four will not lie hidden: :g:`AD` to :g:`DE` will be as 17 to 18, :g:`EK` to :g:`KC` as 35 to 17, :g:`CB` to :g:`BA` as 18 to 35, and :g:`BF` to :g:`FE` as 17 to 53.
 
 **X.** Let the two given ratios be :g:`ED` to :g:`DA` as 39 to 105 and :g:`BF` to :g:`FE` as 105 to 69; we shall know the remaining four as well: for in the First Element whose vertex is :g:`A` and center :g:`F`, the two exposed ratios are given, 
-therefore the two remaining ratios will also become plain, namely :g:`CF` to :g:`FD` as 144 to 30, and :g:`CB` to :g:`BA` as 39 to 30. Yet since again in another First Element, whose vertex is :g:`C` and whose center is the same :g:`F`, two ratios are known—:g:`BF` to :g:`FE` as 105 to 69, and :g:`CB` to :g:`BA` as 39 to 30—
-
-.. folio:: 0032
-   :page: p. 15
-
-the remaining ratios will likewise be given, :g:`AF` to :g:`FK` as 135 to 39, and :g:`EK` to :g:`KC` as 30 to 105.
+therefore the two remaining ratios will also become plain, namely :g:`CF` to :g:`FD` as 144 to 30, and :g:`CB` to :g:`BA` as 39 to 30. Yet since again in another First Element, whose vertex is :g:`C` and whose center is the same :g:`F`, two ratios are known—:g:`BF` to :g:`FE` as 105 to 69, and :g:`CB` to :g:`BA` as 39 to 30— the remaining ratios will likewise be given, :g:`AF` to :g:`FK` as 135 to 39, and :g:`EK` to :g:`KC` as 30 to 105.
 
 The remaining five cases are wholly similar to this tenth case above, although their position appears different, and therefore they are solved in the same manner, which was to be shown.
 

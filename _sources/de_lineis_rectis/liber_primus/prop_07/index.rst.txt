@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_07
 :breadcrumb_title: Prop. VII & Lemma IV
 :folio: 0027
+:folios: 0027, 0028, 0029
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-07:
@@ -11,20 +12,11 @@
 Proposition VII & Lemma IV: Pyramid Ratios and Compound Proportions
 ===================================================================
 
-.. folio:: 0027
-   :page: p. 10
-
 .. picture:: 0103.g11.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 11: Prop. VII
 
-.. picture:: 0103.g11.png
-   :alt: 1678 copperplate Tabula I Fig. 11: Triangle area comparison
-
 .. picture:: 0103.g12.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 12: Prop. VII Chord DB
-
-.. picture:: 0103.g12.png
-   :alt: 1678 copperplate Tabula I Fig. 12: Pyramid ratio theorem
 
 **Proposition VII · Theorem I.**
 
@@ -33,12 +25,7 @@ Proposition VII & Lemma IV: Pyramid Ratios and Compound Proportions
 
 (`Tab. 1, Fig. 12`) Since the ratio of weight :g:`C` to :g:`D`, namely of straight line :g:`DF` to :g:`FC`, is compounded of the ratios of weights :g:`C` to :g:`B`, :g:`B` to :g:`E`, and :g:`E` to :g:`D`, namely of straight lines :g:`AB` to :g:`AC`, :g:`EF` to :g:`FB`, and :g:`AD` to :g:`AE`: 
 and from the same ratios is compounded the ratio of the parallelepiped contained by the rectangle :g:`AB` by :g:`EF` as base and altitude :g:`DA`, to the parallelepiped contained by the rectangle :g:`AC` by :g:`FB` as base and altitude :g:`AE`; 
-therefore :g:`DF` to :g:`FC` is as the parallelepiped
-
-.. folio:: 0028
-   :page: p. 11
-
-formed from rectangle :g:`AB` by :g:`EF` with altitude :g:`DA`, to the parallelepiped from rectangle :g:`AC` by :g:`FB` with altitude :g:`AE`, 
+therefore :g:`DF` to :g:`FC` is as the parallelepiped formed from rectangle :g:`AB` by :g:`EF` with altitude :g:`DA`, to the parallelepiped from rectangle :g:`AC` by :g:`FB` with altitude :g:`AE`, 
 or as the parallelepiped contained by rectangle :g:`DAB` with altitude :g:`EF`, to the parallelepiped contained by rectangle :g:`CAE` and altitude :g:`FB`: now the ratio of these two parallelepipeds is compounded of the ratio which rectangle :g:`DAB`, the base of the one, has to rectangle :g:`CAE`, the base of the other, 
 and of altitude :g:`EF` to altitude :g:`FB`; but rectangle :g:`DAB` to rectangle :g:`CAE` is compounded of the ratios of straight lines :g:`AB` to :g:`AC` and :g:`DA` to :g:`AE`, of which is also compounded triangle :g:`DAB` to triangle :g:`AEC`, since angle :g:`A` at the vertex is common; 
 therefore :g:`DF` to :g:`FC` is compounded of the ratios of triangle :g:`DAB` to triangle :g:`EAC` and of straight line :g:`EF` to :g:`FB`; that is, :g:`DF` to :g:`FC` is in the ratio in which is the pyramid whose base is triangle :g:`DAB` and altitude :g:`EF`, to the pyramid 
@@ -63,12 +50,7 @@ For since straight lines :g:`EF`, :g:`FB` are equal altitudes of the aforesaid p
    N D H L F I B   ::   R
 
 Let there be set out as many ratios as you please, say seven: :g:`A` to :g:`B`, :g:`C` to :g:`D`, :g:`E` to :g:`F`, :g:`G` to :g:`H`, ``✠`` to :g:`I`, :g:`K` to :g:`L`, and :g:`M` to :g:`N`: and let the ratio compounded from them be :g:`O` to :g:`P`. 
-Now let the order of the antecedents
-
-.. folio:: 0029
-   :page: p. 12
-
-``A C E G ✠ K M`` be permuted among themselves in any way, so that it becomes ``A ✠ K E C G M``; 
+Now let the order of the antecedents ``A C E G ✠ K M`` be permuted among themselves in any way, so that it becomes ``A ✠ K E C G M``; 
 or the order of the consequents ``B D F H I L N``, so that it becomes ``N D H L F I B``. I say that if from the ratios :g:`A` to :g:`N`, ``✠`` to :g:`D`, :g:`K` to :g:`H`, :g:`E` to :g:`L`, 
 :g:`C` to :g:`F`, :g:`G` to :g:`I`, and :g:`M` to :g:`B` there be made the ratio :g:`Q` to :g:`R`, this is similar to the former :g:`O` to :g:`P` (:person:`Christoph Clavius <clavius>` on Euclid :just:`VIII.19`).
 

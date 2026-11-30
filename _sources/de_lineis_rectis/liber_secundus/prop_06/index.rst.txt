@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_06
 :breadcrumb_title: Prop. VI
 :folio: 0058
+:folios: 0058, 0059, 0060
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-06:
@@ -11,24 +12,13 @@
 Proposition VI: Parallelism via Midpoints and Exterior Vertex Line
 ==================================================================
 
-.. folio:: 0058
-   :page: p. 41
-
 .. picture:: 0111.g42.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 42: Prop. VI
-
-.. picture:: 0111.g42.png
-   :alt: 1678 copperplate Tabula V Fig. 42: Midpoints of triangle sides and parallel segments BD || HG
 
 **Proposition VI · Theorem VI** (pp. 41–43, `Tab. 5, Fig. 42`)
 
 *If the sides and base of a triangle be bisected, and from the section of the base two indefinite straight lines be drawn through the divisions of the sides; then, through the vertex of the triangle, outside it, another straight line be drawn* 
-*cutting those lines which we drew from the said point of the base; finally from the two points of those divisions to the angles*
-
-.. folio:: 0059
-   :page: p. 42
-
-*adjacent to the base, and toward the same parts, two other lines be drawn, these will be parallel to one another.*
+*cutting those lines which we drew from the said point of the base; finally from the two points of those divisions to the angles* *adjacent to the base, and toward the same parts, two other lines be drawn, these will be parallel to one another.*
 
 Let there be triangle :g:`DAG`, whose sides :g:`DA`, :g:`AG` and base :g:`DG` are bisected at points :g:`E`, :g:`K`, :g:`F`; and with :g:`FE`, :g:`FK` joined let them be produced indefinitely; and let straight line :g:`BAH` be drawn both ways through vertex :g:`A`, 
 cutting the aforesaid indefinite lines however it may at points :g:`B`, :g:`H`, yet so that it lies wholly outside triangle :g:`AGD`, and let :g:`BD`, :g:`HG` be joined; I say that these are parallel to one another. 
@@ -45,12 +35,7 @@ for this reason the former ratio :g:`BI` to :g:`IH` will be formed from the rati
 
 Again :g:`DI` to :g:`IG` is compounded of the ratios :g:`DI` to :g:`IF` to :g:`IG`: But in the first element, whose weights are :g:`DIB`, and center :g:`E`, 
 straight line :g:`DI` to :g:`IF`, that is weight :g:`F` to :g:`D`, is compounded of the ratios of weights :g:`F` to :g:`E` to :g:`D`, namely of straight lines :g:`EB` to :g:`BF`, or :g:`AB` to :g:`BH`; or rather :g:`KF` to :g:`FH`, and :g:`DA` to :g:`AE`, 
-and likewise in the first element,
-
-.. folio:: 0060
-   :page: p. 43
-
-whose weights are :g:`FIA`, and center :g:`K`, straight line :g:`IF` to :g:`IG` is compounded of the ratios of weights :g:`G` to :g:`K` to :g:`F`, namely of straight lines :g:`KA` to :g:`AG`, and :g:`FH` to :g:`HK`; 
+and likewise in the first element, whose weights are :g:`FIA`, and center :g:`K`, straight line :g:`IF` to :g:`IG` is compounded of the ratios of weights :g:`G` to :g:`K` to :g:`F`, namely of straight lines :g:`KA` to :g:`AG`, and :g:`FH` to :g:`HK`; 
 therefore the former ratio :g:`DI` to :g:`IG` is compounded of the ratios of straight lines :g:`KF` to :g:`FH`, :g:`DA` to :g:`AE`, :g:`KA` to :g:`AG`, and :g:`FH` to :g:`HK`; or from the same in perturbed order, namely from the ratios :g:`KF` to :g:`FH` to :g:`HK`, 
 :g:`KA` to :g:`AG`, and :g:`DA` to :g:`AE`, or :g:`AG` to :g:`KA`. Wherefore :g:`DI` to :g:`IG` will be as :g:`KF` to :g:`HK`, namely in the same ratio in which :g:`BI` was to :g:`IH`; therefore :g:`BD` will be parallel to :g:`GH`, which &c.
 

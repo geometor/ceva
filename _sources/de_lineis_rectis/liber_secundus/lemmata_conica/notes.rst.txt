@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_lemmata_conica
 :breadcrumb_title: Lemmas I–III (Conics) (Notes)
 :folio: 0052
+:folios: 0052
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-lemmata-conica-notes:
 
 Lemmas I–III: Polygons Circumscribed About Circles and Ellipses — Notes
 =======================================================================
-
-.. folio:: 0052
-   :page: p. 35
 
 **Archival & Symbolic Notes**:
 
