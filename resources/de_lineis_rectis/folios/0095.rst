@@ -1,0 +1,38 @@
+:folio: 0095
+:page: 78
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_13
+:title: Appendix Geometrica Prop. XIII (cont.) & Prop. XIV (p. 78)
+:language: la
+:kind: body
+:status: ok
+
+esse compositae magnitudinis ex cono :g:`DFE`, hemisphaerioque :g:`CBA` in descripta illa positione manentibus. Itaque in puncto :g:`L` dimidio axis :g:`BF` erit centrum grauitatis dictae compositae magnitudinis:
+sumpta modò :g:`BP` dimidia ipsius :g:`BL`, quarta videlicet parte ipsius :g:`BF`, (in marg. *39. primi Lucae Valerij de centro grauitatis.*) constat punctum :g:`P` esse coni :g:`DFE` centrum grauitatis.
+
+Quoniam verò :g:`BO` ad :g:`OF` est vt 5 ad 3, erit :g:`BF` ad :g:`FO`, vt 8 ad 3, sed ad :g:`LO`, vt 8 ad 1; quare :g:`BL` ad :g:`LO` erit vt 4 ad 1, & :g:`PL` ad :g:`LO`, vt 2 ad 1;
+conus autem :g:`DFE` ad hemisphaerium :g:`CBA` est vt 1 ad 2; ergo cum sit reciprocè vt :g:`DFE` conus ad hemisphaerium :g:`CBA`, ita longitudo :g:`OL` ad :g:`LP` perspicuum est punctum :g:`O` esse centrum grauitatis hemisphaerij :g:`CBA`, quod &c.
+
+**SCHOLIVM.**
+
+*Eodem prorsus ratiocinio, quo supra vsi sumus, conoidis hyperbolici centrum grauitatis inuenitur, attenta videlicet vndecima propositione huius, vel etiam duodecima.*
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_14
+
+PROP. XIV. THEOR. XIV.
+----------------------
+
+.. picture:: 0121.g81.svg
+   :alt: Calibrated interactive SVG of Parabolic Conoid 2:1 Center of Gravity (Tab. X Fig. 81)
+
+.. picture:: 0121.g81.png
+   :alt: 1678 copperplate Tabula X Fig. 81: Parabolic conoid center of gravity dividing axis in ratio 2:1
+
+*Omnis portionis conoidis parabolici centrum grauitatis est punctum illud, in quo axis sic diuiditur, vt pars quae est ad verticem reliqua sit dupla.*
+
+Sit portio conoidis parabolici :g:`ABC`, cuius axis :g:`BD` secetur in :g:`E`, ita vt :g:`BE` dupla sit :g:`ED`. Dico punctum :g:`E` esse centrum grauitatis eiusdem portionis.
+Intelligatur enim triangulum, cuius vertex :g:`B`, basis verò diameter :g:`AC`, quod triangulum vnà cum portione conoidis eodem plano :g:`FK` parallelo basi :g:`AC` abscindatur, sitque trianguli sectio linea :g:`IG`, portionis autem esto circulus, cuius diameter :g:`KF`. (in marg. *tab. 10. fig. 81.*)
+Patet omnes circulos conoidis :g:`AC`, :g:`FK` &c. concentricos esse omnibus lineis :g:`AC`, :g:`GI` &c. trianguli. Item conspicuum est centra vtrarumque magnitudinum in eodem axe :g:`BHD` reperiri.
+Itaque quia quadratum :g:`AD` ad ipsum :g:`FH`, (in marg. *22. primi conic. Lemma 22. in libro de dimensione parabolae Euang. Torricellij.*) circulus nempe :g:`AC` ad ipsum :g:`FK` est vt linea :g:`DB` ad :g:`BH`, imò vt :g:`AC` ad :g:`GI`;
+si axis :g:`BD` veluti libra concipiatur, erit in eodem puncto ipsius, tùm centrum grauitatis compositae magnitudinis ex omnibus circulis :g:`AC`, :g:`FK` &c. portionis; tùm illud compositae

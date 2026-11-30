@@ -1,0 +1,34 @@
+:folio: 0094
+:page: 77
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_12
+:title: Appendix Geometrica Prop. XII (cont.) & Prop. XIII (p. 77)
+:language: la
+:kind: body
+:status: ok
+
+Iam assumpta eadem regula :g:`AE` circuli omnes :g:`AE`, :g:`IN`, :g:`BD` &c. frusti coni :g:`ABDE` aequales sunt omnibus circulis :g:`AE`, :g:`LH` &c. conoidis portionis, vnà cum omnibus circulis :g:`IP`, :g:`BD` &c. coni :g:`BAD`;
+ex quo sequitur, quod portio conoidis hyperbolici :g:`ACE`, vnà cum cono :g:`BAD` aequalis sit frusto :g:`ABDE`, & dempto communiter cono :g:`BAD`, erit conoidis portio :g:`ACE` aequalis frusto :g:`ABDE`, dempto ex eo cono :g:`BAD`, quod &c.
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_13
+
+PROP. XIII. THEOR. XIII.
+------------------------
+
+.. picture:: 0121.g80.svg
+   :alt: Calibrated interactive SVG of Hemisphere 5:3 Center of Gravity (Tab. X Fig. 80)
+
+.. picture:: 0121.g80.png
+   :alt: 1678 copperplate Tabula X Fig. 80: Hemisphere center of gravity dividing axis in ratio 5:3
+
+*Hemisphaerij centrum grauitatis est punctum illud, in quo axis sic diuiditur, vt pars, quae est ad verticem sit ad reliquam, vt 5 ad 3.*
+
+Sit hemisphaerium :g:`ABC`, & axis eius :g:`FB` sectus sit in :g:`O`, ita vt :g:`BO` ad :g:`OF` habeat eam rationem, quam 5 ad 3.
+Dico punctum :g:`O` esse centrum grauitatis dicti hemisphaerij. Intelligatur in eadem basi :g:`AC`, & circa eundem axem :g:`BF` cylindrus :g:`AD`, item & conus :g:`EFD`, cuius basis :g:`ED`; secentur verò haec solida eodem plano :g:`HIKMNG` parallelo basi :g:`AC`, vel :g:`ED`. (in marg. *tab. 10. fig. 80.*)
+Iam patet axem :g:`BF` transire per centrum circulorum omnium :g:`AC`, :g:`HG`, :g:`ED`, cylindri :g:`AD`; pariterque eundem axem transire per centra omnium circulorum coni :g:`DFE`, & hemisphaerij :g:`CBA`; & quia circulus :g:`ED` sibi ipsi aequalis est ac concentricus;
+itidem circulus :g:`HG` aequalis est duobus sibi concentricis circulis :g:`NI`, :g:`MK` (nam rectangulum :g:`HNG`, hoc est quadratum :g:`GC`, siue :g:`FQ`, vel :g:`QM`, vnà cum quadrato :g:`QN` aequale est quadrato :g:`QG`) & demùm circulus :g:`AC` aequatur sibi ipsi;
+erit in axe :g:`BF` tanquam libra, in puncto :g:`B` idem pondus, siue ibi suspensus sit circulus :g:`ED` cylindri :g:`DA`, siue in eodem puncto grauitet coni :g:`DFE` circulus :g:`DE`;
+eademque ratione in puncto :g:`Q` erit eadem grauitas, siue ex eodem puncto suspensus sit circulus :g:`HG` cylindri :g:`EC`, siue magnitudo composita ex duobus circulis :g:`KM`, :g:`NI` coni, & hemisphaerij.
+Demum quia tam circulus :g:`AC` cylindri aeque ponderat in :g:`F`, quàm ipse :g:`AC` circulus hemisphaerij; liquidò constat omnes circulos :g:`ED`, :g:`HG`, :g:`AC`, &c. cylindri :g:`EC` idem centrum grauitatis obtinere,
+ac compositum ex omnibus circulis coni :g:`ED`, :g:`KM` &c., & omnibus :g:`IN`, :g:`AC` &c. hemisphaerij: hoc est patet cylindrum :g:`EC` concentricum

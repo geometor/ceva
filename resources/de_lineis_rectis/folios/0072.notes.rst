@@ -1,0 +1,26 @@
+Folio 0072 (Page 55, Sig. G4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0071.rst``): Page 54 (unsigned ``G3v``) — opens Prop. XIX with Cases I–III (catchword ``IV.``).
+- **Current Folio** (``0072.rst``): Page 55 (running header ``LIBER SECVNDVS.   55``, unsigned recto ``G4r``, catchword ``nibus``). Presents **Cases IV, V, and VI** of **Propositio XIX. Prob. III.** (``prop_19``), breaking mid-word at the foot of the page.
+- **Following Folio** (``0073.rst``): Page 56 (unsigned verso ``G4v``) — completes ``rationibus`` (``nibus``) and continues with Cases VII–XII of Prop. XIX.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None on this folio.
+
+Plates & Ornaments
+------------------
+
+- Uses ``0117.g63``–``g66`` (Tabula VIII, Figs. 63–66), already embedded on ``0071.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- Preserved 1678 printer typos in Case V: ``IB ab BA`` as ``:g:`IB` ab [ad] :g:`BA``` and ``AIC`` as ``:g:`AIC` [:g:`AIG`]`` (matching ``prop_19/la.rst``).
+- Expanded nasal tilde ``propositũ`` → ``propositum`` (Case IV final word), ``ſ`` → ``s``, ``æ`` → ``ae``.
+- **Cross-Folio Hyphenation**: Ends mid-word ``ex datis ratio-`` (catchword ``nibus``) to heal cleanly into ``rationibus`` across the ``0072`` → ``0073`` boundary during de-pagination.

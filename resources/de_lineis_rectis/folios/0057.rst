@@ -1,0 +1,40 @@
+:folio: 0057
+:page: 40
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/prop_04
+:title: Liber Secundus · Prop. IV & Prop. V opening (p. 40)
+:language: la
+:kind: body
+:status: ok
+
+PROP. IV. THEOR. IV.
+--------------------
+
+.. picture:: 0111.g40.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 40: Prop. IV
+
+.. picture:: 0111.g40.png
+   :alt: 1678 copperplate Tabula V Fig. 40: Quadrilateral with proportionally divided opposite pairs
+
+*Si in quadrilatero ductae fuerint duae se inuicem secantes lineae, quarum vnaquaeque duo opposita latera in eadem ratione diuidat, figura resultans erit quintum elementum.*
+
+Sit quadrilaterum :g:`ACEG`, sitque :g:`CB` ad :g:`BA`, vt :g:`EF` ad :g:`FG` [#f_0057_m1]_, itemque :g:`ED` ad :g:`DC`, vt :g:`GH` ad :g:`HA`, & iungantur lineae :g:`BF`, :g:`HD`, quae se inuicem secent in :g:`I`. Dico figuram hanc illam esse, quam in quinto elemento considerauimus. Si enim hoc verum non est, ratio :g:`ED` ad :g:`DC`, non erit illa, quae componitur ex rationibus :g:`AB` ad :g:`BC`, :g:`GH` ad :g:`HA`, & :g:`EF` ad :g:`FG`. Sit igitur alia :g:`EK` ad :g:`KC`. Itaque cum :g:`EK` ad :g:`KC` componatur ex praedictis rationibus, imò ex ijsdem :g:`AB` ad :g:`BC`, :g:`EF` ad :g:`FG`, & :g:`GH` ad :g:`HA` perturbatè acceptis; quin etiam ex rationibus :g:`AB` ad :g:`BC`, :g:`CB` ad :g:`BA`, & :g:`GH` ad :g:`HA`; seù tandem ex rationibus :g:`AB` ad :g:`BA`, & :g:`GH` ad :g:`HA`; vel ex ipsis :g:`GH` ad :g:`HG` ad :g:`HA`; erit :g:`EK` ad :g:`KC`, vt :g:`GH` ad :g:`HA`: Sed in eadem ratione est etiam :g:`ED` ad :g:`DC`; ergo vt :g:`EK` ad :g:`KC`, ita :g:`ED` ad :g:`DC`, & componendo, :g:`EC` ad :g:`CK` erit vt eadem :g:`EC` ad :g:`CD`, aequalis igitur est :g:`CK` ipsi :g:`CD`, totum parti, quod est absurdum, quod &c.
+
+.. unit-break:: de_lineis_rectis/liber_secundus/prop_05
+
+PROP. V. THEOR. V.
+------------------
+
+.. picture:: 0111.g41.svg
+   :alt: Calibrated interactive SVG of Ceva Liber II Prop. V Nested Ceva Triangles (Tab. V Fig. 41)
+
+.. picture:: 0111.g41.png
+   :alt: 1678 copperplate Tabula V Fig. 41: Iterated nested Ceva concurrency
+
+*Si tria trianguli latera ita diuisa sint, vt ratio partium vnius fiat ex rationibus partium reliquorum laterum: inde iunctis diuisionum punctis, tribus rectis lineis, adeout ex ipsis constet triangulum inscriptum priori, cuius etiam latera eodem modo partiamur; demum verò ab angulis trianguli ad reperta puncta secundae diuisionis, tres alias lineas ducamus, istae si producantur in idem punctum conuenient.*
+
+Sit triangulum :g:`ADG`, cuius tria latera :g:`GA`, :g:`AD`, :g:`DG` [#f_0057_m2]_, ita diuisa sint in :g:`HCE`, vt :g:`GH` ad :g:`HA` componatur ex rationibus :g:`DC` ad :g:`CA`, :g:`GE` ad :g:`ED`. Iungantur lineae :g:`HC`, :g:`CE`, :g:`EH`, quae ita secentur in punctis :g:`NLK`, vt similiter :g:`EL` ad :g:`LC` componatur ex rationibus :g:`HN` ad :g:`NC`, & :g:`FK` [:g:`EK`] ad :g:`KH`. Iungamus demum lineas
+
+.. [#f_0057_m1] *Marginalis (1678, p. 40)*: tab. 5. fig. 40.
+.. [#f_0057_m2] *Marginalis (1678, p. 40)*: tab. 5. fig. 41.

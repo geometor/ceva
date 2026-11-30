@@ -1,0 +1,9 @@
+Folio 0086 (Page 69, Sig. I3r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``GEOMETRICA.   69`` (unsigned recto ``I3r``).
+- **Catchword**: ``PROP.``.
+- **Marginalia**:
+  - ``[#f_0086_m1]_`` (right margin beside lines 1–2): ``ibidem.`` (italic in 1678, referring back to ``21. primi conic.`` on p. 68).
+- **Scan artifacts**: Cropped line-end characters from the facing verso (p. 68, folio ``0085``) appear along the far left border; excluded from transcription.
+- **Continuity**: Opens ``hoc est ipsum IF`` (resolving catchword ``hoc`` from folio ``0085``, p. 68), concludes the Cavalieri-indivisible summation proof of **Prop. VII**, and presents **Corollarium I** and **Corollarium II** ahead of **Prop. VIII** on folio ``0087`` (p. 70).

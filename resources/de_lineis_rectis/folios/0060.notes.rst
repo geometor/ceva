@@ -1,0 +1,28 @@
+Folio 0060 (Page 43, Sig. F2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0059.rst``): Page 42 (unsigned ``F1v``) — continues Prop. VI, ending ``Pariterque in primo elemento,`` (catchword ``cuius``).
+- **Current Folio** (``0060.rst``): Page 43 (running header ``LIBER SECVNDVS.   43``, printed signature ``F 2``, catchword ``pro-``). Completes **Propositio VI. Theor. VI.** (``prop_06``), then introduces ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_07`` and opens **Propositio VII. Theor. VII.** (``prop_07``).
+- **Following Folio** (``0061.rst``): Page 44 (unsigned verso ``F2v``) — continues mid-sentence ``productae non occurrent lineae BK...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0060_m1]_`` (right margin beside ``SIT triangulum ABC...``): ``tab. 5. fig. 43.``
+- ``[#f_0060_m2]_`` (right margin beside ``triangulum EFD existere...``): ``ex Theor. 5. huius. tab. 5. fig. 45.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0111.g43.{svg,png}`` (Tabula V, Fig. 43) and ``0111.g45.{svg,png}`` (Tabula V, Fig. 45).
+- Ornamental 2-line Roman drop-cap ``S`` in ``SIT`` at the opening of the Prop. VII proof.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit split**: ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_07`` placed immediately before ``PROP. VII. THEOR. VII.``.
+- Preserved 1678 printer typo ``tria triangula latera`` in Prop. VII enunciation as ``tria triangula [trianguli] latera`` and single-word ``eomodo`` (matching ``prop_07/la.rst``).
+- Cross-folio continuity: opens mid-sentence ``cuius grauia FIA`` (continuing ``Pariterque in primo elemento,`` from ``0059.rst``) and ends mid-sentence ``& ideo lineae AG, CH`` (catchword ``pro-``), joining directly to ``productae non occurrent`` on ``0061.rst``.

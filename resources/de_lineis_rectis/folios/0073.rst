@@ -1,0 +1,23 @@
+:folio: 0073
+:page: 56
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/prop_19
+:title: Liber II · Prop. XIX (Cases VII–XII) (p. 56)
+:language: la
+:kind: body
+:status: ok
+
+nibus :g:`GE` ad :g:`EI` ad :g:`EF`; erit quoque ipsa manifesta.
+
+**VII.** Duas rationes :g:`GH` ad :g:`HB`, & :g:`AB` ad :g:`BC` manifestabimus eodem modo; nam casus est similis antecedenti.
+
+**VIII.** Sint agnoscendae rationes :g:`GE` ad :g:`EF`, & :g:`GH` ad :g:`HB`, habitis reliquis quatuor. Datis duabus rationibus :g:`ED` ad :g:`DC`, & :g:`FD` ad :g:`DB` elucescunt :g:`BI` ad :g:`BC`, & :g:`EI` ad :g:`EF`; composita verò ex rationibus :g:`AB` ad :g:`BI` ad :g:`BC`, est :g:`AB` ad :g:`BC`, quae est data; ergo reliqua :g:`AB` ad :g:`BI` data erit, atque adeò in elemento primo, cuius grauia :g:`AIG`, & centrum :g:`H`, cum datae sint duae rationes :g:`AH` ad :g:`HE`, & :g:`AB` ad :g:`BI`; duas item reliquas dabimus :g:`GH` ad :g:`HB`, & :g:`GE` ad :g:`EI`; componitur autem ratio :g:`GE` ad :g:`EF` ex rationibus :g:`GE` ad :g:`EI`, & :g:`EI` ad :g:`IF` [:g:`EF`], quae datae sunt, ergo etiam illa elucebit. Quod si parallelae sint :g:`AC`, :g:`GF`, eodem ratiocinio vtemur, quo vsi sumus in sexto casu.
+
+**IX.** Quod si inuestigandae rationes sint :g:`AH` ad :g:`HE`, & :g:`AB` ad :g:`BC`, erit hic casus similis priori.
+
+**X.** Sint duae rationes indagandae :g:`GE` ad :g:`EF`, & :g:`ED` ad :g:`DC`, reliquis praecognitis. Si :g:`AC`, :g:`GF` sint parallelae, propositum ostendemus, vt in casu sexto; at si parallelae non fuerint :g:`GE`, :g:`EF` [:g:`AC`, :g:`GF`], productae conuenient in :g:`I`; quare cum duae rationes sint datae :g:`GH` ad :g:`HB`, :g:`AH` ad :g:`HE`, etiam reliquas duas cognoscemus, nempe :g:`AB` ad :g:`BI`, & :g:`GE` ad :g:`EI`; componitur verò ratio data :g:`AB` ad :g:`BC` ex rationibus :g:`AB` ad :g:`BI` data, & :g:`BI` ad :g:`BC`; ergo & ista, quae reliqua est elucebit; propterea datis duabus rationibus :g:`BI` ad :g:`BC`, & :g:`BD` ad :g:`DF` in figura primi elementi, cuius grauia :g:`BIE`, & centrum :g:`D`, manifestabimus quoque duas reliquas :g:`ED` ad :g:`DC`, & :g:`EI` ad :g:`EF`; quamobrem sunt datae duae rationes :g:`GE` ad :g:`EI`, & :g:`EI` ad :g:`EF`; sed ex his componitur ratio :g:`GE` ad :g:`EF`; ergo etiam ipsa non latebit.
+
+**XI.** At si rationes, quas manifestare debemus fuerint :g:`AB` ad :g:`BC`, & :g:`BD` ad :g:`DF`, hanc partem problematis superiori dicto modo monstrabimus.
+
+**XII.** Oporteat modò indagare duas rationes :g:`AB` ad :g:`BC`, & :g:`CD` ad :g:`DE`; & siquidem :g:`AC`, :g:`GF` parallelae sint eadem vtemur ratione, qua in sexto casu vsi sumus; si verò non sint, conueniant productae :g:`CA`, :g:`FG` in :g:`I`. Datis duabus rationibus :g:`GH` ad :g:`HB`, :g:`AH` ad :g:`HE`, dabimus reliquas duas :g:`AB` ad :g:`BI`, & :g:`GE` ad :g:`EI`; & datis duabus :g:`GE` ad :g:`EF`, :g:`GE` ad :g:`EI`, notificabimus reliquam :g:`EI` ad :g:`EF`; quare habitis duabus :g:`EI` ad :g:`EF`, & :g:`BD` ad :g:`DF`, cognoscemus item

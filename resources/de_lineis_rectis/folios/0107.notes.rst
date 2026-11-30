@@ -1,0 +1,20 @@
+Folio 0107 (Tabula III, Figs. 25–31) — Plate Calibration & Lettering Notes
+===========================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet (``0107.png`` recto; blank verso ``0108.png``), plate crop ``0107.g0.png`` (`980×1320` px).
+- **Engraved Plate Heading**: Roman numeral **III** centered at top inside the double-ruled plate border.
+- **Asset Coverage**: Full sheet ``0107.g0.png`` plus all 7 individual figure crops ``0107.g25.png``–``0107.g31.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0107.g25.svg``–``0107.g31.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 25** (engraved ``25``, row 1 col 1; ``0107.g25.{png,svg}``, `285×335`): Skew quadrilateral projection I; outer/vertex pairs ``D K``, ``E``, ``M``, ``H``, ``I``, ``G``, ``F``, ``A L``, ``N C``.
+- **Fig. 26** (engraved ``26``, row 1 col 2; ``0107.g26.{png,svg}``, `300×345`): Skew quadrilateral projection II; vertex pairs ``D K``, ``H``, ``B M``, ``G``, ``I``, ``F``, ``A L``, ``N C``.
+- **Fig. 27** (engraved ``27``, row 1 col 3; ``0107.g27.{png,svg}``, `290×340`): Skew quadrilateral projection III; narrow vertical projection with ``A L``, ``H``, ``D K``, ``G``, ``I``, ``E``, ``N``, ``C``, ``F``, ``B M``.
+- **Fig. 28** (engraved ``28``, row 2 left; ``0107.g28.{png,svg}``, `465×470`): Tetrahedron 7-line concurrency (Prop. XXIII); outer tetrahedron vertices ``E S`` (apex), ``R A`` (lower left), ``B`` (base midpoint), ``T C`` (lower right), ``P`` (left edge), ``D`` (right edge); interior face/edge/concurrency labels ``I, H, Q, K, G, O, P, N, M, L``.
+- **Fig. 29** (engraved ``29``, row 2 right; ``0107.g29.{png,svg}``, `465×465`): Quadrangular pyramid concurrency (Prop. XXIV); outer square/quadrilateral ``B C D A`` with outer weight/supplement symbols ``✠`` (above ``B``), ``P``, ``Z`` (above ``C``), ``M``, ``X`` (below ``D``), ``I``, ``V`` (below ``A``), ``R``; central apex/center ``E`` / ``℞`` with interior ring ``O, N, K, L, G, H, F, Q, T, S``. Note Monza's supplemental symbols ``✠`` and ``℞`` engraved directly on the plate.
+- **Fig. 30** (engraved ``30``, row 3 left; ``0107.g30.{png,svg}``, `470×460`): Truncated triangular pyramid (frustum) concurrency (Prop. XXV); outer vertices ``E R`` (apex), ``F``, ``D``, ``S A / P`` (lower left), ``B``, ``C``; interior points ``✠, G, L, X, ℞, Z, V, M, T, H, I, K`` (preserving ``✠`` and ``℞``).
+- **Fig. 31** (engraved ``31``, row 3 right; ``0107.g31.{png,svg}``, `445×465`): Double opposite pyramid (bipyramid) meeting at ``H`` (Prop. XXVI); upper frustum/pyramid ``V L M N X O T I`` with interior ``P, K``; lower pyramid ``A Q B C R D E S`` with interior ``F, G``.

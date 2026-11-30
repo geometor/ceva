@@ -1,0 +1,28 @@
+Folio 0047 (Page 30, Sig. D3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0046.rst``): Page 29 (sig. ``D3r``) — Prop. XX Cases XIX–XX (catchword ``PROP.``).
+- **Current Folio** (``0047.rst``): Page 30 (running header ``30   STATICÆ CONSTRVCTIONIS``, unsigned verso ``D3v``, catchword ``ne-``). Presents the complete **Proposition XXI** (*Theor. X*, chord intersection inside Element II), introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_22``, and opens **Proposition XXII** (*Theor. XI*, skew-quadrilateral coplanarity theorem).
+- **Following Folio** (``0048.rst``): Page 31 (sig. ``D4r``) — continues ``necesse est, vt librae...`` (concluding Prop. XXII and opening Prop. XXIII).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``D3v``).
+- **Running Header**: ``30   STATICÆ CONSTRVCTIONIS`` (printed with ``V``).
+- **Catchword**: ``ne-`` at bottom right (anticipating ``necesse`` at the top of p. 31).
+- **Marginalia** (left margin):
+  - ``[#f_0047_m1]_`` (Prop. XXI proof line 1): ``tab. 2. fig. 24.``
+  - ``[#f_0047_m2]_`` (Prop. XXII proof line 1): ``tab. 3. fig. 25. 26. 27.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_21`` → ``prop_22``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_22`` precedes ``PROP. XXII. THEOR. XI.`` and the ``.. picture::`` blocks for Tab. III Figs. 25–27.
+- **Drop Caps**: 2-line Roman ``I`` in ``INtelligantur`` (Prop. XXI proof) and 2-line Roman ``F`` in ``FIat`` (Prop. XXII proof) normalized to sentence case.
+- **Expanded Abbreviations**: ``atq;`` → ``atque`` (Prop. XXI closing line).
+- **Discrepancies Fixed Against ``prop_21/la.rst`` and ``prop_22/la.rst``**: Restored ``tab. 2. fig. 24.`` and ``tab. 3. fig. 25. 26. 27.`` as left-margin footnotes rather than inline parentheticals.
+- **Cross-Folio Boundary**: Ends mid-sentence ``quod cum vnicum sit,`` (catchword ``ne-``).

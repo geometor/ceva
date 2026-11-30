@@ -1,0 +1,16 @@
+Folio 0088 (Page 71, Sig. I4r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``GEOMETRICA.   71`` (unsigned recto ``I4r``).
+- **Catchword**: ``num`` (completing ``cum pla-`` at the bottom of p. 71 across the folio turn to ``num C8G`` on folio ``0089``, p. 72).
+- **Marginalia**:
+  - ``[#f_0088_m1]_`` (right margin, Prop. IX proof lines 1–2): ``tab. 9. fig. 76.``
+- **Unit break**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_09`` inserted before **Prop. IX (Theor. IX)**, splitting **Prop. VIII** (concluded lines 1–9) from **Prop. IX**.
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``S`` in ``SIt`` (``Sit``) opening **Prop. IX**.
+  - Copperplate figure ``0119.g76.{svg,png}`` (Tab. IX, Fig. 76) preserved from ``appendix_geometrica/prop_09/la.rst``.
+  - Special typographic symbol ``℞`` (crossed-R) in ``VM℞`` preserved verbatim.
+- **Scan artifacts**: Cropped line-end fragments from the facing verso (p. 70, folio ``0087``) appear along the far left border; excluded from transcription.
+- **Printer's errors & diplomatic readings (1678 scan)**:
+  - Prop. IX enunciation, line 5: the 1678 scan prints numeral ``5`` in ``L 9 8 E 5 G`` and ``L 7 E 5 G`` (where p. 73 prints ``S``); preserved as ``:g:`L98ESG``` and ``:g:`L7ESG``` to match ``prop_09/la.rst`` and the diagram label ``S``, and recorded here.
+- **Continuity**: Opens ``muni`` completing ``com-`` from folio ``0087`` (p. 70), concludes **Prop. VIII**, and opens **Prop. IX**, ending ``cum pla-`` (continued by ``num`` on folio ``0089``, p. 72).

@@ -1,0 +1,33 @@
+Folio 0093 (Page 76, Sig. K2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0092.rst``): Page 75 (sig. ``K2r``) — concludes Prop. X and opens Prop. XI (*Portio conoidis hyperbolici...*), ending mid-sentence ``frusti AEDC coni``.
+- **Current Folio** (``0093.rst``): Page 76 (running header ``76   APPENDIX``, unsigned verso ``K2v``, catchword ``Iam``). Completes **Prop. XI** in 6 lines, introduces ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_12``, and sets out the enunciation and Cavalieri cross-sectional proof of **Prop. XII** (*Hyperbolic conoid inscribed in a conical frustum*, ``Tab. 10, Fig. 79``).
+- **Following Folio** (``0094.rst``): Page 77 (sig. ``K3r``) — continues directly with ``Iam assumpta eadem regula AE...`` to conclude Prop. XII, then opens Prop. XIII (*Hemisphere 5:3 center of gravity*).
+
+Printed Marginalia (1678)
+-------------------------
+
+- Left margin beside line 1 of Prop. XII proof (``CIrca eundem axem...``): ``tab. 10. / fig. 79.``
+- Left margin beside ``Quoniam, vt quadratum...``: ``16. tertij / conic.`` (Apollonius, *Conics* III.16).
+- Left margin beside ``verùm rectangulum...``: ``6. secundi.`` (Euclid, *Elements* II.6).
+
+Graphics & Ornaments
+--------------------
+
+- Two-line Roman drop-cap ``C`` in ``CIrca`` at the opening of the Prop. XII proof.
+- The accompanying copperplate diagram ``Tab. 10, Fig. 79`` is physically engraved on folio ``0121`` (`Tabula X`). The ``0121.g79.svg`` / ``0121.g79.png`` ``.. picture::`` directives are co-located here at the head of Prop. XII for unit parity with ``docsrc/de_lineis_rectis/appendix_geometrica/prop_12/la.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_12`` separates the conclusion of ``prop_11`` from ``PROP. XII. THEOR. XII.``.
+- **1678 Typo Emended**: Line 29 in the scan prints ``& proprerea quadratum I K`` (compositor error for ``propterea``), regularized to ``propterea`` matching ``prop_12/la.rst``.
+- **Printed Variants Preserved**:
+  - Line 3 of scan prints ``&c..`` (double period at sentence close), normalized to ``&c.``.
+  - Line 5 of scan prints ``hoc est conus A B D`` (whereas Prop. XI earlier names the outer cone ``ABC``); ``ABD`` is faithfully preserved matching ``prop_11/la.rst``.
+  - Scan has capitalized ``; Iunctis`` after semicolon, regularized to ``; iunctis`` matching ``prop_12/la.rst``.
+  - Ligature ``æ`` → ``ae``, long-s ``ſ`` → ``s``, ``vtraq;`` → ``vtraque``.

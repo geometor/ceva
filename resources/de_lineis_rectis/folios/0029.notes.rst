@@ -1,0 +1,32 @@
+Folio 0029 (Page 12, Unsigned B2v) — Transcription & Diplomatic Notes
+=========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0028.rst``): Page ``11`` (sig. ``B 2``) — ends mid-sentence ``ordine antecedentium`` (catchword ``AC``).
+- **Current Folio** (``0029.rst``): Printed page ``12`` (running header ``12   STATICÆ CONSTRVCTIONIS``, unsigned verso ``B2v``, catchword ``trian-``). Completes **Lemma IV** (``liber_primus/prop_07``), then introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_08`` and opens **Proposition VIII (Theorem II)**, ending mid-sentence at ``ex FE ad BF; ergo``.
+- **Following Folio** (``0030.rst``): Page ``13`` (unsigned ``B3r``) — continues directly with ``triangulum EAC ad ipsum DAB``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Left margin beside lines 1–3 of Lemma IV paragraph 2 (*Nam ex multiplicatione...*), anchored as ``[#f_0029_m1]_``: ``Ex Clau. ad prop. 19. 8.`` (citing Christoph Clavius's commentary on Euclid's *Elements* VIII.19).
+- Left margin beside lines 1–3 of Prop. VIII proof (*Ratio trianguli EAC...*), anchored as ``[#f_0029_m2]_``: ``tab. 1. fig. 10. 23. 6.`` (noting that Ceva's printed ``fig. 10.`` refers to the Proposition VII/VIII configuration engraved as Tab. I Fig. 12 on ``0103``, alongside Euclid VI.23).
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initial**: 2-line Roman display initial ``R`` in ``RAtio trianguli...`` (Prop. VIII proof).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned verso (inferred ``B2v``); catchword ``trian-`` at bottom right anticipating ``triangulum`` on ``0030.rst``.
+- **Unit Split (``prop_07`` → ``prop_08``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_08`` inserted directly before ``PROP. VIII. THEOR. II.``.
+- **Critical Scan Corrections vs. ``docsrc/.../prop_07/la.rst`` & ``prop_08/la.rst``**:
+  - In Lemma IV, restored ``†`` (obelus) instead of ``✠``.
+  - In Prop. VIII proof line 14, the 1678 scan clearly prints ``hoc est ex rationibus rectarum CF ad CD, CD ad DF, FE ad EB, & EB ad BF``. ``docsrc/.../prop_08/la.rst`` had a transcription error ``CF ad FD`` for the first ratio (which would break the telescoping product ``(CF/CD) * (CD/DF) = CF/DF``). Restored to ``CF ad CD`` per the 1678 scan.
+- **Expanded Abbreviations & Orthography**:
+  - Nasal macron ``comprehendentiũ`` → ``comprehendentium``; enclitic ``-q;`` → ``-que``; long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``; preserved grave accent ``seù`` (Lemma IV).
+- **Cross-Folio Boundary**: Continues ``ordine antecedentium`` from ``0028.rst`` with ``A C E G † K M``; ends mid-sentence ``ergo`` (catchword ``trian-``), joining ``triangulum EAC`` on ``0030.rst``.

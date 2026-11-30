@@ -1,0 +1,24 @@
+:folio: 0115
+:page: Tab. VII
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula VII (Figs. 55–61)
+:language: la
+:kind: plate
+:status: ok
+
+**VII**
+
+.. picture:: 0115.g0.png
+   :alt: 1678 folding copperplate Tabula VII (Figs. 55–61): Liber Secundus Incenter (Fig. 57) & Common Tangents
+
+*Tabula VII aenea plicatilis* (`fol. 0115r`; verso ``0116`` vacuum). Signatura tabulae incisa: **VII**. Figurae septem in tabula dispositae:
+
+- **Fig. 55** (``0115.g55``): Three tangents to an ellipse concurrency (*Lib. II, Prop. XV*).
+- **Fig. 56** (``0115.g56``): Three tangents to a circle concurrency (*Lib. II, Prop. XV*).
+- **Fig. 57** (``0115.g57``): Concurrency of angle bisectors at the Incenter (*Lib. II, Prop. XVI*; corrected from ``tab. 1. fig. 5`` in 1678 *Errata*, p. 83).
+- **Fig. 58** (``0115.g58``): Lemma VI — Equal circles common tangents (*Lib. II, Lemma VI*).
+- **Fig. 59** (``0115.g59``): Two circles tangent to two intersecting lines (*Lib. II, Prop. XVII*).
+- **Fig. 60** (``0115.g60``): Lemma VI — Internal common tangent (*Lib. II, Lemma VI*).
+- **Fig. 61** (``0115.g61``): Lemma VI — External common tangent (*Lib. II, Lemma VI*).

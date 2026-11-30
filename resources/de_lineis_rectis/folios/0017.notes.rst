@@ -1,0 +1,30 @@
+Folio 0017 (Page [prooem. 3], Unsigned ✠4v) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0016.rst``): Page ``[prooem. 2]`` (``✠4r``) — ends with ``perfectum iri.`` (catchword ``Insti-``).
+- **Current Folio** (``0017.rst``): Unnumbered closing page of the *Prooemium* (unsigned verso ``✠4v``, catchword ``STA-``). Defines the programmatic aim of *Statica Constructio*—solving problems of mutually intersecting straight lines without prior circle-and-line constructions by using weights alone—and acknowledges Ceva's teacher Donato Rossetti.
+- **Following Folio** (``0018.rst``): Page ``1`` (sig. ``A`` / ``A1r``) — opens *Staticae Constructionis Liber Primus*.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned verso (inferred ``✠4v``); catchword ``STA-`` at bottom right anticipating ``STATICÆ`` on page 1 (``0018.rst``).
+- **Expanded Abbreviations (1678 Print)**:
+  - Nasal macron/tilde: ``noſtrũ`` → ``nostrum``, ``quarũ`` → ``quarum``.
+  - Enclitic ``-q;`` → ``-que``: ``cupioq;`` → ``cupioque``.
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``: ``sæpe``, ``ſolutio``, ``conſuetas``, ``præuia``, ``ſolis``, ``præſtabimus``, ``ſecantes``, ``ſectiones``, ``determinatæ``, ``cæteras``, ``neceſſe``, ``ſit``, ``ſcilicet``/``perſuadeo``, ``ſcribenda``, ``famæ``, ``inſani``, ``eſſet``, ``quærere``, ``deſiderare``, ``ſuprema``, ``ſucciſiuis``, ``ſeueriores``, ``querimoniæ``, ``exiſtimantium``, ``Roſſetto``, ``noſtri``, ``æui``, ``præſtantiſſimoque``, ``humaniſſime``.
+  - Preserved 1678 ``et`` vs ``&`` variation (`et quibus desit`, `et familiarium`), ``Donato Rossetto`` in italic matching the rest of the 1678 *Prooemium* body (note ``docsrc/de_lineis_rectis/statica_prolegomena/prooemium/la.rst`` bolded the name for editorial emphasis), and grave accents (``staticè``, ``malè``, ``porrò``).

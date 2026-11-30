@@ -1,0 +1,36 @@
+Folio 0063 (Page 46, Sig. F3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0062.rst``): Page 45 (unsigned ``F3r``) — Prop. IX construction, ending ``...vt non`` (catchword ``secet,``).
+- **Current Folio** (``0063.rst``): Page 46 (running header ``46   STATICÆ CONSTRUCTIONIS``, unsigned verso ``F3v``, catchword ``PROP.``). Completes **Propositio IX. Prob. I.** (``prop_09``) via **Lemma IV** and **Lemma V**, proving that the constructed ellipse is tangent to both ``BC`` at ``E`` and ``AC`` at ``D``.
+- **Following Folio** (``0064.rst``): Page 47 (unsigned ``F4r``) — opens **Propositio X. Theor. IX.** (``de_lineis_rectis/liber_secundus/prop_10``).
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0063_m1]_`` (left margin beside Lemma IV line 1): ``tab. 6. fig. 47.``
+- ``[#f_0063_m2]_`` (left margin beside Lemma IV line 3): ``30. secundi conic.``
+- ``[#f_0063_m3]_`` (left margin beside Lemma IV line 5): ``2. sexti.``
+- ``[#f_0063_m4]_`` (left margin beside Lemma IV line 7): ``7. huius``
+- ``[#f_0063_m5]_`` (left margin beside Lemma IV line 8): ``ex conuersa 25. primi conic.``
+- ``[#f_0063_m6]_`` (left margin beside Lemma IV line 10): ``23. primi con.``
+- ``[#f_0063_m7]_`` (left margin beside Lemma V line 1): ``tab. 6. fig. 48. & 49.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0113.g47.{svg,png}`` (Tabula VI, Fig. 47) for Lemma IV; ``0113.g48.{svg,png}`` and ``0113.g49.{svg,png}`` (Tabula VI, Figs. 48–49) for Lemma V.
+- Ornamental 2-line Roman drop-caps ``S`` in ``SI`` at the openings of Lemma IV and Lemma V.
+- Tailpiece ornament of two rows of six small fleurons centered below Lemma V.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Correction vs. ``docsrc/.../prop_09/la.rst``**:
+  - In Lemma V line 6, the 1678 Milan print clearly reads ``ergo RE parallela erit diametro AG``, a printer's error for ``RD`` (the chord joining ``R`` and ``D``); transcribed diplomatically as ``:g:`RE` [:g:`RD`]`` (whereas ``prop_09/la.rst`` silently emended it to ``:g:`RD```).
+  - Preserved 1678 printer typo ``OB ad EB`` in Lemma V line 4 as ``:g:`OB` [:g:`OE`] ad :g:`EB``` (matching ``prop_09/la.rst``).
+- Note that in the 1678 print, Lemmata IV and V are set in Roman type (not italicized as separate enunciations).
+- Clean page boundary at ``intra lineam GP.`` (catchword ``PROP.``).

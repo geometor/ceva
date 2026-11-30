@@ -1,0 +1,36 @@
+Folio 0019 (Page 2, Unsigned A1v) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0018.rst``): Page ``1`` (sig. ``A``) — ends mid-sentence ``in communi`` (catchword ``sec-``).
+- **Current Folio** (``0019.rst``): Printed page ``2`` (running header ``2   STATICÆ CONSTRVCTIONIS``, unsigned verso ``A1v``, catchword ``libra``). Completes the Corollary of Lemma I and presents Lemma II with proof (``liber_primus/axiomata_lemmata``), then introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_01`` and opens **Proposition I (Problem I, Elementum I)**, ending mid-sentence at ``quàm in``.
+- **Following Folio** (``0020.rst``): Page ``3`` (sig. ``A 2``) — continues directly with ``libra EB``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Left margin beside lines 2–3 of Lemma I Corollary continuation, anchored as ``[#f_0019_m1]_``: ``tab. 1. fig. 2.``
+- Left margin beside Lemma II proof (*Si enim ita non est...*), anchored as ``[#f_0019_m2]_``: ``tab. 1. fig. 3. 6. Arch. aequipond.`` (citing Archimedes, *On the Equilibrium of Planes*, I.6).
+- Left margin beside lines 1–3 of Prop. I proof (*Reperiatur pondus H...*), anchored as ``[#f_0019_m3]_``: ``tab. 1. fig. 4. Postulatum.``
+- Left margin beside line 2 of paragraph 2 (*Quoniam DC...*), anchored as ``[#f_0019_m4]_``: ``axioma 1.``
+- Left margin beside lines 1–2 of paragraph 3 (*Cùm itaque pondera...*), anchored as ``[#f_0019_m5]_``: ``ex primo lem.``
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initials**: 2-line Roman display initial ``S`` in ``SI enim`` (Lemma II proof); 2-line Roman display initial ``R`` in ``REperiatur`` (Prop. I proof).
+- **Tabula I References**: ``0103.g4`` (Tab. I Fig. 4) embedded at the top of the ``prop_01`` unit segment.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``axiomata_lemmata`` → ``prop_01``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_01`` inserted directly before ``PROP. I. PROB. I. ELEMENTVM I.``.
+- **Scan Corrections vs. ``docsrc/.../prop_01/la.rst``**:
+  - Prop. I enunciation line 3 on the 1678 scan reads ``ex punctis E C A grauia I H G in ea ratione`` (``docsrc`` omitted ``I H G``).
+  - Prop. I enunciation line 5 on the 1678 scan reads ``idem verò G ad I`` (``docsrc`` inserted an unprinted ``pondus`` before ``G``).
+  - Both readings have been restored strictly from the 1678 scan while preserving all ``:g:`` geometric role bindings.
+- **Expanded Abbreviations & Orthography**:
+  - ``probatũ`` → ``probatum``; long-s ``ſ`` → ``s``, ``æ`` → ``ae`` (``ſectione``, ``transeuntis``, ``æquipond.``, ``quædam``, ``suſpenſum``, ``poſitione``).
+- **Cross-Folio Boundary**: Opens with ``*sectione H`` completing ``in communi*`` from ``0018.rst``; ends mid-sentence ``quàm in`` (catchword ``libra``), joining ``libra EB`` on ``0020.rst``.

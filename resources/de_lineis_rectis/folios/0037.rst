@@ -1,0 +1,19 @@
+:folio: 0037
+:page: 20
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_12
+:title: Page 20 (fol. 0037) — Prop. XII Cases VI–IX
+:language: la
+:kind: body
+:status: ok
+
+7 ad 3; dabitur etiam ex prima parte secundi casus ratio :g:`AF` ad :g:`FE`, eritque vt 1 ad 2.
+
+VII. Sint datae tres rationes :g:`AF` ad :g:`FE`, vt 1 ad 6; :g:`ED` ad :g:`DC`, vt 5 ad 4; & :g:`AB` ad :g:`BC`, vt 5 ad 6; debemus duas reliquas notificare, nempe :g:`FG` ad :g:`GD`, & :g:`EG` ad :g:`GB`. Componitur :g:`FG` ad :g:`GD`, pondus nempe :g:`D` ad :g:`F` ex rationibus grauium :g:`D` ad :g:`C` ad :g:`A` ad :g:`F`, rectarum videlicet :g:`EC` ad :g:`ED`, :g:`AB` ad :g:`BC`, & :g:`EF` ad :g:`EA`; hoc est ex rationibus 9 ad 5 ad 6 ad 7, quare :g:`FG` ad :g:`GD` est vt 9 ad 7.
+
+Deindè :g:`EB` ad :g:`EG`, hoc est pondus :g:`G` ad :g:`B` componitur ex rationibus grauium :g:`G` ad :g:`D` ad :g:`C` ad :g:`B`, rectarum nimirùm :g:`FD` ad :g:`FG`, :g:`EC` ad :g:`ED`, & :g:`AB` ad :g:`AC`; imò ex rationibus 16 ad 9 ad 5 ad 11; ergo :g:`EB` ad :g:`EG` est, vt 16 ad 11; diuidendo autem, erit :g:`BG` ad :g:`GE`, vt 5 ad 11.
+
+VIII. Habitis tribus rationibus :g:`AF` ad :g:`FE`, rursus vt 1 ad 6, :g:`FG` ad :g:`GD`, vt 9 ad 7; :g:`ED` ad :g:`DC`, vt 5 ad 4; oportet reliquas inuestigare, duas scilicet :g:`AB` ad :g:`BC`, & :g:`EG` ad :g:`GB`. Componitur :g:`AB` ad :g:`BC`, hoc est graue :g:`C` ad :g:`A` ex rationibus grauium :g:`C` ad :g:`D` ad :g:`F` ad :g:`A`, rectarum nempe :g:`ED` ad :g:`EC`, :g:`FG` ad :g:`GD`, & :g:`EA` ad :g:`FE`; imò ex rationibus 5 ad 9 ad 7 ad 6; ergo :g:`AB` ad :g:`BC` est, vt 5 ad 6. Deinde quoniam pondus ``F - A`` ad pondus ``D - C`` componitur ex rationibus ponderum ``F - A`` ad :g:`F` ad :g:`D` ad ``D - C``, rectarum scilicet :g:`AF` ad :g:`AE`, :g:`DG` ad :g:`GF`, & :g:`CE` ad :g:`DC`; imò ex rationibus 1 ad 7 ad 9 ad 4; erit ``F - A`` ad ``D - C``, vt 1 ad 4; & componendo :g:`E` ad ``D - C`` erit vt 5 ad 4; & quia ``D - C`` ad :g:`G` componitur ex rationibus grauium ``D - C`` ad :g:`D` ad :g:`G`, hoc est rectarum :g:`DC` ad :g:`CE`, & :g:`FG` ad :g:`FD`; imò ex rationibus 4 ad 9 ad 16; erit ``D - C`` ad :g:`G`, vt 4 ad 16; sed prius :g:`E` ad ``D - C`` fuit, vt 5 ad 4; ergo ex aequali :g:`E` ad :g:`G`, hoc est :g:`BG` ad :g:`BE` erit, vt 5 ad 16; conuertendo autem, indeque diuidendo, erit :g:`EG` ad :g:`GB`, vt 11 ad 5, quod &c.
+
+IX. Proponantur tres rationes :g:`CD` ad :g:`DE`, vt 4 ad 5; :g:`EG` ad :g:`GB`, vt 11 ad 5; & :g:`AB` ad :g:`BC`, vt 5 ad 6; oporteatque indagare reliquas duas. Componitur :g:`AF` ad :g:`FE`, pondus videlicet ``F - A`` ad :g:`A` ex rationibus grauium ``F - A`` ad :g:`E` ad :g:`B` ad :g:`A`, & quia :g:`E` ad ``D - C`` constituitur ex rationibus grauium :g:`E` ad :g:`B` ad :g:`C` ad ``D - C``, rectarum scilicet :g:`BG` ad :g:`GE`, :g:`AC` ad :g:`AB`, & :g:`ED` ad :g:`DC`; imò ex rationibus numerorum 5 ad 11 ad 5 ad 4; erit pondus :g:`E` ad ``D - C``, vt 5 ad 4; sed per conuersionem rationis, indèque

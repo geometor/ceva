@@ -1,0 +1,17 @@
+:folio: 0079
+:page: 62
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_01
+:title: Appendix Geometrica · Prop. I (Parts I–III) (p. 62)
+:language: la
+:kind: body
+:status: ok
+
+proportionem, quam arcus :g:`AD` ad arcum :g:`DB` [#f_0079_m1]_; ergo recta :g:`AI` ad :g:`IB` minorem habebit proportionem, quam dictus arcus :g:`AD` ad arcum :g:`DB`; componendo autem, atque per conuersionem rationis, habebit recta :g:`AB` ad :g:`AI`, seu :g:`AG` ad :g:`AE` maiorem enim proportionem, quam habeat arcus :g:`ADB` ad arcum :g:`AD`, & consequentium dupla; est autem :g:`AC` dupla ipsius :g:`AE`, atque :g:`ADC` peripheria dupla ipsius :g:`AD`; ergo :g:`AG` ad :g:`AC`, videlicet quadratum :g:`AB` ad quadratum :g:`AC` maiorem habebit rationem, quam circumferentia :g:`ADB` ad circumferentiam :g:`ADC`, imò quàm angulus :g:`AEB` ad duos rectos; & eorum semisses, nimirum :g:`ACB` angulus ad angulum rectum :g:`ABC`; sed inuertendo quadratum :g:`AC` ad quadratum :g:`AB` minorem habebit proportionem, quam angulus :g:`ABC` ad angulum :g:`ACB`.
+
+**II.** Dico quadratum :g:`AC` ad quadratum :g:`BC`, hoc est lineam :g:`AC` ad lineam :g:`BC` potentia, maiorem habere proportionem, quam angulus :g:`ABC` rectus ad angulum :g:`BAC`. Quoniam enim recta :g:`AG` ad :g:`AC` maiorem habuit proportionem, quam circumferentia :g:`ADB` ad circumferentiam :g:`ADC`, habebit inuertendo recta :g:`AC` ad :g:`AG` minorem; sed per conuersionem rationis, recta :g:`AC` ad :g:`CG` maiorem habebit proportionem, quam circumferentia :g:`ADC` ad :g:`BC`; Verùm, vt recta :g:`AC` ad :g:`CG`, ita quadratum :g:`CA` ad quadratum :g:`CB`; & vt circumferentia :g:`ADC` ad :g:`CB`, ita duo anguli recti ad angulum :g:`BEC`; vel eorum semisses, hoc est vnus rectus :g:`ABC` ad angulum :g:`BAC`; quadratum igitur :g:`AC` ad quadratum :g:`CB` maiorem habebit proportionem, quam angulus rectus :g:`ABC` ad angulum :g:`BAC`.
+
+**III.** Demùm dico quadratum :g:`AB` ad ipsum :g:`BC` maiorem etiam proportionem habere, quam angulus :g:`BCA` ad :g:`BAC`: nam (vt proximè demonstratum est) recta :g:`AC` ad :g:`CG` maiorem habet proportionem, quam circumferentia :g:`ADC` ad ipsam :g:`CB`; habebit ergo :g:`AG` ad :g:`GC` diuidendo, hoc est quadratum :g:`AG` ad ipsum :g:`CB`, seu quadratum :g:`AB` ad :g:`BC` maiorem rationem, quam circumferentia :g:`ADB` ad ipsam :g:`BC`, nimirum quam :g:`ACB` angulus ad angulum :g:`BEC`, & eorum semisses; hoc est angulus :g:`ACB` ad angulum :g:`BAC`, quae &c.
+
+.. [#f_0079_m1] *Marginalis*: Almag.

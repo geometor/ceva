@@ -1,0 +1,43 @@
+:folio: 0024
+:page: 7
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_05
+:title: Page 7 (fol. 0024)
+:language: la
+:kind: body
+:status: ok
+
+*quadrilaterum non in eodem plano iaceat, semper tamen iunctae* :g:`ED`, :g:`BG` *in vnico plano sunt; & vlterius ea omnia contingunt, quae supra ostendimus. Cum enim demonstratum sit in vtraque libra* :g:`ED`, :g:`GB <BG>` *existere centrum grauitatis omnium grauium* :g:`N` :g:`M` :g:`L` :g:`K`, *necesse est vt habeant aliquod punctum commune, in quo se inuicem secent, quod cum ita sit, in eodem plano existent.*
+
+**SCHOLIVM.**
+
+*Pondera* :g:`M` :g:`L` :g:`K` :g:`N` *exprimemus deinceps literis* :g:`A` :g:`C` :g:`I` :g:`H`; *duo verò* :g:`M` :g:`L` *litera* :g:`B`; *duo* :g:`L` :g:`K` *litera* :g:`D`; *duo* :g:`K` :g:`N` *litera* :g:`G`; *duo* :g:`N` :g:`M` *litera* :g:`E` *indicabimus; sicuti, & quatuor* :g:`N` :g:`M` :g:`L` :g:`K` *litera* :g:`F` *exprimemus.*
+
+*Constructis iam, explicatisque his quinque elementis, quae vtilitas, seriesque varia Theorematum ex eorum commixtione sit sequtura, & quanto Geometria bono, cuius fines amplificare hoc qualicumque inuento conati sumus, palam ex sequentibus propositionibus constabit.*
+
+.. unit-break:: de_lineis_rectis/liber_primus/prop_06
+
+.. picture:: 0103.g10.svg
+   :alt: Calibrated interactive SVG of Caravaggio Jr. pure geometric parallel-line proof (Tab. I Fig. 10)
+
+.. picture:: 0103.g9.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 9: Prop. VI Collinear Balance
+
+.. picture:: 0103.g9.png
+   :alt: 1678 copperplate Tabula I Fig. 9: Lemma III ratio construction on line ABC
+
+.. picture:: 0103.g10.png
+   :alt: 1678 copperplate Tabula I Fig. 10: Caravaggio Jr. pure Euclidean proof
+
+**LEMMA III.**
+
+Sit [#f_0024_m1]_ B centrum grauitatis ponderum A C. Dico pondus B, aggregatum videlicet grauium A C ponderantium in B esse ad pondus C, vt AC ad BA. Quoniam B est centrum grauitatis ponderum A C, erit A ad C, vt CB ad BA, ergo componendo erit pondus B ad C, vt CA ad BA, quod &c.
+
+**PROP. VI. PROB. VI.**
+
+*Exposita primi elementi figura* :g:`A` :g:`E` :g:`C` :g:`F`, *intelligantur in* :g:`A` :g:`E` :g:`C` *pondera disposita* :g:`A` :g:`E` :g:`C` *eo modo, quo ibi exposita fuere pondera G I H, ita vt* :g:`D` *sit centrum grauitatis ponderum* :g:`A` :g:`E`; :g:`B` *ponderum* :g:`A` :g:`C`, :g:`F` *omnium; erunt itaque quatuor rationes AB ad BC, AD ad DE, EF ad FB, & CF ad FD, quarum duae quaelibet si secundùm numeros dentur, reliquas duas inuestigabimus.*
+
+Huius problematis sunt sex casus; etenim (vt ex arte combinatoria) ductis quatuor (quot videlicet rationes sunt datae) in tria, numerum scilicet vnitate deficientem exurgit 12, cuius medietas 6 praebet nobis numerum binariorum in quos distribui potest praedictus numerus 4.
+
+.. [#f_0024_m1] *Marginalis (1678, p. 7)*: tab. 1. fig. 9.

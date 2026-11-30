@@ -1,0 +1,149 @@
+{
+  "folio": "0117",
+  "page": "Tab. VIII",
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0117.g0.png",
+      "svg_file": "",
+      "type": "plate_sheet",
+      "size": [
+        990,
+        1345
+      ],
+      "caption": "1678 folding copperplate Tabula VIII (Figs. 62–73): Liber Secundus Props. XVII–XX & Appendix Lunes"
+    },
+    {
+      "id": "g62",
+      "file": "0117.g62.png",
+      "svg_file": "0117.g62.svg",
+      "type": "diagram",
+      "size": [
+        330,
+        345
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 62: Three circles inside a triangle touching sides pairwise"
+    },
+    {
+      "id": "g63",
+      "file": "0117.g63.png",
+      "svg_file": "0117.g63.svg",
+      "type": "diagram",
+      "size": [
+        330,
+        355
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 63: Reciprocally inscribed triangles I"
+    },
+    {
+      "id": "g64",
+      "file": "0117.g64.png",
+      "svg_file": "0117.g64.svg",
+      "type": "diagram",
+      "size": [
+        345,
+        350
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 64: Reciprocally inscribed triangles II"
+    },
+    {
+      "id": "g65",
+      "file": "0117.g65.png",
+      "svg_file": "0117.g65.svg",
+      "type": "diagram",
+      "size": [
+        315,
+        315
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 65: Reciprocally inscribed triangles III"
+    },
+    {
+      "id": "g66",
+      "file": "0117.g66.png",
+      "svg_file": "0117.g66.svg",
+      "type": "diagram",
+      "size": [
+        315,
+        330
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 66: Reciprocally inscribed triangles IV"
+    },
+    {
+      "id": "g67",
+      "file": "0117.g67.png",
+      "svg_file": "0117.g67.svg",
+      "type": "diagram",
+      "size": [
+        340,
+        335
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 67: Parallel segments DC and EK cut by transversal CIB"
+    },
+    {
+      "id": "g68",
+      "file": "0117.g68.png",
+      "svg_file": "0117.g68.svg",
+      "type": "diagram",
+      "size": [
+        320,
+        265
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 68: Right scalene triangle inscribed in semicircle"
+    },
+    {
+      "id": "g69",
+      "file": "0117.g69.png",
+      "svg_file": "0117.g69.svg",
+      "type": "diagram",
+      "size": [
+        285,
+        290
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 69: Circular lune GK quadrature"
+    },
+    {
+      "id": "g70",
+      "file": "0117.g70.png",
+      "svg_file": "0117.g70.svg",
+      "type": "diagram",
+      "size": [
+        280,
+        300
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 70: Mixed curvilinear figure FCH quadrature"
+    },
+    {
+      "id": "g71",
+      "file": "0117.g71.png",
+      "svg_file": "0117.g71.svg",
+      "type": "diagram",
+      "size": [
+        315,
+        335
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 71: Hippocrates Lune equal to isosceles right triangle ABC"
+    },
+    {
+      "id": "g72",
+      "file": "0117.g72.png",
+      "svg_file": "0117.g72.svg",
+      "type": "diagram",
+      "size": [
+        345,
+        255
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 72: Two lunes E and D equal to any right triangle ABC"
+    },
+    {
+      "id": "g73",
+      "file": "0117.g73.png",
+      "svg_file": "0117.g73.svg",
+      "type": "diagram",
+      "size": [
+        300,
+        330
+      ],
+      "caption": "1678 copperplate Tabula VIII Fig. 73: Semihexagon ABEC equal to lune FE plus segment EGC"
+    }
+  ]
+}

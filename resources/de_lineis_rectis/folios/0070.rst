@@ -1,0 +1,42 @@
+:folio: 0070
+:page: 53
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/prop_17
+:title: Liber Secundus · Prop. XVII & Prop. XVIII (p. 53)
+:language: la
+:kind: body
+:status: ok
+
+PROP. XVII. THEOR. XV.
+----------------------
+
+.. picture:: 0117.g62.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 62: Prop. XVII Three Circles
+
+.. picture:: 0117.g62.png
+   :alt: 1678 copperplate Tabula VIII Fig. 62: Three circles inside a triangle touching sides pairwise
+
+*Si triangulum tres circulos comprehendat, cuius singula latera duos ex suppositis circulis contingant; ab vnoquoque verò angulo ad centrum sibi proximioris circuli lineae ducantur: istae si vlterius producantur, sibi inuicem in idem punctum occurrent.*
+
+Sint tres circuli, quorum centra :g:`CAB` [#f_0070_m1]_, & triangulum ipsos comprehendens sit :g:`LEH`, tangatque illos in punctis :g:`MDFGIK`; dico, si iungantur tres lineae :g:`HA`, :g:`EC`, :g:`LB`, & producantur, in idem punctum sibi ipsis occurrere. Iungantur lineae :g:`DF`, :g:`MK`, :g:`GI`, secantes lineas :g:`EC`, :g:`LB`, :g:`HO` [:g:`HA`], in punctis :g:`PQN`. Quoniam contingentes :g:`DE`, :g:`EF`, & :g:`DP`, :g:`PF` sunt inter se aequales [#f_0070_m2]_; latus autem :g:`EP` commune est vtrique triangulo :g:`DPE`, :g:`FPE`; erunt huiusmodi triangula inter se aequalia, proptereaque angulus :g:`DEP` aequalis erit angulo :g:`FEP`; cumque eadem ratione anguli :g:`MLQ`, :g:`QLK`, sint etiam aequales, itemque anguli :g:`IHN`, :g:`GHN`; constat tres lineas :g:`EC`, :g:`HA`, :g:`LB`, sibi ipsis occurrere si producantur, quod &c. [#f_0070_m3]_
+
+.. unit-break:: de_lineis_rectis/liber_secundus/prop_18
+
+PROP. XVIII. THEOR. XVI.
+------------------------
+
+.. picture:: 0115.g59.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 59: Prop. XVIII
+
+.. picture:: 0115.g59.png
+   :alt: 1678 copperplate Tabula VII Fig. 59: Two circles tangent to two intersecting lines
+
+*Duos circulos* :g:`AF`, :g:`DC`, *contingant duae rectae* :g:`AC`, *&* :g:`FD`, *quarum* :g:`FD` *priori occurrat in* :g:`B`; *iunctis verò lineis* :g:`AF`, :g:`DC`, *producatur* :g:`DC`, *adeout occurrat ipsi* :g:`AF`, *in* :g:`E`, *dico rectangulum* :g:`DEA` *aequale esse rectangulo* :g:`CEF`.
+
+Quoniam :g:`FE` ad :g:`EA`, pondus videlicet :g:`A` ad :g:`F`, in figura elementi primi, cuius grauia :g:`FAC`, & centrum :g:`D` [#f_0070_m4]_, componitur ex rationibus grauium :g:`A` ad :g:`C` ad :g:`D` ad :g:`F`, rectarum nimirum :g:`CB` ad :g:`BA`, :g:`DE` ad :g:`EC`, & :g:`FB` ad :g:`BD`; vtque :g:`CB` ad :g:`BA`, ita :g:`BD` ad :g:`FB`; erit :g:`EF` ad :g:`EA` composita ex rationibus :g:`BD` ad :g:`FB`, :g:`DE` ad :g:`EC`, & :g:`FB` ad :g:`BD`, vel ex ijsdem perturbatè acceptis, nempe ex rationibus :g:`BD` ad :g:`FB` ad :g:`BD`, & :g:`DE` ad :g:`EC`; hoc est :g:`EF` ad :g:`EA` erit vt :g:`DE` ad :g:`EC`: rectangulum igitur contentum lineis extremis :g:`EF`, :g:`EC`, aequale erit ei quod fit à medijs quatuor illarum proportionalium, ergo &c.
+
+.. [#f_0070_m1] *Marginalis (1678, p. 53)*: tab. 8. fig. 62.
+.. [#f_0070_m2] *Marginalis (1678, p. 53)*: 36. tertij Conic. lib. 2. prop. 30.
+.. [#f_0070_m3] *Marginalis (1678, p. 53)*: 16. 2. huius.
+.. [#f_0070_m4] *Marginalis (1678, p. 53)*: tab. 7. fig. 59.

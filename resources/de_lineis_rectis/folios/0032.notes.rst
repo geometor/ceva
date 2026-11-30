@@ -1,0 +1,31 @@
+Folio 0032 (Page 15, Sig. B4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0031.rst``): Page 14 (sig. ``B3v``) — Prop. IX Cases IV–X, ending mid-sentence ``vt 39 ad 30;`` (catchword ``da-``).
+- **Current Folio** (``0032.rst``): Page 15 (running header ``LIBER PRIMVS.   15``, unsigned recto ``B4r``, catchword ``sitam``). Concludes Case X and the remaining five cases of **Proposition IX**, introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_10``, and opens **Proposition X** (*Prob. VIII*) with Ceva's static proof followed by the geometric demonstration of Pietro Paolo Caravaggio Jr.
+- **Following Folio** (``0033.rst``): Page 16 (sig. ``B4v``) — continues mid-word ``sitam ex AD ad DE`` (completing ``compo-`` as ``compositam``).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned recto (``B4r``).
+- **Running Header**: ``LIBER PRIMVS.   15``.
+- **Catchword**: ``sitam`` (printed ``ſitam``) at bottom right, completing ``compo-`` at the end of the last line.
+- **Marginalia**:
+  - ``[#f_0032_m1]_`` (right margin, Prop. X line 2 of proof): ``tab. 1. fig. 5.``
+  - ``[#f_0032_m2]_`` (right margin, Caravaggio proof line 3): ``19. 5.`` (Euclid *Elements* V.19).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_09`` → ``prop_10``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_10`` precedes ``PROP. X. PROB. VIII.`` and the ``.. picture::`` blocks for Tab. II Figs. 13–14.
+- **Drop Caps**: 2-line Roman ``S`` in ``SIT`` (Prop. X static proof) and 2-line Roman ``Q`` in ``QVONIAM`` (Caravaggio proof) normalized to sentence case (``Sit``, ``Quoniam``).
+- **Discrepancies Fixed Against ``prop_10/la.rst``**:
+  - Prop. X proof line 2: ``la.rst`` omitted ``, ponderis videlicet E ad C`` before ``componitur``; restored verbatim from the 1678 scan.
+  - Caravaggio proof line 2: ``la.rst`` read ``ita triangulum AFD``; the 1678 scan clearly prints ``ita est triangulum AFD`` (restored ``est``).
+  - Preserved 1678 printer's slip ``ED in EB`` in Caravaggio's enunciation (for ``ED in AB``, since ``ED=2, AB=3`` yields ``5:6``) and ``DA ad AB, vt 8 ad 15`` in Ceva's proof (for ``CK ad KE``).
+  - Restored both marginal notes (``tab. 1. fig. 5.`` and ``19. 5.``) as footnotes rather than inline parentheticals.
+- **Cross-Folio Word Split**: Ends mid-word ``compo-`` (joining ``sitam`` at the top of ``0033.rst``).

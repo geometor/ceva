@@ -1,0 +1,13 @@
+Folio 0084 (Page 67, Sig. I2r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``GEOMETRICA.   67``.
+- **Signature / Catchword**: Printed signature ``I 2`` centered at bottom; catchword ``metrum`` at bottom right (completing ``ſemidia-`` across the folio turn to folio ``0085``, p. 68).
+- **Marginalia**:
+  - ``[#f_0084_m1]_`` (right margin, Prop. VII proof lines 1–2): ``tab. 9. fig. 74.``
+- **Unit break**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_07`` inserted before **Prop. VII (Theor. VII)**, splitting **Prop. VI** (concluded in lines 1–4) from **Prop. VII** (*Ungula cylindrica*).
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``I`` in ``INtelligatur`` (``Intelligatur``) opening **Prop. VII**.
+  - Copperplate figure ``0119.g74.{svg,png}`` (Tab. IX, Fig. 74) preserved from ``appendix_geometrica/prop_07/la.rst``.
+- **Scan artifacts**: Cropped line-end characters from the facing verso (p. 66, folio ``0083``) appear along the far left border; excluded from transcription.
+- **Continuity**: Opens ``culo D`` (resolving ``ſemicir-`` / catchword ``culo`` from folio ``0083``), concludes **Prop. VI**, and opens **Prop. VII**, ending ``proptereaque ED semidia-`` (completed by ``metrum`` on folio ``0085``, p. 68).

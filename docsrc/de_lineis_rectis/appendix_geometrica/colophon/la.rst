@@ -11,10 +11,7 @@ Imprimatur & Colophon Ludouici Montiae
 ======================================
 
 .. folio:: 0101
-   :page: Imprimatur & Colophon
-
-.. picture:: 0101.g1.png
-   :alt: 1678 woodcut printer's device of Ludovico Monza: HINC MICAT / INDE FERIT (LM)
+   :page: p. 84
 
 .. rst-class:: latin-source
 
@@ -26,11 +23,14 @@ Iacobus Saita Canonicus Ambrosianae Basilicae pro Eminentissimo D. D. Cardinali 
 
 Franciscus Arbona pro Excellentissimo Senatu.
 
+.. picture:: 0101.g1.png
+   :alt: 1678 woodcut printer's device of Ludovico Monza: HINC MICAT / INDE FERIT (LM)
+
 *Insigne typographicum:* **HINC MICAT · INDE FERIT**, *monogramma* **LM**.
 
 **M E D I O L A N I** — Ex Typographia Ludouici Montiae. MDCLXXVIII.
 
 .. folio:: 0102
-   :page: Colophon Verso (Blank)
+   :page: p. 85
 
 *(Folium versum vacuum.)*

@@ -1,0 +1,13 @@
+Folio 0075 (Page 58, Sig. H1v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``58   STATICÆ CONSTRVCTIONIS`` (unsigned verso ``H1v``).
+- **Catchword**: ``PROP.``.
+- **Marginalia**:
+  - ``[#f_0075_m1]_`` (left margin beside lines 1–2 of the proof): ``tab. 8. fig. 67.`` (converted from inline parenthetical in ``prop_20/la.rst`` to a diplomatic marginal footnote).
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``S`` in ``SInt``.
+  - Copperplate figure ``0117.g67.{svg,png}`` (Tab. VIII, Fig. 67) preserved from ``prop_20/la.rst``.
+- **Continuity**: Entire **Prop. XX (Theor. XVII)** and its **Corollarium** occupy p. 58 cleanly; catchword ``PROP.`` anticipates **Prop. XXI** on folio ``0076`` (p. 59).
+- **Printer's errors & diplomatic readings (1678 scan)**:
+  - Enunciation, line 3: printed ``primæ parallela alia`` (missing final ``e`` in ``parallelæ``); bracketed emendation ``[parallelae]`` supplied alongside the printed ``parallela`` (silently regularized to ``parallelae`` in ``prop_20/la.rst``).

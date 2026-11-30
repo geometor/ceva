@@ -1,0 +1,21 @@
+:folio: 0086
+:page: 69
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_07
+:title: Appendix Geometrica · Prop. VII End & Corollaries I–II (p. 69)
+:language: la
+:kind: body
+:status: ok
+
+hoc est ipsum :g:`IF` ad quadratum :g:`FH` est, vt rectangulum :g:`AEB` ad rectangulum :g:`AFB` [#f_0086_m1]_, erit per conuersionem rationis rectangulum :g:`AEB`, hoc est quadratum :g:`EB` ad quadratum :g:`EF`, vt quadratum :g:`IF` ad excessum sui ipsius supra quadratum :g:`HF`; verùm, vt quadratum :g:`BE` ad quadratum :g:`EF`, ita quadratum :g:`KB`, seu :g:`IF` ad quadratum :g:`GF`; quare vt quadratum :g:`IF` ad dictum excessum, ita idem quadratum :g:`IF` ad ipsum :g:`GF`; & propterea quadratum :g:`GF` aequale erit excessui quadrati :g:`IF` supra quadratum :g:`HF`; hoc est quadratum :g:`HF` vnà cum quadrato :g:`GF` aequale erit quadrato :g:`IF`; Imò triangulum :g:`IFM` prismatis :g:`CLE` aequale erit triangulo :g:`GFN` pyramidis :g:`KBLE` vnà cum triangulo :g:`HFO` semicylindricae portionis; pariterque triangulum :g:`CED` eiusdem prismatis aequale erit triangulo semiportionis dictae :g:`CEDB`, nempe sibi ipsi; cumque etiam triangulum :g:`KBL` prismatis aequale sit triangulo pyramidis, hoc est sibi ipsi, erunt omnia triangula semiprismatis :g:`CLE` aequalia omnibus triangulis dictae semiportionis cylindri vnà cum omnibus triangulis pyramidis :g:`KBLE`: hoc est semiprisma :g:`CLE` aequale erit semiportioni cylindri :g:`CEDB` vnà cum pyramide :g:`KBLE`, atque adeò totum prisma aequabitur toti portioni :g:`CADB` vnà cum duplo dictae pyramidis; verùm duplum eiusdem pyramidis tertia pars est totius circumscripti prismatis, ergo duae reliquae tertiae partes eiusdem prismatis aequales erunt expositae portioni cylindri, & idcircò haec eadem subsesquialtera erit praedicti circumscripti prismatis :g:`QBP`, quod &c.
+
+**COROLLARIVM I.**
+
+*Ex vi huius demonstrationis patet, quod, si descripta illa cylindri portio secetur quolibet plano* :g:`HFO` *aequidistante ipsi* :g:`CED`, *vnumquodque segmentum ipsius, cuiusmodi est* :g:`HFOB` *aequale est sibi circumscripto prismati* :g:`IFL`, *dempto ex eo pyramidis frusto latente in eodem prismate: pariterque aliud segmentum reliquum aequatur sibi circumscripto prismati* :g:`QAM`, *ablatis tamen pyramidibus* :g:`KBLE`, :g:`GNFE`.
+
+**COROLLARIVM II.**
+
+*Item constat triangulum compositum ex semidiametris coniugatis dictarum duarum semiellipsium, vel semicirculorum, vnà cum ea parte lateris cylindri inter easdem semidiametros interiecta, hoc est triangulum* :g:`CED` *basi circumscripti prismatis aequale esse.*
+
+.. [#f_0086_m1] *Marginalis*: ibidem.

@@ -1,0 +1,26 @@
+Folio 0065 (Page 48, Sig. F4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0064.rst``): Page 47 (unsigned ``F4r``) — opens Prop. XI, ending ``ita AB ad BC,`` (catchword ``&``).
+- **Current Folio** (``0065.rst``): Page 48 (running header ``48   STATICÆ CONSTRUCTIONIS``, unsigned verso ``F4v``, catchword ``co-``). Completes **Propositio XI. Theor. X.** (``prop_11``), then introduces ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_12`` and presents **Propositio XII. Theor. XI.** (``prop_12``) along with the opening of its **Scholium**.
+- **Following Folio** (``0066.rst``): Page 49 (sig. ``G``) — continues the italic Scholium ``*cognoscantur ex illis sex...*``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None on this folio.
+
+Plates & Ornaments
+------------------
+
+- Uses ``0113.g50.{svg,png}`` (Tabula VI, Fig. 50), already embedded on ``0064.rst``.
+- Ornamental 2-line Roman drop-cap ``R`` (with small-cap ``E`` in ``REcta``) at the start of the Prop. XII proof.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit split**: ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_12`` placed immediately before ``PROP. XII. THEOR. XI.``.
+- Cross-folio continuity: opens mid-sentence ``& componendo, vt AC ad IC`` (continuing ``ita AB ad BC,`` from ``0064.rst``) and ends mid-sentence at the italic Scholium words ``duae tantum rationes`` (catchword ``co-``), joining directly to ``*cognoscantur ex illis sex...*`` on ``0066.rst``.

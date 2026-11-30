@@ -1,0 +1,29 @@
+Folio 0023 (Page 6, Unsigned A3v) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0022.rst``): Page ``5`` (``A3r``) — closes Proposition IV (catchword ``PROP.``).
+- **Current Folio** (``0023.rst``): Printed page ``6`` (running header ``6   STATICÆ CONSTRVCTIONIS``, unsigned verso ``A3v``, catchword ``qua-``). Presents **Proposition V (Problem V, Elementum V)** enunciation, demonstration, and the opening line of its Corollary on non-coplanar (skew) quadrilaterals, ending mid-sentence at ``sic sectum``.
+- **Following Folio** (``0024.rst``): Page ``7`` (unsigned ``A4r``) — continues directly with ``quadrilaterum non in eodem plano``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Left margin beside lines 1–2 of Prop. V proof (*Fiat pondus K ad L...*), anchored as ``[#f_0023_m1]_``: ``tab. 1. fig. 8.``
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initial**: 2-line Roman display initial ``F`` in ``FIat pondus...`` (Prop. V proof).
+- **Tabula I References**: ``0103.g8`` (Tab. I Fig. 8, Elementum V) embedded at the top of the ``prop_05`` unit.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned verso (inferred ``A3v``); catchword ``qua-`` at bottom right anticipating ``quadrilaterum`` on ``0024.rst``.
+- **Expanded Abbreviations & Orthography**:
+  - Nasal macron ``põdus`` (enunciation line 7) → ``pondus``.
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``; normalized drop-cap ``FIat`` → ``Fiat``; preserved grave accent in ``ità`` (proof line 7).
+- **Cross-Folio Boundary**: Ends mid-sentence ``sic sectum*`` (catchword ``qua-``), joining ``*quadrilaterum`` on ``0024.rst``.

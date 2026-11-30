@@ -1,0 +1,31 @@
+Folio 0024 (Page 7, Unsigned A4r) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0023.rst``): Page ``6`` (``A3v``) — ends mid-sentence ``sic sectum`` (catchword ``qua-``).
+- **Current Folio** (``0024.rst``): Printed page ``7`` (running header ``LIBER PRIMVS.   7``, unsigned recto ``A4r``, catchword ``Dentur``). Completes **Proposition V** Corollary and Scholium (``liber_primus/prop_05``), then introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_06`` and presents **Lemma III** and the enunciation plus combinatorial preamble (6 cases = C(4,2) = 12/2) of **Proposition VI (Problem VI)**.
+- **Following Folio** (``0025.rst``): Page ``8`` (unsigned ``A4v``) — begins Case I with ``Dentur igitur primò``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Right margin beside lines 1–2 of Lemma III (*Sit B centrum grauitatis...*), anchored as ``[#f_0024_m1]_``: ``tab. 1. fig. 9.``
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initials**: 2-line Roman display initial ``S`` in ``SIt B centrum...`` (Lemma III); 2-line Roman display initial ``H`` in ``HVius problematis...`` (Prop. VI preamble).
+- **Tabula I References**: ``0103.g9`` and ``0103.g10`` (Tab. I Figs. 9–10) embedded at the top of the ``prop_06`` unit segment.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned recto (inferred ``A4r``); catchword ``Dentur`` at bottom right anticipating ``Dentur igitur`` on ``0025.rst``.
+- **Unit Split (``prop_05`` → ``prop_06``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_06`` inserted directly before ``LEMMA III.``.
+- **Expanded Abbreviations & Orthography**:
+  - Enclitic ``-q;`` → ``-que``: ``cõſtructiſq;``/``Conſtructisq;`` → ``Constructisque``? No, ``Constructis iam, explicatisque`` uses ``explicatiſq;`` → ``explicatisque``, ``ſerieſq;`` → ``seriesque``.
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``; normalized drop-caps ``SIt`` → ``Sit`` and ``HVius`` → ``Huius``.
+  - Preserved 1678 spellings ``sequtura`` (with ``q``) and ``Geometria bono`` (Prop. V Scholium, paragraph 2).
+- **Cross-Folio Boundary**: Opens with ``*quadrilaterum`` completing ``sic sectum*`` from ``0023.rst``; ends with the complete preamble sentence ``praedictus numerus 4.`` (catchword ``Dentur``).

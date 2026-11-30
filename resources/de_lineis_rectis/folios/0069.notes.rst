@@ -1,0 +1,28 @@
+Folio 0069 (Page 52, Sig. G2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0068.rst``): Page 51 (sig. ``G 2``) — opens Prop. XVI, ending ``...componitur ex rationibus IE ad EA ad AI;`` (catchword ``vtque``).
+- **Current Folio** (``0069.rst``): Page 52 (running header ``52   STATICÆ CONSTRUCTIONIS``, unsigned verso ``G2v``, catchword ``PROP.``). Completes **Propositio XVI. Theor. XIV.** and presents **Lemma VI** in full (constructing common internal and external tangents to two circles).
+- **Following Folio** (``0070.rst``): Page 53 (unsigned ``G3r``) — opens **Propositio XVII. Theor. XV.** (``de_lineis_rectis/liber_secundus/prop_17``).
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0069_m1]_`` (left margin beside ``SInt duo circuli...``): ``tab. 7. fig. 58.``
+- ``[#f_0069_m2]_`` (left margin beside ``Sint deinde...``): ``tab. 7. fig. 60. & 61.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0115.g58.{svg,png}``, ``0115.g60.{svg,png}``, and ``0115.g61.{svg,png}`` (Tabula VII, Figs. 58, 60, 61).
+- Ornamental 2-line Roman drop-cap ``S`` (with small-cap ``I`` in ``SInt``) at the opening of Lemma VI.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- Preserved 1678 printer typos ``IF ad EA`` (line 1, Prop. XVI) as ``:g:`IF` [:g:`IE`] ad :g:`EA``` and ``HI`` (Lemma VI paragraph 2, line 9) as ``:g:`HI` [:g:`FI`]`` (matching ``prop_16/la.rst``).
+- Expanded nasal tilde ``cõpositum`` → ``compositum`` (Lemma VI paragraph 2, line 8), ``ſ`` → ``s``, ``æ`` → ``ae``.
+- Clean page boundary at ``Compositio problematis manifesta est.`` (catchword ``PROP.``).

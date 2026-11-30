@@ -1,0 +1,30 @@
+:folio: 0048
+:page: 31
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_22
+:title: Page 31 (fol. 0048) — Prop. XXII end & Prop. XXIII (Tetrahedron)
+:language: la
+:kind: body
+:status: ok
+
+necesse est, vt librae, seu lineae :g:`GE`, :g:`HF` se inuicem secent, vt in :g:`I`, eritque hoc centrum vtriusque librae, & propterea vt :g:`HI` ad :g:`IF`, ita duo grauia :g:`MN` ad duo :g:`LK`; similiter vt recta :g:`GI` ad :g:`IE`, ita duo grauia :g:`KN` ad duo grauia :g:`LK`, quod &c.
+
+.. unit-break:: de_lineis_rectis/liber_primus/prop_23
+
+PROP. XXIII. THEOR. XII.
+------------------------
+
+.. picture:: 0107.g28.svg
+   :alt: Calibrated interactive SVG of Ceva Book I Prop. XXIII 3D Tetrahedron 7-Line Concurrency (Tab. III Fig. 28)
+
+.. picture:: 0107.g28.png
+   :alt: 1678 copperplate Tabula III Fig. 28: 3D Tetrahedron seven-line concurrency
+
+*Sit pyramis, cuius vertex* :g:`G`, *basis autem triangulum* :g:`AEC`; *& descripta in triangulo* :g:`EGC` *secundi elementi figura, qualis est* :g:`EIGLCDK`, *iungamus duas lineas* :g:`AI`, :g:`AL`; *sumpto autem in* :g:`AG` *quolibet puncto* :g:`N`, *ducamus* :g:`NE` *secantem* :g:`AI` *in* :g:`H`, *&* :g:`NC` *secantem* :g:`AL` *in* :g:`M`; *actisque insuper lineis* :g:`GHF`, :g:`GMB`, *intelligamus iunctas esse* :g:`CF`, :g:`AD`, :g:`EB`. *Dico prius has lineas in eodem puncto* :g:`P` *se inuicem secare; praeterea conceptis intra pyramidem lineis* :g:`AK`, :g:`EM`, :g:`CH`, :g:`GP`, :g:`FL`, :g:`IB`, :g:`ND`, *has quoque sibi ipsis in eodem simul puncto* :g:`O` *occurrere.*
+
+*Vt autem haec liquidò constent suspendemus de more ex angulis eiusdem pyramidis in ratione reciproca longitudinum grauia* :g:`R` :g:`S` :g:`Q` :g:`T`; *quo posito tria quaelibet ad reliquum, vel duo quaeuis ad reliqua, siue duo quaelibet ad vnum, aut tandem vnum ad vnum erunt inter se reciprocè mira quadam concordia, vt longitudines ex quibus pendent.*
+
+Fiat vt :g:`GI` ad :g:`IE`, ita pondus :g:`S` ad :g:`Q`, vt :g:`CL` ad :g:`LG`, ita pondus [#f_0048_m1]_ :g:`Q` ad :g:`T`, atque vt :g:`AN` ad :g:`NG`, ita pondus :g:`Q` ad :g:`R`; sitque :g:`R` in :g:`A`, :g:`S` in :g:`E`, :g:`T` in :g:`C`, & :g:`Q` in :g:`G`; quia in elemento secundo cuius grauia :g:`S` :g:`Q` :g:`T`, & centrum :g:`K`, est :g:`GI` ad :g:`IE`, vt pondus :g:`S` ad :g:`Q`, :g:`CL` verò ad :g:`LG`, vt :g:`Q` ad :g:`T`, erit ex prob. 2. Etiam :g:`CD` ad :g:`DE`, vt :g:`S` ad :g:`T`, eademque ratione in elemento secundo, cuius grauia sunt :g:`R` :g:`Q` :g:`S`, erit :g:`EF` ad :g:`FA`, vt :g:`R` ad :g:`S`. Pariter in elemento secundo, cuius grauia :g:`R` :g:`Q` :g:`T`, & centrum :g:`M` erit recta :g:`AB` ad :g:`BC`, vt pondus :g:`T` ad :g:`R`; igitur cum :g:`EF` ad :g:`FA` sit vt :g:`R` ad :g:`S`, :g:`CD` ad :g:`DE`, vt :g:`S` ad :g:`T`, & :g:`AB` ad :g:`BC`, vt :g:`T` ad :g:`R`; lineae :g:`EB`, :g:`AD`, :g:`CF` secabunt sese in eodem puncto veluti :g:`P`: fiet autem ex ipsis vnà cum triangulo :g:`AEC` elementum secundum, cuius grauia :g:`R` :g:`S` :g:`T`, & centrum :g:`P`; quare in linea :g:`GP` erit centrum grauitatis omnium grauium :g:`RSTQ`: & pariter quia :g:`H` est centrum grauitatis grauium :g:`RSQ`, :g:`K` grauium :g:`SQT`, & :g:`M` grauium :g:`RQT`, erit idem centrum grauium :g:`RSTQ` in
+
+.. [#f_0048_m1] *Marginalis (1678, p. 31)*: tab. 3. fig. 28.

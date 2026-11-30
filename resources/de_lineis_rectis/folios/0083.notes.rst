@@ -1,0 +1,15 @@
+Folio 0083 (Page 66, Sig. I1v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``66   APPENDIX`` (unsigned verso ``I1v``).
+- **Catchword**: ``culo`` (completing the hyphenated line-end ``ſemicir-`` at the bottom of p. 66 across the folio turn to ``culo D`` on folio ``0084``, p. 67).
+- **Marginalia**:
+  - ``[#f_0083_m1]_`` (left margin, Prop. V proof lines 1–2): ``tab. 8. fig. 72.``
+  - ``[#f_0083_m2]_`` (left margin, Prop. VI proof lines 1–2): ``tab. 8. fig. 73.``
+- **Unit breaks**:
+  - ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_05`` inserted before **Prop. V**.
+  - ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_06`` inserted before **Prop. VI**.
+- **Graphics & typography**:
+  - 2-line Roman drop-caps ``S`` in ``SIt`` (opening both Prop. V and Prop. VI proofs).
+  - Copperplate figures ``0117.g72.{svg,png}`` (Tab. VIII, Fig. 72) and ``0117.g73.{svg,png}`` (Tab. VIII, Fig. 73) preserved from ``prop_05/la.rst`` and ``prop_06/la.rst``.
+- **Continuity**: Opens ``interijcitur.`` concluding **Prop. IV** (resolving catchword ``inter-`` from folio ``0082``, p. 65), presents **Prop. V** in full, and opens **Prop. VI**, ending ``si à semicir-`` (continued by ``culo`` on folio ``0084``, p. 67).

@@ -1,0 +1,28 @@
+Folio 0051 (Page 34, Sig. E1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0050.rst``): Page 33 (sig. ``E1r``) — Prop. XXIV end & Prop. XXV, ending ``vnicum sit, necesse`` (catchword ``est``).
+- **Current Folio** (``0051.rst``): Page 34 (running header ``34   STATICÆ CONSTRUCTIONIS``, unsigned verso ``E1v``, catchword ``STA-``). Concludes **Proposition XXV**, introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_26``, and presents the complete **Proposition XXVI** (*Theor. XV*, double-opposite bipyramid concurrency), closing *Liber Primus*.
+- **Following Folio** (``0052.rst``): Page 35 (sig. ``E2r``) — opens *Liber Secundus* (``STATICÆ CONSTRUCTIONIS LIBER SECVNDVS. LEMMA I.``).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``E1v``).
+- **Running Header**: ``34   STATICÆ CONSTRUCTIONIS`` (printed with ``U``).
+- **Catchword**: ``STA-`` at bottom right (anticipating ``STATICÆ`` at the opening of *Liber Secundus* on p. 35).
+- **Marginalia** (left margin):
+  - ``[#f_0051_m1]_`` (Prop. XXVI proof line 1): ``tab. 3. fig. 31.``
+  - ``[#f_0051_m2]_`` (Prop. XXVI proof penultimate line): ``ex lem. 1.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_25`` → ``prop_26``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_26`` precedes ``PROP. XXVI. THEOR. XV.`` and the ``.. picture::`` blocks for Tab. III Fig. 31.
+- **Drop Cap**: 2-line Roman ``F`` in ``FIat`` (Prop. XXVI proof) normalized to ``Fiat``.
+- **Expanded Abbreviations**: ``centrũ`` → ``centrum``; ``grauiũ`` → ``grauium``; ``eritq;`` → ``eritque``.
+- **Discrepancies Fixed Against ``prop_26/la.rst``**: Restored ``tab. 3. fig. 31.`` and ``ex lem. 1.`` as left-margin footnotes rather than inline parentheticals.
+- **Cross-Folio Boundary**: Opens with ``est`` continuing ``necesse`` from ``0050.rst`` and concludes *Liber Primus* cleanly at the bottom of p. 34.

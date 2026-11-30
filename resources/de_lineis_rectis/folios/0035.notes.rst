@@ -1,0 +1,27 @@
+Folio 0035 (Page 18, Sig. C1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0034.rst``): Page 17 (sig. ``C1r``) — Prop. X end & Prop. XI, ending ``triangulum CFB ad`` (catchword ``DFE,``).
+- **Current Folio** (``0035.rst``): Page 18 (running header ``18   STATICÆ CONSTRVCTIONIS``, unsigned verso ``C1v``, catchword ``II.``). Concludes **Proposition XI**, introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_12``, and opens **Proposition XII** (*Prob. IX*, Case I of the 10 combinatorial cases of Element III).
+- **Following Folio** (``0036.rst``): Page 19 (sig. ``C2r``) — opens Case II of Prop. XII (``II. In inferiori figura...``).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``C1v``).
+- **Running Header**: ``18   STATICÆ CONSTRVCTIONIS`` (printed with ``V``).
+- **Catchword**: ``II.`` at bottom right (anticipating Case II on p. 19).
+- **Marginalia** (left margin):
+  - ``[#f_0035_m1]_`` (Prop. XII Case I line 2): ``tab. 2. fig. 15.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_11`` → ``prop_12``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_12`` precedes ``PROP. XII. PROB. IX.`` and the ``.. picture::`` blocks for Tab. II Fig. 15.
+- **Drop Cap**: 2-line Roman ``H`` in ``HVius`` normalized to ``Huius``.
+- **Discrepancies Fixed Against ``prop_11/la.rst`` and ``prop_12/la.rst``**:
+  - Prop. XI closing sentence: ``prop_11/la.rst`` had ``triangulum CFB ad DFE`` and omitted ``trianguli CFB ad triangulum DFE, & rectanguli DEK ad rectangulum BCK`` (having paraphrased/normalized earlier); ``0035.png`` clearly reads ``trianguli CFB ad triangulum DFE, & rectanguli DEK ad rectangulum BCK`` (Wait: ``0034.png`` ended ``triangulum CFB ad``, and ``0035.png`` begins ``DFE`` and ends ``trianguli CFB ad triangulum DFE, & rectanguli DEK ad rectangulum BCK, quod &c.``).
+  - Prop. XII Case I: restored ``tab. 2. fig. 15.`` as a left-margin footnote rather than heading parenthetical.

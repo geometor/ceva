@@ -1,0 +1,12 @@
+Folio 0087 (Page 70, Sig. I3v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``70   APPENDIX`` (unsigned verso ``I3v``).
+- **Catchword**: ``muni`` (completing ``com-`` at the end of the final line across the folio turn to folio ``0088``, p. 71).
+- **Marginalia**:
+  - ``[#f_0087_m1]_`` (left margin, Prop. VIII proof lines 1–2): ``tab. 9. fig. 75.``
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``S`` in ``SIt`` (``Sit``).
+  - Copperplate figure ``0119.g75.{svg,png}`` (Tab. IX, Fig. 75) preserved from ``appendix_geometrica/prop_08/la.rst``.
+- **Orthography**: Expanded nasal abbreviation ``parallelogram̃mo`` (proof line 15) to ``parallelogrammo``.
+- **Continuity**: Presents the enunciation and main proof of **Prop. VIII**, breaking mid-word ``diametro ED com-`` (resolved by catchword ``muni`` on folio ``0088``, p. 71).

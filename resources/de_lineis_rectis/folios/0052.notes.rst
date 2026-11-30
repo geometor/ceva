@@ -1,0 +1,29 @@
+Folio 0052 (Page 35, Sig. E2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0051.rst``): Page 34 (sig. ``E1v``) — closes *Liber Primus* (Props. XXV–XXVI).
+- **Current Folio** (``0052.rst``): Page 35 (title display ``STATICÆ CONSTRUCTIONIS / LIBER SECVNDVS.``, printed signature ``E 2``, catchword ``GLI,``). Opens *Liber Secundus* with **Lemma I** (``de_lineis_rectis/liber_secundus/lemmata_conica``), proving the tangent-division product theorem for any polygon circumscribed about a circle and beginning the cylindrical-projection reduction for an ellipse.
+- **Following Folio** (``0053.rst``): Page 36 (unsigned verso ``E2v``) — continues mid-sentence ``GLI, dicta verò ellipsis sit sectio cylindri...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0052_m1]_`` (right margin beside ``Sit circa circulum...``): ``tab. 4. fig. 32. 33. 34.``
+- ``[#f_0052_m2]_`` (right margin beside ``Sed si fuerit circa ellipsim...``): ``tab. 4. fig. 35.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0109.g32.{svg,png}``, ``0109.g33.{svg,png}``, ``0109.g34.{svg,png}``, ``0109.g35.{svg,png}`` (Tabula IV, Figs. 32–35).
+- Ornamental 4-line historiated woodcut drop-cap ``S`` in ``SIT`` at the start of the Lemma I proof.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- Preserved the 1678 Milan Maltese-cross glyph ``✠`` used as a point label on the ellipse/polygon diagrams (``B D F ✠``, ``A✠ ad ✠G``) and printed punctuation ``B D F ✠`` (without commas, whereas ``docsrc/.../lemmata_conica/la.rst`` adds commas).
+- Expanded 1678 nasal tildes and ligatures: ``cõponitur`` → ``componitur``, ``triangulũ`` → ``triangulum``, ``ſ`` → ``s``, ``æ`` → ``ae``.
+- Preserved 1678 ``u``/``v`` and ``i``/``j`` orthography (``vt``, ``vnius``, ``ijsdem``, ``inueniamus``) and grave accents (``verò``, ``perturbatè``, ``quarè``).
+- Cross-folio continuity: ends mid-sentence ``huius itaque cylindri basis sit circulus`` (catchword ``GLI,``), joining directly to ``GLI,`` at the top of ``0053.rst``.

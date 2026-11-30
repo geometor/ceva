@@ -1,0 +1,29 @@
+Folio 0095 (Page 78, Sig. K3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0094.rst``): Page 77 (sig. ``K3r``) — ends mid-sentence ``hoc est patet cylindrum EC concentricum`` (catchword ``eſſe``).
+- **Current Folio** (``0095.rst``): Page 78 (running header ``78   APPENDIX``, unsigned verso ``K3v``, catchword ``ex``). Completes **Prop. XIII** and its **Scholium** (extending the balancing-lever method to the hyperbolic conoid via Props. XI–XII), introduces ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_14``, and sets out **Prop. XIV** (*Parabolic conoid 2:1 center of gravity*, ``Tab. 10, Fig. 81``) up to ``tùm illud compoſitæ``.
+- **Following Folio** (``0096.rst``): Page 79 (sig. ``K4r``) — continues directly with ``ex omnibus lineis AC, GI &c.``, concludes Prop. XIV, and opens Prop. XV (*Infinitely extended hyperbolic solid*).
+
+Printed Marginalia (1678)
+-------------------------
+
+- Left margin beside lines 4–8 of Prop. XIII continuation: ``39. primi / Lucæ Vale- / rij de cẽtro / grauitatis.`` (Luca Valerio, *De centro gravitatis solidorum* I.39, 1604).
+- Left margin beside lines 1–2 of Prop. XIV proof: ``tab. 10. / fig. 81.``
+- Left margin beside lines 10–15 of Prop. XIV proof: ``22. primi / conic. / Lemma 22. / in libro de / dimenſione / parabolæ / Euãg. Tor- / ricellij.`` (Apollonius, *Conics* I.22 [I.20–21 in modern numbering], and Evangelista Torricelli, *De dimensione parabolae*, Lemma 22, in *Opera geometrica*, 1644).
+
+Graphics & Ornaments
+--------------------
+
+- Two-line Roman drop-cap ``S`` in ``SIt`` at the opening of the Prop. XIV proof.
+- The accompanying copperplate diagram ``Tab. 10, Fig. 81`` is physically engraved on folio ``0121`` (`Tabula X`). The ``0121.g81.svg`` / ``0121.g81.png`` ``.. picture::`` directives are co-located here at the head of Prop. XIV for unit parity with ``docsrc/de_lineis_rectis/appendix_geometrica/prop_14/la.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Nasal Tildes (1678 Print)**: ``cẽtro`` → ``centro``, ``centrũ`` → ``centrum``, ``Euãg.`` → ``Euang.``.
+- **Unit Split**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_14`` precedes ``PROP. XIV. THEOR. XIV.``.
+- **Cross-Folio Boundary**: Opens mid-sentence ``esse compositae magnitudinis...`` (healing ``0094.rst``) and ends mid-sentence ``tùm illud compositae`` (catchword ``ex``), continuing directly into ``ex omnibus lineis`` on ``0096.rst``.

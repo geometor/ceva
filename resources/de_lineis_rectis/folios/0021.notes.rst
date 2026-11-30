@@ -1,0 +1,33 @@
+Folio 0021 (Page 4, Unsigned A2v) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0020.rst``): Page ``3`` (sig. ``A 2``) — ends mid-sentence ``reliqui ponderis I H,`` (catchword ``ergo``).
+- **Current Folio** (``0021.rst``): Printed page ``4`` (running header ``4   STATICÆ CONSTRVCTIONIS``, unsigned verso ``A2v``, catchword ``SCHO-``). Completes **Proposition II** with its Scholium (``liber_primus/prop_02``), then introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_03`` and presents **Proposition III (Problem III, Elementum III)** enunciation and demonstration.
+- **Following Folio** (``0022.rst``): Page ``5`` (unsigned ``A3r``) — opens with the *Scholium* of Proposition III.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Left margin beside line 1 (*ergo vt pondus I ad H...*), anchored as ``[#f_0021_m1]_``: ``lem. 2.``
+- Left margin beside lines 3–4 of paragraph 2 (*quod cum sit vnicum...*), anchored as ``[#f_0021_m2]_``: ``ax. 2. lem. 2.``
+- Left margin beside lines 1–2 of Prop. III proof (*Sit L quodlibet pondus...*), anchored as ``[#f_0021_m3]_``: ``tab. 1. fig. 6.``
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initial**: 2-line Roman display initial ``S`` in ``SIt L quodlibet pondus...`` (Prop. III proof).
+- **Tabula I References**: ``0103.g6`` (Tab. I Fig. 6, Elementum III) embedded at the top of the ``prop_03`` unit segment.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned verso (inferred ``A2v``); catchword ``SCHO-`` at bottom right anticipating ``SCHOLIVM.`` on ``0022.rst``.
+- **Unit Split (``prop_02`` → ``prop_03``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_03`` inserted directly before ``PROP. III. PROB. III. ELEM. III.``.
+- **Scan Correction vs. ``docsrc/.../prop_03/la.rst``**:
+  - In Prop. III proof paragraph 2, line 9 on the 1678 scan reads ``sit centrum grauitatis eorumdem ponderum L K H I`` (``docsrc`` omitted ``eorumdem``). Restored from the scan.
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``; normalized drop-cap ``SIt`` → ``Sit``.
+- **Cross-Folio Boundary**: Continues ``reliqui ponderis I H,`` from ``0020.rst`` with ``ergo vt pondus I ad H``; ends with the complete demonstration of Prop. III (``quod erat &c.``), followed by its Scholium on ``0022.rst``.

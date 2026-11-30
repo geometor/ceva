@@ -1,0 +1,37 @@
+:folio: 0039
+:page: 22
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_14
+:title: Page 22 (fol. 0039) — Prop. XIV & Prop. XV
+:language: la
+:kind: body
+:status: ok
+
+PROP. XIV. THEOR. V.
+--------------------
+
+*Iisdem manentibus dico* :g:`CB` *ad* :g:`BA` *esse, vt est pyramis, cuius basis triangulum* :g:`FEC`, *& altitudo* :g:`GD` *ad pyramidem, cuius basis triangulum* :g:`AED`, *altitudo verò* :g:`GF`.
+
+Recta :g:`CB` ad :g:`BA`, pondus videlicet :g:`A` ad :g:`C`, componitur ex rationibus ponderum :g:`A` ad :g:`F` ad :g:`D` ad :g:`C`, rectarum videlicet :g:`EF` ad :g:`EA`, :g:`GD` ad :g:`GF`, & :g:`EC` ad :g:`ED`, seu ex ijsdem perturbatè sumptis, hoc est ex rationibus :g:`EF` ad :g:`EA`, :g:`EC` ad :g:`ED`, & :g:`GD` ad :g:`GF`; sed ex prioribus duabus componitur ratio trianguli :g:`FEC` ad triangulum :g:`DEA`, vt diximus in antecedenti theoremate; ergo :g:`CB` ad :g:`BA` componitur ex rationibus trianguli :g:`FEC` ad triangulum :g:`DEA`, & rectae :g:`GD` ad :g:`GF`; hoc est :g:`CB` ad :g:`BA` est vt pyramis, cuius basis triangulum :g:`FEC`, & altitudo :g:`GD` ad pyramidem, cuius basis triangulum :g:`DEA`, & altitudo :g:`GF`.
+
+**COROLLARIVM.**
+
+*Manifestum est, quod, si* :g:`GD` *fuerit aequalis ipsi* :g:`GF`, *habebit* :g:`CB` *ad* :g:`BA` *eandem rationem, quam habet triangulum* :g:`CEF` *ad triangulum* :g:`AED`.
+
+.. unit-break:: de_lineis_rectis/liber_primus/prop_15
+
+PROP. XV. THEOR. VI.
+--------------------
+
+.. picture:: 0105.g17.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 17: Prop. XV
+
+.. picture:: 0105.g17.png
+   :alt: 1678 copperplate Tabula II Fig. 17: Secant ratio in Element III
+
+*Exposita figura tertij elementi ducantur insuper duae lineae* :g:`AG`, :g:`BF`, *ostendendum est* :g:`GD` *ad* :g:`DF` *esse, vt est pyramis, cuius basis triangulum* :g:`AEG`, *& altitudo* :g:`BC` *ad pyramidem, cuius est basis triangulum* :g:`FEB`, *& altitudo* :g:`AC`.
+
+Quoniam :g:`DG` ad :g:`FD`, pondus nimirum :g:`F` ad :g:`G` componitur ex [#f_0039_m1]_ rationibus grauium :g:`F` ad :g:`A` ad :g:`B` ad :g:`G`, rectarum videlicet :g:`AE` ad :g:`EF`, :g:`CB` ad :g:`CA`, & :g:`EG` ad :g:`EB`; ex his verò rationibus perturbatè sumptis, videlicet :g:`AE` ad :g:`EF`, :g:`EG` ad :g:`EB`, & :g:`CB` ad :g:`CA`, componitur quoque ratio pyramidis, cuius basis triangulum :g:`AEG`, & altitudo :g:`CB` ad pyramidem, cuius basis triangulum :g:`FEB`, & altitudo :g:`CA`; erit :g:`DG` ad :g:`FD`, vt dicta pyramis altitudinis :g:`CB` ad aliam pyramidem altitudinis :g:`CA`, quod erat &c.
+
+.. [#f_0039_m1] *Marginalis (1678, p. 22)*: tab. 2. fig. 17.

@@ -1,0 +1,94 @@
+{
+  "folio": "0115",
+  "page": "Tab. VII",
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0115.g0.png",
+      "svg_file": "",
+      "type": "plate_sheet",
+      "size": [
+        1000,
+        1355
+      ],
+      "caption": "1678 folding copperplate Tabula VII (Figs. 55–61): Liber Secundus Incenter (Fig. 57) & Common Tangents"
+    },
+    {
+      "id": "g55",
+      "file": "0115.g55.png",
+      "svg_file": "0115.g55.svg",
+      "type": "diagram",
+      "size": [
+        325,
+        360
+      ],
+      "caption": "1678 copperplate Tabula VII Fig. 55: Three tangents to ellipse concurrency"
+    },
+    {
+      "id": "g56",
+      "file": "0115.g56.png",
+      "svg_file": "0115.g56.svg",
+      "type": "diagram",
+      "size": [
+        285,
+        360
+      ],
+      "caption": "1678 copperplate Tabula VII Fig. 56: Three tangents to circle concurrency"
+    },
+    {
+      "id": "g57",
+      "file": "0115.g57.png",
+      "svg_file": "0115.g57.svg",
+      "type": "diagram",
+      "size": [
+        325,
+        365
+      ],
+      "caption": "1678 copperplate Tabula VII Fig. 57: Concurrency of angle bisectors at Incenter"
+    },
+    {
+      "id": "g58",
+      "file": "0115.g58.png",
+      "svg_file": "0115.g58.svg",
+      "type": "diagram",
+      "size": [
+        600,
+        305
+      ],
+      "caption": "1678 copperplate Tabula VII Fig. 58: Lemma VI equal circles common tangents"
+    },
+    {
+      "id": "g59",
+      "file": "0115.g59.png",
+      "svg_file": "0115.g59.svg",
+      "type": "diagram",
+      "size": [
+        330,
+        565
+      ],
+      "caption": "1678 copperplate Tabula VII Fig. 59: Two circles tangent to two intersecting lines"
+    },
+    {
+      "id": "g60",
+      "file": "0115.g60.png",
+      "svg_file": "0115.g60.svg",
+      "type": "diagram",
+      "size": [
+        540,
+        295
+      ],
+      "caption": "1678 copperplate Tabula VII Fig. 60: Lemma VI internal common tangent"
+    },
+    {
+      "id": "g61",
+      "file": "0115.g61.png",
+      "svg_file": "0115.g61.svg",
+      "type": "diagram",
+      "size": [
+        800,
+        345
+      ],
+      "caption": "1678 copperplate Tabula VII Fig. 61: Lemma VI external common tangent"
+    }
+  ]
+}

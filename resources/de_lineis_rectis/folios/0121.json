@@ -1,0 +1,105 @@
+{
+  "folio": "0121",
+  "page": "Tab. X",
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0121.g0.png",
+      "svg_file": "",
+      "type": "plate_sheet",
+      "size": [
+        995,
+        1365
+      ],
+      "caption": "1678 folding copperplate Tabula X (Figs. 78–85): Appendix Conoids, Centroids, Paradox & Optical Rangefinder"
+    },
+    {
+      "id": "g78",
+      "file": "0121.g78.png",
+      "svg_file": "0121.g78.svg",
+      "type": "diagram",
+      "size": [
+        320,
+        350
+      ],
+      "caption": "1678 copperplate Tabula X Fig. 78: Hyperbolic conoid RFQ inside asymptotic cone ABC"
+    },
+    {
+      "id": "g79",
+      "file": "0121.g79.png",
+      "svg_file": "0121.g79.svg",
+      "type": "diagram",
+      "size": [
+        290,
+        345
+      ],
+      "caption": "1678 copperplate Tabula X Fig. 79: Hyperbolic conoid ACE inscribed in conical frustum ABDE"
+    },
+    {
+      "id": "g80",
+      "file": "0121.g80.png",
+      "svg_file": "0121.g80.svg",
+      "type": "diagram",
+      "size": [
+        330,
+        345
+      ],
+      "caption": "1678 copperplate Tabula X Fig. 80: Hemisphere center of gravity dividing axis in ratio 5:3"
+    },
+    {
+      "id": "g81",
+      "file": "0121.g81.png",
+      "svg_file": "0121.g81.svg",
+      "type": "diagram",
+      "size": [
+        495,
+        300
+      ],
+      "caption": "1678 copperplate Tabula X Fig. 81: Parabolic conoid center of gravity dividing axis in ratio 2:1"
+    },
+    {
+      "id": "g82",
+      "file": "0121.g82.png",
+      "svg_file": "0121.g82.svg",
+      "type": "diagram",
+      "size": [
+        470,
+        360
+      ],
+      "caption": "1678 copperplate Tabula X Fig. 82: Infinitely extended hyperbolic solid equal to finite cylinder"
+    },
+    {
+      "id": "g83",
+      "file": "0121.g83.png",
+      "svg_file": "0121.g83.svg",
+      "type": "diagram",
+      "size": [
+        870,
+        280
+      ],
+      "caption": "1678 copperplate Tabula X Fig. 83: Center of gravity D of infinitely long hyperbolic plane BECMA"
+    },
+    {
+      "id": "g84",
+      "file": "0121.g84.png",
+      "svg_file": "0121.g84.svg",
+      "type": "diagram",
+      "size": [
+        445,
+        350
+      ],
+      "caption": "1678 copperplate Tabula X Fig. 84: Sphere surface paradox refuting naive indivisibles"
+    },
+    {
+      "id": "g85",
+      "file": "0121.g85.png",
+      "svg_file": "0121.g85.svg",
+      "type": "diagram",
+      "size": [
+        295,
+        370
+      ],
+      "caption": "1678 copperplate Tabula X Fig. 85: Ceva's new optical instrument for measuring distances"
+    }
+  ]
+}

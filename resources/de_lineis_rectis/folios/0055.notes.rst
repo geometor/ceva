@@ -1,0 +1,29 @@
+Folio 0055 (Page 38, Sig. E3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0054.rst``): Page 37 (unsigned ``E3r``) — completes Lemmata II–III (catchword ``PROP.``).
+- **Current Folio** (``0055.rst``): Page 38 (running header ``38   STATICÆ CONSTRUCTIONIS``, unsigned verso ``E3v``, catchword ``PROP.``). Contains the entirety of **Propositio I. Theor. I.** and its **Corollarium** (``de_lineis_rectis/liber_secundus/prop_01``), proving concurrency of the Gergonne contact cevians for any circle or ellipse and establishing the Converse of Ceva's Theorem.
+- **Following Folio** (``0056.rst``): Page 39 (unsigned ``E4r``) — opens **Propositio II. Theor. II.** (``de_lineis_rectis/liber_secundus/prop_02``).
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0055_m1]_`` (left margin beside ``SIT circulus...``): ``tab. 4. fig. 38.``
+- ``[#f_0055_m2]_`` (left margin beside ``itemque propter conicam sectionem...``): ``lem. 1. 2. huius.`` (note: ``2.`` likely refers to *Liber Secundus*, i.e., Lemma 1 of Book II, or Lemma 1 & 2).
+
+Plates & Ornaments
+------------------
+
+- Folding plate figure referenced: ``0109.g38.{svg,png}`` (Tabula IV, Fig. 38).
+- Ornamental 2-line Roman drop-cap ``S`` in ``SIT`` at the start of the proof.
+- Row of eight small typographic fleurons (tailpiece ornament) centered below ``COROLLARIVM.``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Correction vs. ``docsrc/.../prop_01/la.rst``**: In line 2 of ``COROLLARIVM.``, the 1678 Milan print clearly reads ``GI ad IG`` (a printer's error for ``CI ad IG``, as confirmed by ``CI ad IG`` four lines below). Transcribed diplomatically as ``:g:`GI` [:g:`CI`] *ad* :g:`IG``` (whereas ``prop_01/la.rst`` silently emended it to ``:g:`CI```).
+- Expanded ``ſ`` → ``s``, ``æ`` → ``ae``, ``-q;`` → ``-que`` (``iunctæq;`` → ``iunctaeque``).
+- Clean page boundary at ``quod est absurdum.`` (catchword ``PROP.``).

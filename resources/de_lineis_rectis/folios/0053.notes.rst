@@ -1,0 +1,29 @@
+Folio 0053 (Page 36, Sig. E2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0052.rst``): Page 35 (sig. ``E 2``) — opens *Liber Secundus*, Lemma I, ending ``huius itaque cylindri basis sit circulus`` (catchword ``GLI,``).
+- **Current Folio** (``0053.rst``): Page 36 (running header ``36   STATICÆ CONSTRUCTIONIS``, unsigned verso ``E2v``, catchword ``ad``). Completes **Lemma I** via cylindrical projection from circle ``GLI`` to ellipse ``FDB``, citing Borelli's *Euclides restitutus*, and opens **Lemma II** (constructing a right circular cylinder whose oblique plane section matches any given ellipse).
+- **Following Folio** (``0054.rst``): Page 37 (unsigned ``E3r``) — continues mid-sentence ``ad OC, perque lineas ON, GEO, ducto plano...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0053_m1]_`` (left margin beside Lemma I lines 4–7): ``Prop. 19. l. 6. Euclidis restituti à Io: Alphonso Borelio.``
+- ``[#f_0053_m2]_`` (left margin beside Lemma I lines 12–14): ``Schol. pr. 2. lib. 4. eiusdem Borely.``
+- ``[#f_0053_m3]_`` (left margin beside ``SIT axis...`` in Lemma II): ``tab. 4. fig. 36.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figure referenced: ``0109.g36.{svg,png}`` (Tabula IV, Fig. 36).
+- Ornamental 2-line Roman drop-cap ``S`` in ``SIT`` at the opening of the Lemma II proof.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- Expanded ``ſ`` → ``s``, ``æ`` → ``ae``, ``-q;`` → ``-que`` (``ipsumq;`` → ``ipsumque``, ``itemq;`` → ``itemque``).
+- Preserved marginal spelling ``Borely`` (genitive of *Borelius* in 1678 print) and ``✠D`` / ``CBA✠GFED``.
+- Cross-folio continuity: opens mid-sentence ``GLI,`` (continuing ``circulus`` from ``0052.rst``) and ends mid-sentence ``in eodem circuli plano perpendicularem`` (catchword ``ad``), joining directly to ``ad OC,`` on ``0054.rst``.

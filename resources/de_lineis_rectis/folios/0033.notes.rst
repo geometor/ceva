@@ -1,0 +1,31 @@
+Folio 0033 (Page 16, Sig. B4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0032.rst``): Page 15 (sig. ``B4r``) — Prop. X (Ceva & Caravaggio Jr.), ending mid-word ``rationem compo-`` (catchword ``sitam``).
+- **Current Folio** (``0033.rst``): Page 16 (running header ``16   STATICÆ CONSTRVCTIONIS``, unsigned verso ``B4v``, catchword ``itaque``). Completes Caravaggio's proof of Prop. X, then introduces Ceva's own pre-existing geometric solution via **LEMMA V** (*Tab. II, Fig. 13*) and the geometric problem for **Tab. II, Fig. 14** (both inside ``de_lineis_rectis/liber_primus/prop_10``).
+- **Following Folio** (``0034.rst``): Page 17 (sig. ``C1r``) — continues mid-sentence ``itaque ratio EF ad FH``.
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``B4v``).
+- **Running Header**: ``16   STATICÆ CONSTRVCTIONIS`` (printed with ``V``).
+- **Catchword**: ``itaque`` at bottom right (completing ``cùm`` at the end of the last line).
+- **Marginalia** (left margin):
+  - ``[#f_0033_m1]_`` (Lemma V proof line 1): ``tab. 2. fig. 13.; 2. 6.; 11. 5.`` (Euclid VI.2, V.11).
+  - ``[#f_0033_m2]_`` (Lemma V proof line 8): ``11. 5.``
+  - ``[#f_0033_m3]_`` (Lemma V proof line 11): ``11. 5.``
+  - ``[#f_0033_m4]_`` (Lemma V proof line 12): ``9. 5.``
+  - ``[#f_0033_m5]_`` (Fig. 14 construction line 1): ``tab. 2. fig. 14.``
+  - ``[#f_0033_m6]_`` (Fig. 14 proof line 1): ``34. 1.; ex lem. 5.`` (Euclid I.34 and Lemma V).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Drop Caps**: 2-line Roman ``P`` in ``PRoducantur`` and 2-line Roman ``D`` in ``DVcatur`` normalized to sentence case.
+- **Expanded Abbreviations**: ``deniq;`` → ``denique``; ``rationẽ`` → ``rationem``.
+- **Discrepancies Fixed Against ``prop_10/la.rst``**: Restored all six marginal Euclid/figure citations (omitted in ``la.rst``) as structured footnotes; preserved ``Sed`` capitalized after semicolon in line 1 of ``0033.png``.
+- **Cross-Folio Boundary**: Opens mid-word ``sitam`` (completing ``compo-`` from ``0032.rst`` as ``compositam``) and ends mid-sentence ``cùm`` (catchword ``itaque``).

@@ -1,0 +1,17 @@
+Folio 0076 (Page 59, Sig. H2r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``LIBER SECVNDVS.   59``.
+- **Signature / Catchword**: Printed signature ``H 2`` centered at bottom; hyphenated catchword ``par-`` at bottom right (continuing to ``partem`` on folio ``0077``, p. 60).
+- **Marginalia**:
+  - ``[#f_0076_m1]_`` (right margin, Prop. XXI proof lines 1–2): ``tab. 8. fig. 67.``
+  - ``[#f_0076_m2]_`` (right margin, Scholium para. 1): ``tab. 10. fig. 85.``
+  - ``[#f_0076_m3]_`` (right margin, Scholium para. 2): ``Nouum instrumentum pro distantiis metiendis.`` (abbreviated ``instrumentũ`` expanded to ``instrumentum``).
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``C`` in ``COmponitur``.
+  - Copperplate figure ``0121.g85.{svg,png}`` (Tab. X, Fig. 85) preserved from ``prop_21/la.rst``.
+  - Note: the entire **Scholium** prose (here and on p. 60) is typeset in italics in the 1678 edition (with upright Roman geometric letters), kept in plain paragraphs here to match ``prop_21/la.rst`` and allow clean ``:g:`` role parsing.
+- **Scan artifacts**: The far left edge of the scan captures cropped line-end letters from the facing verso (p. 58, folio ``0075``); excluded from transcription.
+- **Printer's errors & diplomatic readings (1678 scan)**:
+  - Scholium, para. 2, line 1: printed ``duæ regulæ parallela,`` (missing final ``e`` in ``parallelæ``); bracketed emendation ``[parallelae]`` supplied alongside ``parallela`` (silently regularized to ``parallelae`` in ``prop_21/la.rst``).
+  - Scholium, para. 2, line 2: printed ``B M verò mobilis circa D tanquam centrum`` (where p. 60 reads ``regula D M circa centrum D``); ``:g:`BM``` preserved verbatim as printed and noted here.

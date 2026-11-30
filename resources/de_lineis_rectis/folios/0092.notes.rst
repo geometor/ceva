@@ -1,0 +1,15 @@
+Folio 0092 (Page 75, Sig. K2r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``GEOMETRICA.   75``.
+- **Signature / Catchword**: Printed signature ``K 2`` centered at bottom; hyphenated catchword ``conti-`` at bottom right (anticipating ``continentis`` on folio ``0093``, p. 76).
+- **Marginalia**:
+  - ``[#f_0092_m1]_`` (right margin, Prop. XI proof lines 1–2): ``tab. 10. fig. 78.``
+  - ``[#f_0092_m2]_`` (right margin, Prop. XI proof line 14, Apollonius *Conica* II.10): ``10. secundi conic.``
+- **Unit break**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_11`` inserted immediately before **Prop. XI (Theor. XI)**, splitting **Prop. X** (concluded lines 1–6) from **Prop. XI** (*Conoides hyperbolicum*).
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``S`` in ``SIt`` (``Sit``) opening **Prop. XI**.
+  - Copperplate figure ``0121.g78.{svg,png}`` (Tab. X, Fig. 78) preserved from ``appendix_geometrica/prop_11/la.rst``.
+  - Stacked fraction ``2/3`` in Prop. X conclusion rendered as ``:math:`\frac{2}{3}```.
+- **Scan artifacts**: Cropped line-end characters from the facing verso (p. 74, folio ``0091``) appear along the far left border; excluded from transcription.
+- **Continuity**: Opens ``cylindrorum LH, CD`` (resolving catchword ``cylin-`` from folio ``0091``, p. 74), concludes **Prop. X**, and opens **Prop. XI**, ending ``frusti AEDC coni`` (catchword ``conti-`` continued by ``continentis`` on folio ``0093``, p. 76).

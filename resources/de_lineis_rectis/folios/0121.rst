@@ -1,0 +1,25 @@
+:folio: 0121
+:page: Tab. X
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula X (Figs. 78–85)
+:language: la
+:kind: plate
+:status: ok
+
+**X**
+
+.. picture:: 0121.g0.png
+   :alt: 1678 folding copperplate Tabula X (Figs. 78–85): Appendix Conoids, Centroids, Paradox & Optical Rangefinder
+
+*Tabula X aenea plicatilis* (`fol. 0121r`; verso ``0122`` vacuum). Signatura tabulae incisa: **·X·**. Figurae octo in tabula dispositae:
+
+- **Fig. 78** (``0121.g78``): Hyperbolic conoid ``RFQ`` inside asymptotic cone ``ABC`` (*Appendix, Prop. XI*).
+- **Fig. 79** (``0121.g79``): Hyperbolic conoid ``ACE`` inscribed in conical frustum ``ABDE`` (*Appendix, Prop. XII*).
+- **Fig. 80** (``0121.g80``): Hemisphere center of gravity dividing axis in ratio 5:3 (*Appendix, Prop. XIII*).
+- **Fig. 81** (``0121.g81``): Parabolic conoid center of gravity dividing axis in ratio 2:1 (*Appendix, Prop. XIV*).
+- **Fig. 82** (``0121.g82``): Infinitely extended hyperbolic solid equal to finite cylinder (*Appendix, Prop. XV*).
+- **Fig. 83** (``0121.g83``): Center of gravity ``D`` of infinitely long hyperbolic plane ``BECMA`` (*Appendix, Prop. XVI*).
+- **Fig. 84** (``0121.g84``): Sphere surface paradox refuting naive indivisibles (*Appendix, Scholium*).
+- **Fig. 85** (``0121.g85``): Ceva's new optical instrument for measuring distances (*Lib. II, Prop. XXI Scholium*).

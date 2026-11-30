@@ -1,0 +1,11 @@
+Folio 0085 (Page 68, Sig. I2v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``68   APPENDIX`` (unsigned verso ``I2v``).
+- **Catchword**: ``hoc``.
+- **Marginalia**:
+  - ``[#f_0085_m1]_`` (left margin beside lines 24–25, Apollonius *Conica* I.21): ``21. primi conic.``
+- **Continuity**: Opens ``metrum`` completing ``semidia-`` from folio ``0084`` (p. 67); continues the proof of **Prop. VII** (*Ungula cylindrica*), ending ``quia quadratum CE,`` (continued by ``hoc est ipsum IF`` on folio ``0086``, p. 69).
+- **Diplomatic readings**:
+  - Line 13: printed ``vtpote æquales vnitertiæ B A`` preserved verbatim as ``vnitertiae`` (matching ``prop_07/la.rst``; likely a 1678 compositorial slip for ``vni rectae``).
+  - Preserved grave accents (``Deindè``, ``tantùm``, ``verùm``, ``idcircò``, ``tùm``) and capitalized ``Itaque`` after semicolon.

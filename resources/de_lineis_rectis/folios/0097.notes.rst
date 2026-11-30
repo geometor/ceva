@@ -1,0 +1,31 @@
+Folio 0097 (Page 80, Sig. K4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0096.rst``): Page 79 (sig. ``K4r``) — ends mid-sentence ``axis verò sit`` (catchword ``recta``).
+- **Current Folio** (``0097.rst``): Page 80 (running header ``80   APPENDIX``, unsigned verso ``K4v``, catchword ``cy-``). Concludes **Prop. XV** (Torricelli-style infinite hyperbolic solid via concentric cylindrical shells), introduces ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_16``, and sets out **Prop. XVI** (*Center of gravity of the infinitely long hyperbolic plane*, ``Tab. 10, Fig. 83``) up to ``dempto ex eo``.
+- **Following Folio** (``0098.rst``): Page 81 (sig. ``L1r``, printed ``L``) — completes the hyphenated catchword ``cylindro GI...``, finishes Prop. XVI, and opens the closing *Scholium de Methodo Indiuisibilium*.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Left margin beside Prop. XV line 4 (``DCI, DRN, D✠P``): ``22. ſecundi / conic.`` (Apollonius, *Conics* II.22 [asymptote rectangle invariance]).
+- Left margin beside Prop. XV lines 7–10: ``5. primi E- / uang. Tor- / ricellij de / ſphæra &c.`` (Evangelista Torricelli, *De sphaera et solidis sphaeralibus* I.5, in *Opera geometrica*, 1644).
+- Left margin beside lines 1–2 of Prop. XVI proof: ``tab. 10. / fig. 83.``
+
+Graphics & Ornaments
+--------------------
+
+- Two-line Roman drop-cap ``Q`` in ``QVoniam`` at the opening of the Prop. XVI proof.
+- The accompanying copperplate diagram ``Tab. 10, Fig. 83`` is physically engraved on folio ``0121`` (`Tabula X`). The ``0121.g83.svg`` / ``0121.g83.png`` ``.. picture::`` directives are co-located here at the head of Prop. XVI for unit parity with ``docsrc/de_lineis_rectis/appendix_geometrica/prop_16/la.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Typographic Cross Letter ``✠``**: Preserved verbatim in ``:g:`D✠P``` and ``:g:`✠Z``` (Ludovico Monza's Maltese cross / obelus used *in supplementum literarum*, as explained on p. 83 / ``0100.rst``).
+- **Typographic Variant Note**: In the closing line of Prop. XV, the scan prints ``cum cylindro G L I B,`` whereas ``prop_15/la.rst`` writes ``:g:`GI```? Wait—no, ``prop_15/la.rst`` line 41 preserves ``:g:`GLIB```, matching the scan!
+- **Enunciation Typo Fix**: Ensure the enunciation of Prop. XVI has balanced italics around ``:g:`` roles matching ``prop_16/la.rst``.
+- **Expanded Abbreviations & Regularizations**: ``itemq;`` → ``itemque``, ``eiuſq;`` → ``eiusque``, ``ſ`` → ``s``, ``æ`` → ``ae``.
+- **Cross-Folio Boundary**: Opens mid-sentence ``recta DC...`` and ends mid-sentence ``dempto ex eo`` with hyphenated catchword ``cy-``, continuing into ``cylindro GI`` on ``0098.rst``.

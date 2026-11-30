@@ -1,0 +1,13 @@
+Folio 0078 (Page 61, Sig. H3r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head / Title**: Opening display title ``APPENDIX / GEOMETRICA.`` with page number ``61`` at top right (unsigned recto ``H3r``).
+- **Catchword**: Hyphenated catchword ``pro-`` at bottom right (continuing to ``proportionem`` on folio ``0079``, p. 62).
+- **Marginalia**:
+  - ``[#f_0078_m1]_`` (right margin beside lines 1–2 of the proof): ``tab. 8. fig. 68.``
+- **Graphics & typography**:
+  - 4-line ornate foliate woodcut initial ``S`` in ``SIT`` (``Sit``).
+  - Copperplate figure ``0117.g68.{svg,png}`` (Tab. VIII, Fig. 68) preserved from ``appendix_geometrica/prop_01/la.rst``.
+- **Scan artifacts**: Cropped line-end fragments of the facing verso (p. 60, folio ``0077``) appear along the far left border of the image; excluded from transcription.
+- **Continuity**: Opens the **Appendix Geometrica** with **Prop. I (Theor. I)**, ending mid-phrase ``habet etiam minorem`` (catchword ``pro-``, completed by ``proportionem`` on folio ``0079``, p. 62).
+- **Orthography & grammar**: Preserved 1678 printed ``excitetur ... perpendiculares`` (singular verb with plural subject) and grave accents (``deindè``, ``quòque``, ``adeò``, ``verò``, ``à``, ``facilè``, ``multò``).

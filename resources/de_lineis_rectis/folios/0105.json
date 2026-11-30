@@ -1,0 +1,149 @@
+{
+  "folio": "0105",
+  "page": "Tab. II",
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0105.g0.png",
+      "svg_file": "",
+      "type": "plate_sheet",
+      "size": [
+        970,
+        1310
+      ],
+      "caption": "1678 folding copperplate Tabula II (Figs. 13–24): Liber Primus Props. X–XXI & Cossic Fig. 23"
+    },
+    {
+      "id": "g13",
+      "file": "0105.g13.png",
+      "svg_file": "0105.g13.svg",
+      "type": "diagram",
+      "size": [
+        320,
+        320
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 13: Lemma V parallel-line construction"
+    },
+    {
+      "id": "g14",
+      "file": "0105.g14.png",
+      "svg_file": "0105.g14.svg",
+      "type": "diagram",
+      "size": [
+        260,
+        325
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 14: Lemma V auxiliary triangle"
+    },
+    {
+      "id": "g15",
+      "file": "0105.g15.png",
+      "svg_file": "0105.g15.svg",
+      "type": "diagram",
+      "size": [
+        290,
+        320
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 15: Element III combinatorial cases"
+    },
+    {
+      "id": "g16",
+      "file": "0105.g16.png",
+      "svg_file": "0105.g16.svg",
+      "type": "diagram",
+      "size": [
+        315,
+        305
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 16: First pyramid theorem of Element III"
+    },
+    {
+      "id": "g17",
+      "file": "0105.g17.png",
+      "svg_file": "0105.g17.svg",
+      "type": "diagram",
+      "size": [
+        310,
+        290
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 17: Secant ratio in Element III"
+    },
+    {
+      "id": "g18",
+      "file": "0105.g18.png",
+      "svg_file": "0105.g18.svg",
+      "type": "diagram",
+      "size": [
+        335,
+        285
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 18: Element IV crossed lines"
+    },
+    {
+      "id": "g19",
+      "file": "0105.g19.png",
+      "svg_file": "0105.g19.svg",
+      "type": "diagram",
+      "size": [
+        305,
+        310
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 19: Projective folding equivalence of Elements III and IV"
+    },
+    {
+      "id": "g20",
+      "file": "0105.g20.png",
+      "svg_file": "0105.g20.svg",
+      "type": "diagram",
+      "size": [
+        305,
+        295
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 20: First pyramid ratio of Element IV"
+    },
+    {
+      "id": "g21",
+      "file": "0105.g21.png",
+      "svg_file": "0105.g21.svg",
+      "type": "diagram",
+      "size": [
+        310,
+        300
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 21: Second pyramid ratio of Element IV"
+    },
+    {
+      "id": "g22",
+      "file": "0105.g22.png",
+      "svg_file": "0105.g22.svg",
+      "type": "diagram",
+      "size": [
+        320,
+        300
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 22: Element V quadrilateral cases"
+    },
+    {
+      "id": "g23",
+      "file": "0105.g23.png",
+      "svg_file": "0105.g23.svg",
+      "type": "diagram",
+      "size": [
+        320,
+        295
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 23: Case XIX algebraic solution with cossic notation"
+    },
+    {
+      "id": "g24",
+      "file": "0105.g24.png",
+      "svg_file": "0105.g24.svg",
+      "type": "diagram",
+      "size": [
+        295,
+        325
+      ],
+      "caption": "1678 copperplate Tabula II Fig. 24: Interior cevian AK cut by chord DB at L"
+    }
+  ]
+}

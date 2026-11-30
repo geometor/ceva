@@ -1,0 +1,26 @@
+Folio 0059 (Page 42, Sig. F1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0058.rst``): Page 41 (sig. ``F``) — opens Prop. VI enunciation, ending ``...ad angulos basi*`` (catchword ``adia-``).
+- **Current Folio** (``0059.rst``): Page 42 (running header ``42   STATICÆ CONSTRUCTIONIS``, unsigned verso ``F1v``, catchword ``cuius``). Completes the enunciation of **Propositio VI. Theor. VI.** (``prop_06``) and develops the main parallel-transversal proof.
+- **Following Folio** (``0060.rst``): Page 43 (sig. ``F 2``) — continues mid-sentence ``cuius grauia FIA, & centrum K...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0059_m1]_`` (left margin beside ``SIT triangulum DAG...``): ``tab. 5. fig. 42.``
+
+Plates & Ornaments
+------------------
+
+- Ornamental 2-line Roman drop-cap ``S`` in ``SIT`` at the opening of the Prop. VI proof.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- Preserved 1678 printer typo ``AKFB`` as ``:g:`AKFB` [:g:`AKFE`]`` (matching ``prop_06/la.rst``).
+- Note on paragraph 2, line 5: the 1678 print reads ``& DA ad AE. Pariterque in primo elemento,`` (with a period after ``AE`` and capital ``P`` in ``Pariterque``, whereas ``prop_06/la.rst`` uses a comma and lowercase ``p``). Preserved the 1678 scan reading.
+- Cross-folio continuity: opens mid-sentence ``*adiacentes, ...*`` (continuing ``basi*`` from ``0058.rst``) and ends mid-sentence ``Pariterque in primo elemento,`` (catchword ``cuius``), joining directly to ``cuius grauia FIA`` on ``0060.rst``.

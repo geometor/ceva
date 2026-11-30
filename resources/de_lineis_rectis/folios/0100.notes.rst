@@ -1,0 +1,30 @@
+Folio 0100 (Page 83, Sig. L2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0099.rst``): Page 82 (sig. ``L1v``) — ends mid-sentence ``interceptum, quod*`` (catchword ``pars``).
+- **Current Folio** (``0100.rst``): Page 83 (running header ``GEOMETRICA.   83``, unsigned recto ``L2r``, no catchword). Concludes the **Scholium** with Ceva's methodological warning on indivisibles, prints the display colophon heading ``F I N I S.``, sets out the complete 21-entry **Errata & Correctiones** table beneath a horizontal typographic border rule, and closes at the foot of the page with printer Ludovico Monza's crucial typographic notice on using ``✠`` both for algebraic addition (``+``) and as a supplemental diagram letter.
+- **Following Folio** (``0101.rst``): Page 84 (sig. ``L2v``) — Imprimatur approvals, woodcut printer's device, and Milan 1678 colophon.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- Horizontal typographic fleuron/border rule separating ``F I N I S.`` from the *Errata* table.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Errata Table Verification (1678 Scan)**: Every single row (21 entries across pp. 4–75) was visually verified directly against ``0100.png``:
+  - Row 11 (``Pag. 32, lin. 33``): Scan prints ``℞ ad ✠`` → ``℞ ad X`` (using crossed-R ``℞`` and Maltese cross ``✠``).
+  - Row 15 (``Pag. 42, vltima``): Preserves ``. Pariterq;`` → ``, pariterq;`` verbatim (including the ``-q;`` abbreviation inside the Errata table).
+  - Row 19 (``Pag. 51, in marg.``): Corrects ``tab. 1. fig. 5.`` to ``tab. 7. fig. 57.`` (referring to the incenter concurrency diagram on Tabula VII).
+  - Row 21 (``Pag. 75, vltima``): Corrects ``circuli`` to ``circulos`` at the foot of p. 75 (folio ``0092``).
+- **Printer's Note on ``+`` and ``✠``**: Directly below the Errata table, Monza's 3-line note explains that lacking an adequate ``+`` sort in his fount, he substituted the Maltese cross ``✠`` (*etsi non vsitato ✠*) both to express algebraic addition (*plus more algebrico*) and frequently as a supplemental geometric letter (*in supplementum literarum*, visible on Tab. III Figs. 29–30, Tab. IV Figs. 33–34 & 36, Tab. IX Fig. 77, and Appendix Props. XV–XVI).
+- **Orthographic Regularizations**: Long-s ``ſ`` → ``s``, ligature ``æ`` → ``ae``; the italic heading ``Pag. / lin. / Errata. / Correctiones.`` and ``in marg.`` / ``prima`` / ``vltima`` entries are preserved faithfully.

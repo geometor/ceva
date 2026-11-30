@@ -1,0 +1,29 @@
+:folio: 0103
+:page: Tab. I
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula I (Figs. 1–12)
+:language: la
+:kind: plate
+:status: ok
+
+**I**
+
+.. picture:: 0103.g0.png
+   :alt: 1678 folding copperplate Tabula I (Figs. 1–12): Liber Primus Axioms, Elements I–V & Caravaggio
+
+*Tabula I aenea plicatilis* (`fol. 0103r`; verso ``0104`` vacuum). Signatura tabulae incisa: **I**. Figurae duodecim in quatuor ordines dispositae:
+
+- **Fig. 1** (``0103.g1``): Weighted balance and fulcrum (*Axiomata / Lemmata I–II*).
+- **Fig. 2** (``0103.g2``): Lever with compound weights (*Axiomata / Lemmata*).
+- **Fig. 3** (``0103.g3``): Straight lever ``AFKB`` (*Lemma II*).
+- **Fig. 4** (``0103.g4``): Elementum I — Menelaus sector transversal (*Lib. I, Elem. I*).
+- **Fig. 5** (``0103.g5``): Elementum II — Interior Ceva concurrency (*Lib. I, Elem. II*).
+- **Fig. 6** (``0103.g6``): Elementum III — Exterior concurrency & negative weight Scholium (*Lib. I, Elem. III*).
+- **Fig. 7** (``0103.g7``): Elementum IV — Crossed bowtie configuration (*Lib. I, Elem. IV*).
+- **Fig. 8** (``0103.g8``): Elementum V — Quadrilateral & 3D skew corollary (*Lib. I, Elem. V*).
+- **Fig. 9** (``0103.g9``): Lemma III — Ratio construction on straight line ``ABC`` (*Lib. I, Lemma III*).
+- **Fig. 10** (``0103.g10``): Caravaggio Jr. pure Euclidean concurrency proof (*Lib. I, Prop. VI*).
+- **Fig. 11** (``0103.g11``): Triangle area comparison (*Lib. I, Prop. VI*).
+- **Fig. 12** (``0103.g12``): Pyramid / interior triangle ratio theorem (*Lib. I, Prop. VI / Schol.*).

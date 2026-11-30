@@ -1,0 +1,21 @@
+Folio 0121 (Tabula X, Figs. 78–85) — Plate Calibration & Lettering Notes
+=========================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet (``0121.png`` recto; blank verso ``0122.png``), plate crop ``0121.g0.png`` (`995×1365` px).
+- **Engraved Plate Heading**: Roman numeral **·X·** centered at top inside the double-ruled plate border.
+- **Asset Coverage**: Full sheet ``0121.g0.png`` plus all 8 individual figure crops ``0121.g78.png``–``0121.g85.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0121.g78.svg``–``0121.g85.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 78** (engraved ``78``, row 1 left; ``0121.g78.{png,svg}``, `320×350`): Hyperbolic conoid ``RFQ`` inscribed inside asymptotic cone ``BAC``; labels ``B, E, F, D, N, M, L, K, G, H, I, A, R, O, S, P, Q, C``.
+- **Fig. 79** (engraved ``79``, row 1 center; ``0121.g79.{png,svg}``, `290×345`): Hyperbolic conoid ``ACE`` inside conical frustum ``ABDE`` (with apex above ``C``); labels ``B, C, D, I, L, K, P, O, H, N, A, F, E``.
+- **Fig. 80** (engraved ``80``, row 1 right; ``0121.g80.{png,svg}``, `330×345`): Hemisphere ``ABC`` inside cylinder ``AD`` and cone ``EFD``; labels ``D, C, N, M, Q, P, L, O, F, K, I, H, E, A`` (note ``E`` at bottom-left and ``B`` at mid-left equator are lightly inked/clipped near the left vertical border of the cylinder).
+- **Fig. 81** (``0121.g81.{png,svg}``, `495×300`, row 2 left): Parabolic conoid ``ABC`` rotated horizontally with inscribed triangle ``ABC``; labels ``C, K, I, H, D, E, B, G, A, F``. Inspection of both ``0121.g0.png`` and ``0121.g81.png`` shows that the engraved figure number ``81`` at upper left (above ``C``) is extremely faint/abraded in the impression (a ghosted ``81`` smudge), and the top-left corner ``C`` is partially worn.
+- **Fig. 82** (engraved ``82``, row 2 right; ``0121.g82.{png,svg}``, `470×360`): Four-quadrant conjugate hyperbolas around asymptote cross ``FC`` / ``EK``; labels ``G, F, L, M, O, I, E, D, R, T, K, Q, V, N, M, S, Z, B, C, I, X`` with a boxed ``[K]`` engraved directly below the vertical arm (note right-hand ``K`` at the tip of the horizontal asymptote is faintly inked).
+- **Fig. 83** (engraved ``83``, row 3; ``0121.g83.{png,svg}``, `870×280`): Infinite hyperbolic plane ``BECMA`` balanced on axis ``AE`` / ``GC``; labels ``E, F, G, D, C, M, B, A`` (with ``C`` far to the right along the horizontal asymptote).
+- **Fig. 84** (engraved ``84``, row 4 center; ``0121.g84.{png,svg}``, `445×350`): Sphere/circle ``ACBD`` with perpendicular chords ``EF``, ``GH`` and triangle ``ABE``; labels ``C, E, G, A, I, B, D, F, H``.
+- **Fig. 85** (engraved ``85``, row 4 right; ``0121.g85.{png,svg}``, `295×370`): Optical rangefinder diagram illustrating the *Scholium* to Book II Prop. XXI (pp. 59–60); lightly engraved lines on the lower-right plate edge with visible letters ``C, M, L, E`` and faint ticks at bottom.

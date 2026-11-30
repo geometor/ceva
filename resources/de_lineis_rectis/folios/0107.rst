@@ -1,0 +1,24 @@
+:folio: 0107
+:page: Tab. III
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula III (Figs. 25–31)
+:language: la
+:kind: plate
+:status: ok
+
+**III**
+
+.. picture:: 0107.g0.png
+   :alt: 1678 folding copperplate Tabula III (Figs. 25–31): Liber Primus 3D Skew Quadrilaterals & Pyramids
+
+*Tabula III aenea plicatilis* (`fol. 0107r`; verso ``0108`` vacuum). Signatura tabulae incisa: **III**. Figurae septem in tres ordines dispositae:
+
+- **Fig. 25** (``0107.g25``): Skew quadrilateral projection I (*Lib. I*).
+- **Fig. 26** (``0107.g26``): Skew quadrilateral projection II (*Lib. I*).
+- **Fig. 27** (``0107.g27``): Skew quadrilateral projection III (*Lib. I*).
+- **Fig. 28** (``0107.g28``): 3D Tetrahedron seven-line concurrency (*Lib. I, Prop. XXIII*).
+- **Fig. 29** (``0107.g29``): Quadrangular pyramid five-line concurrency (*Lib. I, Prop. XXIV*).
+- **Fig. 30** (``0107.g30``): Truncated triangular pyramid (frustum) concurrency (*Lib. I, Prop. XXV*).
+- **Fig. 31** (``0107.g31``): Double opposite pyramid (bipyramid) concurrency (*Lib. I, Prop. XXVI*).

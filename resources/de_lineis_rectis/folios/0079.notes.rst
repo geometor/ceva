@@ -1,0 +1,10 @@
+Folio 0079 (Page 62, Sig. H3v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``62   APPENDIX`` (unsigned verso ``H3v``).
+- **Catchword**: ``PROP.``.
+- **Marginalia**:
+  - ``[#f_0079_m1]_`` (left margin beside lines 1–2, citing Ptolemy's *Almagest* chord inequality): ``Almag.`` (italic in 1678; converted from inline parenthetical in ``prop_01/la.rst``).
+- **Ornaments**: Centered horizontal row of 5 typographic printer's fleurons below Part III closing **Prop. I**.
+- **Continuity**: Opens ``proportionem`` (resolving catchword ``pro-`` from folio ``0078``, p. 61) and completes Parts I–III of **Prop. I** ahead of **Prop. II** on folio ``0080`` (p. 63).
+- **Diplomatic readings**: Preserved printed ``maiorem enim proportionem`` (Part I, line 6), ``Verùm`` (capitalized after semicolon in Part II, line 6), and ``Demùm`` / ``proximè``.

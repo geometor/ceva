@@ -1,0 +1,28 @@
+:folio: 0092
+:page: 75
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_10
+:title: Appendix Geometrica · Prop. X End & Prop. XI Start (p. 75)
+:language: la
+:kind: body
+:status: ok
+
+cylindrorum :g:`LH`, :g:`CD`; & duo coni :g:`SGH`, :g:`LGK` tertia pars sunt simul accepti cylindri :g:`LH`; Tympanum igitur praedictum aequale erit tertiae parti cylindri :g:`LH`, vnà cum differentia cylindrorum :g:`CD`, :g:`LH`; & ideò excessus, quo cylindrus :g:`CD` superat aggregatum tertiae partis cylindri :g:`LH`, & differentiae cylindrorum :g:`CD`, :g:`LH`, qui excessus est :math:`\frac{2}{3}` cylindri :g:`LH`, aequalis erit annulo hyperbolico :g:`CBA`, :g:`DFE`, quod &c.
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_11
+
+.. picture:: 0121.g78.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 78: Appendix Prop. XI
+
+.. picture:: 0121.g78.png
+   :alt: 1678 copperplate Tabula X Fig. 78: Hyperbolic conoid RFQ inside asymptotic cone ABC
+
+**PROP. XI. THEOR. XI.**
+
+*Portio conoidis hyperbolici, aequalis est cono portionem conoidis continenti, demptis duobus solidis, quorum alterum est conus, cuius axis aequatur dimidio transuersi lateris genitricis hyperbolae, basis verò est sectio dicti coni continentis contingens portionem, eiusque basi aequidistans; aliud verò solidum cylindrus est, cuius basis est illa dempti coni, & axis idem conoidis.*
+
+Sit conoides hyperbolicum, cuius sectio per axem :g:`FS` sit hyperbole :g:`RFQ` [#f_0092_m1]_; sed coni continentis sit sectio per eundem axem triangulum :g:`ABC`; erunt igitur lineae :g:`BA`, :g:`BC` asymptoti, & :g:`FB` semilatus transuersum eiusdem hyperbolae :g:`RFQ`. Sit deindè planum contingens conoides in :g:`F` (quod aequidistans erit plano basis conoidis) & propterea sectio, quae fit in cono :g:`ABC` circulus erit, cuius diameter linea :g:`ED`, & centrum :g:`F`. Concepto denique in eadem hac basi cylindro, cuius parallelogrammum per axem :g:`FS` sit :g:`EOPD`. Dico conoides :g:`RFQ` aequale esse cono :g:`ABC`, demptis cono :g:`EBD`, cylindroque :g:`EP`. Sumatur in axe :g:`FS` quodlibet punctum :g:`K`, per quod planum agatur aequidistans plano contingenti conoides in :g:`F`, ita vt secet conum conoides continentem, cylindrum, & conoides ipsum; eruntque sectiones circuli, quorum diametri erunt lineae :g:`NI`, :g:`LG`, :g:`MH`. Itaque quia [#f_0092_m2]_ rectangulum :g:`AQC`, hoc est quadratum :g:`FD`, imò ipsum :g:`SP`, vnà cum quadrato :g:`SQ` aequale est quadrato :g:`SC`; item quia rectangulum :g:`NHI`, hoc est quadratum :g:`FD`, videlicet ipsum :g:`KG`, vnà cum quadrato :g:`KH`, aequale est quadrato :g:`KI`; & denique, cum quadratum :g:`FD` aequale sit sibi ipsi, constat quadrata omnia, imò omnes circuli, quorum diametri :g:`AC`, :g:`NI`, :g:`ED` &c. frusti :g:`AEDC` coni
+
+.. [#f_0092_m1] *Marginalis*: tab. 10. fig. 78.
+.. [#f_0092_m2] *Marginalis*: 10. secundi conic.

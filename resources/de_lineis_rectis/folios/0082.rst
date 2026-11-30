@@ -1,0 +1,29 @@
+:folio: 0082
+:page: 65
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_03
+:title: Appendix Geometrica · Prop. III End & Prop. IV Start (p. 65)
+:language: la
+:kind: body
+:status: ok
+
+partes erit; quare etiam circumferentia :g:`CKA` ad semiperipheriam circuli eiusdem arcus erit, vt 2 ad 3; imò vt 8 ad 12; at inuertendo eadem semiperipheria ad eundem arcum erit, vt 12 ad 8; verùm arcus :g:`HKA` ad eandem semiperipheriam fuit, vt 9 ad 12; ergo ex aequali arcus :g:`HKA` ad arcum :g:`CKA` erit vt 9 ad 8; indè per conuersionem rationis, & conuertendo erit differentia ipsorum, nimirùm arcus :g:`CH` ad arcum :g:`CKA`, vt 1 ad 8; idem verò arcus :g:`CKA` ad semiperipheriam eiusdem circuli, cuius arcus est :g:`HC` ad hunc est, vt 8 ad 12; ergo rursus ex aequali erit arcus :g:`HC` ad semiperipheriam circuli, vt 1 ad 12.
+
+Et in secundo casu, quia ponitur quadratum ex :g:`DA` ad ipsum ex :g:`AE` esse vt 1 ad 4, erit & arcus :g:`HKA` ad semiperipheriam ipsius circuli, vt 1 ad 4; est autem angulus :g:`AEC` tertia pars duorum rectorum, hoc est circumferentia :g:`AHC` ad semiperipheriam eiusdem circuli est vt 1 ad 3, vel vt :math:`1\frac{1}{3}` ad 4; ergo inuertendo dicta semiperipheria ad eiusdem arcum :g:`AHC` erit vt 4 ad :math:`1\frac{1}{3}`; ideoque ex aequali arcus :g:`HKA` ad arcum :g:`AHC` erit vt 1 ad :math:`1\frac{1}{3}`; quare :g:`AKH` ad :g:`HC` erit vt 1 ad :math:`\frac{1}{3}`; est autem semiperipheria circuli, cuius arcus :g:`AKH` ad hunc ipsum arcum, vt 4 ad 1; ergo rursus ex aequali semiperipheria ad hunc eundem arcum erit vt 4 ad :math:`\frac{1}{3}`, seu vt 12 ad 1, quod &c.
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_04
+
+.. picture:: 0117.g71.svg
+   :alt: Calibrated interactive SVG of Hippocrates Lune on Isosceles Right Triangle (Tab. VIII Fig. 71)
+
+.. picture:: 0117.g71.png
+   :alt: 1678 copperplate Tabula VIII Fig. 71: Hippocrates Lune equal to isosceles right triangle ABC
+
+**PROP. IV. THEOR. IV.**
+
+*Si in vno oppositorum semicirculorum eiusdem circuli duo inscripti quadrati latera applicentur, fiatque in reliquo semicirculo arcus, cuius dicta latera sint radij; triangulum rectangulum isosceles, quod ab istis applicatis & diametro constituitur, spatio inter conuexam, & concauam peripheriam interiecto aequale erit.*
+
+Sit circulus :g:`ABCD <circle_AC>`, atque :g:`AB`, :g:`BC` sint latera inscripti quadrati semicirculo :g:`ABC` applicata, itaut ex his, & diametro :g:`AC` constet triangulum :g:`ABC` rectangulum isosceles [#f_0082_m1]_; tùm verò centro :g:`B`, interuallo :g:`BA`, vel ipsi aequali :g:`BC` arcus :g:`ADC <arc_ADC>` describatur intra alium semicirculum :g:`ADC <arc_ADC>`. Dico triangulum :g:`ABC` aequale esse menisco :g:`D`, ei nimirum spatio, quod inter concauam peripheriam suppositi circuli, & conuexam descripti arcus
+
+.. [#f_0082_m1] *Marginalis*: tab. 8. fig. 71.

@@ -1,0 +1,27 @@
+:folio: 0036
+:page: 19
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_12
+:title: Page 19 (fol. 0036) — Prop. XII Cases II–VI
+:language: la
+:kind: body
+:status: ok
+
+II. In inferiori figura eiusdem tertij elementi dentur tres rationes :g:`CD` ad :g:`DE`, vt 7 ad 4; :g:`CB` ad :g:`BA`, vt 2 ad 4; & :g:`DG` ad :g:`GF`, vt 5 ad 11, oportet reliquas duas rationes :g:`AF` ad :g:`FE`, & :g:`EG` ad :g:`GB` aperire.
+
+Componitur proportio :g:`EA` ad :g:`EF`, ponderis nempè :g:`F` ad :g:`A` ex proportionibus ponderum :g:`F` ad :g:`D` ad :g:`C` ad :g:`A`; rectarum videlicet :g:`DG` ad :g:`GF`, :g:`EC` ad :g:`ED`, & :g:`AB` ad :g:`BC`; ex rationibus nimirum 5 ad 11 ad 4 ad 2; quare :g:`EA` ad :g:`EF` est vt 5 ad 2, diuidendoque, erit :g:`AF` ad :g:`FE`, vt 3 ad 2.
+
+Rursus :g:`EB` ad :g:`EG`, hoc est pondus :g:`G` ad :g:`B` componitur ex proportionibus ponderum :g:`G` ad :g:`D` ad :g:`C` ad :g:`B`, rectarum videlicet :g:`DF` ad :g:`FG`, :g:`EC` ad :g:`ED`, & :g:`AB` ad :g:`AC`; imò ex rationibus 16 ad 11 ad 4 ad 6; itaque :g:`EB` ad :g:`EG` est vt 16 ad 6, & diuidendo :g:`BG` ad :g:`GE`, erit vt 10 ad 6.
+
+III. Quòd si datae tres rationes fuerint :g:`AF` ad :g:`FE`, vt 7 ad 4, :g:`AB` ad :g:`BC`, vt 2 ad 4, & :g:`FG` ad :g:`GD`, vt 5 ad 11, eodem prorsus modo ostendemus :g:`CD` ad :g:`DE`, vt 3 ad 2, & :g:`BG` ad :g:`GE`, vt 5 ad 3.
+
+IV. Dentur tres rationes :g:`BG` ad :g:`GE`, vt 8 ad 15; :g:`CD` ad :g:`DE`, vt 5 ad 7; & :g:`FG` ad :g:`GD`, vt 12 ad 11; debemus reliquas duas patefacere, hoc est :g:`AF` ad :g:`FE`, & :g:`AB` ad :g:`BC`. [#f_0036_m1]_
+
+Recta :g:`AC` ad :g:`AB`, pondus videlicet :g:`B` ad :g:`C`, componitur ex rationibus ponderum :g:`B` ad :g:`G` ad :g:`F` ad :g:`C`, rectarum scilicet :g:`EG` ad :g:`EB`, :g:`FD` ad :g:`FG`, & :g:`CE` ad :g:`ED`; imò ex rationibus 15 ad 23 ad 12 ad 7; ergo :g:`AC` ad :g:`AB` est vt 15 ad 7, diuidendo verò est :g:`CB` ad :g:`BA`, vt 8 ad 7. Iam datis tribus proportionibus :g:`ED` ad :g:`DC`, vt 7 ad 5; :g:`FG` ad :g:`GD`, vt 12 ad 11; & :g:`CB` ad :g:`BA`, vt 8 ad 7; eo modo quo vsi sumus in prima parte secundi casus huius problematis, deprehendemus :g:`AF` ad :g:`FE` esse vt 3 ad 8.
+
+V. Si verò cognitae rationes erunt :g:`BG` ad :g:`GE`, vt 8 ad 15; :g:`AF` ad :g:`FE`, vt 5 ad 7; & :g:`DG` ad :g:`GF`, vt 12 ad 11; ostendemus similiter :g:`AB` ad :g:`BC` esse vt 8 ad 7; & :g:`CD` ad :g:`DE`, vt 3 ad 8.
+
+VI. Habitis tribus rationibus :g:`EG` ad :g:`GB` aequalitatis, :g:`FG` ad :g:`GD`, vt 7 ad 3; & :g:`AB` ad :g:`BC`, vt 3 ad 2, debemus reperire reliquas duas :g:`AF` ad :g:`FE`, & :g:`CD` ad :g:`DE`. Componitur :g:`EC` ad :g:`ED`, pondus videlicet :g:`D` ad :g:`C` ex rationibus ponderum :g:`D` ad :g:`G` ad :g:`B` ad :g:`C`, imò ex rationibus 7 ad 10 ad 5 ad 3; ergo :g:`EC` ad :g:`ED`, est vt 7 ad 3, at diuidendo :g:`CD` ad :g:`DE`, vt 4 ad 3; itaque datis tribus rationibus :g:`BG` ad :g:`GE` aequalitatis, :g:`CD` ad :g:`DE`, vt 4 ad 3; & :g:`FG` ad :g:`GD`, vt
+
+.. [#f_0036_m1] *Marginalis (1678, p. 19)*: tab. 1. fig. 6.

@@ -1,0 +1,21 @@
+Folio 0113 (Tabula VI, Figs. 47–54) — Plate Calibration & Lettering Notes
+==========================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet (``0113.png`` recto; blank verso ``0114.png``), plate crop ``0113.g0.png`` (`990×1360` px).
+- **Engraved Plate Heading**: Roman numeral **·VI·** centered at top inside the double-ruled plate border.
+- **Asset Coverage**: Full sheet ``0113.g0.png`` plus all 8 individual figure crops ``0113.g47.png``–``0113.g54.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0113.g47.svg``–``0113.g54.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 47** (engraved ``47``, row 1 col 1; ``0113.g47.{png,svg}``, `300×540`): Tall triangle ``BAC`` circumscribed about an ellipse touching at ``F, E, D``, with auxiliary tangent ``BK`` and interior points ``I, L, G, N, K`` (note ``K`` appears both on the right tangent and inside on chord ``DE``).
+- **Fig. 48** (engraved ``48``, row 1 col 2; ``0113.g48.{png,svg}``, `300×535`): Tall triangle ``BAO`` circumscribed about an ellipse touching at ``F, E, R``, with side point ``C`` and interior points ``I, G, L, P, K, D, M, N, Q``.
+- **Fig. 49** (engraved ``49``, row 1 col 3; ``0113.g49.{png,svg}``, `355×550`): Tall triangle ``BAC`` around an ellipse touching at ``F, E, D``, with interior points ``I, G, L, P, Q, K, M, N, R``.
+- **Fig. 50** (engraved ``50``, row 2 left; ``0113.g50.{png,svg}``, `305×355`): Three tangents ``AG``, ``GC``, ``AC`` to a parabola, with points ``F, E, D, H, B, j`` (lowercase ``j`` below ``A H``).
+- **Fig. 51** (engraved ``51``, row 2 center; ``0113.g51.{png,svg}``, `290×280`): Hyperbola/conic arc ``AB`` with tangents ``CA``, ``CB`` and transversal ``EF`` meeting ``CD`` at ``D``.
+- **Fig. 52** (engraved ``52``, row 2–3 right; ``0113.g52.{png,svg}``, `345×745`): Tall triangle ``EKL`` around an ellipse touching at ``A, C, I``, with upper chord ``FD`` and interior points ``N, B, G, M``.
+- **Fig. 53** (engraved ``53``, row 3 left; ``0113.g53.{png,svg}``, `290×425`): Ellipse/circle with center ``C`` and exterior secants/tangents ``EDB``, ``FDA`` through ``A, B``.
+- **Fig. 54** (engraved ``54``, row 3 center; ``0113.g54.{png,svg}``, `315×575`): Tall triangle ``EFD`` circumscribed about an ellipse touching at ``A, C, B``, with center ``G``.

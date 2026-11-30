@@ -1,0 +1,32 @@
+Folio 0027 (Page 10, Unsigned B1v) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0026.rst``): Page ``9`` (sig. ``B``) — ends mid-word ``semper se-`` (catchword ``quitur``).
+- **Current Folio** (``0027.rst``): Printed page ``10`` (running header ``10   STATICÆ CONSTRVCTIONIS``, unsigned verso ``B1v``, catchword ``factum``). Completes **Proposition VI** *Scholium* with Pietro Paolo Caravaggio Jr.'s pure Euclidean parallel-line demonstration of Case I (``liber_primus/prop_06``), then introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_07`` and opens **Proposition VII (Theorem I)** relating segment ratios to pyramid ratios, ending mid-sentence at ``vt parallelepipedum``.
+- **Following Folio** (``0028.rst``): Page ``11`` (sig. ``B 2``) — continues directly with ``factum ex rectangulo``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Left margin beside lines 1–3 of Caravaggio Jr.'s proof (*Ducatur GH...*), anchored as ``[#f_0027_m1]_``: ``tab. 1. fig. 9`` with the ``9`` struck through in contemporary ink and corrected to ``10`` below.
+- Left margin beside lines 1–2 of Prop. VII proof (*Quoniam ratio ponderis...*), anchored as ``[#f_0027_m2]_``: ``tab. 1. fig. 12``. (Note: ``docsrc/.../prop_07/la.rst`` mistakenly assumed the print said ``fig. 10`` and emended it to ``fig. 12``, whereas the 1678 scan already prints ``fig. 12``.)
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initials**: 2-line Roman display initial ``D`` in ``DVcatur`` (Caravaggio proof); 2-line Roman display initial ``Q`` in ``QVoniam`` (Prop. VII proof).
+- **Tabula I References**: ``0103.g11`` and ``0103.g12`` (Tab. I Figs. 11–12) embedded at the top of the ``prop_07`` unit segment.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned verso (inferred ``B1v``); catchword ``factum`` at bottom right anticipating ``factum ex rectangulo`` on ``0028.rst``.
+- **Unit Split (``prop_06`` → ``prop_07``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_07`` inserted directly before ``PROP. VII. THEOR. I.``.
+- **Compositor Slips & Orthography**:
+  - Normalized drop-cap ``DVcatur`` → ``Ducatur`` and ``QVoniam`` → ``Quoniam`` (the 1678 compositor set uppercase ``V`` after the display initials ``D`` and ``Q``).
+  - Preserved 1678 spelling ``paralella`` (Caravaggio proof, line 1) and unpunctuated ``C ad B ad E ad D`` (Prop. VII proof, line 2).
+  - Verified fractions ``20/3`` and ``25/3`` in Caravaggio's proof.
+- **Cross-Folio Boundary**: Opens with ``*quitur`` completing ``se-*`` from ``0026.rst`` as ``sequitur``; ends mid-sentence ``vt parallelepipedum`` (catchword ``factum``), joining ``factum ex rectangulo`` on ``0028.rst``.

@@ -1,0 +1,32 @@
+Folio 0015 (Page [prooem. 1], Unsigned ✠3v) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0014.rst``): Page ``[ded. 3]`` (``✠3r``) — closes the *Epistola Dedicatoria*.
+- **Current Folio** (``0015.rst``): Unnumbered opening page of the *Prooemium* (unsigned verso ``✠3v``, catchword ``bolam``). Recounts Ceva's turn to geometry amid youthful adversities, inspired by Apollonius, Archimedes, and Pappus, and his early pursuit of circle quadrature and the hyperbola. Ends mid-word at ``hyper-``.
+- **Following Folio** (``0016.rst``): Page ``[prooem. 2]`` (unsigned ``✠4r``) — continues directly with ``bolam rimari coepi``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0015.g1``** (``0015.g1.png``, registered in ``0015.json``): Arabesque floral headpiece composed of typographic ornaments (1140 x 295 px) spanning the top of the page above ``PROŒMIVM.``.
+- **Drop-Cap Initial**: 5-line historiated woodcut floral initial ``C`` in ``COnsideranti``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned verso (inferred ``✠3v``); catchword ``bolam`` at bottom right completing ``hyper-`` on the final text line.
+- **Expanded Abbreviations (1678 Print)**:
+  - Enclitic ``-q;`` → ``-que``: ``fortunatiq;`` → ``fortunatique``.
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s`` and ligatures ``æ``/``œ`` → ``ae``/``oe``: ``PROŒMIVM``, ``ſæpius``, ``viciſſitudine``, ``philoſophari``, ``eſſent``, ``ſcientiarum``, ``ſubijt``, ``eſſet``, ``aduleſcentiam``/``adoleſcentiam``, ``ingreſſus``, ``quæ``, ``cæteris``, ``viſa``, ``præceps``, ``conſilio``, ``ſi``, ``caſus``.
+  - Preserved 1678 ``u``/``v``, ``ij``, and grave accents: ``leuamen``, ``ij``, ``auocant``, ``infortunijs``, ``Apollonij``, ``inuenta``, ``iuuentus``, ``noua``, ``fortè``.
+  - Normalized drop-cap ``COnsideranti`` → ``Consideranti``.
+- **Cross-Folio Boundary**: Ends with hyphenated italic split ``hyper-*`` (catchword ``bolam``), healed cleanly with ``*bolam`` on ``0016.rst``.

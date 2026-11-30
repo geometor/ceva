@@ -1,0 +1,53 @@
+:folio: 0052
+:page: 35
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/lemmata_conica
+:title: Liber Secundus · Lemma I (p. 35)
+:language: la
+:kind: body
+:status: ok
+
+STATICÆ CONSTRUCTIONIS
+======================
+
+LIBER SECVNDVS.
+---------------
+
+LEMMA I.
+~~~~~~~~
+
+.. picture:: 0109.g32.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula IV Fig. 32: Inscribed Conic in Triangle
+
+.. picture:: 0109.g32.png
+   :alt: 1678 copperplate Tabula IV Fig. 32: Triangle circumscribed about ellipse
+
+.. picture:: 0109.g33.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula IV Fig. 33: Inscribed Ellipse in Quadrilateral
+
+.. picture:: 0109.g33.png
+   :alt: 1678 copperplate Tabula IV Fig. 33: Quadrilateral circumscribed about ellipse
+
+.. picture:: 0109.g34.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula IV Fig. 34: Inscribed Circle in Quadrilateral
+
+.. picture:: 0109.g34.png
+   :alt: 1678 copperplate Tabula IV Fig. 34: Pentagon/quadrilateral circumscribed about circle
+
+.. picture:: 0109.g35.svg
+   :alt: Calibrated interactive SVG of Ceva Liber II Lemma I Oblique Cylinder Projection (Tab. IV Fig. 35)
+
+.. picture:: 0109.g35.png
+   :alt: 1678 copperplate Tabula IV Fig. 35: Oblique cylindrical projection of circle to ellipse
+
+*Si qualibet figura rectilinea, circulo, vel ellipsi, ita fuerit circumscripta, vt singula eius latera praedictum circulum, aut ellipsim tangant; sic ipsa latera per contactus diuidentur, vt ratio partium vnius, ex rationibus partium similiter sumptarum reliquorum deinceps laterum componatur.*
+
+Sit circa circulum, vel ellipsim :g:`BDF`, triangulum :g:`ECA`, vel quadrilaterum :g:`ACEG`; seu quodlibet aliud polygonum; puncta verò contactus sint :g:`B` :g:`D` :g:`F` :g:`✠` [#f_0052_m1]_. Ostendendum est :g:`CD` ad :g:`DE`, in triangulo componi ex rationibus :g:`AF` ad :g:`FE`, & :g:`CB` ad :g:`BA`; sed in quadrilatero, ex tribus rationibus :g:`GF` ad :g:`FE`, :g:`A✠` ad :g:`✠G`, & :g:`CB` ad :g:`BA`.
+
+In circulo tangens :g:`DC` aequalis est :g:`CB`; :g:`BA` ipsi :g:`AF`; & :g:`FE` ipsi :g:`ED`; (si figura circumscripta triangulum sit) ergo quia :g:`CD` ad :g:`DE` componitur ex rationibus :g:`DC` ad :g:`CB`; :g:`CB` ad :g:`BA`; :g:`BA` ad :g:`AF`; :g:`AF` ad :g:`FE`; :g:`FE` ad :g:`ED`; si auferantur rationes aequalitatis :g:`DC` ad :g:`CB`; :g:`BA` ad :g:`AF`; :g:`FE` ad :g:`ED`, remanebit composita ex duabus tantum rationibus :g:`CB` ad :g:`BA`; :g:`AF` ad :g:`FE`, vel ex ijsdem perturbatè acceptis; nempe :g:`AF` ad :g:`FE`, & :g:`CB` ad :g:`BA`. Eadem ratione demonstrabimus in quadrilatero, quod circumscriptum est circulo, rationem :g:`CD` ad :g:`DE` componi ex rationibus :g:`GF` ad :g:`FE`; :g:`A✠` ad :g:`✠G`, & :g:`CB` ad :g:`BA`: quarè manifestum est id, quod proposuimus, quoties triangulum, seu quadrilaterum, vel quodlibet aliud polygonum fuerit circa circulum.
+
+Sed si fuerit circa ellipsim, fieri potest, vt cylindrum aliquem [#f_0052_m2]_ inueniamus, cuius eadem proposita ellipsis sit sectio (hoc autem inferius demonstrabimus) huius itaque cylindri basis sit circulus
+
+.. [#f_0052_m1] *Marginalis (1678, p. 35)*: tab. 4. fig. 32. 33. 34.
+.. [#f_0052_m2] *Marginalis (1678, p. 35)*: tab. 4. fig. 35.

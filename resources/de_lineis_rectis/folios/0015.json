@@ -1,0 +1,17 @@
+{
+  "folio": "0015",
+  "page": "[prooem. 1]",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0015.g1.png",
+      "svg_file": "",
+      "type": "ornament",
+      "size": [
+        1140,
+        295
+      ],
+      "caption": "1678 arabesque floral headpiece opening Ceva's Prooemium"
+    }
+  ]
+}

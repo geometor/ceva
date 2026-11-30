@@ -1,0 +1,27 @@
+Folio 0058 (Page 41, Sig. F1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0057.rst``): Page 40 (unsigned ``E4v``) — opens Propositio V, ending ``Iungamus demum lineas`` (catchword ``DL,``).
+- **Current Folio** (``0058.rst``): Page 41 (running header ``LIBER SECVNDVS.   41``, printed signature ``F``, catchword ``adia-``). Completes **Propositio V. Theor. V.** (``prop_05``), then introduces ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_06`` and opens the enunciation of **Propositio VI. Theor. VI.** (``prop_06``).
+- **Following Folio** (``0059.rst``): Page 42 (unsigned verso ``F1v``) — continues the italic enunciation ``*adiacentes, & ad easdem partes...*``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None on this folio (faint ink marks in the right margin are bleed-through from ``tab. 5. fig. 42.`` on the verso p. 42).
+
+Plates & Ornaments
+------------------
+
+- Folding plate figure referenced at Prop. VI: ``0111.g42.{svg,png}`` (Tabula V, Fig. 42).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit split**: ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_06`` placed immediately before ``PROP. VI. THEOR. VI.``.
+- Preserved 1678 printer typo ``A ad C ad F ad G`` in Prop. V line 6 as ``:g:`A` ad :g:`C` ad :g:`F` [:g:`E`] ad :g:`G``` (matching ``prop_05/la.rst``).
+- Preserved 1678 algebraic weight notation ``C-A``, ``E-G``, ``H-A``, ``E-D``, ``C-D``, ``H-G``.
+- Cross-folio continuity: opens mid-sentence ``DL, GK, AN.`` (completing ``Iungamus demum lineas`` from ``0057.rst``) and ends mid-sentence at the closing italic enunciation word ``basi`` (catchword ``adia-``), joining ``*adiacentes, ...*`` on ``0059.rst``.

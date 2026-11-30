@@ -1,0 +1,29 @@
+Folio 0062 (Page 45, Sig. F3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0061.rst``): Page 44 (unsigned ``F2v``) — closes with the enunciation of Prop. IX (catchword ``Sit``).
+- **Current Folio** (``0062.rst``): Page 45 (running header ``LIBER SECVNDVS.   45``, unsigned recto ``F3r``, catchword ``secet,``). Presents the analytical construction of **Propositio IX. Prob. I.** (``prop_09``): constructing an ellipse inscribed in triangle ``ABC`` tangent at two given points ``F``, ``E`` via Apollonius *Conics* I.54 (*latus transversum* ``FL`` and *latus rectum* ``FO``).
+- **Following Folio** (``0063.rst``): Page 46 (unsigned verso ``F3v``) — continues mid-sentence ``secet, sed tangat BC, & AC...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0062_m1]_`` (right margin beside ``SIT triangulum...``): ``tab. 5. fig. 44.``
+- ``[#f_0062_m2]_`` (right margin beside ``ex rationibus geometricè datis...``): ``ex lem. 1.``
+- ``[#f_0062_m3]_`` (right margin beside ``metri erunt eiusdem ellipsis...``): ``29. l. 2. conic.``
+- ``[#f_0062_m4]_`` (right margin beside ``inueniamus ellipsim...``): ``Prop. 54. lib. 1. Conic.``
+
+Plates & Ornaments
+------------------
+
+- Ornamental 2-line Roman drop-cap ``S`` in ``SIT`` at the opening of the Prop. IX construction.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Restored Omitted Clause vs. ``docsrc/.../prop_09/la.rst``**: Direct inspection of ``0062.png`` (lines 6–8) caught a full sentence omitted in ``prop_09/la.rst`` between ``& ipsae datae erunt`` and ``atque adeò etiam iunctae AH, BI, CK``: ``Similiterque si bifariam diuidantur in punctis HIK, haec item data erunt;`` (expanding ``Similiterq;``). Restored verbatim here with ``:g:`HIK```.
+- Expanded ``ſ`` → ``s``, ``æ`` → ``ae``, ``-q;`` → ``-que`` (``factũq;``? no: ``factum, sitq;`` → ``sitque``, ``Similiterq;`` → ``Similiterque``, ``ductaq;`` → ``ductaque``), nasal tildes (``applicatã`` → ``applicatam``).
+- Cross-folio continuity: ends mid-sentence ``Dico insuper quod huiusmodi ellipsis ita transibit per E, vt non`` (catchword ``secet,``), joining directly to ``secet, sed tangat BC`` on ``0063.rst``.

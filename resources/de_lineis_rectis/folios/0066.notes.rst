@@ -1,0 +1,31 @@
+Folio 0066 (Page 49, Sig. G1r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0065.rst``): Page 48 (unsigned ``F4v``) — opens Prop. XII Scholium, ending ``duae tantum rationes*`` (catchword ``co-``).
+- **Current Folio** (``0066.rst``): Page 49 (running header ``LIBER SECVNDVS.   49``, printed signature ``G``, catchword ``ducta``). Completes the **Prop. XII Scholium** (``prop_12``), presents **Propositio XIII. Probl. II.** (``prop_13``) in full, and opens **Propositio XIV. Theor. XII.** (``prop_14``).
+- **Following Folio** (``0067.rst``): Page 50 (unsigned verso ``G1v``) — continues mid-sentence ``ducta insuper alia contingente FBD...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0066_m1]_`` (right margin beside ``ESto C centrum...``): ``tab. 6. fig. 51. & 52.``
+- ``[#f_0066_m2]_`` (right margin beside ``ex conicis...``): ``1. 3. conic.``
+- ``[#f_0066_m3]_`` (right margin beside ``triangulo BDF...``): ``14. 6. Euc.``
+- ``[#f_0066_m4]_`` (right margin beside ``SIT ellipsis...``): ``tab. 6. fig. 52. & 54.`` (printed ``52.`` for ``53.`` in the 1678 edition; both ``0113.g53`` and ``0113.g54`` correspond to Prop. XIV's Tab. VI figures).
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0113.g51.{svg,png}`` and ``0113.g52.{svg,png}`` (Prop. XIII); ``0113.g53.{svg,png}`` and ``0113.g54.{svg,png}`` (Prop. XIV, Tabula VI). (Tabula VII Figs. 55–56 are embedded on ``0068.rst`` alongside the Prop. XIV Corollary marginalia.)
+- Ornamental 2-line Roman drop-caps ``E`` (with small-cap ``S`` in ``ESto``) at Prop. XIII and ``S`` in ``SIT`` at Prop. XIV.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit splits**:
+  - ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_13`` placed immediately before ``PROP. XIII. PROBL. II.``.
+  - ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_14`` placed immediately before ``PROP. XIV. THEOR. XII.``.
+- Cross-folio continuity: opens mid-sentence ``*cognoscantur ex illis sex...*`` (continuing ``duae tantum rationes*`` from ``0065.rst``) and ends mid-sentence ``quae productae conueniant in E;`` (catchword ``ducta``), joining directly to ``ducta insuper alia contingente`` on ``0067.rst``.

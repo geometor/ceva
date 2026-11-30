@@ -1,0 +1,20 @@
+Folio 0115 (Tabula VII, Figs. 55–61) — Plate Calibration & Lettering Notes
+===========================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet (``0115.png`` recto; blank verso ``0116.png``), plate crop ``0115.g0.png`` (`1000×1355` px).
+- **Engraved Plate Heading**: Roman numeral **VII** at upper left-center inside the double-ruled plate border.
+- **Asset Coverage**: Full sheet ``0115.g0.png`` plus all 7 individual figure crops ``0115.g55.png``–``0115.g61.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0115.g55.svg``–``0115.g61.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 55** (engraved ``55``, row 1 col 1; ``0115.g55.{png,svg}``, `325×360`): Oblique ellipse with tangents ``EA``, ``EC``, and chord/tangent ``FBD`` touching at ``A, B, C``.
+- **Fig. 56** (engraved ``56``, row 1 col 2; ``0115.g56.{png,svg}``, `285×360`): Circle with tangents ``EA``, ``EC``, and ``FBD`` touching at ``A, B, C``.
+- **Fig. 57** (engraved ``57``, row 1 col 3; ``0115.g57.{png,svg}``, `325×365`): Triangle ``IAE`` with concurrent angle bisectors ``IC``, ``AG``, ``EN`` meeting at the incenter; verified at crop scale on ``0115.g57.png`` that the engraver stamped ``E`` at **both** the right-hand base vertex and the central incenter (and note the 1678 *Errata*, p. 83 / ``0100.rst``, which corrects p. 51's marginal pointer ``tab. 1. fig. 5.`` to ``tab. 7. fig. 57.``).
+- **Fig. 58** (engraved ``58``, row 2 left; ``0115.g58.{png,svg}``, `600×305`): Two equal circles with centers ``K``, ``I``, center-join ``KI``, perpendicular radii ``KA``, ``IF``, and parallel common external tangent ``AF``.
+- **Fig. 59** (engraved ``59``, row 2–3 right; ``0115.g59.{png,svg}``, `330×565`): Two unequal circles tangent to two intersecting lines ``CA``, ``CF``, with center-line ``CE`` and chord/tangent points ``B, D``.
+- **Fig. 60** (engraved ``60``, row 3 left; ``0115.g60.{png,svg}``, `540×295`): Two unequal circles with centers ``K``, ``I`` and internal common tangent ``AF`` crossing center-line ``KI`` at ``L``.
+- **Fig. 61** (engraved ``61``, row 4 left; ``0115.g61.{png,svg}``, `800×345`): Two unequal circles with centers ``K``, ``I`` and external common tangent ``AF`` meeting ``KI`` extended at ``L``.

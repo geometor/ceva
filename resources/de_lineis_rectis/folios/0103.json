@@ -1,0 +1,149 @@
+{
+  "folio": "0103",
+  "page": "Tab. I",
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0103.g0.png",
+      "svg_file": "",
+      "type": "plate_sheet",
+      "size": [
+        960,
+        1305
+      ],
+      "caption": "1678 folding copperplate Tabula I (Figs. 1–12): Liber Primus Axioms, Elements I–V & Caravaggio"
+    },
+    {
+      "id": "g1",
+      "file": "0103.g1.png",
+      "svg_file": "0103.g1.svg",
+      "type": "diagram",
+      "size": [
+        270,
+        270
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 1: Weighted balance and fulcrum"
+    },
+    {
+      "id": "g2",
+      "file": "0103.g2.png",
+      "svg_file": "0103.g2.svg",
+      "type": "diagram",
+      "size": [
+        275,
+        270
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 2: Lever with compound weights"
+    },
+    {
+      "id": "g3",
+      "file": "0103.g3.png",
+      "svg_file": "0103.g3.svg",
+      "type": "diagram",
+      "size": [
+        300,
+        235
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 3: Straight lever AFKB"
+    },
+    {
+      "id": "g4",
+      "file": "0103.g4.png",
+      "svg_file": "0103.g4.svg",
+      "type": "diagram",
+      "size": [
+        290,
+        300
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 4: Elementum I Menelaus sector"
+    },
+    {
+      "id": "g5",
+      "file": "0103.g5.png",
+      "svg_file": "0103.g5.svg",
+      "type": "diagram",
+      "size": [
+        300,
+        295
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 5: Elementum II Interior Ceva Theorem"
+    },
+    {
+      "id": "g6",
+      "file": "0103.g6.png",
+      "svg_file": "0103.g6.svg",
+      "type": "diagram",
+      "size": [
+        295,
+        300
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 6: Elementum III and negative weight Scholium"
+    },
+    {
+      "id": "g7",
+      "file": "0103.g7.png",
+      "svg_file": "0103.g7.svg",
+      "type": "diagram",
+      "size": [
+        300,
+        310
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 7: Elementum IV crossed bowtie configuration"
+    },
+    {
+      "id": "g8",
+      "file": "0103.g8.png",
+      "svg_file": "0103.g8.svg",
+      "type": "diagram",
+      "size": [
+        290,
+        305
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 8: Elementum V quadrilateral and 3D skew corollary"
+    },
+    {
+      "id": "g9",
+      "file": "0103.g9.png",
+      "svg_file": "0103.g9.svg",
+      "type": "diagram",
+      "size": [
+        300,
+        205
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 9: Lemma III ratio construction on line ABC"
+    },
+    {
+      "id": "g10",
+      "file": "0103.g10.png",
+      "svg_file": "0103.g10.svg",
+      "type": "diagram",
+      "size": [
+        300,
+        305
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 10: Caravaggio Jr. pure Euclidean proof"
+    },
+    {
+      "id": "g11",
+      "file": "0103.g11.png",
+      "svg_file": "0103.g11.svg",
+      "type": "diagram",
+      "size": [
+        280,
+        300
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 11: Triangle area comparison"
+    },
+    {
+      "id": "g12",
+      "file": "0103.g12.png",
+      "svg_file": "0103.g12.svg",
+      "type": "diagram",
+      "size": [
+        295,
+        300
+      ],
+      "caption": "1678 copperplate Tabula I Fig. 12: Pyramid ratio theorem"
+    }
+  ]
+}

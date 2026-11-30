@@ -1,0 +1,17 @@
+{
+  "folio": "0077",
+  "page": "60",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0077.g1.png",
+      "svg_file": "",
+      "type": "ornament",
+      "size": [
+        465,
+        185
+      ],
+      "caption": "1678 floral basket woodcut tailpiece marking FINIS CONSTRUCTIONIS STATICAE on p. 60"
+    }
+  ]
+}

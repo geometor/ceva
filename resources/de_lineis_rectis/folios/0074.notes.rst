@@ -1,0 +1,13 @@
+Folio 0074 (Page 57, Sig. H1r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``LIBER SECVNDVS.   57``.
+- **Signature / Catchword**: Printed signature ``H`` centered below the tailpiece; catchword ``PROP.`` at bottom right.
+- **Marginalia**:
+  - ``[#f_0074_m1]_`` (right margin, Case XIV lines 1–2): ``tab. 8. fig. 65.`` (omitted in ``prop_19/la.rst``; restored here from the 1678 scan).
+  - ``[#f_0074_m2]_`` (right margin, Case XIV lines 24–25): ``tab. 8. fig. 66.`` (omitted in ``prop_19/la.rst``; restored here from the 1678 scan).
+- **Ornaments**: Centered horizontal row of 5 typographic printer's fleurons closing **Prop. XIX** below Case XV.
+- **Continuity**: Completes Case XII from folio ``0073`` (``duas CD ad DE...``), presents Cases XIII–XV, and concludes **Prop. XIX** ahead of **Prop. XX** on folio ``0075`` (p. 58).
+- **Printer's errors & diplomatic readings (1678 scan)**:
+  - Case XIV, line 2: ``pręcognitis`` (e-caudata) normalized to ``praecognitis``.
+  - Case XIV, line 5: printed ``& G ad H B;`` — editorial correction ``[:g:`GH`]`` preserved from ``la.rst``.

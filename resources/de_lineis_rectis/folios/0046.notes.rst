@@ -1,0 +1,33 @@
+Folio 0046 (Page 29, Sig. D3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0045.rst``): Page 28 (sig. ``D2v``) — Prop. XX Cases V–XVIII (catchword ``XIX.``).
+- **Current Folio** (``0046.rst``): Page 29 (running header ``LIBER PRIMVS.   29``, unsigned recto ``D3r``, catchword ``PROP.``). Presents Case XIX (algebraic solution using two independent unknowns *radix* ``℞`` and *secunda radix* ``A``) and Case XX, concluding **Proposition XX** (``de_lineis_rectis/liber_primus/prop_20``).
+- **Following Folio** (``0047.rst``): Page 30 (sig. ``D3v``) — opens **Proposition XXI** (*Theor. X*).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned recto (``D3r``).
+- **Running Header**: ``LIBER PRIMVS.   29``.
+- **Catchword**: ``PROP.`` at bottom right (anticipating ``PROP. XXI. THEOR. X.`` on p. 30).
+- **Marginalia** (right margin):
+  - ``[#f_0046_m1]_`` (Case XIX): ``tab. 2. fig. 23.``
+
+Graphics & Ornaments
+--------------------
+
+- Decorative printer's fleuron tailpiece (two-row arabesque ornament) centered below Case XX.
+- 2-line Roman drop cap ``H`` in ``HVnc`` normalized to ``Hunc``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cossic & Typographic Notation**:
+  - Preserved Ludovico Monza's cossic *radix* symbol ``℞`` (``U+211E``) for the first unknown, ``A`` for the *secunda radix*, and the Maltese-cross addition obelus ``✠`` (``U+2720``), matching ``prop_20/la.rst``.
+  - Stacked mixed numbers and fractions (``1 1/8``, ``1 3/7``, ``16 7/8``, ``21 3/7``, ``2 1/8``, ``2 3/7``, ``119/136``, ``1 119/136``, ``255/136``, ``2040/255``) verified against ``0046.png`` and written linearly.
+- **Expanded Abbreviations**: ``ablatisq;`` → ``ablatisque``; ``pretiū`` → ``pretium``; ``põdus`` → ``pondus``; preserved ``vid.`` (``videlicet``) as printed.
+- **Discrepancies Fixed Against ``prop_20/la.rst``**: Restored ``tab. 2. fig. 23.`` as a right-margin footnote rather than inline parenthetical; omitted the stray comma after ``℞ 255/136`` not present on ``0046.png``.

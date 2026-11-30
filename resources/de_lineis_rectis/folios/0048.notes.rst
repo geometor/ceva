@@ -1,0 +1,29 @@
+Folio 0048 (Page 31, Sig. D4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0047.rst``): Page 30 (sig. ``D3v``) — Prop. XXI & Prop. XXII, ending ``quod cum vnicum sit,`` (catchword ``ne-``).
+- **Current Folio** (``0048.rst``): Page 31 (running header ``LIBER PRIMVS.   31``, unsigned recto ``D4r``, catchword ``vna-``). Concludes **Proposition XXII**, introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_23``, and opens **Proposition XXIII** (*Theor. XII*, the 7-line tetrahedral concurrency theorem).
+- **Following Folio** (``0049.rst``): Page 32 (sig. ``D4v``) — continues ``vnaquaque librarum AK, EM, CH`` (concluding Prop. XXIII and opening Prop. XXIV).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned recto (``D4r``).
+- **Running Header**: ``LIBER PRIMVS.   31``.
+- **Catchword**: ``vna-`` at bottom right (anticipating ``vnaquaque`` at the top of p. 32).
+- **Marginalia** (right margin):
+  - ``[#f_0048_m1]_`` (Prop. XXIII proof lines 1–2): ``tab. 3. fig. 28.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_22`` → ``prop_23``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_23`` precedes ``PROP. XXIII. THEOR. XII.`` and the ``.. picture::`` blocks for Tab. III Fig. 28.
+- **Drop Cap**: 2-line Roman ``F`` in ``FIat`` (Prop. XXIII proof) normalized to ``Fiat``.
+- **Preserved 1678 Readings**:
+  - Preserved the 1678 printer's slip ``duo grauia LK`` at the close of Prop. XXII (for ``LM``, since ``GI : IE = KN : LM`` in the enunciation on p. 30).
+  - Preserved ``ex prob. 2. Etiam`` capitalization verbatim from ``0048.png``.
+- **Discrepancies Fixed Against ``prop_23/la.rst``**: Restored ``tab. 3. fig. 28.`` as a right-margin footnote rather than inline parenthetical.
+- **Cross-Folio Boundary**: Opens with ``necesse`` continuing ``sit,`` from ``0047.rst`` and ends mid-sentence ``grauium RSTQ in`` (catchword ``vna-``).

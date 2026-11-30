@@ -1,0 +1,31 @@
+Folio 0061 (Page 44, Sig. F2v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0060.rst``): Page 43 (sig. ``F 2``) — opens Prop. VII, ending ``& ideo lineae AG, CH`` (catchword ``pro-``).
+- **Current Folio** (``0061.rst``): Page 44 (running header ``44   STATICÆ CONSTRUCTIONIS``, unsigned verso ``F2v``, catchword ``Sit``). Completes **Propositio VII. Theor. VII.** (``prop_07``), presents **Propositio VIII. Theor. VIII.** (``prop_08``) in full, and opens **Propositio IX. Prob. I.** (``prop_09``) with its enunciation.
+- **Following Folio** (``0062.rst``): Page 45 (unsigned ``F3r``) — opens the construction and proof of Prop. IX (``Sit triangulum ABC...``).
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0061_m1]_`` (left margin beside ``SIT triangulum ACF...``): ``tab. 5. fig. 46.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0111.g46.{svg,png}`` (Tabula V, Fig. 46) for Prop. VIII; ``0111.g44.{svg,png}`` (Tabula V, Fig. 44) for Prop. IX.
+- Ornamental 2-line Roman drop-cap ``S`` in ``SIT`` at the opening of the Prop. VIII proof.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit splits**:
+  - ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_08`` placed immediately before ``PROP. VIII. THEOR. VIII.``.
+  - ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_09`` placed immediately before ``PROP. IX. PROB. I.``.
+- **Scan Verification vs. ``docsrc/.../prop_08/la.rst``**:
+  - Preserved 1678 printer error ``CE ad EF`` as ``:g:`CE` [:g:`CD`] ad :g:`EF` [:g:`DF`]`` (matching ``prop_08/la.rst``).
+  - In the final line of Prop. VIII, the 1678 print reads ``& DE ad DC, quod &c.`` (transcribed as ``:g:`DE` [:g:`ED`] ad :g:`DC```; ``prop_08/la.rst`` silently standardized the order to ``:g:`ED` ad :g:`DC```).
+- Cross-folio continuity: opens mid-sentence ``productae non occurrent`` (continuing ``& ideo lineae AG, CH`` from ``0060.rst``) and ends cleanly after the Prop. IX enunciation (catchword ``Sit``).

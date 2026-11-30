@@ -1,0 +1,15 @@
+Folio 0080 (Page 63, Sig. H4r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``GEOMETRICA.   63`` (unsigned recto ``H4r``).
+- **Catchword**: ``angulum``.
+- **Marginalia**:
+  - ``[#f_0080_m1]_`` (right margin beside proof lines 1–3): ``tab. 8. fig. 69. & 70.``
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``S`` in ``SIt``.
+  - Copperplate figures ``0117.g69.{svg,png}`` (Case I) and ``0117.g70.{svg,png}`` (Case II) preserved from ``appendix_geometrica/prop_02/la.rst``.
+- **Scan artifacts**: Cropped line-end characters from the facing verso (p. 62, folio ``0079``) are faintly visible along the far left edge; excluded from transcription.
+- **Printer's errors & diplomatic readings (1678 scan)**:
+  - Enunciation, line 3: printed ``cuius dicta linea sint radij:`` (missing plural ``-e`` endings); bracketed emendation ``[dictae lineae]`` supplied alongside ``dicta linea`` (silently regularized to ``dictae lineae`` in ``prop_02/la.rst``).
+  - Proof, line 11: preserved capital ``Sed`` after comma (``, Sed fieri ipsa spatia...``).
+- **Continuity**: Presents the enunciation and first half of the proof of **Prop. II**, breaking mid-phrase ``quam duo videlicet recti ad`` (catchword ``angulum`` continued on folio ``0081``, p. 64).

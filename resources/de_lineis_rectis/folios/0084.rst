@@ -1,0 +1,27 @@
+:folio: 0084
+:page: 67
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_06
+:title: Appendix Geometrica · Prop. VI End & Prop. VII Start (p. 67)
+:language: la
+:kind: body
+:status: ok
+
+culo :g:`D` auferantur tria segmenta :g:`CE`, :g:`BE`, :g:`BA`, & à semicirculo :g:`E` tollatur segmentum :g:`AFC` deficiens vno segmento :g:`CGE`, supererit semihexagonum :g:`ABEC` aequale menisco :g:`FE` excedenti segmento :g:`EGC`, quod &c.
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_07
+
+.. picture:: 0119.g74.svg
+   :alt: Calibrated interactive SVG of Ceva Appendix Prop. VII Cylindrical Hoof / Ungula (Tab. IX Fig. 74)
+
+.. picture:: 0119.g74.png
+   :alt: 1678 copperplate Tabula IX Fig. 74: Cylindrical hoof two-thirds of circumscribed triangular prism
+
+**PROP. VII. THEOR. VII.**
+
+*Cylindri portio duabus semiellipsibus, vel semicirculis contenta, quarum communis sectio sit secunda diameter, vnà cum conuexa cylindri superficie inter easdem semisectiones conicas interiecta, subsesquialtera est cuiusdam ei circumscripti prismatis triangularis.*
+
+Intelligatur circumscriptum parallelepipedum, cuidam semicylindro, cuius oppositae bases sint semicirculi [#f_0084_m1]_; hoc autem vnà cum sibi inscripto semicylindro secetur transuersè plano aliquo, vt fiat in parallelepipedo sectio :g:`BKQA`, at in semicylindro :g:`BCA`, & recta :g:`BA` sit communis sectio secantis plani, atque parallelogrammi per axem, iuxta quod semicylindrus existit; tùm verò per :g:`BA` planum aliud transeat abscindens vtrunque solidum, faciatque sectionem :g:`BLPA` in parallelepipedo, & in semicylindro ipsam :g:`BDA`. Dico, quod portio cylindri contenta duabus semicylindri sectionibus, seu semiellipsibus :g:`BCA`, :g:`BDA`, atque ea cylindri curua superficie inter easdem semisectiones conicas interiecta, subsesquialtera est sibi circumscripti solidi (prismatis nempe triangularis, vt ostendemus) contingentis inscriptam portionem in punctis :g:`B`, :g:`A`, & linea :g:`CD`; sunt autem eius oppositae bases triangula :g:`AQP`, :g:`KBL`. Secetur :g:`BA` bifariam in :g:`E`, iunganturque :g:`CE`, :g:`ED`. Quoniam planum :g:`KLPQ` contingit portionem cylindricam secundùm rectam :g:`CD`, estque :g:`QK` communis sectio planorum :g:`KLPQ`, :g:`BKQA`, erit :g:`KQ` contingens sectionem :g:`BCA` in :g:`C`; verùm quia duo plana aequidistantia parallelepipedi, nempe :g:`KLPQ`, & illud oppositum, in quo recta :g:`BA`, secuimus plano :g:`AK`, erit communis sectio :g:`QK` contingens sectionem :g:`BCA` in :g:`C` aequidistans communi sectioni, vel secundae diametro :g:`BA`; & ideò iuncta :g:`EC` erit semidiameter coniugata ipsius :g:`BA`. Similiter ostendemus :g:`LP` contingentem sectionem :g:`BDA` in :g:`D`, aequidistantem esse eidem :g:`BA`, proptereaque :g:`ED` semidia-
+
+.. [#f_0084_m1] *Marginalis*: tab. 9. fig. 74.

@@ -1,0 +1,13 @@
+Folio 0091 (Page 74, Sig. K1v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``74   APPENDIX`` (unsigned verso ``K1v``).
+- **Catchword**: Hyphenated catchword ``cylin-`` at bottom right (continuing to ``cylindrorum`` on folio ``0092``, p. 75).
+- **Marginalia**:
+  - ``[#f_0091_m1]_`` (left margin, Prop. X proof lines 1–2): ``tab. 9. fig. 77.``
+  - ``[#f_0091_m2]_`` (left margin, proof line 13, Apollonius *Conica* II.11): ``11. secundi conic.``
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``C`` in ``CIrca`` (``Circa``).
+  - Copperplate figure ``0119.g77.{svg,png}`` (Tab. IX, Fig. 77) preserved from ``appendix_geometrica/prop_10/la.rst``.
+  - Special geometric point symbols preserved verbatim from the 1678 print: Maltese cross ``✠`` (``U+2720``), crossed-V ``℣`` (``U+2123``), and crossed-R ``℞`` (``U+211E``) in ``:g:`✠```, ``:g:`℣Y```, ``:g:`℞Z```, ``:g:`✠Y```, ``:g:`✠Z```, ``:g:`✠P```.
+- **Continuity**: Presents the enunciation and main proof of **Prop. X (Theor. X)** on the hyperbolic annulus, ending ``aequalis est differentiae`` (catchword ``cylin-`` continued by ``cylindrorum`` on folio ``0092``, p. 75).

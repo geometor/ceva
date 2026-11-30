@@ -1,0 +1,56 @@
+:folio: 0068
+:page: 51
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/prop_14
+:title: Liber Secundus · Prop. XIV Cor., Prop. XV & Prop. XVI opening (p. 51)
+:language: la
+:kind: body
+:status: ok
+
+COROLLARIVM.
+~~~~~~~~~~~~
+
+.. picture:: 0115.g55.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 55: Prop. XIV Third Tangent
+
+.. picture:: 0115.g55.png
+   :alt: 1678 copperplate Tabula VII Fig. 55: Three tangents to ellipse concurrency
+
+.. picture:: 0115.g56.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 56: Prop. XIV Circle Tangent
+
+.. picture:: 0115.g56.png
+   :alt: 1678 copperplate Tabula VII Fig. 56: Three tangents to circle concurrency
+
+*Constat tùm in ellipsi, tùm in circulo esse* :g:`FB` *ad* :g:`BD`, *vt est composita ex* :g:`CE` *ad* :g:`CD`, *&* :g:`AF` *ad* :g:`AE`. [#f_0068_m1]_
+
+.. unit-break:: de_lineis_rectis/liber_secundus/prop_15
+
+PROP. XV. THEOR. XIII.
+----------------------
+
+*Si duae tangentes circulum, inter se conueniant, quas secet tangens alia inter earum occursum, & contactus; rectangula ex prioribus tangentibus ad occursum vsque acceptis, & portionibus inter earum contactus, atque alteram tangentem interiectis, constantia, erunt inter sese, vt sunt portiones modò dictae tangentis, adeout homologa sint contermina.*
+
+Sit circulus :g:`ABC` [#f_0068_m2]_, quem contingant :g:`AE`, :g:`CE` in punctis :g:`AC`, & ducatur alia :g:`FBD`, quae circulum tangat in :g:`B`; secet verò :g:`AE` in :g:`F`, & :g:`CE` in :g:`D`. Dico :g:`FB` ad :g:`BD` esse vt rectangulum :g:`EAF` ad rectangulum :g:`ECD`.
+
+Iam ex antecedenti corollario ratio :g:`FB` ad :g:`BD` componitur ex rationibus rectarum :g:`CE`, siue :g:`EA` ad :g:`CD`, & :g:`AF` ad :g:`AE`, vel :g:`EC`; quare :g:`FB` ad :g:`BD` erit vt composita ex :g:`AE` ad :g:`CD`, & :g:`AF` ad :g:`CE`, siue vt rectangulum :g:`EAF` ad rectangulum :g:`ECD`, quod &c.
+
+.. unit-break:: de_lineis_rectis/liber_secundus/prop_16
+
+PROP. XVI. THEOR. XIV.
+----------------------
+
+.. picture:: 0115.g57.svg
+   :alt: Calibrated interactive SVG of Ceva Liber II Prop. XVI Angle Bisectors and Incenter (Tab. VII Fig. 57)
+
+.. picture:: 0115.g57.png
+   :alt: 1678 copperplate Tabula VII Fig. 57: Concurrency of angle bisectors at Incenter
+
+*Si ab angulis trianguli ad opposita vsque latera tres rectae lineae bifariam angulos secantes ductae sint, in eodem puncto se mutuò diuident; figura verò ex his lineis constans erit illa secundi elementi.*
+
+Sit triangulum :g:`AIE` [#f_0068_m3]_, & ab angulis :g:`IAE` bifariam diuisis, ducantur lineae :g:`IC`, :g:`AG`, :g:`EN` occurrentes oppositis lateribus in :g:`CGN`: dico has lineas in eodem puncto :g:`B` secari, hoc est :g:`EC` ad :g:`CA` componi ex rationibus :g:`IN` ad :g:`NA`, & :g:`EG` ad :g:`GI`; & ideo figuram ex his lineis compositam spectare ad secundum elementum. Nam ratio :g:`EC` ad :g:`CA`, hoc est :g:`EI` ad :g:`IA` (propter angulum :g:`I` bifariam sectum) componitur ex rationibus :g:`IE` ad :g:`EA` ad :g:`AI`;
+
+.. [#f_0068_m1] *Marginalis (1678, p. 51)*: tab. 7. fig. 55. & 56.
+.. [#f_0068_m2] *Marginalis (1678, p. 51)*: tab. 7. fig. 56.
+.. [#f_0068_m3] *Marginalis (1678, p. 51)*: tab. 1. fig. 5.

@@ -1,0 +1,105 @@
+{
+  "folio": "0111",
+  "page": "Tab. V",
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0111.g0.png",
+      "svg_file": "",
+      "type": "plate_sheet",
+      "size": [
+        975,
+        1300
+      ],
+      "caption": "1678 folding copperplate Tabula V (Figs. 39–46): Liber Secundus Props. III–IX"
+    },
+    {
+      "id": "g39",
+      "file": "0111.g39.png",
+      "svg_file": "0111.g39.svg",
+      "type": "diagram",
+      "size": [
+        310,
+        330
+      ],
+      "caption": "1678 copperplate Tabula V Fig. 39: Triangle with proportionally divided sides and bisected base"
+    },
+    {
+      "id": "g40",
+      "file": "0111.g40.png",
+      "svg_file": "0111.g40.svg",
+      "type": "diagram",
+      "size": [
+        295,
+        335
+      ],
+      "caption": "1678 copperplate Tabula V Fig. 40: Quadrilateral with proportionally divided opposite pairs"
+    },
+    {
+      "id": "g41",
+      "file": "0111.g41.png",
+      "svg_file": "0111.g41.svg",
+      "type": "diagram",
+      "size": [
+        340,
+        335
+      ],
+      "caption": "1678 copperplate Tabula V Fig. 41: Iterated nested Ceva concurrency"
+    },
+    {
+      "id": "g42",
+      "file": "0111.g42.png",
+      "svg_file": "0111.g42.svg",
+      "type": "diagram",
+      "size": [
+        605,
+        305
+      ],
+      "caption": "1678 copperplate Tabula V Fig. 42: Midpoints of triangle sides and parallel segments BD || HG"
+    },
+    {
+      "id": "g43",
+      "file": "0111.g43.png",
+      "svg_file": "0111.g43.svg",
+      "type": "diagram",
+      "size": [
+        335,
+        310
+      ],
+      "caption": "1678 copperplate Tabula V Fig. 43: Outer vertices joined to midpoints of inscribed Ceva triangle"
+    },
+    {
+      "id": "g44",
+      "file": "0111.g44.png",
+      "svg_file": "0111.g44.svg",
+      "type": "diagram",
+      "size": [
+        590,
+        510
+      ],
+      "caption": "1678 copperplate Tabula V Fig. 44: Construction of ellipse inscribed in triangle BAC"
+    },
+    {
+      "id": "g45",
+      "file": "0111.g45.png",
+      "svg_file": "0111.g45.svg",
+      "type": "diagram",
+      "size": [
+        295,
+        315
+      ],
+      "caption": "1678 copperplate Tabula V Fig. 45: Auxiliary midpoint concurrency diagram"
+    },
+    {
+      "id": "g46",
+      "file": "0111.g46.png",
+      "svg_file": "0111.g46.svg",
+      "type": "diagram",
+      "size": [
+        335,
+        310
+      ],
+      "caption": "1678 copperplate Tabula V Fig. 46: Cevian segment ratio cut by side chord"
+    }
+  ]
+}

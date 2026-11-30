@@ -1,0 +1,26 @@
+Folio 0043 (Page 26, Sig. D1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0042.rst``): Page 25 (sig. ``D1r``) — Prop. XVII end & Corollary (catchword ``PROP.``).
+- **Current Folio** (``0043.rst``): Page 26 (running header ``26   STATICÆ CONSTRVCTIONIS``, unsigned verso ``D1v``, catchword ``PROP.``). Presents the complete **Proposition XVIII** (*Theor. VIII*, with Corollary), introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_19``, and presents the complete **Proposition XIX** (*Theor. IX*).
+- **Following Folio** (``0044.rst``): Page 27 (sig. ``D2r``) — opens **Proposition XX** (*Prob. XI*).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``D1v``). Note: the faint reversed ``D`` visible at bottom center is ink show-through from signature ``D`` on the recto (p. 25, fol. ``0042``).
+- **Running Header**: ``26   STATICÆ CONSTRVCTIONIS`` (printed with ``V``).
+- **Catchword**: ``PROP.`` at bottom right (anticipating ``PROP. XX. PROB. XI.`` on p. 27).
+- **Marginalia** (left margin):
+  - ``[#f_0043_m1]_`` (Prop. XVIII proof line 1): ``tab. 2. fig. 20.``
+  - ``[#f_0043_m2]_`` (Prop. XIX proof line 1): ``tab. 2. fig. 21.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_18`` → ``prop_19``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_19`` precedes ``PROP. XIX. THEOR. IX.`` and the ``.. picture::`` blocks for Tab. II Fig. 21.
+- **Drop Caps**: 2-line Roman ``C`` in ``COmponitur`` (both Prop. XVIII and Prop. XIX proofs) normalized to ``Componitur``.
+- **Discrepancies Fixed Against ``prop_18/la.rst`` and ``prop_19/la.rst``**: Restored ``tab. 2. fig. 20.`` and ``tab. 2. fig. 21.`` as left-margin footnotes rather than inline parentheticals; preserved ``CB`` in Prop. XVIII enunciation vs. ``BC`` at the close of its proof verbatim from ``0043.png``.

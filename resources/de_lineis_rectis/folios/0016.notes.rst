@@ -1,0 +1,28 @@
+Folio 0016 (Page [prooem. 2], Unsigned ✠4r) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0015.rst``): Page ``[prooem. 1]`` (``✠3v``) — ends mid-word ``hyper-`` (catchword ``bolam``).
+- **Current Folio** (``0016.rst``): Unnumbered second page of the *Prooemium* (unsigned recto ``✠4r``, catchword ``Insti-``). Relates Ceva's fruitless attempts at the quadrature of the circle and hyperbola using Cavalieri's indivisibles, and his breakthrough combining geometric and mechanical reasoning by substituting weights for straight lines (*substitutisque linearum vice ponderibus*).
+- **Following Folio** (``0017.rst``): Page ``[prooem. 3]`` (unsigned ``✠4v``) — opens a new paragraph with ``Institutum``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned recto (inferred ``✠4r``); catchword ``Insti-`` at bottom right anticipating ``Institutum`` on ``0017.rst``.
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s`` and ligatures ``æ``/``œ`` → ``ae``/``oe``: ``cœpi``, ``ſpem``, ``fruſtum``, ``ſolidumque``, ``inſomnes``, ``perſuaſere``, ``ſui``, ``fruſtratis``, ``ſemel``, ``ſpeſque``, ``ſubinde``, ``Siſyphus``, ``inhæſi``, ``nouiſſimè``, ``ſucceſſu``, ``indiuiſibilia``, ``frænum``, ``conceſſit``, ``ſolatium``, ``deluſi``, ``conſuetis``, ``geometriæ``, ``ſubſtitutiſque``, ``quaſdam``, ``ſucceſſit``, ``ſepulta``, ``perſuaſit``, ``perſpicacia``, ``ſæpe``.
+  - Preserved 1678 ``et`` vs ``&`` variation (`recti, et curui`, `contumax, et tenax`), ``mecanicis`` (without ``h``), ``tandiu``, ``Cauallerij``, ``ingenij``, and grave accents (``penè``, ``à``, ``nouissimè``).
+- **Cross-Folio Boundary**: Opens with ``*bolam`` completing ``hyper-*`` from ``0015.rst`` as ``hyperbolam``; ends with complete sentence ``perfectum iri.`` (catchword ``Insti-``), followed by a new paragraph on ``0017.rst``.

@@ -1,0 +1,24 @@
+Folio 0031 (Page 14, Sig. B3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0030.rst``): Page 13 (sig. ``B3r``) — concludes Prop. VIII, opens Prop. IX (*Prob. VII*), and ends Case IV mid-word ``dabuntur duae reli-`` (catchword ``quae``).
+- **Current Folio** (``0031.rst``): Page 14 (running header ``14   STATICÆ CONSTRUCTIONIS``, unsigned verso ``B3v``, catchword ``da-``). Completes Case IV and presents Cases V–X of **Proposition IX** (``de_lineis_rectis/liber_primus/prop_09``) for the six segment ratios of the second element.
+- **Following Folio** (``0032.rst``): Page 15 (sig. ``B4r``) — continues mid-sentence ``dabuntur item residuae rationes`` (completing Case X of Prop. IX).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``B3v``).
+- **Running Header**: ``14   STATICÆ CONSTRUCTIONIS`` (printed with ``U`` rather than ``V``).
+- **Catchword**: ``da-`` at bottom right (anticipating ``dabuntur`` at the top of p. 15).
+- **Marginalia**: None on this page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Word Split**: Opens with ``quae`` completing ``reli-`` (``reliquae``) from ``0030.rst``; note that ``docsrc/de_lineis_rectis/liber_primus/prop_09/la.rst`` already fused ``reliquae`` prior to its ``.. folio:: 0031`` milestone.
+- **Orthographic Normalizations**: Long-s ``ſ`` → ``s``, ligature ``æ`` → ``ae``; preserved 1678 ``u``/``v`` conventions (``vt``, ``vtraque``, ``diuersa``) and Latin grave accents (``verò``).
+- **Discrepancies Checked**: All segment letters, numerical ratios, and case headings (``V.`` through ``X.``) match ``0031.png`` and ``prop_09/la.rst`` verbatim.

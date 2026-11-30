@@ -1,0 +1,23 @@
+Folio 0045 (Page 28, Sig. D2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0044.rst``): Page 27 (sig. ``D2r``) — Prop. XX Cases I–V, ending ``vt 11 ad 3, in`` (catchword ``qua``).
+- **Current Folio** (``0045.rst``): Page 28 (running header ``28   STATICÆ CONSTVCTIONIS``, unsigned verso ``D2v``, catchword ``XIX.``). Concludes Case V and presents Cases VI–XVIII of **Proposition XX** (``de_lineis_rectis/liber_primus/prop_20``).
+- **Following Folio** (``0046.rst``): Page 29 (sig. ``D3r``) — opens Case XIX (the famous algebraic double-root solution) and Case XX.
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``D2v``).
+- **Running Header**: ``28   STATICÆ CONSTVCTIONIS`` (note printer's typo: dropped ``R`` in ``CONSTRVCTIONIS``).
+- **Catchword**: ``XIX.`` at bottom right (anticipating Case XIX on p. 29).
+- **Marginalia**: None on this page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Expanded Abbreviations**: ``põderibus`` → ``ponderibus``; ``ẽquale`` → ``aequale`` (Case VII).
+- **Cross-Folio Boundary**: Opens with ``qua`` completing ``in`` from ``0044.rst`` and concludes cleanly with Case XVIII.

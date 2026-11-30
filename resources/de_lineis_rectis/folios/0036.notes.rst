@@ -1,0 +1,25 @@
+Folio 0036 (Page 19, Sig. C2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0035.rst``): Page 18 (sig. ``C1v``) — Prop. XI end & Prop. XII Case I (catchword ``II.``).
+- **Current Folio** (``0036.rst``): Page 19 (running header ``LIBER PRIMVS.   19``, signed recto ``C 2``, catchword ``7``). Presents Cases II–VI of **Proposition XII** (``de_lineis_rectis/liber_primus/prop_12``).
+- **Following Folio** (``0037.rst``): Page 20 (sig. ``C2v``) — continues mid-sentence ``7 ad 3; dabitur etiam...`` (completing Case VI).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: ``C 2`` (``C2r``) at bottom center.
+- **Running Header**: ``LIBER PRIMVS.   19``.
+- **Catchword**: ``7`` at bottom right (anticipating ``7 ad 3`` at the top of p. 20).
+- **Marginalia** (right margin):
+  - ``[#f_0036_m1]_`` (Case IV): ``tab. 1. fig. 6.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Compound-Ratio Shorthand Preserved**: Ceva's continued-ratio notation (e.g., ``F ad D ad C ad A``, ``5 ad 11 ad 4 ad 2``, ``16 ad 11 ad 4 ad 6``, ``15 ad 23 ad 12 ad 7``, ``7 ad 10 ad 5 ad 3``) is verified directly on ``0036.png`` and preserved verbatim.
+- **Discrepancies Fixed Against ``prop_12/la.rst``**: Restored ``tab. 1. fig. 6.`` as a right-margin footnote rather than inline parenthetical.
+- **Cross-Folio Boundary**: Ends mid-sentence ``& FG ad GD, vt`` (catchword ``7``).

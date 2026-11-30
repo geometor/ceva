@@ -35,37 +35,3 @@ Book I: Static Elements, Ceva's Theorem & 3D Equilibrium
 
 .. collection::
    :sort: order
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes
-   axiomata_lemmata/index
-   prop_01/index
-   prop_02/index
-   prop_03/index
-   prop_04/index
-   prop_05/index
-   prop_06/index
-   prop_07/index
-   prop_08/index
-   prop_09/index
-   prop_10/index
-   prop_11/index
-   prop_12/index
-   prop_13/index
-   prop_14/index
-   prop_15/index
-   prop_16/index
-   prop_17/index
-   prop_18/index
-   prop_19/index
-   prop_20/index
-   prop_21/index
-   prop_22/index
-   prop_23/index
-   prop_24/index
-   prop_25/index
-   prop_26/index

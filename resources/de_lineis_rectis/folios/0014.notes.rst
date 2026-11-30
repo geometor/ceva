@@ -1,0 +1,31 @@
+Folio 0014 (Page [ded. 3], Unsigned ✠3r) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0013.rst``): Page ``[ded. 2]`` (``✠2v``) — ends mid-sentence ``Hanc`` (catchword ``enim``).
+- **Current Folio** (``0014.rst``): Unnumbered closing page of the Dedicatory Epistle (unsigned recto ``✠3r``). Completes the final period (*enim praecelsam... Vale.*) followed by the complimentary close and author's signature (*Serenissimae Celsitudinis Tuae / Humillimus Seruus Ioannes Ceua.*).
+- **Following Folio** (``0015.rst``): Page ``[prooem. 1]`` (unsigned ``✠3v``) — opens the *Prooemium*.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned recto (inferred ``✠3r``); no catchword at page bottom.
+- **Expanded Abbreviations (1678 Print)**:
+  - Enclitic ``-q;`` → ``-que``: ``atq;`` → ``atque``.
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``: ``præcelſam``, ``magnæ``, ``perſpicaciam``, ``auguſtæ``, ``ſuſpiciat``, ``cenſeat``, ``publicæ``, ``Sereniſſimæ``, ``Celſitudinis``, ``Tuæ``.
+  - Preserved 1678 ``u``/``v`` forms: ``Seruus``, ``Ceua``.
+- **Layout**: Complimentary subscription ``Serenissimae Celsitudinis Tuae`` set flush left below ``Vale.``, followed after generous vertical whitespace by ``Humillimus Seruus`` and smaller-type ``Ioannes Ceua.`` flush right.
+- **Cross-Folio Boundary**: Opens mid-sentence ``enim praecelsam...`` completing ``Hanc`` from ``0013.rst``.

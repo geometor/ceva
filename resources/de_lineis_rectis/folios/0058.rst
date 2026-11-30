@@ -1,0 +1,26 @@
+:folio: 0058
+:page: 41
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/prop_05
+:title: Liber Secundus · Prop. V end & Prop. VI opening (p. 41)
+:language: la
+:kind: body
+:status: ok
+
+:g:`DL`, :g:`GK`, :g:`AN`. Dico, has productas, in eodem puncto se inuicem secare. Producantur ergo, & linea :g:`GK` occurrat lateri :g:`DA` in :g:`B`; ipsa verò :g:`DL` lateri :g:`AG` in :g:`I`, & recta demum :g:`AN` secet :g:`DG` in :g:`F`.
+
+Quoniam in elemento tertio, cuius grauia :g:`A`, :g:`C-A`, :g:`E-G`, :g:`G`, quorum centrum :g:`L`, recta :g:`GI` ad :g:`IA`, hoc est pondus :g:`A` ad :g:`G` componitur ex rationibus grauium :g:`A` ad :g:`C` ad :g:`F` [:g:`E`] ad :g:`G`, rectarum videlicet :g:`CD` ad :g:`DA`, :g:`EL` ad :g:`LC`, & :g:`DG` ad :g:`ED`; ratio autem :g:`EL` ad :g:`LC` componitur ex rationibus :g:`HN` ad :g:`NC`, & :g:`EK` ad :g:`KH`; erit :g:`GI` ad :g:`IA` composita ex rationibus :g:`CD` ad :g:`DA`, :g:`HN` ad :g:`NC`, :g:`EK` ad :g:`KH`, & :g:`DG` ad :g:`ED`; seu ex rationibus :g:`CD` ad :g:`CA` ad :g:`AD`, :g:`HN` ad :g:`NC`, :g:`EK` ad :g:`KH`, :g:`DG` ad :g:`GE` ad :g:`ED`; ex duabus verò rationibus :g:`DC` ad :g:`CA`, & :g:`GE` ad :g:`ED` componitur :g:`HG` ad :g:`AH`, quae est composita ex duabus :g:`HG` ad :g:`GA` ad :g:`AH`; ratio igitur :g:`GI` ad :g:`IA`, componetur ex rationibus; licet perturbatè sumptis :g:`HG` ad :g:`GA` ad :g:`AH`, :g:`CA` ad :g:`AD`, :g:`DG` ad :g:`GE`, :g:`HN` ad :g:`NC`, & :g:`EK` ad :g:`KH`; vel denuo ex ijsdem perturbatè acceptis, nimirum :g:`HG` ad :g:`GA`, :g:`EK` ad :g:`KH`, :g:`DG` ad :g:`GE`, :g:`CA` ad :g:`AD`, :g:`HN` ad :g:`NC`, :g:`GA` ad :g:`AH`; & quia in elemento tertio, cuius grauia :g:`A`, :g:`H-A`, :g:`E-D`, & :g:`D`, quorum centrum :g:`K`, componitur :g:`DB` ad :g:`BA`, pondus videlicet :g:`A` ad :g:`D` ex rationibus ponderum :g:`A` ad :g:`H` ad :g:`E` ad :g:`D`, imò rectarum :g:`HG` ad :g:`GA`, :g:`EK` ad :g:`KH`, & :g:`DG` ad :g:`GE`; & in elemento pariter tertio, cuius grauia :g:`D`, :g:`C-D`, :g:`H-G`, :g:`G`, centrumque :g:`N`, ratio :g:`GF` ad :g:`FD`, ponderis nempe :g:`D` ad :g:`G` componitur ex rationibus ponderum :g:`D` ad :g:`C` ad :g:`H` ad :g:`G`, scilicet :g:`CA` ad :g:`AD`, :g:`HN` ad :g:`NC`, & :g:`GA` ad :g:`AH`: ratio :g:`GI` ad :g:`IA`, quae composita fuit ex rationibus :g:`HG` ad :g:`GA`, :g:`EK` ad :g:`KH`, :g:`DG` ad :g:`GE`, :g:`CA` ad :g:`AD`, :g:`HN` ad :g:`NC`, & :g:`GA` ad :g:`AH`, componetur etiam ex rationibus :g:`DB` ad :g:`BA`, & :g:`GF` ad :g:`FD`; ideoque ex coroll. prop. 1. huius, lineae :g:`AN`, :g:`DL`, :g:`GK` conuenient in idem punctum, quod erat &c.
+
+.. unit-break:: de_lineis_rectis/liber_secundus/prop_06
+
+PROP. VI. THEOR. VI.
+--------------------
+
+.. picture:: 0111.g42.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 42: Prop. VI
+
+.. picture:: 0111.g42.png
+   :alt: 1678 copperplate Tabula V Fig. 42: Midpoints of triangle sides and parallel segments BD || HG
+
+*Si latera, & basis trianguli bifariam secta sint, atque à sectione basis duae rectae indefinitae per diuisiones laterum ducantur; inde per verticem trianguli, extra ipsum, alia quaedam recta perducta secet eas lineas, quas egimus à dicto basis puncto; tandem à duobus illarum diuisionum punctis ad angulos basi*

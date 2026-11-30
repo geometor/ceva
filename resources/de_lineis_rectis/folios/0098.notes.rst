@@ -1,0 +1,28 @@
+Folio 0098 (Page 81, Sig. L1r / Printed L) — Transcription & Diplomatic Notes
+=============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0097.rst``): Page 80 (sig. ``K4v``) — ends mid-sentence ``dempto ex eo`` (catchword ``cy-``).
+- **Current Folio** (``0098.rst``): Page 81 (running header ``GEOMETRICA.   81``, printed signature ``L`` [= ``L1r``] centered in bottom margin, catchword ``circa``). Concludes **Prop. XVI** in 15 lines, introduces ``.. unit-break:: de_lineis_rectis/appendix_geometrica/scholium_indivisibilia``, and opens the celebrated closing **Scholium** on Cavalieri's method of indivisibles (``Tab. 10, Fig. 84``), ending mid-sentence ``ad illam``.
+- **Following Folio** (``0099.rst``): Page 82 (sig. ``L1v``) — continues directly with ``circa diametrum EF...`` to complete the sphere-surface refutation and begin the contrasting conical-surface remark.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Right margin beside Prop. XVI lines 7–11 (``Momentum igitur...``): ``ex pulcro / lemm. 31. / Torricellij / in dimenſ. / parabola.`` (Evangelista Torricelli, *De dimensione parabolae*, Lemma 31, 1644; note printed ablative ``parabola.`` without ``-ae``).
+- Right margin beside lines 1–2 of Scholium example (``ESto ſphæra...``): ``tab. 10. / fig. 84.``
+
+Graphics & Ornaments
+--------------------
+
+- Two-line Roman drop-cap ``E`` in ``ESto`` at the opening of the sphere-surface counterexample.
+- The accompanying copperplate diagram ``Tab. 10, Fig. 84`` is physically engraved on folio ``0121`` (`Tabula X`). The ``0121.g84.svg`` / ``0121.g84.png`` ``.. picture::`` directives are co-located here at the head of the Scholium for unit parity with ``docsrc/de_lineis_rectis/appendix_geometrica/scholium_indivisibilia/la.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/scholium_indivisibilia`` separates the close of ``prop_16`` from ``SCHOLIVM.``.
+- **Orthographic Regularizations**: ``itemq;`` → ``itemque``, long-s ``ſ`` → ``s``, ligature ``æ`` → ``ae``, ``ESto`` → ``Esto``.
+- **Cross-Folio Boundary**: Opens with ``cylindro GI`` (completing ``cy-`` from ``0097.rst``) and ends mid-sentence ``peripheria circa diametrum CD ad illam`` (catchword ``circa``), continuing directly on ``0099.rst``.

@@ -1,0 +1,28 @@
+Folio 0071 (Page 54, Sig. G3v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0070.rst``): Page 53 (unsigned ``G3r``) — completes Prop. XVIII (catchword ``PROP.``).
+- **Current Folio** (``0071.rst``): Page 54 (running header ``54   STATICÆ CONSTRUCTIONIS``, unsigned verso ``G3v``, catchword ``IV.``). Opens **Propositio XIX. Prob. III.** (``prop_19``) on the 15 cases of two reciprocally inscribed triangles and completes **Cases I–III**.
+- **Following Folio** (``0072.rst``): Page 55 (unsigned ``G4r``) — continues with Case **IV.** of Prop. XIX.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0071_m1]_`` (left margin beside ``HVius problematis...``): ``tab. 8. fig. 63.``
+- ``[#f_0071_m2]_`` (left margin beside ``III. Rationes...``): ``tab. 8. fig. 64.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0117.g63.{svg,png}`` through ``0117.g66.{svg,png}`` (Tabula VIII, Figs. 63–66).
+- Ornamental 2-line Roman drop-cap ``H`` (with small-cap ``V`` in ``HVius``) at the opening of the cases list.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- Preserved 1678 en-dash algebraic subtraction notation in Case I (``:g:`H`–:g:`A```, ``:g:`D`–:g:`C```, ``:g:`H`–:g:`G```, ``:g:`D`–:g:`F```), matching ``prop_19/la.rst``.
+- Expanded ``ſ`` → ``s``, ``æ`` → ``ae``, ``-q;`` → ``-que`` (``itemq;`` → ``itemque``).
+- Clean page boundary at ``quod erat propositum.`` (catchword ``IV.``).

@@ -1,0 +1,24 @@
+Folio 0037 (Page 20, Sig. C2v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0036.rst``): Page 19 (sig. ``C2r``) — Prop. XII Cases II–VI, ending ``& FG ad GD, vt`` (catchword ``7``).
+- **Current Folio** (``0037.rst``): Page 20 (running header ``20   STATICÆ CONSTRUCTIONIS``, unsigned verso ``C2v``, catchword ``con-``). Concludes Case VI and presents Cases VII–VIII and the opening of Case IX of **Proposition XII** (``de_lineis_rectis/liber_primus/prop_12``), employing subtractive weights ``F - A`` and ``D - C`` for exterior equilibrium.
+- **Following Folio** (``0038.rst``): Page 21 (sig. ``C3r``) — continues ``conuertendo, erit F - A ad E`` (completing Case IX and Case X, then opening Prop. XIII).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``C2v``).
+- **Running Header**: ``20   STATICÆ CONSTRUCTIONIS`` (printed with ``U``).
+- **Catchword**: ``con-`` at bottom right (anticipating ``conuertendo`` at the top of p. 21).
+- **Marginalia**: None on this page.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Subtractive Weight Notation**: ``F - A`` and ``D - C`` are preserved verbatim inside RST inline literals ````F - A```` and ````D - C````, matching ``prop_12/la.rst``.
+- **Orthographic Check**: Verified ``indèque`` (non-hyphenated at end of last line, followed by catchword ``con-``) and ``7 ad 3`` at top left completing Case VI. All numerical chains match ``0037.png``.
+- **Cross-Folio Boundary**: Opens with ``7 ad 3;`` continuing ``vt`` from ``0036.rst`` and ends mid-sentence ``indèque`` (catchword ``con-``).

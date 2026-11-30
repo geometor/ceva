@@ -1,0 +1,17 @@
+:folio: 0072
+:page: 55
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/prop_19
+:title: Liber Secundus · Prop. XIX Cases IV–VI (p. 55)
+:language: la
+:kind: body
+:status: ok
+
+**IV.** Debeamus modò manifestare duas rationes :g:`ED` ad :g:`DC`, atque :g:`FD` ad :g:`DB`, suppositis reliquis quatuor. Si duae :g:`AC`, :g:`GF`, sint parallelae iam patet propositum; si verò non sint producamus illas vt prius, adeout conueniant in :g:`I`; & quia in elemento primo, cuius grauia :g:`AIG`, & centrum :g:`H`, dantur duae rationes :g:`AH` ad :g:`HE`, :g:`GH` ad :g:`HB`, manifestabimus (ex *6. probl. 1. p.*) duas reliquas :g:`AB` ad :g:`BI`, & :g:`GE` ad :g:`EI`; sunt autem datae rationes :g:`AB` ad :g:`BC`, & :g:`GE` ad :g:`EF`; ergo ablatis notis rationibus :g:`AB` ad :g:`BI`, videlicet :g:`AB` ad :g:`BC`, & :g:`GE` ad :g:`EI`, à praedicta :g:`GE` ad :g:`EF`; erunt reliquae rationes :g:`BI` ad :g:`BC`, atque :g:`IE` ad :g:`EF` notae: quare his duabus datis rationibus in primo elemento, cuius grauia :g:`BIE`, & centrum :g:`D`, palam fient reliquae duae :g:`BD` ad :g:`DF`, & :g:`DE` ad :g:`DC`, quod erat propositum.
+
+**V.** Quod si inuestigandae rationes sint :g:`AH` ad :g:`HE`, & :g:`BH` ad :g:`HG`, consimili ferè ratiocinio absoluemus problema; datis enim duabus :g:`BD` ad :g:`DF`, :g:`ED` ad :g:`DC` in elemento primo, cuius grauia :g:`BIE`, & centrum :g:`D`, fiunt notae duae reliquae :g:`BC` ad :g:`BI`, & :g:`EF` ad :g:`EI`; cumque supponantur datae etiam :g:`CB` ad :g:`BA`, & :g:`FE` ad :g:`EG`, dabuntur etiam duae reliquae :g:`IB` ab [ad] :g:`BA`, :g:`IE` ad :g:`EG`. Itaque quoniam in primo elemento, cuius grauia :g:`AIC` [:g:`AIG`], centrumque :g:`H`, notae sunt duae rationes :g:`IB` ad :g:`BA`, & :g:`IE` ad :g:`EG`, reliquas item duas manifestabimus :g:`AH` ad :g:`HE`, & :g:`GH` ad :g:`HB`.
+
+**VI.** Sint aperiendae duae rationes :g:`AH` ad :g:`HE`, & :g:`GE` ad :g:`EF`, habitis reliquis. Si :g:`AC`, :g:`GF` fuerint parallelae, constat :g:`AH` ad :g:`HE` esse in eadem ratione, in qua :g:`BH` ad :g:`HG`, & ideo datam esse. Deinde quia :g:`GE` ad :g:`EF` componitur ex rationibus :g:`GE` ad :g:`AB`, :g:`AB` ad :g:`BC`, & :g:`BC` ad :g:`EF`; vt autem :g:`GE` ad :g:`AB`, ita data :g:`GH` ad :g:`HB`; :g:`AB` verò ad :g:`BC` est data, & vt :g:`BC` ad :g:`EF`, ita data :g:`CD` ad :g:`DE`; ergo etiam :g:`EF` ad :g:`EG`, quae componitur ex datis rationibus, erit data.
+
+Quod si :g:`AC`, :g:`GF` parallelae non sint, conueniant productae in :g:`I`; & quia in elemento primo, cuius grauia :g:`BIE`, & centrum :g:`D`, sunt datae duae rationes :g:`BD` ad :g:`DF`, & :g:`ED` ad :g:`DC`; reliquas quoque :g:`CB` ad :g:`BI`, & :g:`EI` ad :g:`FE` notas reddemus; & ideo cum ratio nota :g:`CB` ad :g:`BA` componatur ex rationibus :g:`CB` ad :g:`BI`, quae nota est, & :g:`IB` ad :g:`BA`; haec etiam data erit; ideoque cum in elemento primo, cuius grauia :g:`AIG`, & centrum :g:`H`, datae sint duae rationes :g:`IB` ad :g:`BA`, & :g:`BH` ad :g:`HG`, reliquas etiam :g:`AH` ad :g:`HE`, & :g:`GE` ad :g:`EI` notas exhibebimus: quare cum :g:`GE` ad :g:`EF` componatur ex datis ratio-

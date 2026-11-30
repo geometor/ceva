@@ -1,0 +1,30 @@
+:folio: 0096
+:page: 79
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_14
+:title: Appendix Geometrica Prop. XIV (cont.) & Prop. XV (p. 79)
+:language: la
+:kind: body
+:status: ok
+
+ex omnibus lineis :g:`AC`, :g:`GI` &c. trianguli, hoc est portio conoidis concentrica erit triangulo :g:`ABC`. Verùm quia trianguli :g:`ABC` centrum grauitatis est punctum :g:`E`; erit idipsum centrum grauitatis portionis conoidis parabolici :g:`AFBKC`, quod &c.
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_15
+
+PROP. XV. THEOR. XV.
+--------------------
+
+.. picture:: 0121.g82.svg
+   :alt: Calibrated interactive SVG of Ceva's Infinite Hyperbolic Solid of Finite Volume (Tab. X Fig. 82)
+
+.. picture:: 0121.g82.png
+   :alt: 1678 copperplate Tabula X Fig. 82: Infinitely extended hyperbolic solid equal to finite cylinder
+
+*Solidum rotundum hyperbolicum infinitè latum aequale est cylindro, cuius oppositae bases sunt communes, vnà cum alio cylindro recto, cuius altitudo est semiaxis solidi, semidiameter verò basis est linea aequalis mediae proportionali inter totum axem, eiusque dimidium oppositarum sectionum, quae coniugatae appellantur, eaeque sunt, quae in eodem plano per solidi axem immisso cernuntur.*
+
+Sit hyperbola :g:`EB`, & asymptoti eius :g:`ED`, :g:`DC` contineant angulum rectum :g:`EDC` (in marg. *tab. 10. fig. 82.*), sumptoque in hyperbola :g:`EB` quolibet puncto :g:`B` ab ipso ducatur :g:`BC` aequidistans :g:`DE`; figurae verò :g:`EBCDE` infinitae longitudinis versùs :g:`E` intelligatur è regione sita :g:`EDFGE` praedictae similiter aequalis,
+adeout linea :g:`FDC` vnica recta sit, & figura ex ambabus illis composita sit :g:`EBCFGE` sine fine longa; tùm circa axem :g:`FC` conuertatur composita haec figura, vt fiat solidum rotundum infinitè latum, eiusque per axem sectio sit figura :g:`EBIKLGE`.
+Iam quia hyperbolis :g:`GE`, :g:`EB`, :g:`IK`, :g:`LK`, asymptoti :g:`FDC`, :g:`KDE` communes sunt, erunt dictae quatuor hyperbolae sic constitutae sectiones oppositae, quae coniugatae nuncupantur, & duo ipsarum coniugati axes erunt inter se aequales. Esto igitur eorum alter :g:`MDH`, & à puncto :g:`H` ducta linea :g:`HSN` asymptoto :g:`EK` aequidistante,
+iungatur :g:`NM`, quae erit parallela rectae :g:`DS`, nempe alteri asymptoto :g:`FC` (est enim :g:`MH` ad :g:`HD`, vt :g:`NH` ad :g:`HS`) cumque angulus :g:`EDC` rectanguli :g:`HSD` ab ipsius diametro :g:`DH` bifariam secetur, erit rectangulum :g:`HSD` quadratum, quod cum sit circa diametrum :g:`MH` alterius rectanguli :g:`HNM`, hoc etiam quadratum erit;
+latus verò ipsius :g:`HN` medium erit proportionale inter totum axem :g:`MH`, eiusque dimidium :g:`HD`. Dico vniuersum solidum :g:`EFKC` infinitè extensum ex partibus :g:`EK` aequale esse cylindro recto, cuius basis aequalis sit circulo circa semidiametrum :g:`HN`, axis verò sit

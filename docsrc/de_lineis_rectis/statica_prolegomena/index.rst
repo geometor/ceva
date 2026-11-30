@@ -20,13 +20,3 @@ The preliminary leaves of :person:`Giovanni Ceva's <ceva>` *De Lineis Rectis Se 
 
 .. collection::
    :sort: order
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes
-   frontispiece/index
-   dedicatio/index
-   prooemium/index

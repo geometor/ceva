@@ -1,0 +1,16 @@
+:folio: 0015
+:page: [prooem. 1]
+:book: De lineis rectis (1678)
+:section: statica_prolegomena
+:unit: de_lineis_rectis/statica_prolegomena/prooemium
+:title: Prooemium (1)
+:language: la
+:kind: frontmatter
+:status: ok
+
+.. picture:: 0015.g1.png
+   :alt: 1678 arabesque floral headpiece opening Ceva's Prooemium
+
+**PROOEMIVM.**
+
+*Consideranti mihi saepius in hac vicissitudine rerum, ac fortunarum, quam opportunum foret calamitatum leuamen philosophari, quamque ij felices demum, fortunatique habendi essent, quos ab otio scientiarum nulla auocant, atque seiungunt curae; subijt animum, erigere (quantum fas esset) literis, ingenioque territam infortunijs adolescentiam meam. Itaque geometriam ingressus, quae & rerum varietate, & genere ipso caeteris anteire visa est, cum Apollonij, Archimedis, Pappi, aliorumque inuenta egregia, atque miranda percellerent animum, raperentque (vt est praeceps sine consilio iuuentus) libuit dare vela ventis, si fortè noua littora, & nemini hactenus cognitas regiones casus aliquis aperiret. Quadraturam circuli, & adhuc indomitam hyper-*

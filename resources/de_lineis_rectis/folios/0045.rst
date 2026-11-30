@@ -1,0 +1,23 @@
+:folio: 0045
+:page: 28
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_20
+:title: Page 28 (fol. 0045) — Prop. XX Cases V–XVIII
+:language: la
+:kind: body
+:status: ok
+
+qua proportione est etiam pondus :g:`F` ad :g:`G`; ergo cum :g:`F` pendat 11, pendet :g:`G` 3, & reliquum pondus :g:`E` 8; itaque statim habentur reliquae, hoc est :g:`HI` ad :g:`ID`, vt pondus :g:`D` 13 ad pondus :g:`H` 9; itemque :g:`AH` ad :g:`HG`, vt graue :g:`G` 3 ad graue :g:`A` 6, & denique :g:`CD` ad :g:`DE`, vt graue :g:`E` 8 ad graue :g:`C` 5.
+
+VI. Quod si tres datae rationes fuerint eaedem quas modò manifestauimus, dabimus reliquas tres eodem modo.
+
+VII. Dentur tres rationes :g:`GF` ad :g:`FE`, vt 6 ad 5, :g:`HI` ad :g:`ID`, vt 13 ad 9, & :g:`FI` ad :g:`IB`, vt 11 ad 11, videlicet aequalitatis, debemus reliquas etiam inuestigare. Quoniam vt :g:`GF` ad :g:`FE`, ita pondus :g:`E` ad :g:`G`, est verò :g:`GF` ad :g:`FE`, vt 6 ad 5; si ergo ponatur pondus :g:`E` esse 6, erit :g:`G` 5; deindè quia vt :g:`BI` ad :g:`IF`, imò vt 11 ad 11, ita :g:`F` pondus ad :g:`B`; estque :g:`F` 11, ergo :g:`B` erit pariter 11, quare pondus :g:`I` erit 22; est autem :g:`HI` ad :g:`ID`, vt 13 ad 9; ergo componendo :g:`HD` ad :g:`DI`, hoc est pondus :g:`I` ad :g:`H`, erit vt 22 ad 9; & ideò cùm pondus :g:`I` sit 22, erit graue :g:`H` 9; est autem pondus :g:`I` 22 aequale ponderibus :g:`H` 9, & :g:`D`, igitur :g:`D` erit 13; similiter quia :g:`H` 9 est aequale duobus ponderibus :g:`G` 5, & :g:`A`; & :g:`D` 13 aequale duobus ponderibus :g:`E` 6, & :g:`C`, erit :g:`A` 4, & :g:`C` 7; eritque propterea :g:`AB` ad :g:`BC`, vt pondus :g:`C` 7 ad pondus :g:`A` 4, :g:`GH` ad :g:`HA`, vt pondus :g:`A` 4 ad pondus :g:`G` 5, & denique :g:`ED` ad :g:`DC`, vt pondus :g:`C` 7 ad :g:`E` 6.
+
+VIII. IX. X. Si verò tres datae rationes fuerint :g:`AB` ad :g:`BC`, :g:`HI` ad :g:`ID`, :g:`BI` ad :g:`IF`: vel tres :g:`CD` ad :g:`DE`, :g:`BI` ad :g:`IF`, & :g:`DI` ad :g:`IH`: aut tres :g:`GH` ad :g:`HA`, :g:`FI` ad :g:`IB`, & :g:`HI` ad :g:`ID`; eodem ratiocinio problemati satisfaciemus.
+
+XI. Sint vlterius datae tres aliae rationes :g:`GH` ad :g:`HA`, vt 5 ad 17, :g:`FI` ad :g:`IB`, vt 7 ad 16, & :g:`GF` ad :g:`FE`, vt 15 ad 17, oportet reliquas tres indagare.
+
+Quia, vt :g:`GH` ad :g:`HA`, hoc est vt 5 ad 17, ita pondus :g:`A` ad :g:`G`, si graue :g:`A` sit 5, graue :g:`G` erit 17. Item cum :g:`EF` ad :g:`FG`, hoc est 17 ad 15, sit vt pondus :g:`G` ad :g:`E`, & pondus :g:`G` sit 17, pondus :g:`E` erit 15; & denique, quia :g:`BI` ad :g:`IF`, hoc est 16 ad 7; vel 32 ad 14 est vt pondus :g:`F` ad :g:`B`, cumque :g:`F` sit 32, erit :g:`B` 14; sed :g:`B` 14 est pondus grauium :g:`A` 5, & :g:`C`; ergo :g:`C` erit 9, atque adeò :g:`CD` ad :g:`DE` erit vt pondus :g:`E` 15 ad pondus :g:`C` 9; similiter :g:`AB` ad :g:`BC` erit vt :g:`C` 9 ad :g:`A` 5; & deniquè :g:`HI` ad :g:`ID` erit vt :g:`D` 24 ad :g:`H` 22.
+
+XII. XIII. XIV. XV. XVI. XVII. XVIII. Septem alij casus huic praedicto similes eodem modo soluuntur.

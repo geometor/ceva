@@ -1,0 +1,94 @@
+{
+  "folio": "0107",
+  "page": "Tab. III",
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0107.g0.png",
+      "svg_file": "",
+      "type": "plate_sheet",
+      "size": [
+        980,
+        1320
+      ],
+      "caption": "1678 folding copperplate Tabula III (Figs. 25–31): Liber Primus 3D Skew Quadrilaterals & Pyramids"
+    },
+    {
+      "id": "g25",
+      "file": "0107.g25.png",
+      "svg_file": "0107.g25.svg",
+      "type": "diagram",
+      "size": [
+        285,
+        335
+      ],
+      "caption": "1678 copperplate Tabula III Fig. 25: Skew quadrilateral projection I"
+    },
+    {
+      "id": "g26",
+      "file": "0107.g26.png",
+      "svg_file": "0107.g26.svg",
+      "type": "diagram",
+      "size": [
+        300,
+        345
+      ],
+      "caption": "1678 copperplate Tabula III Fig. 26: Skew quadrilateral projection II"
+    },
+    {
+      "id": "g27",
+      "file": "0107.g27.png",
+      "svg_file": "0107.g27.svg",
+      "type": "diagram",
+      "size": [
+        290,
+        340
+      ],
+      "caption": "1678 copperplate Tabula III Fig. 27: Skew quadrilateral projection III"
+    },
+    {
+      "id": "g28",
+      "file": "0107.g28.png",
+      "svg_file": "0107.g28.svg",
+      "type": "diagram",
+      "size": [
+        465,
+        470
+      ],
+      "caption": "1678 copperplate Tabula III Fig. 28: 3D Tetrahedron seven-line concurrency"
+    },
+    {
+      "id": "g29",
+      "file": "0107.g29.png",
+      "svg_file": "0107.g29.svg",
+      "type": "diagram",
+      "size": [
+        465,
+        465
+      ],
+      "caption": "1678 copperplate Tabula III Fig. 29: Quadrangular pyramid five-line concurrency"
+    },
+    {
+      "id": "g30",
+      "file": "0107.g30.png",
+      "svg_file": "0107.g30.svg",
+      "type": "diagram",
+      "size": [
+        470,
+        460
+      ],
+      "caption": "1678 copperplate Tabula III Fig. 30: Truncated triangular pyramid (frustum) concurrency"
+    },
+    {
+      "id": "g31",
+      "file": "0107.g31.png",
+      "svg_file": "0107.g31.svg",
+      "type": "diagram",
+      "size": [
+        445,
+        465
+      ],
+      "caption": "1678 copperplate Tabula III Fig. 31: Double opposite pyramid (bipyramid) concurrency"
+    }
+  ]
+}

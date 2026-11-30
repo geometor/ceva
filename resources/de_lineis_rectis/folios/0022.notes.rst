@@ -1,0 +1,30 @@
+Folio 0022 (Page 5, Unsigned A3r) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0021.rst``): Page ``4`` (``A2v``) — closes the demonstration of Proposition III (catchword ``SCHO-``).
+- **Current Folio** (``0022.rst``): Printed page ``5`` (running header ``LIBER PRIMVS.   5``, unsigned recto ``A3r``, catchword ``PROP.``). Presents the *Scholium* of Proposition III (introducing signed-difference notation ``F - A`` and ``D - C`` for negative weights, ``liber_primus/prop_03``), then introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_04`` and presents **Proposition IV (Problem IV, Elementum IV)** in full, including its *Scholium*.
+- **Following Folio** (``0023.rst``): Page ``6`` (unsigned ``A3v``) — opens **Proposition V**.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Right margin beside lines 1–2 of Prop. IV proof (*Pondus quoddam I ad L...*), anchored as ``[#f_0022_m1]_``: ``tab. 1. fig. 7.``
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initial**: 2-line Roman display initial ``P`` in ``POndus quoddam...`` (Prop. IV proof).
+- **Tabula I References**: ``0103.g7`` (Tab. I Fig. 7, Elementum IV) embedded at the top of the ``prop_04`` unit segment.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned recto (inferred ``A3r``); catchword ``PROP.`` at bottom right anticipating ``PROP. V.`` on ``0023.rst``.
+- **Unit Split (``prop_03`` → ``prop_04``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_04`` inserted directly before ``PROP. IV. PROB. IV. ELEM. IV.``.
+- **Typographic Symbol Fidelity (Obelus ``†`` vs. ``✠``)**:
+  - In Prop. IV's *Scholium*, the 1678 Milan print uses Ludovico Monza's obelus/dagger ``†`` (U+2020) to denote addition (``A † F`` and ``E † C``, matching ``glossary.rst``). ``docsrc/.../prop_04/la.rst`` erroneously substituted the Maltese cross ``✠`` (used in signature ``✠ 2``). Restored to ``†`` per the 1678 scan.
+- **Expanded Abbreviations & Orthography**:
+  - Enclitic ``-q;`` → ``-que``: ``idemq;``, ``ſimiliterq;``; long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``; normalized drop-cap ``POndus`` → ``Pondus`` and preserved ``itaut`` (solid).

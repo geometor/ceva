@@ -1,0 +1,12 @@
+Folio 0081 (Page 64, Sig. H4v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``64   APPENDIX`` (unsigned verso ``H4v``).
+- **Catchword**: ``partes``.
+- **Marginalia**: None.
+- **Unit break**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_03`` inserted immediately before ``**PROP. III. THEOR. III.**``, splitting **Prop. II** (concluding lines 1–20) from **Prop. III** (opening below).
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``Q`` in ``QVia`` (``Quia``) opening **Prop. III**.
+  - Stacked fraction ``2/3`` at the end of the final line rendered as ``:math:`\frac{2}{3}```.
+- **Continuity**: Opens mid-phrase ``angulum CEA`` from folio ``0080`` (p. 63), concludes **Prop. II**, and begins **Prop. III** (reusing ``tab. 8. fig. 69, 70``), ending ``sed duorum rectorum 2/3`` (continued by ``partes erit`` on folio ``0082``, p. 65).
+- **Diplomatic reading**: Preserved printed ``(quod angulus ad B rectus sit)`` in Prop. III line 5 (referencing the right angle at ``D`` in ``DEA``, or parallel to the semicircular angle at ``B``).

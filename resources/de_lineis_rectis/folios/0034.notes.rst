@@ -1,0 +1,31 @@
+Folio 0034 (Page 17, Sig. C1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0033.rst``): Page 16 (sig. ``B4v``) — Lemma V and Fig. 14 construction, ending ``hoc est AB; cùm`` (catchword ``itaque``).
+- **Current Folio** (``0034.rst``): Page 17 (running header ``LIBER PRIMVS.   17``, signed recto ``C``, catchword ``DFE,``). Concludes **Proposition X** (Fig. 14 proof), introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_11``, and presents **Proposition XI** (*Theor. III*, expressing ``AE : AC`` via triangles ``CFB : DFE`` and rectangles ``DEK : BCK``).
+- **Following Folio** (``0035.rst``): Page 18 (sig. ``C1v``) — continues mid-sentence ``DFE, cum duo anguli ad verticem F``.
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: ``C`` (``C1r``) at bottom center.
+- **Running Header**: ``LIBER PRIMVS.   17``.
+- **Catchword**: ``DFE,`` at bottom right.
+- **Marginalia** (right margin):
+  - ``[#f_0034_m1]_`` (Prop. X, line 4): ``22. 5.`` (Euclid *Elements* V.22).
+  - ``[#f_0034_m2]_`` (Prop. XI proof line 1): ``tab. 1. fig. 5.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_10`` → ``prop_11``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_11`` precedes ``PROP. XI. THEOR. III.``.
+- **Drop Cap**: 2-line Roman ``C`` in ``COmponitur`` normalized to ``Componitur``.
+- **Expanded Abbreviations**: ``ſimiliterq;`` → ``similiterque``.
+- **Discrepancies Fixed Against ``prop_11/la.rst``**:
+  - Prop. XI proof line 1: ``la.rst`` inserted ``ad`` between ``AE ad AD`` and ``AB ad AC``; the 1678 scan clearly omits ``ad`` here (``AE ad AD AB ad AC``), so removed.
+  - Prop. XI proof line 5: ``la.rst`` misread ``pariterque AB ad AD`` as ``AB ad B``; restored ``AB ad AD`` from the 1678 scan!
+  - Restored marginal notes ``22. 5.`` and ``tab. 1. fig. 5.`` as footnotes.
+- **Cross-Folio Boundary**: Opens with ``itaque`` continuing ``cùm`` from ``0033.rst`` and ends mid-sentence ``triangulum CFB ad`` (catchword ``DFE,``).

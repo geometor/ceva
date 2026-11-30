@@ -1,0 +1,32 @@
+Folio 0054 (Page 37, Sig. E3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0053.rst``): Page 36 (unsigned verso ``E2v``) — opens Lemma II, ending ``in eodem circuli plano perpendicularem`` (catchword ``ad``).
+- **Current Folio** (``0054.rst``): Page 37 (running header ``LIBER SECVNDVS.   37``, unsigned recto ``E3r``, catchword ``PROP.``). Completes **Lemma II** (citing Serenus's *De sectione cylindri*) and presents **Lemma III** in full (proving congruence of ellipses having matching conjugate diameters via Apollonius *Conics* I.15).
+- **Following Folio** (``0055.rst``): Page 38 (unsigned verso ``E3v``) — opens **Propositio I** (``de_lineis_rectis/liber_secundus/prop_01``).
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0054_m1]_`` (right margin beside Lemma II lines 1–3): ``ex Sereno de sectione cylindri.``
+- ``[#f_0054_m2]_`` (right margin beside Lemma II lines 5–6): ``ex eodem Sereno.``
+- ``[#f_0054_m3]_`` (right margin beside Lemma III enunciation): ``Def. 1. conicor.``
+- ``[#f_0054_m4]_`` (right margin beside ``SIT ellipsis...``): ``tab. 4. fig. 37.``
+- ``[#f_0054_m5]_`` (right margin beside Lemma III proof lines 7–8): ``15. l. 1. conic.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figure referenced: ``0109.g37.{svg,png}`` (Tabula IV, Fig. 37).
+- Ornamental 2-line Roman drop-cap ``S`` in ``SIT`` at the start of the Lemma III proof.
+- Two square typographic fleurons (tailpiece ornament) centered below the close of Lemma III.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- Expanded ``ſ`` → ``s``, ``æ`` → ``ae``, ``-q;`` → ``-que`` (``perq;`` → ``perque``, ``atq;`` → ``atque``).
+- Preserved 1678 accents and spellings (``adeò``, ``verùm``, ``tàm``, ``quàm``, ``vtraque``, ``vsque``, ``indè``).
+- Clean page boundary at ``quod &c.`` (catchword ``PROP.``).

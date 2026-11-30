@@ -1,0 +1,12 @@
+Folio 0077 (Page 60, Sig. H2v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``60   STATICÆ CONSTRVCTIONIS`` (unsigned verso ``H2v``).
+- **Catchword**: Hyphenated catchword ``AP-`` at bottom right (anticipating ``APPENDIX`` on folio ``0078``, p. 61).
+- **Marginalia**:
+  - ``[#f_0077_m1]_`` (left margin beside ``test, in quo...`` / ``bus quibuslibet...``): ``tab. 1. fig. 5.`` (converted from inline parenthetical in ``prop_21/la.rst`` to a diplomatic marginal footnote).
+- **Graphics, ornaments & typography**:
+  - **``0077.g1.png``**: Decorative baroque woodcut fruit-and-flower basket tailpiece centered immediately beneath ``FINIS CONSTRVCTIONIS STATICAE.``, embedded via ``.. picture:: 0077.g1.png``.
+  - 2-line Roman drop-cap ``H`` in ``HÆC`` (``Haec``) opening the closing address to the reader.
+  - 4-line ornate foliate woodcut initial ``V`` in ``VIsum`` (``Visum``) opening the bridge paragraph introducing the *Appendix Geometrica*.
+- **Continuity**: Opens mid-word ``partem`` completing the hyphenated cross-folio break ``par-`` from folio ``0076`` (p. 59); concludes the Scholium to **Prop. XXI** and Book II (``FINIS CONSTRVCTIONIS STATICAE.``), then introduces the *Appendix Geometrica* beginning on folio ``0078`` (p. 61).

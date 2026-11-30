@@ -1,0 +1,10 @@
+Folio 0089 (Page 72, Sig. I4v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``72   APPENDIX`` (unsigned verso ``I4v``).
+- **Catchword**: ``etiam``.
+- **Marginalia**: None.
+- **Typography & symbols**:
+  - Preserved Ceva's Maltese cross ``✠`` (``U+2720``) for addition and ``-`` for subtraction in the geometric-algebraic expressions (e.g. ``:g:`QH` - :g:`QP` ✠ :g:`PH```), as well as the crossed-R symbol ``℞`` in ``℞V``, ``℞VG``.
+  - Line 17: 1678 scan again prints numeral ``5`` in ``L 9 8 E 5 G, L 7 E 5 G`` (whereas p. 73 prints ``S``); preserved as ``:g:`L98ESG```, ``:g:`L7ESG``` matching ``prop_09/la.rst``.
+- **Continuity**: Opens ``num C8G`` completing ``pla-`` from folio ``0088`` (p. 71); continues the construction and slice-by-slice quadratic identities of **Prop. IX**, ending ``simul`` (catchword ``etiam`` continued on folio ``0090``, p. 73).

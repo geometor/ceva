@@ -1,0 +1,28 @@
+Folio 0049 (Page 32, Sig. D4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0048.rst``): Page 31 (sig. ``D4r``) — Prop. XXII end & Prop. XXIII, ending ``grauium RSTQ in`` (catchword ``vna-``).
+- **Current Folio** (``0049.rst``): Page 32 (running header ``32   STATICÆ CONSTRVCTIONIS``, unsigned verso ``D4v``, catchword ``con-``). Concludes **Proposition XXIII**, introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_24``, and opens **Proposition XXIV** (*Theor. XIII*, quadrangular pyramid 5-line concurrency).
+- **Following Folio** (``0050.rst``): Page 33 (sig. ``E1r``) — continues ``construximus, tria pondera adaptauimus`` (concluding Prop. XXIV and opening Prop. XXV).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``D4v``).
+- **Running Header**: ``32   STATICÆ CONSTRVCTIONIS`` (printed with ``V``).
+- **Catchword**: ``con-`` at bottom right (anticipating ``construximus`` at the top of p. 33).
+- **Marginalia** (left margin):
+  - ``[#f_0049_m1]_`` (Prop. XXIV proof lines 1–2): ``tab. 3. fig. 29.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_23`` → ``prop_24``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_24`` precedes ``PROP. XXIV. THEOR. XIII.`` and the ``.. picture::`` blocks for Tab. III Fig. 29.
+- **Drop Cap**: 2-line Roman ``F`` in ``FIat`` (Prop. XXIV proof) normalized to ``Fiat``.
+- **Expanded Abbreviations**: ``manifestũ`` → ``manifestum`` (Prop. XXIII closing line).
+- **Weight Symbols**: Preserved Monza's typographic symbols ``✠`` (``U+2720``) and ``℞`` (``U+211E``) used as point-weight labels alongside ``V X Z``, matching ``prop_24/la.rst``.
+- **Discrepancies Fixed Against ``prop_24/la.rst``**: Restored ``tab. 3. fig. 29.`` as a left-margin footnote rather than inline parenthetical.
+- **Cross-Folio Boundary**: Opens with ``vnaquaque`` continuing ``in`` from ``0048.rst`` and ends mid-sentence ``basi excepta,`` (catchword ``con-``).

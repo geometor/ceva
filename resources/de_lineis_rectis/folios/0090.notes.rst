@@ -1,0 +1,10 @@
+Folio 0090 (Page 73, Sig. K1r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``GEOMETRICA.   73``.
+- **Signature / Catchword**: Printed signature ``K`` centered at bottom; catchword ``PROP.`` at bottom right.
+- **Marginalia**: None.
+- **Ornaments**: Centered horizontal row of 3 typographic printer's fleurons below the conclusion of **Prop. IX**.
+- **Scan artifacts**: Cropped line-end characters from the facing verso (p. 72, folio ``0089``) appear along the far left border; excluded from transcription.
+- **Continuity**: Opens ``etiam cum eo triangulo`` (resolving catchword ``etiam`` from folio ``0089``, p. 72) and concludes the Cavalieri summation proof of **Prop. IX** ahead of **Prop. X** on folio ``0091`` (p. 74).
+- **Diplomatic readings**: Preserved printed ``trapetium`` (line 27) and ``L 9 8 E S G, L 7 E S G`` (line 31, here clearly printed with ``S`` rather than ``5`` as on pp. 71–72).

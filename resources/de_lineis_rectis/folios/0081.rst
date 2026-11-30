@@ -1,0 +1,21 @@
+:folio: 0081
+:page: 64
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_02
+:title: Appendix Geometrica · Prop. II End & Prop. III Start (p. 64)
+:language: la
+:kind: body
+:status: ok
+
+angulum :g:`CEA`; imò quam semiperipheria circuli radij :g:`EA` ad eiusdem circuli arcum :g:`CKA`; sed vt idem quadratum :g:`AE` ad ipsum :g:`AD`, ita eadem semiperipheria circuli radij :g:`EA` ad arcum :g:`HKA` eiusdem circuli; ergo in primo casu eadem semiperipheria ad arcum :g:`HKA` habebit minorem, at in secundo maiorem rationem, quam ad arcum :g:`CKA`; & ideo in primo casu :g:`HKA` peripheria maior erit, sed in secundo minor ipsa :g:`CKA`, constatque propterea in illo punctum :g:`H` extra, in hoc autem intra circulum :g:`ABC` cadere; quod cum ita sit secabitur linea :g:`CB` ab ipsa :g:`HFE`; atque adeò fient proposita spatia. Hoc itaque praemisso iam quod propositum fuit ostendemus.
+
+Quoniam recta :g:`BA` dupla est potestate ipsius :g:`DA` erit quadrans :g:`BCGA` duplus quadrantis :g:`BDA`; verùm eiusdem quadrantis :g:`BDA` duplus est etiam semicirculus :g:`CBA`; quadrans igitur :g:`BCGA` aequalis est semicirculo :g:`CBA`; verùm quia quadratum :g:`DA` ad quadratum :g:`AE`, videlicet semicirculus :g:`CBA` ad semicirculum radij :g:`AE` eandem habet proportionem, quam arcus :g:`HKA` ad semiperipheriam circuli eiusdem arcus; quam videlicet sector :g:`EHKA` ad semicirculum eiusdem sectoris, erit semicirculus :g:`CBA`, quadrans videlicet :g:`BCGA` aequalis sectori :g:`EHKA`; quod si commune auferatur spatium, remanebit ipsum :g:`FBAE`, quod rectilineum est, aequale vtrique & menisco :g:`GK`, & spatio :g:`FHC`, quod &c.
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_03
+
+**PROP. III. THEOR. III.**
+
+*Ijsdem positis si in primo casu DA ad AE fuerit potentia in subsesquitertia, & in secundo subquadrupla proportione, erit arcus CH duodecima pars semiperipheriae ipsius circuli.*
+
+Quia primùm in primo casu ponitur quadratum ex :g:`DA` ad quadratum :g:`EA`, vt 3 ad 4; erit arcus :g:`HKA` ad semiperipheriam circuli eiusdem arcus, vt 3 ad 4, hoc est vt 9 ad 12. Rursus quia :g:`DA` quadratum subsesquitertium est ipsius :g:`EA`; & triangulum :g:`DEA` in semicirculo existit (quod angulus ad :g:`B` rectus sit) erit :g:`DA` latus inscripti trianguli aequilateri, & propterea angulus :g:`DEA` sexta pars erit quatuor rectorum; ipsius verò duplum, tertia pars erit quatuor rectorum; sed duorum rectorum :math:`\frac{2}{3}`

@@ -1,0 +1,11 @@
+:folio: 0102
+:page: 85
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/colophon
+:title: Colophon Verso (Blank, p. [85])
+:language: la
+:kind: body
+:status: ok
+
+*(Folium versum vacuum.)*

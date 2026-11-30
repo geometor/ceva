@@ -1,0 +1,24 @@
+:folio: 0077
+:page: 60
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/prop_21
+:title: Liber II · Prop. XXI Scholium End & Finis Constructionis Staticae (p. 60)
+:language: la
+:kind: body
+:status: ok
+
+partem vllam moueri, & ponatur oculus in :g:`D`, & moueatur regula :g:`DM` circa centrum :g:`D`, donec intueamur per pinnacidia :g:`DM` idem punctum :g:`K` per lineam visualem :g:`DK`, quibus obseruatis notetur diligenter punctum :g:`I`, sectio videlicet linearum :g:`BC`, :g:`DM`.
+
+His positis, quia duae rationes :g:`BD` ad :g:`DE`, & :g:`IC` ad :g:`BI`, saltem proximè haberi possunt secundum numeros, dabitur etiam eodem pacto, quae ex ijsdem componitur, ratio videlicet :g:`DC` ad :g:`EK` (ex 20. propositione 2. huius) atque adeò intelligemus quoties :g:`DC` contineatur in :g:`EK`, quae quidem est interuallum visualis :g:`EK` ab oculo ad obiectum; sed eadem ratione (ex 21. propositione 2. huius) sciemus quoties :g:`DI` metiatur ipsam :g:`DK` visualem alteram ab oculo ad obiectum: ergo &c.
+
+Haec à me paucis perstricta, quam latè pateant, vides, benigne lector. Nulla enim sunt adeo implexa rectarum sibi inuicem occurrentium ambages, quae in nostra elementa non resoluantur; modo lineae ea lege se inuicem secent, vt sectione qualibet mutata, caeteras omnes variari necesse sit. Hinc datis duabus, aut tribus rationibus continget saepe innumeras alias patefieri; quod vnusquisque in elemento secundo experiri potest, in quo, iunctis :g:`DB`, :g:`BK`, :g:`KD` [#f_0077_m1]_, ex 51. rationibus, datis duabus quibuslibet inueniet alias 49.
+
+**FINIS CONSTRVCTIONIS STATICAE.**
+
+.. picture:: 0077.g1.png
+   :alt: 1678 floral basket woodcut tailpiece marking FINIS CONSTRUCTIONIS STATICAE on p. 60
+
+Visum est appendicis loco adijcere his problematibus theoremata quaedam, partim antiquis geometriae legibus, partim Caualleriana methodo à me soluta, quamuis ex superius dictis minimè pendeant. Cum enim in circulo inutiliter quadrando, haec omnia non inutiliter sint inuenta, par erat, vt in eodem volumine luce publica fruerentur, quamuis opportunius suis in tenebris latuissent.
+
+.. [#f_0077_m1] *Marginalis*: tab. 1. fig. 5.

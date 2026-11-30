@@ -1,0 +1,30 @@
+Folio 0013 (Page [ded. 2], Unsigned ✠2v) — Transcription & Diplomatic Notes
+===========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0012.rst``): Page ``[ded. 1]`` (sig. ``✠ 2``) — ends mid-sentence ``super vulgus`` (catchword ``mor-``).
+- **Current Folio** (``0013.rst``): Unnumbered second page of the Dedicatory Epistle (unsigned verso ``✠2v``, catchword ``enim``). Continues the single unbroken prose body of the dedication from ``mortalium.`` through ``incolumem diù. Hanc``.
+- **Following Folio** (``0014.rst``): Page ``[ded. 3]`` (unsigned ``✠3r``) — continues directly with ``enim praecelsam...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned verso (inferred ``✠2v``); catchword ``enim`` at bottom right anticipating ``enim praecelsam`` on ``0014.rst``.
+- **Expanded Abbreviations (1678 Print)**:
+  - Enclitic ``-q;`` → ``-que``: ``fortunaſq;`` → ``fortunasque``.
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s`` and ligatures ``æ``/``œ`` → ``ae``/``oe``: ``vnicuiq;``/``ſi``, ``æquius``, ``literæ``, ``præſertim``, ``Mæcenatum``, ``amœnior``, ``cæteræque``, ``ſcientiæ``, ``Geometriæ``, ``Reginæ``, ``Tuæ``, ``ſeruent``, ``fortiſſime``.
+  - Preserved 1678 ``u``/``v`` and grave accents: ``vnicuique``, ``vmbra``, ``quantò``, ``verò``, ``vt``, ``seruent``, ``diù``.
+- **Cross-Folio Boundary**: Continues ``super vulgus`` from ``0012.rst`` with ``mortalium.`` and ends mid-sentence ``Hanc`` (catchword ``enim``), joining ``enim praecelsam`` on ``0014.rst``. Note that the 1678 print sets the entire dedication (``0012``–``0014``) as a single continuous paragraph.

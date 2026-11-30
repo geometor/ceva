@@ -1,0 +1,111 @@
+:folio: 0100
+:page: 83
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/scholium_indivisibilia
+:title: Scholium Conclusion, FINIS, Errata & Printer's Note (p. 83)
+:language: la
+:kind: body
+:status: ok
+
+*pars est eiusdem per axem trianguli.*
+
+*Hinc vides, in solidorum rotundorum superficiebus dimetiendis, quam incerta sit methodus caeteroquin ingeniosissima indiuisibilium.*
+
+**F I N I S.**
+
+**Errata & Correctiones**
+
+.. list-table::
+   :header-rows: 1
+
+   * - Pag.
+     - lin.
+     - Errata.
+     - Correctiones.
+   * - 4 & alibi
+     - 31
+     - eorumdem
+     - eorundem
+   * - 8
+     - 37
+     - Quod si datis duabus rationibus
+     - Quod si dentur duae rationes
+   * - 10
+     - in marg.
+     - fig. 9.
+     - fig. 10.
+   * - 10
+     - in marg.
+     - fig. 10.
+     - fig. 12.
+   * - 12
+     - in marg.
+     - fig. 10.
+     - fig. 12.
+   * - 13
+     - 13
+     - deriuantium
+     - deriuatorum
+   * - 15
+     - 23
+     - ex ED in EB
+     - ex ED in AB
+   * - 19
+     - prima
+     - Deleantur haec verba:
+     - In inferiori figura eiusdem tertij elementi.
+   * - 27
+     - 15
+     - eadem rationem
+     - eadem ratione
+   * - 31
+     - 4
+     - LK
+     - LM
+   * - 32
+     - 33
+     - ℞ ad ✠
+     - ℞ ad X
+   * - 33
+     - 12
+     - NIQMHP
+     - NI, QM, HP,
+   * - 34
+     - 29
+     - centtum
+     - centrum
+   * - 41
+     - 6
+     - ad F ad G
+     - ad E ad G
+   * - 42
+     - vltima
+     - . Pariterq;
+     - , pariterq;
+   * - 43
+     - 10
+     - triangula latera
+     - trianguli latera
+   * - 44
+     - 18
+     - CE ad EF
+     - CD ad DF
+   * - 46
+     - 23
+     - & OB
+     - & OE
+   * - 51
+     - in marg.
+     - tab. 1. fig. 5.
+     - tab. 7. fig. 57.
+   * - 72
+     - 13
+     - aequale esse
+     - aequalia esse
+   * - 75
+     - vltima
+     - circuli
+     - circulos
+
+Ad exprimendum *plus* more algebrico, ex penuria signi opportuni +, vsi sumus hoc alio, etsi non vsitato ✠, quo etiam non rarò vtimur in supplementum literarum.

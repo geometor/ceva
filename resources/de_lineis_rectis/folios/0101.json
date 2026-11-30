@@ -1,0 +1,17 @@
+{
+  "folio": "0101",
+  "page": "84",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0101.g1.png",
+      "svg_file": "",
+      "type": "ornament",
+      "size": [
+        975,
+        700
+      ],
+      "caption": "1678 woodcut printer's device of Ludovico Monza: HINC MICAT / INDE FERIT (LM)"
+    }
+  ]
+}

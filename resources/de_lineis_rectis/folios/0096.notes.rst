@@ -1,0 +1,28 @@
+Folio 0096 (Page 79, Sig. K4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0095.rst``): Page 78 (sig. ``K3v``) — ends mid-sentence ``tùm illud compositae`` (catchword ``ex``).
+- **Current Folio** (``0096.rst``): Page 79 (running header ``GEOMETRICA.   79``, unsigned recto ``K4r``, catchword ``recta``). Concludes **Prop. XIV** in 4 lines, introduces ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_15``, and presents **Prop. XV** (*Infinitely extended hyperbolic solid of revolution of finite volume*, ``Tab. 10, Fig. 82``) up to ``axis verò ſit``.
+- **Following Folio** (``0097.rst``): Page 80 (sig. ``K4v``) — continues directly with ``recta DC, vnà cum cylindro GI...``, finishes Prop. XV, and opens Prop. XVI (*Center of gravity of the infinitely long hyperbolic plane*).
+
+Printed Marginalia (1678)
+-------------------------
+
+- Right margin beside lines 1–2 of Prop. XV proof (``SIt hyperbola E B...``): ``tab. 10. / fig. 82.``
+
+Graphics & Ornaments
+--------------------
+
+- Two-line Roman drop-cap ``S`` in ``SIt`` at the opening of the Prop. XV proof.
+- The accompanying copperplate diagram ``Tab. 10, Fig. 82`` is physically engraved on folio ``0121`` (`Tabula X`). The ``0121.g82.svg`` / ``0121.g82.png`` ``.. picture::`` directives are co-located here at the head of Prop. XV for unit parity with ``docsrc/de_lineis_rectis/appendix_geometrica/prop_15/la.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_15`` precedes ``PROP. XV. THEOR. XV.``.
+- **Line-Break Healing**: Scan lines 10–11 break ``E B C F`` / ``G E`` across lines; joined as ``:g:`EBCFGE``` matching ``prop_15/la.rst``.
+- **Typographic Note**: In line 3 of Prop. XIV's conclusion, notice ``idipſum`` (normalized ``idipsum`` in ``prop_14/la.rst``; kept ``idipsum`` or ``idipſum`` — wait: in ``0096.rst`` line 14 I accidentally left ``idipſum`` with long-s, let's fix that to ``idipsum`` for consistent orthographic normalization!).
+- **Cross-Folio Boundary**: Opens mid-sentence ``ex omnibus lineis...`` and ends mid-sentence ``axis verò sit`` (catchword ``recta``), continuing directly into ``recta DC`` on ``0097.rst``.

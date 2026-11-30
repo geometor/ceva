@@ -1,0 +1,26 @@
+Folio 0040 (Page 23, Sig. C4r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0039.rst``): Page 22 (sig. ``C3v``) — Prop. XIV & Prop. XV (catchword ``PROP.``).
+- **Current Folio** (``0040.rst``): Page 23 (running header ``LIBER PRIMVS.   23``, unsigned recto ``C4r``, catchword ``com-``). Presents the complete **Proposition XVI** (*Theor. VII*), introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_17``, and opens **Proposition XVII** (*Prob. X*, Element IV combinatorial cases) with Case I.
+- **Following Folio** (``0041.rst``): Page 24 (sig. ``C4v``) — continues ``componitur ex rationibus AC ad AH ad AB`` (completing Case I and presenting Cases II–V).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned recto (``C4r``).
+- **Running Header**: ``LIBER PRIMVS.   23``.
+- **Catchword**: ``com-`` at bottom right (anticipating ``componitur`` at the top of p. 24).
+- **Marginalia** (right margin):
+  - ``[#f_0040_m1]_`` (Prop. XVII Case I): ``tab. 2. fig. 18.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_16`` → ``prop_17``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_17`` precedes ``PROP. XVII. PROB. X.`` and the ``.. picture::`` blocks for Tab. II Figs. 18–19.
+- **Drop Caps**: 2-line Roman ``C`` in ``COmponitur`` (Prop. XVI proof) and 2-line Roman ``H`` in ``HAbet`` (Prop. XVII opening) normalized to sentence case.
+- **Discrepancies Fixed Against ``prop_17/la.rst``**: Restored ``tab. 2. fig. 18.`` as a right-margin footnote rather than inline parenthetical.
+- **Cross-Folio Boundary**: Ends mid-sentence ``Verùm quia CA ad AB`` (catchword ``com-``).

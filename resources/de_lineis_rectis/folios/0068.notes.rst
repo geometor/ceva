@@ -1,0 +1,31 @@
+Folio 0068 (Page 51, Sig. G2r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0067.rst``): Page 50 (unsigned ``G1v``) — completes Prop. XIV proof (catchword ``CO-``).
+- **Current Folio** (``0068.rst``): Page 51 (running header ``LIBER SECVNDVS.   51``, printed signature ``G 2``, catchword ``vtque``). Presents the **Corollarium** of Prop. XIV (``prop_14``), **Propositio XV. Theor. XIII.** (``prop_15``) in full, and opens **Propositio XVI. Theor. XIV.** (``prop_16``) on angle-bisector concurrency at the incenter.
+- **Following Folio** (``0069.rst``): Page 52 (unsigned verso ``G2v``) — continues mid-sentence ``vtque IF ad EA, ita IN ad NA...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0068_m1]_`` (right margin beside Prop. XIV Corollary): ``tab. 7. fig. 55. & 56.``
+- ``[#f_0068_m2]_`` (right margin beside ``SIT circulus ABC...`` in Prop. XV): ``tab. 7. fig. 56.``
+- ``[#f_0068_m3]_`` (right margin beside ``SIT triangulum AIE...`` in Prop. XVI): ``tab. 1. fig. 5.`` (erratum in 1678 print for ``tab. 7. fig. 57.``, corrected in the 1678 Errata on p. 83 / ``prop_16/la.rst``).
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0115.g55.{svg,png}`` and ``0115.g56.{svg,png}`` (Tabula VII, Figs. 55–56); ``0115.g57.{svg,png}`` (Tabula VII, Fig. 57).
+- Ornamental 2-line Roman drop-caps ``S`` in ``SIT`` (Prop. XV and Prop. XVI).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit splits**:
+  - ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_15`` placed immediately before ``PROP. XV. THEOR. XIII.``.
+  - ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_16`` placed immediately before ``PROP. XVI. THEOR. XIV.``.
+- **Restored Omitted Word vs. ``docsrc/.../prop_15/la.rst``**: Direct inspection of ``0068.png`` caught the word ``conſtantia,`` (line 5 of the Prop. XV enunciation, between ``interiectis,`` and ``erunt inter sese``), which had been omitted in ``prop_15/la.rst``. Restored here as ``constantia,``.
+- Cross-folio continuity: ends mid-sentence ``componitur ex rationibus IE ad EA ad AI;`` (catchword ``vtque``), joining directly to ``vtque IF ad EA`` on ``0069.rst``.

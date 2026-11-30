@@ -1,0 +1,30 @@
+Folio 0026 (Page 9, Sig. B1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0025.rst``): Page ``8`` (``A4v``) — ends mid-sentence ``quo supra AD`` (catchword ``ad``).
+- **Current Folio** (``0026.rst``): Printed page ``9`` (running header ``LIBER PRIMVS.   9``, printed signature ``B`` = ``B1r``, catchword ``quitur``). Completes **Proposition VI** Case III, presents Cases IV–VI, and opens the *Scholium* on impossible ratio configurations, ending mid-word at ``semper se-``.
+- **Following Folio** (``0027.rst``): Page ``10`` (unsigned ``B1v``) — continues directly with ``quitur quoties quaestio``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None. (Note: a narrow vertical strip of clipped letters from an adjacent/underlying leaf is visible at the far left gutter margin in the ProQuest scan; it does not belong to page 9.)
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Printed signature ``B`` centered at bottom; catchword ``quitur`` at bottom right completing ``se-`` on the final line.
+- **Mixed Fractions Verified from Scan**:
+  - Case IV: ``5 5/99`` (twice; 41 : 500/99 = 4059 : 500) and ``103 19/20`` (124 : 2079/20 = 2480 : 2079).
+  - Case V: ``1/3`` (2 : 1/3 = 6 : 1).
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``; preserved ``Hoc aut`` (apocopated ``autem`` as printed in line 9 of the *Scholium*).
+- **Cross-Folio Boundary**: Continues ``quo supra AD`` from ``0025.rst`` with ``ad DE``; ends with hyphenated italic split ``se-*`` (catchword ``quitur``), healed cleanly with ``*quitur`` on ``0027.rst``.

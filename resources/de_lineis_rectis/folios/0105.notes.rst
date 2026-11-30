@@ -1,0 +1,25 @@
+Folio 0105 (Tabula II, Figs. 13–24) — Plate Calibration & Lettering Notes
+============================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet (``0105.png`` recto; blank verso ``0106.png``), plate crop ``0105.g0.png`` (`970×1310` px).
+- **Engraved Plate Heading**: Roman numeral **II** centered at top inside the double-ruled plate border.
+- **Asset Coverage**: Full sheet ``0105.g0.png`` plus all 12 individual figure crops ``0105.g13.png``–``0105.g24.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0105.g13.svg``–``0105.g24.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 13** (engraved ``13``, row 1 col 1; ``0105.g13.{png,svg}``, `320×320`): Crossed configuration between upper line ``LFAEK`` and lower base ``BCD``, with interior points ``I``, ``H``, ``G``.
+- **Fig. 14** (engraved ``14``, row 1 col 2; ``0105.g14.{png,svg}``, `260×325`): Narrow vertical crossed lines between ``BAC`` (top) and ``HGFE`` (bottom), with interior intersections ``K``, ``D``, ``I``.
+- **Fig. 15** (engraved ``15``, row 1 col 3; ``0105.g15.{png,svg}``, `290×320`): Triangle ``EAC`` with ``EB``, ``FD``, ``AI`` meeting at ``G`` and ``H``.
+- **Fig. 16** (engraved ``16``, row 2 col 1; ``0105.g16.{png,svg}``, `315×305`): Triangle ``EAC`` with ``EB``, ``FD``, ``FC``, ``AD`` meeting at ``G``.
+- **Fig. 17** (engraved ``17``, row 2 col 2; ``0105.g17.{png,svg}``, `310×290`): Triangle ``EAC`` with ``EB``, ``FD``, ``FB``, ``AD``, interior ``G``.
+- **Fig. 18** (engraved ``18``, row 2 col 3; ``0105.g18.{png,svg}``, `335×285`): Crossed lines ``AECH`` and ``FGF``; note ``F`` appears both at the lower-left tip and on segment ``FH``.
+- **Fig. 19** (engraved ``19``, row 3 col 1; ``0105.g19.{png,svg}``, `305×310`): Crossed bowtie ``ABC`` / ``EGF`` with ``D`` at center, ``H, I`` on ``AD``, and engraved weight numerals ``1`` (left of ``A``), ``5`` (below ``C``), ``4`` (above ``E``), ``3`` (left of ``F``).
+- **Fig. 20** (engraved ``20``, row 3 col 2; ``0105.g20.{png,svg}``, `305×295`): Quadrilateral ``ABCFGE`` with diagonals ``AF, CE`` and median ``BG`` intersecting at ``D``.
+- **Fig. 21** (engraved ``21``, row 3 col 3; ``0105.g21.{png,svg}``, `310×300`): Crossed bowtie ``ABC`` / ``EGF`` with ``D`` at center and auxiliary transversals ``EC``, ``CG``.
+- **Fig. 22** (engraved ``22``, row 4 col 1; ``0105.g22.{png,svg}``, `320×300`): Quadrilateral ``GFECBA`` divided by ``HD`` and ``FB`` meeting at ``I``.
+- **Fig. 23** (engraved ``23``, row 4 col 2; ``0105.g23.{png,svg}``, `320×295`): Quadrilateral ``GFEDCBAH`` divided at ``I``, containing **cossic algebraic weight notations** inside the four sub-cells (verified at crop scale on ``0105.g23.png``): upper-left ``℞ 1 2/6`` (with dotted ``1``), upper-right ``℞ 1``, mid-left ``19`` (dotted ``1``), mid-right ``12`` (dotted ``1``), lower-left ``A 1 3/7`` (dotted ``1``), lower-right ``A 1`` (dotted ``1``).
+- **Fig. 24** (engraved ``24``, row 4 col 3; ``0105.g24.{png,svg}``, `295×325`): Triangle ``AEC`` with outer weight letters ``G`` (right of ``A``), ``I`` (below ``E``), ``H`` (below ``C``), chord ``DE``, cevian ``AK``, and interior intersections ``I, J``.

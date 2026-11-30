@@ -1,0 +1,25 @@
+Folio 0067 (Page 50, Sig. G1v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0066.rst``): Page 49 (sig. ``G``) — opens Prop. XIV, ending ``quae productae conueniant in E;`` (catchword ``ducta``).
+- **Current Folio** (``0067.rst``): Page 50 (running header ``50   STATICÆ CONSTRUCTIONIS``, unsigned verso ``G1v``, catchword ``CO-``). Develops the complete proof of **Propositio XIV. Theor. XII.** (``prop_14``), proving Brianchon-style concurrency for three tangents to a circle or ellipse.
+- **Following Folio** (``0068.rst``): Page 51 (sig. ``G 2``) — opens with ``COROLLARIVM.`` of Prop. XIV.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0067_m1]_`` (left margin beside ``Insuper KI ad IL...``): ``1. 2. huius.`` (placed inline as ``(*1. 2. huius*)`` in ``prop_14/la.rst``).
+
+Plates & Ornaments
+------------------
+
+- Uses ``0113.g53``–``g54`` (embedded on ``0066.rst``) and ``0115.g55``–``g56`` (embedded on ``0068.rst``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- Expanded nasal tilde ``cõtingens`` → ``contingens`` (paragraph 2, line 3), ``ſ`` → ``s``, ``æ`` → ``ae``.
+- Cross-folio continuity: opens mid-sentence ``ducta insuper alia contingente`` (continuing ``conueniant in E;`` from ``0066.rst``) and ends cleanly at ``quod &c.`` (catchword ``CO-`` anticipating ``COROLLARIVM.`` on ``0068.rst``).

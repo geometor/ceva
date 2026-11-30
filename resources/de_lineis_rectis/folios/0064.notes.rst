@@ -1,0 +1,30 @@
+Folio 0064 (Page 47, Sig. F4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0063.rst``): Page 46 (unsigned ``F3v``) — completes Lemmata IV–V (catchword ``PROP.``).
+- **Current Folio** (``0064.rst``): Page 47 (running header ``LIBER SECVNDVS.   47``, unsigned recto ``F4r``, catchword ``&``). Presents **Propositio X. Theor. IX.** (``prop_10``) in full on three tangents to a parabola, then introduces ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_11`` and opens **Propositio XI. Theor. X.** (``prop_11``).
+- **Following Folio** (``0065.rst``): Page 48 (unsigned verso ``F4v``) — continues mid-sentence ``& componendo, vt AC ad IC...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0064_m1]_`` (right margin beside ``SIT parabola...``): ``tab. 6. fig. 50.``
+- ``[#f_0064_m2]_`` (right margin beside ``erit AB ad BC``): ``41. tertij conic.`` (Apollonius *Conics* III.41, three-tangent parabola ratio theorem).
+- ``[#f_0064_m3]_`` (right margin beside ``duplicata ratione FE ad ED``): ``ibidem.``
+- ``[#f_0064_m4]_`` (right margin beside ``NAM si possibile est...``): ``tab. 6. fig. 50.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figure referenced: ``0113.g50.{svg,png}`` (Tabula VI, Fig. 50), shared across Props. X–XII.
+- Ornamental 2-line Roman drop-caps ``S`` in ``SIT`` (Prop. X) and ``N`` in ``NAM`` (Prop. XI).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit split**: ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_11`` placed immediately before ``PROP. XI. THEOR. X.``.
+- Note in ``0064.png`` Prop. X line 2: ``in punctis AEC`` (printed without commas, whereas ``prop_10/la.rst`` writes ``:g:`A`, :g:`E`, :g:`C```; preserved ``:g:`AEC``` to match the scan).
+- Cross-folio continuity: ends mid-sentence ``ergo vt AI ad IC, ita AB ad BC,`` (catchword ``&``), joining directly to ``& componendo, vt AC ad IC`` on ``0065.rst``.

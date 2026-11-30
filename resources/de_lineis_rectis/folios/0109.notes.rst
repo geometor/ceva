@@ -1,0 +1,20 @@
+Folio 0109 (Tabula IIII, Figs. 32–38) — Plate Calibration & Lettering Notes
+============================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet (``0109.png`` recto; blank verso ``0110.png``), plate crop ``0109.g0.png`` (`975×1325` px).
+- **Engraved Plate Heading**: Additive Roman numeral **IIII** (not ``IV``) centered at top inside the double-ruled plate border.
+- **Asset Coverage**: Full sheet ``0109.g0.png`` plus all 7 individual figure crops ``0109.g32.png``–``0109.g38.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0109.g32.svg``–``0109.g38.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 32** (engraved ``32``, row 1 col 1; ``0109.g32.{png,svg}``, `300×345`): Triangle ``AEC`` circumscribed about an ellipse touching at ``B``, ``D``, ``F``.
+- **Fig. 33** (engraved ``33``, row 1 col 2; ``0109.g33.{png,svg}``, `335×350`): Quadrilateral ``CEGA`` circumscribed about an ellipse touching at ``D``, ``F``, ``✠`` (bottom contact), ``B``. Note Monza's supplemental symbol ``✠``.
+- **Fig. 34** (engraved ``34``, row 1 col 3; ``0109.g34.{png,svg}``, `310×335`): Quadrilateral ``CEGA`` circumscribed about a circle touching at ``D``, ``F``, ``✠`` (bottom contact), ``B``.
+- **Fig. 35** (engraved ``35``, row 2 left; ``0109.g35.{png,svg}``, `460×450`): Oblique cylindrical projection mapping lower circular base ``HIKG`` (with ``M`` at left) to upper elliptical section ``FDC`` / ``ABLE`` (with ``E`` at top-left).
+- **Fig. 36** (engraved ``36``, row 2 right; ``0109.g36.{png,svg}``, `475×475`): Serenus right-cylinder construction: cylinder ``GM`` / ``GA`` with oblique ellipse ``GIEH`` (center ``P``), base ``GQA`` extended to ``ON``, and upright auxiliary ellipse at right labeled ``✠`` (top), ``B`` (right), ``D`` (bottom), ``F`` (left).
+- **Fig. 37** (engraved ``37``, row 3 left; ``0109.g37.{png,svg}``, `455×400`): Overlaid congruent ellipses on axes ``EA`` and ``CB``, with auxiliary vertical ``HE`` and internal ``GDF``.
+- **Fig. 38** (engraved ``38``, row 3 right; ``0109.g38.{png,svg}``, `500×455`): Triangle ``GAC`` circumscribed about an ellipse with concurrent cevians through ``E`` (or ``I``) meeting the base at ``B``, ``H`` nearby, and left contact ``F`` (right contact point lightly inked near crease).

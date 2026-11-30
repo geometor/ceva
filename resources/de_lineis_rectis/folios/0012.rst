@@ -1,0 +1,17 @@
+:folio: 0012
+:page: [ded. 1]
+:signature: ✠ 2
+:book: De lineis rectis (1678)
+:section: statica_prolegomena
+:unit: de_lineis_rectis/statica_prolegomena/dedicatio
+:title: Epistola Dedicatoria (1)
+:language: la
+:kind: frontmatter
+:status: ok
+
+.. picture:: 0012.g1.png
+   :alt: 1678 woodcut headpiece with winged putti and floral urn atop Ceva's Dedication
+
+**SERENISSIMO MANTVAE DVCI FERDINANDO CAROLO.**
+
+Timerem, Serenissime Dux, praefigere tam splendida nomina exiguo huic libello, nisi publici iuris esset, praesidio Principum se, atque sua tueri. Scilicet Serenissimos hos Soles lucere omnibus voluit luminum Pater, & Moderator Deus, vt latè proijcerent beneficum iubar super vulgus

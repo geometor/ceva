@@ -1,0 +1,32 @@
+:folio: 0097
+:page: 80
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_15
+:title: Appendix Geometrica Prop. XV (cont.) & Prop. XVI (p. 80)
+:language: la
+:kind: body
+:status: ok
+
+recta :g:`DC`, vnà cum cylindro :g:`GI`, cuius axis :g:`FC`. Intelligantur superficies cylindricae quotlibet :g:`BGLI`, :g:`HM`, :g:`QO`, circa eundem axem :g:`FC`, atque intra solidum infinitè extensum :g:`EFKC`, & quia rectangula :g:`DCI`, :g:`DRN`, :g:`D✠P` sunt inter se aequalia (in marg. *22. secundi conic.*),
+erunt etiam ipsorum quadrupla, nempè rectangula :g:`LIB`, :g:`MNH`, :g:`OPQ` aequalia inter se. Verùm quia superficies cylindrica :g:`GBIL` ad circulum, cuius radius :g:`XZ`, est vt rectangulum :g:`LIB` ad quadratum :g:`XZ` (in marg. *5. primi Euang. Torricellij de sphaera &c.*), nempe ad rectangulum quadratum :g:`MNH`, quae spatia sunt aequalia,
+erit dicta superficies cylindrica :g:`GLIB` aequalis circulo, cuius radius :g:`XZ`; eademque ratione superficies cylindrica :g:`MH` aequalis erit circulo, cuius radius :g:`NH`; itemque superficies :g:`QO` circulo, cuius radius :g:`TV` aequalis erit; & hoc semper verificatur vbicunque accepta sint puncta :g:`INP`.
+Cum igitur omnes cylindricae superficies :g:`GLIB`, :g:`HM`, :g:`QO`, &c. aequales sint omnibus circulis, quorum semidiametri :g:`XZ`, :g:`NH`, :g:`TV`, &c. patet vniuersum solidum rotundum infinitè latum :g:`EFKC` aequale esse cylindro recto, cuius altitudo est :g:`DC`, solidi nempe semiaxis,
+& basis circulus, cuius radius :g:`SR`, seu :g:`NM` est media proportionalis inter totum axem :g:`HM`, eiusque dimidium :g:`MD` &c. vnà cum cylindro :g:`GLIB`, circa axem :g:`FC`, quod &c.
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_16
+
+PROP. XVI. THEOR. XVI.
+----------------------
+
+.. picture:: 0121.g83.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 83: Appendix Prop. XVI Hyperbolic Solid
+
+.. picture:: 0121.g83.png
+   :alt: 1678 copperplate Tabula X Fig. 83: Center of gravity D of infinitely long hyperbolic plane BECMA
+
+*Sit* :g:`AMCE` *semisectio per axem* :g:`AE` *solidi praedicti, & applicetur ipsi* :g:`AE` *rectangulum* :g:`BE`, *ita vt* :g:`BA` *sit aequalis semiaxi* :g:`DM` *oppositarum sectionum, ostendendum est punctum* :g:`D` *esse centrum grauitatis plani* :g:`BECMA`, *quamuis infinitae longitudinis versùs* :g:`C`, *dempto rectangulo* :g:`AF`.
+
+Quoniam ostendimus in praecedenti propositione, quod solidum rotundum, & infinitè latum genitum ex conuersione plani :g:`FKC` circa axem :g:`FC` est aequale cylindro genito ex conuersione rectanguli :g:`ZR` circa axem :g:`✠Z`, vnà cum cylindro :g:`GI`, cuius axis :g:`FC` (in marg. *tab. 10. fig. 83.*),
+estque :g:`CD` ad :g:`CF` longitudine, vt :g:`DM` ad :g:`MN`, seu ad :g:`XZ` potentia; si concipiatur cylindrus, cuius altitudo :g:`CF`, & basis semidiameter :g:`DM`; erit hic aequalis cylindro praedicto, cuius axis :g:`✠Z`;
+& ideò constat conceptum hunc cylindrum aequalem esse solido :g:`FKCE` infinitae latitudinis, dempto ex eo

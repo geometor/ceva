@@ -1,0 +1,30 @@
+Folio 0070 (Page 53, Sig. G3r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0069.rst``): Page 52 (unsigned ``G2v``) — completes Lemma VI (catchword ``PROP.``).
+- **Current Folio** (``0070.rst``): Page 53 (running header ``LIBER SECVNDVS.   53``, unsigned recto ``G3r``, catchword ``PROP.``). Contains both **Propositio XVII. Theor. XV.** (``prop_17``) and **Propositio XVIII. Theor. XVI.** (``prop_18``) in full, separated by ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_18``.
+- **Following Folio** (``0071.rst``): Page 54 (unsigned verso ``G3v``) — opens **Propositio XIX. Prob. III.** (``de_lineis_rectis/liber_secundus/prop_19``).
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0070_m1]_`` (right margin beside ``SInt tres circuli...``): ``tab. 8. fig. 62.``
+- ``[#f_0070_m2]_`` (right margin beside ``Quoniam contingentes...``): ``36. tertij Conic. lib. 2. prop. 30.`` (Wait: ``36. tertij`` of Euclid? Actually Euclid III.36 or *Elementa* III.36 + *Conics* II.30 / *Elements* III.36 & *Conics* or Book I Prop. 30; transcribed verbatim from the scan).
+- ``[#f_0070_m3]_`` (right margin beside ``quod &c.`` of Prop. XVII): ``16. 2. huius.``
+- ``[#f_0070_m4]_`` (right margin beside ``QVoniam FE ad EA...`` in Prop. XVIII): ``tab. 7. fig. 59.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0117.g62.{svg,png}`` (Tabula VIII, Fig. 62) for Prop. XVII; ``0115.g59.{svg,png}`` (Tabula VII, Fig. 59) for Prop. XVIII.
+- Ornamental 2-line Roman drop-caps ``S`` (with small-cap ``I`` in ``SInt``) at Prop. XVII and ``Q`` (with small-cap ``V`` in ``QVoniam``) at Prop. XVIII.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit split**: ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_18`` placed immediately before ``PROP. XVIII. THEOR. XVI.``.
+- Preserved 1678 reading ``HO`` in Prop. XVII line 6 as ``:g:`HO` [:g:`HA`]`` (matching ``prop_17/la.rst``'s ``:g:`HO``` with editorial clarification for the vertex-center line ``HA``).
+- Clean page boundary at ``ergo &c.`` (catchword ``PROP.``).

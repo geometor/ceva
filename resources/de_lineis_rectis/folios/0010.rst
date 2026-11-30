@@ -1,0 +1,23 @@
+:folio: 0010
+:page: [Title]
+:book: De lineis rectis (1678)
+:section: statica_prolegomena
+:unit: de_lineis_rectis/statica_prolegomena/frontispiece
+:title: Title Page (Milan, 1678)
+:language: la
+:kind: frontmatter
+:status: ok
+
+.. picture:: 0010.g1.png
+   :alt: 1678 Milan Title Page of Giovanni Ceva's De Lineis Rectis Se Invicem Secantibus Statica Constructio
+
+.. picture:: 0010.g2.png
+   :alt: 1678 Ludovico Monza woodcut rose ornament from title page
+
+**DE LINEIS RECTIS SE INVICEM SECANTIBVS STATICA CONSTRVCTIO.**
+
+AD SERENISSIMVM **FERDINANDVM CAROLVM**, Ducem Mantuae, Montisferrati, Guastallae, &c.
+
+AVCTORE **IOANNE CEVA** Mediolanensi.
+
+**MEDIOLANI**, Ex Typographia Ludouici Montiae. **MDCLXXVIII.** SVPERIORVM PERMISSV.

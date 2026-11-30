@@ -1,0 +1,16 @@
+Folio 0102 (Page [85], Blank) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0101.rst``): Page [84] (sig. ``L2v``) — *Imprimatur* and Ludovico Monza colophon.
+- **Current Folio** (``0102.rst``): Unnumbered blank leaf/verso (cataloged as ``page: "85"`` in ``structure_map.json``), carrying no printed letterpress on the page itself.
+- **Following Folio** (``0103.rst``): Folding copperplate **Tabula I** (`Figs. 1–12`).
+
+Scan Inspection Notes
+---------------------
+
+- Visual inspection of ``0102.png`` confirms zero letterpress text, running headers, page numbers, signatures, or catchwords.
+- Faint geometric ink impressions/offset from adjacent folding copperplate sheet(s) are faintly visible through the rag paper.
+- Preserves ``*(Folium versum vacuum.)*`` matching ``docsrc/de_lineis_rectis/appendix_geometrica/colophon/la.rst``.

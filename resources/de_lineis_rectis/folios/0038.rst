@@ -1,0 +1,36 @@
+:folio: 0038
+:page: 21
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_12
+:title: Page 21 (fol. 0038) — Prop. XII end & Prop. XIII
+:language: la
+:kind: body
+:status: ok
+
+conuertendo, erit ``F - A`` ad :g:`E`, vt 1 ad 5; sed rationes ponderum :g:`E` ad :g:`B` ad :g:`A`, rectarum nimirum :g:`BG` ad :g:`GE`, & :g:`AC` ad :g:`AB` sunt deinceps vt 5 ad 11 ad 6; ergo ex aequali :g:`AF` ad :g:`FE` erit vt 1 ad 6.
+
+Similiter, quia :g:`FD` ad :g:`GF`, hoc est graue :g:`G` ad :g:`D`, componitur ex rationibus grauium :g:`G` ad :g:`B` ad :g:`C` ad :g:`D`, rectarum videlicet :g:`EB` ad :g:`EG`, :g:`AC` ad :g:`AB`, :g:`ED` ad :g:`EC`; seu ex rationibus 16 ad 11 ad 5 ad 9; erit :g:`FD` ad :g:`GF`, vt 16 ad 9; at diuidendo erit :g:`DG` ad :g:`GF`, vt 7 ad 9.
+
+X. Quod si denique dentur tres rationes :g:`AF` ad :g:`FE`, vt 4 ad 5; :g:`EG` ad :g:`GB`, vt 11 ad 5; & :g:`CB` ad :g:`BA`, vt 5 ad 6; eodem ratiocinio manifestabimus :g:`CD` ad :g:`DE`, vt 1 ad 6; & :g:`FG` ad :g:`GD`, vt 7 ad 9, quae &c.
+
+.. unit-break:: de_lineis_rectis/liber_primus/prop_13
+
+PROP. XIII. THEOR. IV.
+----------------------
+
+.. picture:: 0105.g16.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 16: Prop. XIII
+
+.. picture:: 0105.g16.png
+   :alt: 1678 copperplate Tabula II Fig. 16: First pyramid theorem of Element III
+
+*Exposita eiusdem tertij elementi figura iungantur insuper duae lineae* :g:`AD`, :g:`FC`. *Dico* :g:`GD` *ad* :g:`GF` *esse vt est pyramis, cuius basis triangulum* :g:`EAD`, *& altitudo* :g:`BC` *ad pyramidem, cuius basis triangulum* :g:`CEF`, *atque altitudo* :g:`AB`.
+
+Quoniam :g:`DG` ad :g:`GF`, pondus nimirum :g:`F` ad :g:`D` componitur ex [#f_0038_m1]_ rationibus :g:`F` ad :g:`A` ad :g:`C` ad :g:`D`, rectarum scilicet :g:`AE` ad :g:`EF`, :g:`CB` ad :g:`BA`; :g:`ED` ad :g:`EC`, vel ex ijsdem perturbatè, hoc est ex rationibus :g:`AE` ad :g:`EF`, :g:`ED` ad :g:`EC`, & :g:`CB` ad :g:`BA`; ex prioribus autem duabus componitur triangulum :g:`AED` ad triangulum :g:`CFE` (quòd angulus ad :g:`E` communis sit) erit :g:`DG` ad :g:`GF` composita ex rationibus trianguli :g:`AED` ad :g:`EFC`, & rectae :g:`CB` ad :g:`BA`; hoc est :g:`DG` ad :g:`GF` est, vt pyramis, cuius basis triangulum :g:`AED`, altitudoque :g:`BC`, ad pyramidem, cuius basis triangulum :g:`EFC`, & altitudo :g:`AB`, quod est &c.
+
+**COROLLARIVM.**
+
+*Constat, si* :g:`CB` *fuerit aequalis ipsi* :g:`AB`, *esse* :g:`GD` *ad* :g:`GF`, *vt triangulum* :g:`EAD` *ad triangulum* :g:`CFE`.
+
+.. [#f_0038_m1] *Marginalis (1678, p. 21)*: tab. 2. fig. 16.

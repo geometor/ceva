@@ -1,0 +1,44 @@
+:folio: 0020
+:page: 3
+:signature: A 2
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_01
+:title: Page 3 (fol. 0020)
+:language: la
+:kind: body
+:status: ok
+
+libra :g:`EB` ostensum fuerit, in sectione :g:`F` necessariò existet. Ergo [#f_0020_m1]_ vt pondus :g:`I` ad duo simul :g:`G` :g:`H`, ita BF ad FE; Similiter vt pondus :g:`H` ad alia duo simul :g:`G` :g:`I`, ita erit DF ad FC, quod erat faciendum.
+
+**COROLLARIVM.**
+
+*Deducitur punctum* :g:`F` *esse centrum grauitatis omnium grauium* :g:`I` :g:`G` :g:`H` *in illa positione.*
+
+**SCHOLIVM.**
+
+*Hanc propositionem, & quatuor, quae deinceps sequuntur elementa voco, vtpote prima fundamenta, quibus pleraque nituntur.*
+
+*Figuram hanc* :g:`A` :g:`E` :g:`F` :g:`C`, *iterum post tradita elementa, & non rarò exponemus; sed ad vitandam multiplicitatem literarum, pondera* :g:`G` :g:`I` :g:`H` *literis* :g:`A` :g:`E` :g:`C` *significabimus; aggregatum verò ex ponderibus* :g:`G` :g:`H`, *& alterum ex* :g:`G` :g:`I` *connotabimus litera* :g:`B`, *& litera* :g:`D`, *quippe quae notant centrum grauitatis, in quo ponderant grauia suspensa ex* :g:`A`, *&* :g:`C`, *& ex* :g:`A`, *&* :g:`E`; *omnia verò pondera exprimemus litera* :g:`F`, *quia ibi, vtpote in centro grauitatis ponderant, vt dictum est.*
+
+.. unit-break:: de_lineis_rectis/liber_primus/prop_02
+
+.. picture:: 0103.g5.svg
+   :alt: Calibrated interactive SVG of Ceva Book I Prop. II Elementum II (Tab. I Fig. 5)
+
+.. picture:: 0103.g5.png
+   :alt: 1678 copperplate Tabula I Fig. 5: Elementum II Interior Ceva Theorem
+
+**PROP. II. PROB. II. ELEM. II.**
+
+*Sit triangulum* :g:`EAC <AEC>`, *& ab angulis ipsius ducantur ad idem punctum* :g:`F` *intra triangulum lineae EF, AF, CF, quae ex* :g:`F` *productae occurrant lateribus in punctis deinceps* :g:`B` :g:`K` :g:`D`; *Institutum est, ex praedictis angulis* :g:`E` :g:`A` :g:`C` *suspendere grauia* :g:`I` :g:`G` :g:`H`, *itaut pondus* :g:`G` *ad* :g:`I` *sit vt ED ad DA; idem* :g:`G` *ad* :g:`H`, *vt CB ad BA;* :g:`H` *ad* :g:`I`, *vt EK ad KC;* *pondus* :g:`I` *ad duo* :g:`G` :g:`H`, *vt BF ad FE; pondus verò* :g:`H` *ad duo* :g:`I` :g:`G`, *vt DF ad FC, & demum, vt vnicum* :g:`G` *ad duo* :g:`I` :g:`H`, *ita KF ad FA.*
+
+Fiat [#f_0020_m2]_ vt CB ad BA, ita pondus :g:`G` ad :g:`H`, & vt ED ad DA, ita idem pondus :g:`G` ad :g:`I`.
+
+Quoniam igitur figura EDBACF est illa primi elementi, estque CB ad BA, vt :g:`G` ad :g:`H`, recta verò ED ad DA, vt :g:`G` ad :g:`I`; etiam DF ad FC, erit vt pondus :g:`H` ad duo pondera :g:`I` :g:`G`; itemque BF ad FE, vt pondus :g:`I` ad duo :g:`G` :g:`H`.
+
+Insuper quia :g:`F` est centrum grauitatis, in quo est pondus grauium :g:`I` :g:`G` :g:`H` [#f_0020_m3]_, producta :g:`AF <AK>` transibit per :g:`K` centrum reliqui ponderis :g:`I` :g:`H`,
+
+.. [#f_0020_m1] *Marginalis (1678, p. 3)*: ex 2. lem.
+.. [#f_0020_m2] *Marginalis (1678, p. 3)*: tab. 1. fig. 5.
+.. [#f_0020_m3] *Marginalis (1678, p. 3)*: corol. p. 1. lem. 1.

@@ -1,0 +1,32 @@
+Folio 0018 (Page 1, Sig. A1r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0017.rst``): Page ``[prooem. 3]`` (``✠4v``) — closes the *Prooemium* (catchword ``STA-``).
+- **Current Folio** (``0018.rst``): Printed page ``1`` (page number ``1`` at top right, printed signature ``A`` = ``A1r``, catchword ``sec-``). Opens *Staticae Constructionis Liber Primus* with Axioms I–II, the Postulate (*Petitio*), Lemma I with proof, and the beginning of its Corollary, ending mid-sentence at ``in communi``.
+- **Following Folio** (``0019.rst``): Page ``2`` (unsigned ``A1v``) — continues directly with ``sectione H``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Right margin beside lines 1–2 of Lemma I's proof (*Sint pondera ABCD...*), anchored as ``[#f_0018_m1]_``: ``tab. 1. fig. 1.``. (Note: the faint characters visible at the right margin beside the Corollary are mirrored ink bleed-through from ``tab. 1. fig. 2.`` on the verso ``0019.png``.)
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initial**: 5-line historiated woodcut floral initial ``S`` in ``SINT pondera...`` (Lemma I proof), plus 2-line Roman display initial ``H`` in ``HInc manifestum...`` (Corollary).
+- **Tabula I References**: ``0103.g1``–``0103.g3`` (Tab. I Figs. 1–3, preserved from ``docsrc/de_lineis_rectis/liber_primus/axiomata_lemmata/la.rst`` at the top of the unit).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Printed signature ``A`` centered at bottom; catchword ``sec-`` at bottom right anticipating ``sectione`` on ``0019.rst``.
+- **Expanded Abbreviations (1678 Print)**:
+  - Nasal macron/tilde in Axiom II: ``vnicũ`` → ``vnicum``, ``centrũ`` → ``centrum``.
+  - Enclitic ``-q;`` → ``-que``: ``ducaturq;`` → ``ducaturque``.
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``: ``STATICÆ``, ``ſuſpenſa``, ``eſſet``, ``prædicto``, ``poſitione``, ``poſſe``, ``tranſeat``, ``tranſibit``, ``ſit``, ``ſi``, ``ipſorum``, ``manifeſtum``.
+  - Normalized drop-cap ``SINT`` → ``Sint`` and ``HInc`` → ``Hinc``; preserved 1678 unspaced compound point-labels (``ABCD``, ``AD``, ``FE``, ``BC``, ``FG``, ``FM``, ``MG``, ``BCDA``) and ``itaut`` (solid).
+- **Cross-Folio Boundary**: Ends mid-sentence ``in communi*`` (catchword ``sec-``), joining ``*sectione H`` on ``0019.rst``.

@@ -1,0 +1,15 @@
+Folio 0082 (Page 65, Sig. I1r) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``GEOMETRICA.   65``.
+- **Signature / Catchword**: Printed signature ``I`` centered at bottom; hyphenated catchword ``inter-`` at bottom right (continuing to ``interijcitur.`` on folio ``0083``, p. 66).
+- **Marginalia**:
+  - ``[#f_0082_m1]_`` (right margin beside Prop. IV proof lines 1–2): ``tab. 8. fig. 71.``
+- **Unit break**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_04`` inserted immediately before **Prop. IV**, splitting **Prop. III** (Cases I–II concluded) from **Prop. IV** (Hippocrates' Lune).
+- **Graphics & typography**:
+  - 2-line Roman drop-cap ``S`` in ``SIT`` (``Sit``) opening **Prop. IV**.
+  - Copperplate figure ``0117.g71.{svg,png}`` (Tab. VIII, Fig. 71) preserved from ``appendix_geometrica/prop_04/la.rst``.
+  - Stacked mixed/proper fractions ``1 1/3`` and ``1/3`` rendered via ``:math:``.
+- **Discrepancies fixed against 1678 scan**:
+  - **Omitted clause restored in Prop. IV proof**: On line 4 of the proof, the 1678 scan clearly prints ``arcus A D C deſcribatur intra alium ſemicirculum A D C. Dico triangulum...``. The words ``intra alium semicirculum ADC`` were inadvertently omitted in ``appendix_geometrica/prop_04/la.rst`` and are restored here with ``:g:`ADC <arc_ADC>```.
+- **Scan artifacts**: Cropped line-end characters from the facing verso (p. 64, folio ``0081``) appear along the far left edge; excluded from transcription.

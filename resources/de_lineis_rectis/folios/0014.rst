@@ -1,0 +1,15 @@
+:folio: 0014
+:page: [ded. 3]
+:book: De lineis rectis (1678)
+:section: statica_prolegomena
+:unit: de_lineis_rectis/statica_prolegomena/dedicatio
+:title: Epistola Dedicatoria (3)
+:language: la
+:kind: frontmatter
+:status: ok
+
+enim praecelsam indolem tuam, & magnae mentis perspicaciam, hoc robur animi, clementiam, & decus augustae frontis nemo est, qui non suspiciat, atque in his non censeat collocatam spem maximam publicae felicitatis. Vale.
+
+Serenissimae Celsitudinis Tuae
+
+Humillimus Seruus **Ioannes Ceua**.

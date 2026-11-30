@@ -1,0 +1,28 @@
+Folio 0044 (Page 27, Sig. D2r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0043.rst``): Page 26 (sig. ``D1v``) — Prop. XVIII & Prop. XIX (catchword ``PROP.``).
+- **Current Folio** (``0044.rst``): Page 27 (running header ``LIBER PRIMVS.   27``, signed recto ``D 2``, catchword ``qua``). Opens **Proposition XX** (*Prob. XI*, the 20 combinatorial cases of Element V) and presents Cases I–V.
+- **Following Folio** (``0045.rst``): Page 28 (sig. ``D2v``) — continues ``qua proportione est etiam pondus F ad G`` (completing Case V and presenting Cases VI–XVIII).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: ``D 2`` (``D2r``) at bottom center.
+- **Running Header**: ``LIBER PRIMVS.   27``.
+- **Catchword**: ``qua`` at bottom right (completing ``in`` at the end of the last line).
+- **Marginalia** (right margin):
+  - ``[#f_0044_m1]_`` (Case I): ``tab. 2. fig. 22.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Drop Cap**: 2-line Roman ``P`` in ``PRoblema`` normalized to ``Problema``.
+- **Preserved 1678 Authorial / Printer Readings**:
+  - Enunciation prints ``reliquas duas`` (slip for ``reliquas tres``, since 3 of 6 ratios are sought, as Case I immediately states: ``debemus reliquas tres inuestigare``); preserved verbatim.
+  - Case I prints ``Eadem rationem`` (for ``Eadem ratione``); preserved verbatim.
+- **Discrepancies Fixed Against ``prop_20/la.rst``**: Restored ``tab. 2. fig. 22.`` as a right-margin footnote rather than inline parenthetical.
+- **Cross-Folio Boundary**: Ends mid-sentence ``vt 11 ad 3, in`` (catchword ``qua``).

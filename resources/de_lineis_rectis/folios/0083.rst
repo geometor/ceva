@@ -1,0 +1,42 @@
+:folio: 0083
+:page: 66
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_04
+:title: Appendix Geometrica · Prop. IV End, Prop. V & Prop. VI Start (p. 66)
+:language: la
+:kind: body
+:status: ok
+
+interijcitur. Est enim ostensum in secunda huius propositione, quod quadrans :g:`BAC` sit aequalis semicirculo :g:`ACD <circle_AC>`; si igitur auferatur commune spatium remanebit triangulum :g:`ABC` aequale menisco :g:`D`, quod &c.
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_05
+
+.. picture:: 0117.g72.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 72: Appendix Prop. V Hippocrates Lunes
+
+.. picture:: 0117.g72.png
+   :alt: 1678 copperplate Tabula VIII Fig. 72: Two lunes E and D equal to any right triangle ABC
+
+**PROP. V. THEOR. V.**
+
+*Si in quodam semicirculo inscribatur quodlibet triangulum rectangulum; descriptis verò duobus semicirculis, quorum diametri sint latera circa angulum rectum inscripti trianguli, ita vt eorum peripheriae extra circulum cadant; quod inter conuexam, & concauam peripheriam interijcitur, spatium aequale erit inscripto triangulo.*
+
+Sit semicirculus :g:`ABC`, & inscriptum triangulum rectangulum sit :g:`ABC` [#f_0083_m1]_; describantur semicirculi :g:`BCD`, :g:`ABE`; dico triangulum :g:`ABC` duobus meniscis :g:`E`, :g:`D` simul sumptis aequale esse. Nam semicirculus :g:`ABC` super hypothenusam :g:`AC` descriptus, duobus alijs semicirculis aequalis est, dempto propterea communi spatio, reliquum triangulum :g:`ABC` aequabitur composito ex duobus reliquis meniscis :g:`E`, :g:`D`, quod &c.
+
+.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_06
+
+.. picture:: 0117.g73.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 73: Appendix Prop. VI
+
+.. picture:: 0117.g73.png
+   :alt: 1678 copperplate Tabula VIII Fig. 73: Semihexagon ABEC equal to lune FE plus segment EGC
+
+**PROP. VI. THEOR. VI.**
+
+*Si in altero oppositorum semicirculorum hemihexagonum inscribatur, in alio verò semicirculo & supra eius basim, segmentum cuiusdam circuli describatur ijs simile, quae inscriptum semihexagonum supereminent; vnum ex istis simul cum illo spatio inter conuexam, & concauam peripheriam interiecto aequale erit praedicto semihexagono.*
+
+Sit circulus :g:`DE`, cuius diameter :g:`AC`, sitque :g:`AFC` segmentum circuli, simile vni :g:`EGC`, quod inscripto semihexagono :g:`ABEC` superstat [#f_0083_m2]_; dico hoc segmentum :g:`EGC` vnà cum menisco :g:`EF` aequale esse hemihexagono :g:`ABEC`. Quoniam :g:`AC` quadrupla est ipsius :g:`EC` potentia; erit figura :g:`AFC` aequalis duplo segmento :g:`EGC`, & duobus :g:`BE`, :g:`BA` similiter inter se aequalibus; itaque cum semicirculus :g:`E` semicirculo :g:`D` sit aequalis, si à semicir-
+
+.. [#f_0083_m1] *Marginalis*: tab. 8. fig. 72.
+.. [#f_0083_m2] *Marginalis*: tab. 8. fig. 73.

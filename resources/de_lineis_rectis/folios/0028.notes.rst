@@ -1,0 +1,30 @@
+Folio 0028 (Page 11, Sig. B2r) — Transcription & Diplomatic Notes
+====================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0027.rst``): Page ``10`` (``B1v``) — ends mid-sentence ``vt parallelepipedum`` (catchword ``factum``).
+- **Current Folio** (``0028.rst``): Printed page ``11`` (running header ``LIBER PRIMVS.   11``, printed signature ``B 2`` = ``B2r``, catchword ``AC``). Completes **Proposition VII** and its Corollary, and presents **Lemma IV** (commutativity of compounded ratios) with its ratio permutation table and opening of its proof, ending mid-sentence at ``ordine antecedentium``.
+- **Following Folio** (``0029.rst``): Page ``12`` (unsigned ``B2v``) — continues directly with ``A C E G † K M``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Right margin beside lines 10–12 of Prop. VII proof continuation (*triangulum DAB...*), anchored as ``[#f_0028_m1]_``: ``Ex Federico Command. in 23. 6.`` (citing Federico Commandino's commentary on Euclid's *Elements* VI.23).
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initial**: 2-line Roman display initial ``S`` in ``SInt quotlibet...`` (Lemma IV proof).
+- **Typographic Ratio Separator**: In Lemma IV's two 2-row ratio arrays, eight vertical pairs of printer's type-flowers (acorn/pomegranate fleurons) separate the seven antecedent/consequent letter terms from the compounded ratio ``O / P`` and ``Q / R``, represented structurally as ``::`` in the ``.. code-block:: text`` block.
+- **Note**: Narrow clipped letter edges at the far left margin of the scan are from an adjacent leaf edge and do not belong to page 11.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Printed signature ``B 2`` centered at bottom; catchword ``AC`` at bottom right anticipating ``A C E G † K M`` at the top of ``0029.rst``.
+- **Typographic Symbol Fidelity (Obelus ``†``)**:
+  - In Lemma IV's ratio array and prose, the 1678 Milan print uses the obelus/dagger ``†`` (U+2020) as the fifth antecedent symbol; ``prop_07/la.rst`` substituted ``✠``. Restored to ``†`` per the 1678 scan.
+- **Scan Check on Prop. VII Closing**: Line 15 of ``0028.png`` reads ``AEC, & altitudo FB, quod &c.``.
+- **Cross-Folio Boundary**: Continues ``vt parallelepipedum`` from ``0027.rst`` with ``factum ex rectangulo``; ends mid-sentence ``ordine antecedentium`` (catchword ``AC``), joining ``A C E G † K M`` on ``0029.rst``.

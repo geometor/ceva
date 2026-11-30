@@ -1,0 +1,25 @@
+Folio 0038 (Page 21, Sig. C3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0037.rst``): Page 20 (sig. ``C2v``) — Prop. XII Cases VI–IX, ending ``indèque`` (catchword ``con-``).
+- **Current Folio** (``0038.rst``): Page 21 (running header ``LIBER PRIMVS.   21``, unsigned recto ``C3r``, catchword ``PROP.``). Concludes **Proposition XII** (Cases IX–X), introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_13``, and presents the entire **Proposition XIII** (*Theor. IV*, pyramid-ratio theorem for Element III) with its Corollary.
+- **Following Folio** (``0039.rst``): Page 22 (sig. ``C3v``) — opens **Proposition XIV** (*Theor. V*).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned recto (``C3r``).
+- **Running Header**: ``LIBER PRIMVS.   21``.
+- **Catchword**: ``PROP.`` at bottom right (anticipating ``PROP. XIV. THEOR. V.`` on p. 22).
+- **Marginalia** (right margin):
+  - ``[#f_0038_m1]_`` (Prop. XIII proof line 1): ``tab. 2. fig. 16.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_12`` → ``prop_13``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_13`` precedes ``PROP. XIII. THEOR. IV.`` and the ``.. picture::`` blocks for Tab. II Fig. 16.
+- **Drop Cap**: 2-line Roman ``Q`` in ``QVoniam`` normalized to ``Quoniam``.
+- **Discrepancies Fixed Against ``prop_13/la.rst``**: Restored ``tab. 2. fig. 16.`` as a right-margin footnote beside ``Quoniam DG ad GF`` rather than heading parenthetical; preserved unaccented ``Quod`` in Case X line 1 matching ``0038.png``.

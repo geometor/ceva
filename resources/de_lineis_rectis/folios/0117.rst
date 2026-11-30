@@ -1,0 +1,29 @@
+:folio: 0117
+:page: Tab. VIII
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula VIII (Figs. 62–73)
+:language: la
+:kind: plate
+:status: ok
+
+**VIII**
+
+.. picture:: 0117.g0.png
+   :alt: 1678 folding copperplate Tabula VIII (Figs. 62–73): Liber Secundus Props. XVII–XX & Appendix Lunes
+
+*Tabula VIII aenea plicatilis* (`fol. 0117r`; verso ``0118`` vacuum). Signatura tabulae incisa: **VIII**. Figurae duodecim in quatuor ordines dispositae:
+
+- **Fig. 62** (``0117.g62``): Three circles inside a triangle touching sides pairwise (*Lib. II, Prop. XVII*).
+- **Fig. 63** (``0117.g63``): Reciprocally inscribed triangles I (*Lib. II, Prop. XVIII*).
+- **Fig. 64** (``0117.g64``): Reciprocally inscribed triangles II (*Lib. II, Prop. XVIII*).
+- **Fig. 65** (``0117.g65``): Reciprocally inscribed triangles III (*Lib. II, Prop. XIX*).
+- **Fig. 66** (``0117.g66``): Reciprocally inscribed triangles IV (*Lib. II, Prop. XX*).
+- **Fig. 67** (``0117.g67``): Parallel segments ``DC`` and ``EK`` cut by transversal ``CIB`` (*Appendix, Prop. I*).
+- **Fig. 68** (``0117.g68``): Right scalene triangle inscribed in a semicircle (*Appendix, Prop. I*).
+- **Fig. 69** (``0117.g69``): Circular lune ``GK`` quadrature (*Appendix, Prop. II*).
+- **Fig. 70** (``0117.g70``): Mixed curvilinear figure ``FCH`` quadrature (*Appendix, Prop. III*).
+- **Fig. 71** (``0117.g71``): Hippocrates lune equal to isosceles right triangle ``ABC`` (*Appendix, Prop. IV*).
+- **Fig. 72** (``0117.g72``): Two lunes ``E`` and ``D`` equal to any right triangle ``ABC`` (*Appendix, Prop. V*).
+- **Fig. 73** (``0117.g73``): Semihexagon ``ABEC`` equal to lune ``FE`` plus segment ``EGC`` (*Appendix, Prop. VI*).

@@ -1,0 +1,28 @@
+:folio: 0049
+:page: 32
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_23
+:title: Page 32 (fol. 0049) — Prop. XXIII end & Prop. XXIV
+:language: la
+:kind: body
+:status: ok
+
+vnaquaque librarum :g:`AK`, :g:`EM`, :g:`CH`; at quia vnicum illud est, lineae :g:`GP`, :g:`AK`, :g:`EM`, :g:`CH` occurrent sibi ipsis in eodem puncto :g:`O`, nempe in centro grauitatis grauium omnium :g:`RSTQ`. Deinde quia :g:`L` est centrum grauitatis grauium :g:`QT`, & :g:`F` grauium :g:`RS`, erit in libra :g:`FL` punctum :g:`O`, vtpote centrum grauitatis grauium :g:`RSTQ`: idem dic de libris :g:`IB`, :g:`DN`; omnes igitur librae, seu lineae :g:`GP`, :g:`AK`, :g:`EM`, :g:`CH`, :g:`FL`, :g:`IB`, :g:`DN`, sibi ipsis in eodem puncto :g:`O` communi centro occurrent; & ideò vt :g:`CO` ad :g:`OH`, ita tria grauia :g:`RQS`, hoc est pondus :g:`H` ad :g:`C`; vt :g:`EO` ad :g:`OM`, ita pondus :g:`M`, tria videlicet grauia :g:`RQT` ad :g:`S`; vt :g:`AO` ad :g:`OK`, ita pondus :g:`K`, grauia videlicet :g:`SQT` ad :g:`R`; & vt :g:`OG` ad :g:`OP`, ita pondus :g:`P`, seu grauia :g:`STR` ad :g:`Q`; item vt pondus :g:`L` ad :g:`F`, hoc est grauia :g:`QT` ad :g:`RS`, ita :g:`FO` ad :g:`OL`; vt pondus :g:`N` ad :g:`D`, grauia nempè :g:`RQ` ad :g:`ST`, ita :g:`DO` ad :g:`ON`; & vt pondus :g:`I` ad :g:`B`, grauia nimirum :g:`QS` ad :g:`RT`, ita :g:`BO` ad :g:`OI`. Reliquae verò rationes ex secundis elementis, quorum centra :g:`H`, :g:`M`, :g:`K`, :g:`P` innotescunt, & ideò totum propositum manifestum est.
+
+.. unit-break:: de_lineis_rectis/liber_primus/prop_24
+
+PROP. XXIV. THEOR. XIII.
+-------------------------
+
+.. picture:: 0107.g29.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 29: Prop. XXIV
+
+.. picture:: 0107.g29.png
+   :alt: 1678 copperplate Tabula III Fig. 29: Quadrangular pyramid five-line concurrency
+
+*Sit pyramis, cuius vertex* :g:`E`, *& basis quodlibet quadrilaterum* :g:`CBAD`; *ductisque intra triangulum* :g:`BEC`, *tribus rectis se inuicem secantibus in eodem puncto* :g:`N`, *vt sunt lineae* :g:`BNK`, :g:`CNO`, :g:`ENP`, *adeò vt fiat figura secundi elementi; iungantur* :g:`AO`, :g:`DK`, *& in triangulis* :g:`BEA`, :g:`CED` *perficiantur duae figurae eiusdem elementi* :g:`BOEFARQ`, *&* :g:`CKEGDML`; *iunctis verò lineis* :g:`AG`, :g:`DF` *secantibus sese in* :g:`H` *producatur* :g:`EH` *in* :g:`I`, *& iungantur duae lineae* :g:`IP`, :g:`RM`, *vt sibi ipsis occurrant in puncto* :g:`S`. *Demùm intelligantur intra pyramidem lineae* :g:`ES`, :g:`QM`, :g:`HP`, :g:`LR`, :g:`NI`; *dico has secari in eodem puncto veluti* :g:`T`. *Vt autem hoc demonstremus suspendemus, vt factum est in praecedenti, ex angulis eiusdem pyramidis quinque pondera ✠ V X Z ℞, quorum duo qualibet ad reliqua; vel duo ad duo, aut duo ad vnum, siue vnum ad vnum, vel vnum ad quatuor erunt reciprocè inter se, vt longitudines earum librarum ex quibus pendent.*
+
+Fiat vt :g:`DG` ad :g:`GE`, ita pondus ℞ ad ✠, vt :g:`CK` ad :g:`KE`, ita ℞ ad :g:`Z`, [#f_0049_m1]_ atque vt :g:`AF` ad :g:`FE`, ita ℞ ad :g:`V`. Iam quia in quatuor singulis figuris elementi secundi, quas in superficie pyramidis, basi excepta,
+
+.. [#f_0049_m1] *Marginalis (1678, p. 32)*: tab. 3. fig. 29.

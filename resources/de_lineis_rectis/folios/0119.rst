@@ -1,0 +1,21 @@
+:folio: 0119
+:page: Tab. IX
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula IX (Figs. 74–77)
+:language: la
+:kind: plate
+:status: ok
+
+**IX**
+
+.. picture:: 0119.g0.png
+   :alt: 1678 folding copperplate Tabula IX (Figs. 74–77): Appendix Cylindrical Hooves & Hyperbolic Annulus
+
+*Tabula IX aenea plicatilis* (`fol. 0119r`; verso ``0120`` vacuum). Signatura tabulae incisa: **·IX·**. Figurae quatuor magnae in duos ordines dispositae:
+
+- **Fig. 74** (``0119.g74``): Cylindrical hoof (*ungula cylindrica*) two-thirds of circumscribed triangular prism (*Appendix, Prop. VII*).
+- **Fig. 75** (``0119.g75``): Three oblique planes cutting a semicylinder along ``ED`` (*Appendix, Prop. VIII*).
+- **Fig. 76** (``0119.g76``): General oblique cylindrical sections above center ``V`` (*Appendix, Prop. IX*).
+- **Fig. 77** (``0119.g77``): Hyperbolic ring / annulus around axis ``MN`` (*Appendix, Prop. X*).

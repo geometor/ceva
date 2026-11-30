@@ -1,0 +1,41 @@
+:folio: 0019
+:page: 2
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/axiomata_lemmata
+:title: Page 2 (fol. 0019)
+:language: la
+:kind: body
+:status: ok
+
+[#f_0019_m1]_ *sectione H librae BC iungentis centra grauium BC, & lineae FH transeuntis per praedicta centra F, & E. Centrum enim grauium BC tam est in FH, vt probatum est, quam in BC, ergo erit H.*
+
+**LEMMA II.**
+
+*Sint duo pondera* :g:`A` :g:`B`, *quorum centrum grauitatis sit* :g:`F` *in libra* :g:`AB`, *dico pondus* :g:`A` *ad* :g:`B` *esse, vt* :g:`BF <FB>` *ad* :g:`FA <AF>`.*
+
+Si enim ita non est [#f_0019_m2]_, sit vt :g:`A` ad :g:`B`, ita BK ad KA; erit ergo :g:`K` centrum grauitatis ponderum :g:`A` :g:`B`; quod cum vnicum sit, non erit :g:`F`, vt ponebatur.
+
+.. unit-break:: de_lineis_rectis/liber_primus/prop_01
+
+.. picture:: 0103.g4.svg
+   :alt: Calibrated interactive SVG of Ceva Book I Prop. I Elementum I (Tab. I Fig. 4)
+
+.. picture:: 0103.g4.png
+   :alt: 1678 copperplate Tabula I Fig. 4: Elementum I Menelaus sector
+
+**PROP. I. PROB. I. ELEMENTVM I.**
+
+*Sint duae rectae* :g:`EA <AE>`, :g:`CA <AC>`, *conuenientes in* :g:`A`, *quibus occurrant duae aliae* :g:`CD`, :g:`EB`, *in* :g:`D` :g:`B` *punctis, quae se inuicem secent in* :g:`F`. *Propositum nobis sit ex punctis* :g:`E` :g:`C` :g:`A` *grauia* :g:`I` :g:`H` :g:`G` *in ea ratione suspendere, vt pondus* :g:`G` *ad* :g:`H` *eandem habeat rationem, quam CB ad BA; idem verò* :g:`G` *ad* :g:`I`, *eam quam ED ad DA; pondus verò* :g:`I` *ad duo* :g:`H` :g:`G` *illam, quam BF ad FE, & graue* :g:`H` *ad duo grauia* :g:`I` :g:`G` *sit, vt DF ad FC.*
+
+Reperiatur pondus :g:`H` [#f_0019_m3]_ ad quod propositum quoduis :g:`G` illam habeat rationem, quam recta CB ad BA; idem verò pondus :g:`G` ad aliud :g:`I` eam habeat rationem, quam habet recta ED ad DA; dico rectam BF ad FE esse, vt pondus :g:`I` ad duo grauia :g:`G` :g:`H`; rectam verò DF ad ipsam FC, vt pondus :g:`H` ad duo pondera :g:`I` :g:`G`.
+
+Quoniam :g:`DC <CD>` [#f_0019_m4]_ est quaedam libra, in cuius extremo :g:`D` est centrum grauitatis, & propterea totum pondus grauium :g:`G` :g:`I`, ac si vnum essent suspensum ex :g:`D`; in alio verò extremo :g:`C` est aliud pondus :g:`H`, erit in eadem libra :g:`DC <CD>` centrum grauitatis praedictorum ponderum :g:`G` :g:`I`, & :g:`H`. Similiter, quia :g:`EB` est alia quaedam libra, in cuius extremo :g:`B` est centrum grauitatis, & propterea totum pondus grauium :g:`G` :g:`H`; in alio verò extremo :g:`E` est aliud pondus :g:`I`, erit in eadem libra :g:`EB` centrum grauitatis praedictorum ponderum :g:`G` :g:`H`, & :g:`I` in priori illa positione existentium.
+
+Cùm itaque [#f_0019_m5]_ pondera :g:`G` :g:`I` :g:`H` in eodem situ considerata vnicum habeant centrum grauitatis; id verò tàm in libra :g:`DC <CD>`, quàm in
+
+.. [#f_0019_m1] *Marginalis (1678, p. 2)*: tab. 1. fig. 2.
+.. [#f_0019_m2] *Marginalis (1678, p. 2)*: tab. 1. fig. 3. 6. Arch. aequipond.
+.. [#f_0019_m3] *Marginalis (1678, p. 2)*: tab. 1. fig. 4. Postulatum.
+.. [#f_0019_m4] *Marginalis (1678, p. 2)*: axioma 1.
+.. [#f_0019_m5] *Marginalis (1678, p. 2)*: ex primo lem.

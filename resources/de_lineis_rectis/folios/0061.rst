@@ -1,0 +1,41 @@
+:folio: 0061
+:page: 44
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/prop_07
+:title: Liber Secundus · Prop. VII end, Prop. VIII & Prop. IX enunciation (p. 44)
+:language: la
+:kind: body
+:status: ok
+
+productae non occurrent lineae :g:`BK`, nisi intra triangulum :g:`EFD`: Idem concludetur de lineis :g:`AG`, :g:`BK`, occurrere videlicet non posse lineae :g:`CH`, nisi in eodem triangulo :g:`EFD`: pariterque de lineis :g:`BK`, :g:`CH`, occurrere non posse lineae :g:`AG`, nisi intra idem triangulum; ergo, cum (vt dictum est) sibi ipsis occurrere debeant, necesse est, vt punctum concursus intra triangulum :g:`EFD` existat, quod &c.
+
+.. unit-break:: de_lineis_rectis/liber_secundus/prop_08
+
+PROP. VIII. THEOR. VIII.
+------------------------
+
+.. picture:: 0111.g46.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 46: Prop. VIII
+
+.. picture:: 0111.g46.png
+   :alt: 1678 copperplate Tabula V Fig. 46: Cevian segment ratio cut by side chord
+
+*Si, vt supra, diuisa sint tria trianguli latera; duo autem diuisionum puncta vna recta linea iungantur, quae secet aliam lineam ductam ab angulo eiusdem trianguli, non tamen ab eo, cui iuncta linea subtenditur, sic illa per hanc diuidetur, vt ipsius segmenta ex duabus rationibus componantur, quarum altera sit ex partibus intacti lateris, alia verò constet ex portionibus eius lineae, quae segmentum est alterius lateris inter diuisam lineam, ac angulum, cui subtenditur reliquum trianguli latus, interiectum.*
+
+Sit triangulum :g:`ACF` [#f_0061_m1]_, cuius tria latera :g:`AF`, :g:`FC`, :g:`CA`, diuisa sint deinceps in :g:`G`, :g:`D`, :g:`B`, itaut ratio :g:`AG` ad :g:`GF` componatur ex duabus rationibus :g:`CE` [:g:`CD`] ad :g:`EF` [:g:`DF`], & :g:`AB` ad :g:`BC`, iuncta verò :g:`GD` secet ductam :g:`AE` in :g:`H`; Dico quod :g:`EH` ad :g:`HA` componitur ex rationibus :g:`CB` ad :g:`BA`, & :g:`ED` ad :g:`DC`. Nam in figura primi elementi, cuius grauia :g:`A`, :g:`F`, :g:`D`, & centrum :g:`H`, ratio rectae :g:`EH` ad :g:`HA`, ponderis nempe :g:`A` ad :g:`E`, componitur ex rationibus grauium :g:`A` ad :g:`F` ad :g:`E`, rectarum videlicet :g:`FG` ad :g:`GA`, & :g:`DE` ad :g:`DF`; sed ratio rectae :g:`FG` ad :g:`GA` componitur (ex suppositione) ex rationibus :g:`CB` ad :g:`BA`, & :g:`FD` ad :g:`DC`, ergo praedicta ratio :g:`EH` ad :g:`HA` componetur ex rationibus :g:`CB` ad :g:`BA`, :g:`FD` ad :g:`DC`, & :g:`DE` ad :g:`DF`, vel ex ijsdem perturbatè sumptis :g:`CB` ad :g:`BA`, :g:`DE` ad :g:`DF` ad :g:`DC`; hoc est ex propositis rationibus :g:`CB` ad :g:`BA`, & :g:`DE` [:g:`ED`] ad :g:`DC`, quod &c.
+
+.. unit-break:: de_lineis_rectis/liber_secundus/prop_09
+
+PROP. IX. PROB. I.
+------------------
+
+.. picture:: 0111.g44.svg
+   :alt: Calibrated interactive SVG of Ceva Liber II Prop. IX Inscribing an Ellipse in a Triangle (Tab. V Fig. 44)
+
+.. picture:: 0111.g44.png
+   :alt: 1678 copperplate Tabula V Fig. 44: Construction of ellipse inscribed in triangle BAC
+
+*Proposito triangulo, ellipsim, vel quando possibile est, circulum eidem inscribere, ita vt ex tribus contactuum punctis duo qualibet sint data.*
+
+.. [#f_0061_m1] *Marginalis (1678, p. 44)*: tab. 5. fig. 46.

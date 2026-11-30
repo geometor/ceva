@@ -1,0 +1,37 @@
+:folio: 0060
+:page: 43
+:book: De lineis rectis (1678)
+:section: liber_secundus
+:unit: de_lineis_rectis/liber_secundus/prop_06
+:title: Liber Secundus · Prop. VI end & Prop. VII opening (p. 43)
+:language: la
+:kind: body
+:status: ok
+
+cuius grauia :g:`FIA`, & centrum :g:`K`, recta :g:`IF` ad :g:`IG` componitur ex rationibus ponderum :g:`G` ad :g:`K` ad :g:`F`, rectarum videlicet :g:`KA` ad :g:`AG`, & :g:`FH` ad :g:`HK`; ergo prior ratio :g:`DI` ad :g:`IG` componitur ex rationibus rectarum :g:`KF` ad :g:`FH`, :g:`DA` ad :g:`AE`, :g:`KA` ad :g:`AG`, & :g:`FH` ad :g:`HK`; vel ex ijsdem perturbato ordine, nimirum ex rationibus :g:`KF` ad :g:`FH` ad :g:`HK`, :g:`KA` ad :g:`AG`, & :g:`DA` ad :g:`AE`, vel :g:`AG` ad :g:`KA`. Quare :g:`DI` ad :g:`IG` erit vt :g:`KF` ad :g:`HK`, nempe in eadem ratione in qua fuit :g:`BI` ad :g:`IH`; idcircò :g:`BD` parallela erit eidem :g:`GH`, quod &c.
+
+.. unit-break:: de_lineis_rectis/liber_secundus/prop_07
+
+PROP. VII. THEOR. VII.
+----------------------
+
+.. picture:: 0111.g43.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 43: Prop. VII
+
+.. picture:: 0111.g43.png
+   :alt: 1678 copperplate Tabula V Fig. 43: Outer vertices joined to midpoints of inscribed Ceva triangle
+
+.. picture:: 0111.g45.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 45: Prop. VII Case II
+
+.. picture:: 0111.g45.png
+   :alt: 1678 copperplate Tabula V Fig. 45: Auxiliary midpoint concurrency diagram
+
+*Si tria triangula [trianguli] latera eomodo sint diuisa quo fuere latera trianguli elementi secundi, & iungantur diuisionum puncta tribus rectis lineis, quae bifariam secentur, & ad earum sectiones ab angulis correspondentibus lineas deducamus, si hae producantur se inuicem secabunt in eodem puncto, hoc autem punctum erit intra triangulum constans ex prioribus iunctis lineis.*
+
+Sit triangulum :g:`ABC`, cuius latera ita diuisa sint in :g:`DFE` [#f_0060_m1]_, vt ratio :g:`CF` ad :g:`FA` fiat ex rationibus :g:`BE` ad :g:`EA`, & :g:`CD` ad :g:`DB`; iungantur verò :g:`FD`, :g:`DE`, :g:`EF`, quae secentur bifariam in :g:`KHG`. Dico iam, si iungamus etiam lineas :g:`AG`, :g:`CH`, :g:`BK`, in eodem puncto sibi omnes occurrere, & quidem intrà triangulum :g:`DEF`.
+
+Nam :g:`CF` ad :g:`FA` componitur ex rationibus :g:`BE` ad :g:`EA`, & :g:`CD` ad :g:`DB`; itemque :g:`EK` ad :g:`KD`, ratio scilicet aequalitatis, componitur ex duabus rationibus aequalitatis :g:`FH` ad :g:`HD`, & :g:`EG` ad :g:`GF`: ergo si protrahantur tres lineae :g:`AG`, :g:`CH`, :g:`BK`, in idem simul punctum conuenient. Quod si quis neget hoc punctum intra triangulum :g:`EFD` existere [#f_0060_m2]_, erit necessariò in vna linearum :g:`BK`, :g:`AG`, :g:`CH`; alioquin tres istae lineae non in eodem puncto sibi occurrerent; ponamus ergo illud esse primum in linea :g:`BK` in :g:`I`; adeout productae lineae :g:`AG`, :g:`CH`, cadant in :g:`I`. Quoniam, iunctis :g:`KG`, :g:`KH`, spatium :g:`GKHF` est parallelogrammum, secat autem linea :g:`AC` ipsam :g:`GF`, si producatur :g:`AC` versùs :g:`C`, & :g:`KH` versùs :g:`H` conuenient in :g:`M`; eademque ratione protractae :g:`KG`, :g:`CA` ad puncta :g:`EA` conuenient in :g:`L`. Demum iunctae :g:`EL`, :g:`DM`, erunt hae (ex antecedenti) parallelae inter se; quare :g:`AE`, :g:`CD` non conuenient in :g:`B`, quod est contra hypothesim; & ideo lineae :g:`AG`, :g:`CH`
+
+.. [#f_0060_m1] *Marginalis (1678, p. 43)*: tab. 5. fig. 43.
+.. [#f_0060_m2] *Marginalis (1678, p. 43)*: ex Theor. 5. huius. tab. 5. fig. 45.

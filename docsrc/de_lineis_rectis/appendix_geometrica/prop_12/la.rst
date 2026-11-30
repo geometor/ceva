@@ -13,19 +13,20 @@ Propositio XII · Theorema XII
 .. folio:: 0093
    :page: p. 76
 
+.. rst-class:: latin-source
+
+PROP. XII. THEOR. XII.
+----------------------
+
 .. picture:: 0121.g79.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 79: Appendix Prop. XII
 
 .. picture:: 0121.g79.png
    :alt: 1678 copperplate Tabula X Fig. 79: Hyperbolic conoid ACE inscribed in conical frustum ABDE
 
-.. rst-class:: latin-source
-
-**PROP. XII. THEOR. XII.** (`tab. 10. fig. 79`, pp. 76–77)
-
 *Si coni frustum intra duo parallela plana interceptum comprehendat conoidis hyperbolici portionem, ita vt vtraque solida in eadem basi consistant, atque secundùm huius basis circumferentiam se mutuo contingant, portio conoidis aequalis erit coni frusto, dempto ex eo cono illo, cuius altitudo est communis portioni, basis verò communis est circulus.*
 
-Circa eundem axem :g:`CF` intelligantur portio conoidis hyperbolici, & frustum coni, sintque eorum figurae genitrices :g:`ACE` hyperbole, & :g:`ABDE` trapetium, ita vt duo latera :g:`AB`, :g:`DE` contingant hyperbolam in punctis :g:`A`, :g:`E`; latusque :g:`BD` parallelum ipsi :g:`AE` in puncto :g:`C`;
+Circa eundem axem :g:`CF` intelligantur portio conoidis hyperbolici, & frustum coni, sintque eorum figurae genitrices :g:`ACE` hyperbole, & :g:`ABDE` trapetium, ita vt duo latera :g:`AB`, :g:`DE` contingant hyperbolam in punctis :g:`A`, :g:`E`; latusque :g:`BD` parallelum ipsi :g:`AE` in puncto :g:`C`; (in marg. *tab. 10. fig. 79.*)
 iunctis deinde lineis :g:`AC`, :g:`AD` concipiamus conum, cuius triangulum per axem :g:`AC` sit :g:`BAD`. Dico conoidis portionem :g:`ACE` aequalem esse coni frusto :g:`ABDE`, dempto ex eo cono :g:`BAD`.
 
 Sumatur in axe :g:`CF` quodlibet punctum :g:`O`, perque illud agatur planum basi :g:`AE` parallelum, quo plano secentur tria illa, concepta solida, sectiones autem sint circuli :g:`IN`, :g:`LH`, :g:`IP`.

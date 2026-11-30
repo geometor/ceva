@@ -1,0 +1,11 @@
+Folio 0073 (Page 56, Sig. G4v) — Transcription & Diplomatic Notes
+=================================================================
+
+- **Running head**: ``56   STATICÆ CONSTRVCTIONIS`` (unsigned verso ``G4v``).
+- **Catchword**: ``duas``.
+- **Marginalia**: None.
+- **Continuity**: Opens mid-word ``nibus`` completing the hyphenated cross-folio break ``ratio-`` from folio ``0072`` (p. 55) at the end of Case VI of **Prop. XIX**; presents Cases VII–XI in full and opens Case XII, ending mid-sentence ``cognoscemus item`` (continued on folio ``0074``, p. 57).
+- **Printer's errors & diplomatic readings (1678 scan)**:
+  - Case VIII, line 11: printed ``& E I ad I F,`` — editorial correction ``[:g:`EF`]`` preserved from ``la.rst``.
+  - Case X, line 4: printed ``non fuerint G E, E F,`` — editorial correction ``[:g:`AC`, :g:`GF`]`` preserved from ``la.rst``.
+- **Orthography**: Long-s ``ſ`` → ``s``, ``æ`` → ``ae``, ``q́;`` → ``que``; 1678 ``u``/``v`` and grave accents (``verò``, ``adeò``, ``modò``) preserved.

@@ -1,0 +1,27 @@
+Folio 0050 (Page 33, Sig. E1r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0049.rst``): Page 32 (sig. ``D4v``) — Prop. XXIII end & Prop. XXIV, ending ``basi excepta,`` (catchword ``con-``).
+- **Current Folio** (``0050.rst``): Page 33 (running header ``LIBER PRIMVS.   33``, signed recto ``E``, catchword ``est``). Concludes **Proposition XXIV**, introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_25``, and opens **Proposition XXV** (*Theor. XIV*, frustum / truncated triangular pyramid concurrency).
+- **Following Folio** (``0051.rst``): Page 34 (sig. ``E1v``) — continues ``est vt se inuicem in eodem puncto`` (concluding Prop. XXV and presenting Prop. XXVI).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: ``E`` (``E1r``) at bottom center.
+- **Running Header**: ``LIBER PRIMVS.   33``.
+- **Catchword**: ``est`` at bottom right (completing ``necesse`` at the end of the last line).
+- **Marginalia** (right margin):
+  - ``[#f_0050_m1]_`` (Prop. XXV proof lines 1–2): ``tab. 3. fig. 30.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_24`` → ``prop_25``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_25`` precedes ``PROP. XXV. THEOR. XIV.`` and the ``.. picture::`` blocks for Tab. III Fig. 30.
+- **Drop Cap**: 2-line Roman ``F`` in ``FIat`` (Prop. XXV proof) normalized to ``Fiat``.
+- **Special Point/Weight Labels**: In Prop. XXV, ``✠`` (``U+2720``) designates a vertex on edge ``EM`` (forming plane ``✠HK``) and ``℞`` (``U+211E``) designates the concurrency center of ``HL, IG, MO``; both are preserved bare as in ``prop_25/la.rst``.
+- **Discrepancies Fixed Against ``prop_25/la.rst``**: Restored ``tab. 3. fig. 30.`` as a right-margin footnote rather than inline parenthetical.
+- **Cross-Folio Boundary**: Opens with ``construximus`` continuing ``basi excepta,`` from ``0049.rst`` and ends mid-sentence ``vnicum sit, necesse`` (catchword ``est``).

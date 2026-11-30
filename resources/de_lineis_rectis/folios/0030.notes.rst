@@ -1,0 +1,31 @@
+Folio 0030 (Page 13, Unsigned B3r) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0029.rst``): Page ``12`` (``B2v``) — ends mid-sentence ``ergo`` (catchword ``trian-``).
+- **Current Folio** (``0030.rst``): Printed page ``13`` (running header ``LIBER PRIMVS.   13``, unsigned recto ``B3r``, catchword ``quae``). Completes **Proposition VIII** (``liber_primus/prop_08``), then introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_09`` and opens **Proposition IX (Problem VII)** with its 15-case combinatorial preamble (C(6,2) = 30/2 = 15), Cases I–III, and the start of Case IV, ending mid-word at ``reli-``.
+- **Following Folio** (``0031.rst``): Page ``14`` (unsigned ``B3v``) — continues directly with ``quae EF ad FB``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Right margin beside line 3 (*angulos ad verticem F componitur...*), anchored as ``[#f_0030_m1]_``: ``23. 6.`` (Euclid *Elements* VI.23).
+- Right margin beside lines 1–2 of Prop. IX proof (*Huius propositi...*), anchored as ``[#f_0030_m2]_``: ``tab. 1. fig. 5.``
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initial**: 2-line Roman display initial ``H`` in ``HVius propositi...`` (Prop. IX preamble).
+- **Note**: Narrow clipped letter edges at the far left margin of the scan are from an adjacent/underlying leaf edge and do not belong to page 13.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned recto (inferred ``B3r``); catchword ``quae`` at bottom right completing ``reli-`` on the final line.
+- **Unit Split (``prop_08`` → ``prop_09``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_09`` inserted directly before ``PROP. IX. PROB. VII.``.
+- **Expanded Abbreviations & Orthography**:
+  - Enclitic ``-q;`` → ``-que`` and nasal macron: ``quibuscũq;`` → ``quibuscunque``, ``intellectisq;`` → ``intellectisque``.
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``; normalized drop-cap ``HVius`` → ``Huius``; preserved grave accent ``nàm``.
+- **Cross-Folio Boundary**: Continues ``ergo`` from ``0029.rst`` with ``triangulum EAC``; ends with hyphenated split ``reli-`` (catchword ``quae``), joining ``quae EF ad FB`` on ``0031.rst``.

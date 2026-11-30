@@ -1,0 +1,992 @@
+{
+  "edition": "de_lineis_rectis",
+  "title": "De lineis rectis se invicem secantibus statica constructio (Milan, 1678)",
+  "author": "Giovanni Ceva",
+  "year": 1678,
+  "source": "Milan: Ex Typographia Ludovici Montiae (1678), BNCF Florence CFMAGL 1.7.137",
+  "total_scans": 126,
+  "folios": {
+    "0001": {
+      "kind": "blank",
+      "note": "Front binding cover"
+    },
+    "0002": {
+      "kind": "blank",
+      "note": "Spine photograph"
+    },
+    "0003": {
+      "kind": "blank",
+      "note": "Rear binding cover"
+    },
+    "0004": {
+      "kind": "blank",
+      "note": "Top/fore-edge view"
+    },
+    "0005": {
+      "kind": "blank",
+      "note": "Fore-edge view"
+    },
+    "0006": {
+      "kind": "blank",
+      "note": "Bottom edge view"
+    },
+    "0007": {
+      "kind": "blank",
+      "note": "Front pastedown with BNCF shelfmark 1.7.137"
+    },
+    "0008": {
+      "kind": "blank",
+      "note": "Front flyleaf with pencil mark XI CEV"
+    },
+    "0009": {
+      "kind": "blank",
+      "note": "Blank verso of front flyleaf"
+    },
+    "0010": {
+      "kind": "frontmatter",
+      "page": "[Title]",
+      "section": "statica_prolegomena",
+      "unit": "de_lineis_rectis/statica_prolegomena/frontispiece",
+      "title": "Title Page (Milan, 1678)"
+    },
+    "0011": {
+      "kind": "blank",
+      "note": "Blank verso of 1678 title page"
+    },
+    "0012": {
+      "kind": "frontmatter",
+      "page": "[ded. 1]",
+      "section": "statica_prolegomena",
+      "unit": "de_lineis_rectis/statica_prolegomena/dedicatio",
+      "title": "Epistola Dedicatoria (1)"
+    },
+    "0013": {
+      "kind": "frontmatter",
+      "page": "[ded. 2]",
+      "section": "statica_prolegomena",
+      "unit": "de_lineis_rectis/statica_prolegomena/dedicatio",
+      "title": "Epistola Dedicatoria (2)"
+    },
+    "0014": {
+      "kind": "frontmatter",
+      "page": "[ded. 3]",
+      "section": "statica_prolegomena",
+      "unit": "de_lineis_rectis/statica_prolegomena/dedicatio",
+      "title": "Epistola Dedicatoria (3)"
+    },
+    "0015": {
+      "kind": "frontmatter",
+      "page": "[prooem. 1]",
+      "section": "statica_prolegomena",
+      "unit": "de_lineis_rectis/statica_prolegomena/prooemium",
+      "title": "Prooemium (1)"
+    },
+    "0016": {
+      "kind": "frontmatter",
+      "page": "[prooem. 2]",
+      "section": "statica_prolegomena",
+      "unit": "de_lineis_rectis/statica_prolegomena/prooemium",
+      "title": "Prooemium (2)"
+    },
+    "0017": {
+      "kind": "frontmatter",
+      "page": "[prooem. 3]",
+      "section": "statica_prolegomena",
+      "unit": "de_lineis_rectis/statica_prolegomena/prooemium",
+      "title": "Prooemium (3)"
+    },
+    "0018": {
+      "kind": "body",
+      "page": "1",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/axiomata_lemmata",
+      "title": "Page 1 (fol. 0018)"
+    },
+    "0019": {
+      "kind": "body",
+      "page": "2",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/axiomata_lemmata",
+      "title": "Page 2 (fol. 0019)",
+      "units": [
+        "de_lineis_rectis/liber_primus/axiomata_lemmata",
+        "de_lineis_rectis/liber_primus/prop_01"
+      ]
+    },
+    "0020": {
+      "kind": "body",
+      "page": "3",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_01",
+      "title": "Page 3 (fol. 0020)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_01",
+        "de_lineis_rectis/liber_primus/prop_02"
+      ]
+    },
+    "0021": {
+      "kind": "body",
+      "page": "4",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_02",
+      "title": "Page 4 (fol. 0021)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_02",
+        "de_lineis_rectis/liber_primus/prop_03"
+      ]
+    },
+    "0022": {
+      "kind": "body",
+      "page": "5",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_03",
+      "title": "Page 5 (fol. 0022)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_03",
+        "de_lineis_rectis/liber_primus/prop_04"
+      ]
+    },
+    "0023": {
+      "kind": "body",
+      "page": "6",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_05",
+      "title": "Page 6 (fol. 0023)"
+    },
+    "0024": {
+      "kind": "body",
+      "page": "7",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_05",
+      "title": "Page 7 (fol. 0024)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_05",
+        "de_lineis_rectis/liber_primus/prop_06"
+      ]
+    },
+    "0025": {
+      "kind": "body",
+      "page": "8",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_06",
+      "title": "Page 8 (fol. 0025)"
+    },
+    "0026": {
+      "kind": "body",
+      "page": "9",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_06",
+      "title": "Page 9 (fol. 0026)"
+    },
+    "0027": {
+      "kind": "body",
+      "page": "10",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_06",
+      "title": "Page 10 (fol. 0027)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_06",
+        "de_lineis_rectis/liber_primus/prop_07"
+      ]
+    },
+    "0028": {
+      "kind": "body",
+      "page": "11",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_07",
+      "title": "Page 11 (fol. 0028)"
+    },
+    "0029": {
+      "kind": "body",
+      "page": "12",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_07",
+      "title": "Page 12 (fol. 0029)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_07",
+        "de_lineis_rectis/liber_primus/prop_08"
+      ]
+    },
+    "0030": {
+      "kind": "body",
+      "page": "13",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_08",
+      "title": "Page 13 (fol. 0030)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_08",
+        "de_lineis_rectis/liber_primus/prop_09"
+      ]
+    },
+    "0031": {
+      "kind": "body",
+      "page": "14",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_09",
+      "title": "Page 14 (fol. 0031)"
+    },
+    "0032": {
+      "kind": "body",
+      "page": "15",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_09",
+      "title": "Page 15 (fol. 0032)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_09",
+        "de_lineis_rectis/liber_primus/prop_10"
+      ]
+    },
+    "0033": {
+      "kind": "body",
+      "page": "16",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_10",
+      "title": "Page 16 (fol. 0033)"
+    },
+    "0034": {
+      "kind": "body",
+      "page": "17",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_10",
+      "title": "Page 17 (fol. 0034)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_10",
+        "de_lineis_rectis/liber_primus/prop_11"
+      ]
+    },
+    "0035": {
+      "kind": "body",
+      "page": "18",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_11",
+      "title": "Page 18 (fol. 0035)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_11",
+        "de_lineis_rectis/liber_primus/prop_12"
+      ]
+    },
+    "0036": {
+      "kind": "body",
+      "page": "19",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_12",
+      "title": "Page 19 (fol. 0036)"
+    },
+    "0037": {
+      "kind": "body",
+      "page": "20",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_12",
+      "title": "Page 20 (fol. 0037)"
+    },
+    "0038": {
+      "kind": "body",
+      "page": "21",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_12",
+      "title": "Page 21 (fol. 0038)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_12",
+        "de_lineis_rectis/liber_primus/prop_13"
+      ]
+    },
+    "0039": {
+      "kind": "body",
+      "page": "22",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_14",
+      "title": "Page 22 (fol. 0039)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_14",
+        "de_lineis_rectis/liber_primus/prop_15"
+      ]
+    },
+    "0040": {
+      "kind": "body",
+      "page": "23",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_16",
+      "title": "Page 23 (fol. 0040)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_16",
+        "de_lineis_rectis/liber_primus/prop_17"
+      ]
+    },
+    "0041": {
+      "kind": "body",
+      "page": "24",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_17",
+      "title": "Page 24 (fol. 0041)"
+    },
+    "0042": {
+      "kind": "body",
+      "page": "25",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_17",
+      "title": "Page 25 (fol. 0042)"
+    },
+    "0043": {
+      "kind": "body",
+      "page": "26",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_18",
+      "title": "Page 26 (fol. 0043)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_18",
+        "de_lineis_rectis/liber_primus/prop_19"
+      ]
+    },
+    "0044": {
+      "kind": "body",
+      "page": "27",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_20",
+      "title": "Page 27 (fol. 0044)"
+    },
+    "0045": {
+      "kind": "body",
+      "page": "28",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_20",
+      "title": "Page 28 (fol. 0045)"
+    },
+    "0046": {
+      "kind": "body",
+      "page": "29",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_20",
+      "title": "Page 29 (fol. 0046)"
+    },
+    "0047": {
+      "kind": "body",
+      "page": "30",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_21",
+      "title": "Page 30 (fol. 0047)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_21",
+        "de_lineis_rectis/liber_primus/prop_22"
+      ]
+    },
+    "0048": {
+      "kind": "body",
+      "page": "31",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_22",
+      "title": "Page 31 (fol. 0048)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_22",
+        "de_lineis_rectis/liber_primus/prop_23"
+      ]
+    },
+    "0049": {
+      "kind": "body",
+      "page": "32",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_23",
+      "title": "Page 32 (fol. 0049)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_23",
+        "de_lineis_rectis/liber_primus/prop_24"
+      ]
+    },
+    "0050": {
+      "kind": "body",
+      "page": "33",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_24",
+      "title": "Page 33 (fol. 0050)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_24",
+        "de_lineis_rectis/liber_primus/prop_25"
+      ]
+    },
+    "0051": {
+      "kind": "body",
+      "page": "34",
+      "section": "liber_primus",
+      "unit": "de_lineis_rectis/liber_primus/prop_25",
+      "title": "Page 34 (fol. 0051)",
+      "units": [
+        "de_lineis_rectis/liber_primus/prop_25",
+        "de_lineis_rectis/liber_primus/prop_26"
+      ]
+    },
+    "0052": {
+      "kind": "body",
+      "page": "35",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/lemmata_conica",
+      "title": "Page 35 (fol. 0052)"
+    },
+    "0053": {
+      "kind": "body",
+      "page": "36",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/lemmata_conica",
+      "title": "Page 36 (fol. 0053)"
+    },
+    "0054": {
+      "kind": "body",
+      "page": "37",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/lemmata_conica",
+      "title": "Page 37 (fol. 0054)"
+    },
+    "0055": {
+      "kind": "body",
+      "page": "38",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_01",
+      "title": "Page 38 (fol. 0055)"
+    },
+    "0056": {
+      "kind": "body",
+      "page": "39",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_02",
+      "title": "Page 39 (fol. 0056)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_02",
+        "de_lineis_rectis/liber_secundus/prop_03"
+      ]
+    },
+    "0057": {
+      "kind": "body",
+      "page": "40",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_04",
+      "title": "Page 40 (fol. 0057)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_04",
+        "de_lineis_rectis/liber_secundus/prop_05"
+      ]
+    },
+    "0058": {
+      "kind": "body",
+      "page": "41",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_05",
+      "title": "Page 41 (fol. 0058)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_05",
+        "de_lineis_rectis/liber_secundus/prop_06"
+      ]
+    },
+    "0059": {
+      "kind": "body",
+      "page": "42",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_06",
+      "title": "Page 42 (fol. 0059)"
+    },
+    "0060": {
+      "kind": "body",
+      "page": "43",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_06",
+      "title": "Page 43 (fol. 0060)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_06",
+        "de_lineis_rectis/liber_secundus/prop_07"
+      ]
+    },
+    "0061": {
+      "kind": "body",
+      "page": "44",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_07",
+      "title": "Page 44 (fol. 0061)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_07",
+        "de_lineis_rectis/liber_secundus/prop_08",
+        "de_lineis_rectis/liber_secundus/prop_09"
+      ]
+    },
+    "0062": {
+      "kind": "body",
+      "page": "45",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_09",
+      "title": "Page 45 (fol. 0062)"
+    },
+    "0063": {
+      "kind": "body",
+      "page": "46",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_09",
+      "title": "Page 46 (fol. 0063)"
+    },
+    "0064": {
+      "kind": "body",
+      "page": "47",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_10",
+      "title": "Page 47 (fol. 0064)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_10",
+        "de_lineis_rectis/liber_secundus/prop_11"
+      ]
+    },
+    "0065": {
+      "kind": "body",
+      "page": "48",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_11",
+      "title": "Page 48 (fol. 0065)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_11",
+        "de_lineis_rectis/liber_secundus/prop_12"
+      ]
+    },
+    "0066": {
+      "kind": "body",
+      "page": "49",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_12",
+      "title": "Page 49 (fol. 0066)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_12",
+        "de_lineis_rectis/liber_secundus/prop_13",
+        "de_lineis_rectis/liber_secundus/prop_14"
+      ]
+    },
+    "0067": {
+      "kind": "body",
+      "page": "50",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_14",
+      "title": "Page 50 (fol. 0067)"
+    },
+    "0068": {
+      "kind": "body",
+      "page": "51",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_14",
+      "title": "Page 51 (fol. 0068)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_14",
+        "de_lineis_rectis/liber_secundus/prop_15",
+        "de_lineis_rectis/liber_secundus/prop_16"
+      ]
+    },
+    "0069": {
+      "kind": "body",
+      "page": "52",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_16",
+      "title": "Page 52 (fol. 0069)"
+    },
+    "0070": {
+      "kind": "body",
+      "page": "53",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_17",
+      "title": "Page 53 (fol. 0070)",
+      "units": [
+        "de_lineis_rectis/liber_secundus/prop_17",
+        "de_lineis_rectis/liber_secundus/prop_18"
+      ]
+    },
+    "0071": {
+      "kind": "body",
+      "page": "54",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_19",
+      "title": "Page 54 (fol. 0071)"
+    },
+    "0072": {
+      "kind": "body",
+      "page": "55",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_19",
+      "title": "Page 55 (fol. 0072)"
+    },
+    "0073": {
+      "kind": "body",
+      "page": "56",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_19",
+      "title": "Page 56 (fol. 0073)"
+    },
+    "0074": {
+      "kind": "body",
+      "page": "57",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_19",
+      "title": "Page 57 (fol. 0074)"
+    },
+    "0075": {
+      "kind": "body",
+      "page": "58",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_20",
+      "title": "Page 58 (fol. 0075)"
+    },
+    "0076": {
+      "kind": "body",
+      "page": "59",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_21",
+      "title": "Page 59 (fol. 0076)"
+    },
+    "0077": {
+      "kind": "body",
+      "page": "60",
+      "section": "liber_secundus",
+      "unit": "de_lineis_rectis/liber_secundus/prop_21",
+      "title": "Page 60 (fol. 0077)"
+    },
+    "0078": {
+      "kind": "body",
+      "page": "61",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_01",
+      "title": "Page 61 (fol. 0078)"
+    },
+    "0079": {
+      "kind": "body",
+      "page": "62",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_01",
+      "title": "Page 62 (fol. 0079)"
+    },
+    "0080": {
+      "kind": "body",
+      "page": "63",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_02",
+      "title": "Page 63 (fol. 0080)"
+    },
+    "0081": {
+      "kind": "body",
+      "page": "64",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_02",
+      "title": "Page 64 (fol. 0081)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_02",
+        "de_lineis_rectis/appendix_geometrica/prop_03"
+      ]
+    },
+    "0082": {
+      "kind": "body",
+      "page": "65",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_03",
+      "title": "Page 65 (fol. 0082)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_03",
+        "de_lineis_rectis/appendix_geometrica/prop_04"
+      ]
+    },
+    "0083": {
+      "kind": "body",
+      "page": "66",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_04",
+      "title": "Page 66 (fol. 0083)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_04",
+        "de_lineis_rectis/appendix_geometrica/prop_05",
+        "de_lineis_rectis/appendix_geometrica/prop_06"
+      ]
+    },
+    "0084": {
+      "kind": "body",
+      "page": "67",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_06",
+      "title": "Page 67 (fol. 0084)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_06",
+        "de_lineis_rectis/appendix_geometrica/prop_07"
+      ]
+    },
+    "0085": {
+      "kind": "body",
+      "page": "68",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_07",
+      "title": "Page 68 (fol. 0085)"
+    },
+    "0086": {
+      "kind": "body",
+      "page": "69",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_07",
+      "title": "Page 69 (fol. 0086)"
+    },
+    "0087": {
+      "kind": "body",
+      "page": "70",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_08",
+      "title": "Page 70 (fol. 0087)"
+    },
+    "0088": {
+      "kind": "body",
+      "page": "71",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_08",
+      "title": "Page 71 (fol. 0088)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_08",
+        "de_lineis_rectis/appendix_geometrica/prop_09"
+      ]
+    },
+    "0089": {
+      "kind": "body",
+      "page": "72",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_09",
+      "title": "Page 72 (fol. 0089)"
+    },
+    "0090": {
+      "kind": "body",
+      "page": "73",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_09",
+      "title": "Page 73 (fol. 0090)"
+    },
+    "0091": {
+      "kind": "body",
+      "page": "74",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_10",
+      "title": "Page 74 (fol. 0091)"
+    },
+    "0092": {
+      "kind": "body",
+      "page": "75",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_10",
+      "title": "Page 75 (fol. 0092)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_10",
+        "de_lineis_rectis/appendix_geometrica/prop_11"
+      ]
+    },
+    "0093": {
+      "kind": "body",
+      "page": "76",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_11",
+      "title": "Page 76 (fol. 0093)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_11",
+        "de_lineis_rectis/appendix_geometrica/prop_12"
+      ]
+    },
+    "0094": {
+      "kind": "body",
+      "page": "77",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_12",
+      "title": "Page 77 (fol. 0094)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_12",
+        "de_lineis_rectis/appendix_geometrica/prop_13"
+      ]
+    },
+    "0095": {
+      "kind": "body",
+      "page": "78",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_13",
+      "title": "Page 78 (fol. 0095)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_13",
+        "de_lineis_rectis/appendix_geometrica/prop_14"
+      ]
+    },
+    "0096": {
+      "kind": "body",
+      "page": "79",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_14",
+      "title": "Page 79 (fol. 0096)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_14",
+        "de_lineis_rectis/appendix_geometrica/prop_15"
+      ]
+    },
+    "0097": {
+      "kind": "body",
+      "page": "80",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_15",
+      "title": "Page 80 (fol. 0097)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_15",
+        "de_lineis_rectis/appendix_geometrica/prop_16"
+      ]
+    },
+    "0098": {
+      "kind": "body",
+      "page": "81",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/prop_16",
+      "title": "Page 81 (fol. 0098)",
+      "units": [
+        "de_lineis_rectis/appendix_geometrica/prop_16",
+        "de_lineis_rectis/appendix_geometrica/scholium_indivisibilia"
+      ]
+    },
+    "0099": {
+      "kind": "body",
+      "page": "82",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/scholium_indivisibilia",
+      "title": "Page 82 (fol. 0099)"
+    },
+    "0100": {
+      "kind": "body",
+      "page": "83",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/scholium_indivisibilia",
+      "title": "Page 83 (fol. 0100)"
+    },
+    "0101": {
+      "kind": "body",
+      "page": "84",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/colophon",
+      "title": "Page 84 (fol. 0101)"
+    },
+    "0102": {
+      "kind": "body",
+      "page": "85",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/colophon",
+      "title": "Page 85 (fol. 0102)"
+    },
+    "0103": {
+      "kind": "plate",
+      "page": "Tab. I",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula I"
+    },
+    "0104": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 1"
+    },
+    "0105": {
+      "kind": "plate",
+      "page": "Tab. II",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula II"
+    },
+    "0106": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 2"
+    },
+    "0107": {
+      "kind": "plate",
+      "page": "Tab. III",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula III"
+    },
+    "0108": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 3"
+    },
+    "0109": {
+      "kind": "plate",
+      "page": "Tab. IIII",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula IIII"
+    },
+    "0110": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 4"
+    },
+    "0111": {
+      "kind": "plate",
+      "page": "Tab. V",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula V"
+    },
+    "0112": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 5"
+    },
+    "0113": {
+      "kind": "plate",
+      "page": "Tab. VI",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula VI"
+    },
+    "0114": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 6"
+    },
+    "0115": {
+      "kind": "plate",
+      "page": "Tab. VII",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula VII"
+    },
+    "0116": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 7"
+    },
+    "0117": {
+      "kind": "plate",
+      "page": "Tab. VIII",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula VIII"
+    },
+    "0118": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 8"
+    },
+    "0119": {
+      "kind": "plate",
+      "page": "Tab. IX",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula IX"
+    },
+    "0120": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 9"
+    },
+    "0121": {
+      "kind": "plate",
+      "page": "Tab. X",
+      "section": "appendix_geometrica",
+      "unit": "de_lineis_rectis/appendix_geometrica/tabulae",
+      "title": "Folding Copperplate Tabula X"
+    },
+    "0122": {
+      "kind": "blank",
+      "note": "Blank verso of folding copperplate Tabula 10"
+    },
+    "0123": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0124": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0125": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0126": {
+      "kind": "blank",
+      "note": "Rear pastedown endpaper"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+:folio: 0090
+:page: 73
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/prop_09
+:title: Appendix Geometrica · Prop. IX (Conclusion) (p. 73)
+:language: la
+:kind: body
+:status: ok
+
+etiam cum eo triangulo in basi :g:`QP` constituto, cylindri portionis inscriptae minori prismati, dempto triangulo :g:`QH2` eiusdem minoris prismatis.
+
+Tandem quia quadratum :g:`TG` aequale est sibi ipsi vnà cum quadrato :g:`SG` eodem dempto, erit triangulum :g:`TG8` maioris prismatis aequale eidem triangulo :g:`TG8` portionis maioris cylindri vnà cum triangulo :g:`SG7` minoris cylindri portionis, dempto eodem triangulo :g:`SG7`, vtpote prismatis minoris; Cum igitur omnia triangula :g:`AI3`, :g:`RH4`, :g:`TG8` &c. semiprismatis maioris, aequalia sint duplo omnium triangulorum pyramidis :g:`MXKV`, nempe :g:`MKX`, eorumque, quorum bases :g:`NO` &c. vnà cum omnibus triangulis, nempe :g:`AL9`; ijsque quorum bases :g:`RP`, :g:`TG` &c. maioris semiportionis cylindri inscriptae praedicto maiori semiprismati, simul cum omnibus triangulis, nempe :g:`SG7`, ijsque quorum bases :g:`QP` &c. minoris semiportionis cylindri inscriptae minori semiprismati :g:`LYG`, demptis tamen omnibus triangulis :g:`LIY`, :g:`QH2`, :g:`SG7` &c. dicti semiprismatis minoris; erit semiprisma, cuius oppositae bases triangula :g:`AI3`, :g:`TG8` aequale duplo pyramidis, cuius basis triangulum :g:`MKX`, & vertex :g:`V`, vnà cum duabus semiportionibus cylindri (quarum maior est illa, quae intercedit inter duo triangula :g:`AL9`, :g:`TG8`; altera verò est comprehensa à minori semiprismate :g:`TLG`) dempto eodem semiprismate. Quod si minus hoc semiprisma addatur communiter, auferatur verò illud, cuius basis triangulum :g:`AL9` in eadem altitudine in qua sunt duo dicta semiprismata, supererit prisma, cuius basis trapetium :g:`L93I` in eadem praedicta altitudine, quod vnà cum minori semiprismate aequale erit duplo dictae pyramidis simul cum duabus semiportionibus cylindri, quarum maior latet inscripta sub dicto quadrangulari semiprismate, alia verò sub minori; Et eorum duplicia, hoc est prisma :g:`93IL6` vnà cum prismate :g:`YLIZ` erit aequale quadruplo pyramidis, cuius basis triangulum :g:`MKX`, & vertex :g:`V`, vnà cum duabus portionibus cylindri :g:`L98ESG`, :g:`L7ESG`; si igitur auferatur communiter quadruplum dictae pyramidis erunt dictae duae cylindri portiones aequales solido rectilineo quod remanet ablato praedicto quadruplo, quod &c.

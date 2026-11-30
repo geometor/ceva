@@ -1,0 +1,61 @@
+{
+  "folio": "0119",
+  "page": "Tab. IX",
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0119.g0.png",
+      "svg_file": "",
+      "type": "plate_sheet",
+      "size": [
+        985,
+        1365
+      ],
+      "caption": "1678 folding copperplate Tabula IX (Figs. 74–77): Appendix Cylindrical Hooves & Hyperbolic Annulus"
+    },
+    {
+      "id": "g74",
+      "file": "0119.g74.png",
+      "svg_file": "0119.g74.svg",
+      "type": "diagram",
+      "size": [
+        480,
+        640
+      ],
+      "caption": "1678 copperplate Tabula IX Fig. 74: Cylindrical hoof two-thirds of circumscribed triangular prism"
+    },
+    {
+      "id": "g75",
+      "file": "0119.g75.png",
+      "svg_file": "0119.g75.svg",
+      "type": "diagram",
+      "size": [
+        365,
+        620
+      ],
+      "caption": "1678 copperplate Tabula IX Fig. 75: Three oblique planes cutting a semicylinder along ED"
+    },
+    {
+      "id": "g76",
+      "file": "0119.g76.png",
+      "svg_file": "0119.g76.svg",
+      "type": "diagram",
+      "size": [
+        475,
+        690
+      ],
+      "caption": "1678 copperplate Tabula IX Fig. 76: General oblique cylindrical sections above center V"
+    },
+    {
+      "id": "g77",
+      "file": "0119.g77.png",
+      "svg_file": "0119.g77.svg",
+      "type": "diagram",
+      "size": [
+        440,
+        600
+      ],
+      "caption": "1678 copperplate Tabula IX Fig. 77: Hyperbolic ring/annulus around axis MN"
+    }
+  ]
+}

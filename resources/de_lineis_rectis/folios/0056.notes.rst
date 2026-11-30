@@ -1,0 +1,30 @@
+Folio 0056 (Page 39, Sig. E4r) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0055.rst``): Page 38 (unsigned ``E3v``) — completes Propositio I and its Corollary (catchword ``PROP.``).
+- **Current Folio** (``0056.rst``): Page 39 (running header ``LIBER SECVNDVS.   39``, unsigned recto ``E4r``, catchword ``PROP.``). Contains both **Propositio II. Theor. II.** (``prop_02``) and **Propositio III. Theor. III.** (``prop_03``) in full, separated by ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_03``.
+- **Following Folio** (``0057.rst``): Page 40 (unsigned verso ``E4v``) — opens **Propositio IV. Theor. IV.** (``de_lineis_rectis/liber_secundus/prop_04``).
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0056_m1]_`` (right margin beside Prop. II proof): ``tab. 4. fig. 32. 33. 34.``
+- ``[#f_0056_m2]_`` (right margin beside ``SIT triangulum ACE...`` in Prop. III): ``tab. 5. fig. 39.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figure referenced in Prop. III: ``0111.g39.{svg,png}`` (Tabula V, Fig. 39). Prop. II refers back to Tabula IV, Figs. 32–34.
+- Ornamental 2-line Roman drop-caps ``N`` in ``NAM`` (Prop. II) and ``S`` in ``SIT`` (Prop. III).
+- Two square typographic fleurons (tailpiece ornament) centered below ``quod &c.`` at the close of Prop. III.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit split**: ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_03`` placed immediately before ``PROP. III. THEOR. III.``.
+- Preserved 1678 printer typo ``AB ab BC`` as ``:g:`AB` ab [ad] :g:`BC``` (matching ``prop_03/la.rst``).
+- Preserved 1678 ``imò rectarum CB ad BA ad BC`` (representing ``CB/BA · AB/BC`` or ``CB/BA · BA/BC``; retained verbatim as in ``prop_03/la.rst``).
+- Clean page boundary at ``quod &c.`` (catchword ``PROP.``).

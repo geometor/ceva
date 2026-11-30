@@ -1,0 +1,21 @@
+Folio 0111 (Tabula V, Figs. 39–46) — Plate Calibration & Lettering Notes
+=========================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet (``0111.png`` recto; blank verso ``0112.png``), plate crop ``0111.g0.png`` (`975×1300` px).
+- **Engraved Plate Heading**: Roman numeral **·V·** centered at top inside the double-ruled plate border.
+- **Asset Coverage**: Full sheet ``0111.g0.png`` plus all 8 individual figure crops ``0111.g39.png``–``0111.g46.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0111.g39.svg``–``0111.g46.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 39** (engraved ``39``, row 1 col 1; ``0111.g39.{png,svg}``, `310×330`): Triangle ``CAE`` with cevians ``AD``, ``EB``, ``CG`` meeting at ``F``, and midpoint ``H`` on base ``AE``.
+- **Fig. 40** (engraved ``40``, row 1 col 2; ``0111.g40.{png,svg}``, `295×335`): Quadrilateral ``ACEC`` (note ``C`` at bottom-left as well as upper-right, or ``A H C / B I F / C D K E``) divided at ``I``, with auxiliary midpoint ``K`` on base ``CE``.
+- **Fig. 41** (engraved ``41``, row 1 col 3; ``0111.g41.{png,svg}``, `340×335`): Nested Ceva concurrency in triangle ``DAG``; points ``C, B, E, F, L, K, N, H, I``.
+- **Fig. 42** (engraved ``42``, row 2 left; ``0111.g42.{png,svg}``, `605×305`): Horizontal triangle ``DBI`` with midpoint triangle ``FEA / GKH``; labels ``D, F, G, I, E, K, B, A, H``.
+- **Fig. 43** (engraved ``43``, row 2 right; ``0111.g43.{png,svg}``, `335×310`): Triangle ``BAC`` with inscribed midpoint triangle ``EDF`` and interior concurrency ``K, I, G, H``.
+- **Fig. 44** (engraved ``44``, row 3–4 left; ``0111.g44.{png,svg}``, `590×510`): Large construction of ellipse inscribed in triangle ``BAC`` touching at ``F, E, D``, extended left to ``O``, with interior points ``I, x, M, G, H, K, N, L`` and a separate vertical reference segment ``y`` engraved at upper right.
+- **Fig. 45** (engraved ``45``, row 3 right; ``0111.g45.{png,svg}``, `295×315`): Tall triangle ``BLM`` / ``BAC`` with ``F, D, I, K, G, H`` and base midpoint ``F`` (note ``F`` appears both on left side and at base midpoint).
+- **Fig. 46** (engraved ``46``, row 4 right; ``0111.g46.{png,svg}``, `335×310`): Triangle ``CAE`` with ``D, B, E, H, G``; corner ``C`` at top and right vertex ``C`` lightly inked near the plate margin.

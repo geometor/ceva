@@ -1,0 +1,32 @@
+Folio 0020 (Page 3, Sig. A2r) — Transcription & Diplomatic Notes
+===================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0019.rst``): Page ``2`` (``A1v``) — ends mid-sentence ``quàm in`` (catchword ``libra``).
+- **Current Folio** (``0020.rst``): Printed page ``3`` (running header ``LIBER PRIMVS.   3``, printed signature ``A 2`` = ``A2r``, catchword ``ergo``). Completes **Proposition I** with its Corollary and Scholium (``liber_primus/prop_01``), then introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_02`` and opens **Proposition II (Problem II, Elementum II)**, ending mid-sentence at ``reliqui ponderis I H,``.
+- **Following Folio** (``0021.rst``): Page ``4`` (unsigned ``A2v``) — continues directly with ``ergo vt pondus I ad H``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Right margin beside line 2 (*vt pondus I ad duo simul G H...*), anchored as ``[#f_0020_m1]_``: ``ex 2. lem.``
+- Right margin beside lines 1–2 of Prop. II proof (*Fiat vt CB ad BA...*), anchored as ``[#f_0020_m2]_``: ``tab. 1. fig. 5.``
+- Right margin beside lines 1–2 of Prop. II proof paragraph 3 (*Insuper quia F...*), anchored as ``[#f_0020_m3]_``: ``corol. p. 1. lem. 1.``
+
+Graphics & Ornaments
+--------------------
+
+- **Drop-Cap Initial**: 2-line Roman display initial ``F`` in ``FIat`` (Prop. II proof).
+- **Tabula I References**: ``0103.g5`` (Tab. I Fig. 5, Elementum II) embedded at the top of the ``prop_02`` unit segment.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Printed signature ``A 2`` centered at bottom; catchword ``ergo`` at bottom right anticipating ``ergo`` at the top of ``0021.rst``.
+- **Unit Split (``prop_01`` → ``prop_02``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_02`` inserted directly before ``PROP. II. PROB. II. ELEM. II.``.
+- **Expanded Abbreviations & Orthography**:
+  - Enclitic ``-q;`` → ``-que``: ``pleraq;`` → ``pleraque``, ``eiuſq;``/``eſtq;`` → ``estque``; nasal macron ``grauiũ`` → ``grauium``.
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``; preserved ``itaut`` (solid, line 4 of Prop. II enunciation).
+- **Cross-Folio Boundary**: Continues ``quàm in`` from ``0019.rst`` with ``libra EB``; ends mid-sentence ``reliqui ponderis I H,`` (catchword ``ergo``), joining ``ergo vt pondus I ad H`` on ``0021.rst``.

@@ -1,0 +1,25 @@
+:folio: 0111
+:page: Tab. V
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula V (Figs. 39–46)
+:language: la
+:kind: plate
+:status: ok
+
+**V**
+
+.. picture:: 0111.g0.png
+   :alt: 1678 folding copperplate Tabula V (Figs. 39–46): Liber Secundus Props. III–IX
+
+*Tabula V aenea plicatilis* (`fol. 0111r`; verso ``0112`` vacuum). Signatura tabulae incisa: **·V·**. Figurae octo in tabula dispositae:
+
+- **Fig. 39** (``0111.g39``): Triangle with proportionally divided sides & bisected base (*Lib. II, Prop. III*).
+- **Fig. 40** (``0111.g40``): Quadrilateral with proportionally divided opposite pairs (*Lib. II, Prop. III*).
+- **Fig. 41** (``0111.g41``): Iterated nested Ceva concurrency (*Lib. II, Prop. IV*).
+- **Fig. 42** (``0111.g42``): Midpoints of triangle sides & parallel segments ``BD || HG`` (*Lib. II, Prop. V*).
+- **Fig. 43** (``0111.g43``): Outer vertices joined to midpoints of inscribed Ceva triangle (*Lib. II, Prop. VI*).
+- **Fig. 44** (``0111.g44``): Construction of ellipse inscribed in triangle ``BAC`` (*Lib. II, Prop. VII*).
+- **Fig. 45** (``0111.g45``): Auxiliary midpoint concurrency diagram (*Lib. II, Prop. VIII*).
+- **Fig. 46** (``0111.g46``): Cevian segment ratio cut by side chord (*Lib. II, Prop. IX*).

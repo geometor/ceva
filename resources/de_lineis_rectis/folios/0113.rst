@@ -1,0 +1,25 @@
+:folio: 0113
+:page: Tab. VI
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula VI (Figs. 47–54)
+:language: la
+:kind: plate
+:status: ok
+
+**VI**
+
+.. picture:: 0113.g0.png
+   :alt: 1678 folding copperplate Tabula VI (Figs. 47–54): Liber Secundus Parabola & Conic Tangents
+
+*Tabula VI aenea plicatilis* (`fol. 0113r`; verso ``0114`` vacuum). Signatura tabulae incisa: **·VI·**. Figurae octo in tabula dispositae:
+
+- **Fig. 47** (``0113.g47``): Lemma IV — Inscribed conic diameter construction (*Lib. II, Lemma IV*).
+- **Fig. 48** (``0113.g48``): Lemma V — Auxiliary conic chords I (*Lib. II, Lemma V*).
+- **Fig. 49** (``0113.g49``): Lemma V — Auxiliary conic chords II (*Lib. II, Lemma V*).
+- **Fig. 50** (``0113.g50``): Three tangents to a parabola (*Lib. II, Prop. X*).
+- **Fig. 51** (``0113.g51``): Hyperbola / conic tangent-diameter problem (*Lib. II, Prop. XI*).
+- **Fig. 52** (``0113.g52``): Ellipse / circle tangent-diameter construction (*Lib. II, Prop. XII*).
+- **Fig. 53** (``0113.g53``): Exterior tangents to circle / ellipse I (*Lib. II, Prop. XIII*).
+- **Fig. 54** (``0113.g54``): Exterior tangents to circle / ellipse II (*Lib. II, Prop. XIV*).

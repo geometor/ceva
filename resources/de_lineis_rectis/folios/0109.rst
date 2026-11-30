@@ -1,0 +1,24 @@
+:folio: 0109
+:page: Tab. IIII
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula IIII (Figs. 32–38)
+:language: la
+:kind: plate
+:status: ok
+
+**IIII**
+
+.. picture:: 0109.g0.png
+   :alt: 1678 folding copperplate Tabula IIII (Figs. 32–38): Liber Secundus Cylindrical Projection & Prop. I
+
+*Tabula IIII aenea plicatilis* (`fol. 0109r`; verso ``0110`` vacuum). Signatura tabulae incisa: **IIII** (forma additiva antiqua). Figurae septem in tres ordines dispositae:
+
+- **Fig. 32** (``0109.g32``): Triangle circumscribed about an ellipse (*Lib. II, Lemma I / Prop. I*).
+- **Fig. 33** (``0109.g33``): Quadrilateral circumscribed about an ellipse (*Lib. II, Lemma I*).
+- **Fig. 34** (``0109.g34``): Quadrilateral circumscribed about a circle (*Lib. II, Lemma I*).
+- **Fig. 35** (``0109.g35``): Oblique cylindrical projection of circle to ellipse (*Lib. II, Lemma I*).
+- **Fig. 36** (``0109.g36``): Serenus right-cylinder section & auxiliary upright ellipse (*Lib. II, Lemma I*).
+- **Fig. 37** (``0109.g37``): Congruence of ellipses via conjugate diameters (*Lib. II, Lemma I*).
+- **Fig. 38** (``0109.g38``): Triangle circumscribed about an ellipse & Converse of Ceva (*Lib. II, Prop. I*).

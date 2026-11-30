@@ -1,0 +1,29 @@
+Folio 0057 (Page 40, Sig. E4v) — Transcription & Diplomatic Notes
+==================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0056.rst``): Page 39 (unsigned ``E4r``) — completes Propositio III (catchword ``PROP.``).
+- **Current Folio** (``0057.rst``): Page 40 (running header ``40   STATICÆ CONSTRUCTIONIS``, unsigned verso ``E4v``, catchword ``DL,``). Contains **Propositio IV. Theor. IV.** (``prop_04``) in full, then introduces ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_05`` and opens **Propositio V. Theor. V.** (``prop_05``).
+- **Following Folio** (``0058.rst``): Page 41 (sig. ``F``) — continues mid-sentence ``DL, GK, AN. Dico...``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- ``[#f_0057_m1]_`` (left margin beside Prop. IV proof): ``tab. 5. fig. 40.``
+- ``[#f_0057_m2]_`` (left margin beside Prop. V proof): ``tab. 5. fig. 41.``
+
+Plates & Ornaments
+------------------
+
+- Folding plate figures referenced: ``0111.g40.{svg,png}`` (Tabula V, Fig. 40) and ``0111.g41.{svg,png}`` (Tabula V, Fig. 41).
+- Ornamental 2-line Roman drop-caps ``S`` in ``SIT`` (Prop. IV and Prop. V).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Multi-unit split**: ``.. unit-break:: de_lineis_rectis/liber_secundus/prop_05`` placed immediately before ``PROP. V. THEOR. V.``.
+- Preserved 1678 printer typo ``FK ad KH`` in Prop. V line 6 as ``:g:`FK` [:g:`EK`] ad :g:`KH``` (matching ``prop_05/la.rst``).
+- Note on ``0057.png`` Prop. V enunciation line 5: ``secunda diuisionis`` (``secundæ diuiſionis`` in scan, normalized with ``ae`` as ``secundae diuisionis``).
+- Cross-folio continuity: ends mid-sentence ``Iungamus demum lineas`` (catchword ``DL,``), joining directly to ``DL, GK, AN.`` on ``0058.rst``.

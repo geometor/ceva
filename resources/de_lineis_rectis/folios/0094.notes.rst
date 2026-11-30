@@ -1,0 +1,27 @@
+Folio 0094 (Page 77, Sig. K3r) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0093.rst``): Page 76 (sig. ``K2v``) — ends Prop. XII's cross-section identity cleanly at sentence end (catchword ``Iam``).
+- **Current Folio** (``0094.rst``): Page 77 (running header ``GEOMETRICA.   77``, unsigned recto ``K3r``, catchword ``eſſe``). Concludes **Prop. XII** in 7 lines, introduces ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_13``, and presents **Prop. XIII** (*Center of gravity of a hemisphere dividing its axis in ratio 5:3*, ``Tab. 10, Fig. 80``) up to the mid-sentence turn ``hoc est patet cylindrum EC concentricum``.
+- **Following Folio** (``0095.rst``): Page 78 (sig. ``K3v``) — completes the sentence with ``esse compositae magnitudinis...``, finishes Prop. XIII with its *Scholium*, and opens Prop. XIV (*Parabolic conoid 2:1 center of gravity*).
+
+Printed Marginalia (1678)
+-------------------------
+
+- Right margin beside lines 1–2 of Prop. XIII proof (``SIt hemiſphærium...``): ``tab. 10. / fig. 80.``
+
+Graphics & Ornaments
+--------------------
+
+- Two-line Roman drop-cap ``S`` in ``SIt`` at the opening of the Prop. XIII proof.
+- The accompanying copperplate diagram ``Tab. 10, Fig. 80`` is physically engraved on folio ``0121`` (`Tabula X`). The ``0121.g80.svg`` / ``0121.g80.png`` ``.. picture::`` directives are co-located here at the head of Prop. XIII for unit parity with ``docsrc/de_lineis_rectis/appendix_geometrica/prop_13/la.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split**: ``.. unit-break:: de_lineis_rectis/appendix_geometrica/prop_13`` separates the conclusion of ``prop_12`` from ``PROP. XIII. THEOR. XIII.``.
+- **Orthographic Regularizations**: Long-s ``ſ`` → ``s``, ligature ``æ`` → ``ae``, ``ij`` → ``ii`` (where normalized in headings, while keeping ``Hemiſphærij`` → ``Hemisphaerij`` and ``hemiſphærij`` → ``hemisphaerij`` matching ``prop_13/la.rst``). Note that ``Demum`` on scan line 28 is printed without a grave accent, matching ``la.rst``.
+- **Cross-Folio Boundary**: Ends mid-sentence ``cylindrum :g:`EC` concentricum`` (catchword ``eſſe``), merging directly into ``esse compositae magnitudinis`` on ``0095.rst``.

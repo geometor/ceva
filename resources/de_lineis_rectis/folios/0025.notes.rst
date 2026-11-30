@@ -1,0 +1,30 @@
+Folio 0025 (Page 8, Unsigned A4v) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0024.rst``): Page ``7`` (``A4r``) — ends Prop. VI's combinatorial preamble (catchword ``Dentur``).
+- **Current Folio** (``0025.rst``): Printed page ``8`` (running header ``8   STATICÆ CONSTRVCTIONIS``, unsigned verso ``A4v``, catchword ``ad``). Presents **Proposition VI** Cases I and II in full and opens Case III, ending mid-sentence at ``quo supra AD``.
+- **Following Folio** (``0026.rst``): Page ``9`` (sig. ``B`` / ``B1r``) — continues directly with ``ad DE, vt 1 ad 35``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- Left margin beside lines 1–2 (*Dentur igitur primò...*), anchored as ``[#f_0025_m1]_``: ``tab. 1. fig. 4.``
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Unsigned verso (inferred ``A4v``); catchword ``ad`` at bottom right anticipating ``ad DE`` on ``0026.rst``.
+- **Mixed Fractions Verified from Scan**:
+  - Case I: ``1 1/5`` (twice), ``1 2/3`` (once).
+  - Case II: ``3 8/9`` (4 : 35/9 = 36 : 35) and ``8 8/9`` (9 : 80/9 = 81 : 80).
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s`` and ligature ``æ`` → ``ae``; preserved lowercase ``sint`` after ``II.`` and ``quòd`` after ``III.``, as well as ``indè`` and ``nempè``.
+- **Cross-Folio Boundary**: Ends mid-sentence ``quo supra AD`` (catchword ``ad``), joining ``ad DE`` on ``0026.rst``.

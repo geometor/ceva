@@ -1,0 +1,26 @@
+Folio 0099 (Page 82, Sig. L1v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0098.rst``): Page 81 (sig. ``L1r``) — ends mid-sentence ``peripheria circa diametrum CD ad illam`` (catchword ``circa``).
+- **Current Folio** (``0099.rst``): Page 82 (running header ``82   APPENDIX``, unsigned verso ``L1v``, catchword ``pars``). Completes Ceva's rigorous reductio proof showing why naive Cavalieri surface-circumference summation fails on a sphere, then contrasts the conical surface case in the closing italic paragraph ending mid-sentence ``interceptum, quod``.
+- **Following Folio** (``0100.rst``): Page 83 (sig. ``L2r``) — completes the italic sentence with ``pars est eiusdem per axem trianguli.``, closes the work with ``FINIS.``, prints the 21-entry *Errata & Correctiones* table, and adds Monza's note on the ``✠`` addition symbol.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None on this folio.
+
+Graphics & Ornaments
+--------------------
+
+- None on this folio (referring throughout to ``Tab. 10, Fig. 84`` on folio ``0121``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Punctuation Note**: In line 34 of the scan (``subijcias verum deduces``), there is no comma after ``subijcias``; ``scholium_indivisibilia/la.rst`` supplies an editorial comma ``subijcias,``, preserved here for parity.
+- **Orthographic Regularizations**: Long-s ``ſ`` → ``s``, ligature ``æ`` → ``ae``; preserved ``nàm``, ``verò``, ``imò``, ``subijcias``, and ``c.`` abbreviations matching ``scholium_indivisibilia/la.rst``. Note that the 1678 scan prints ``E B G`` / ``E G B`` and ``A C E`` / ``A E C`` in alternating vertex order, all preserved verbatim in ``:g:`` tokens.
+- **Cross-Folio Boundary**: Opens mid-sentence ``circa diametrum EF...`` and ends mid-sentence ``interceptum, quod*`` (catchword ``pars``), continuing into ``*pars est eiusdem per axem trianguli.*`` on ``0100.rst``.

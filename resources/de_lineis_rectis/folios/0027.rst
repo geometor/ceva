@@ -1,0 +1,42 @@
+:folio: 0027
+:page: 10
+:book: De lineis rectis (1678)
+:section: liber_primus
+:unit: de_lineis_rectis/liber_primus/prop_06
+:title: Page 10 (fol. 0027)
+:language: la
+:kind: body
+:status: ok
+
+*quitur quoties quaestio proposita est impossibilis.*
+
+*Huius propositionis primam partem, seu casum primum, cuius titulum transmiseram amico meo, nulla adiecta, aut indicata solutione, demonstrauit geometricè nobilis adolescens multitudine linguarum, artium, & scientiarum varietate conspicuus Petrus Paulus Carauaggius Petri Pauli filius praeceptoris sui. Eius demonstrationem appono, quae methodum hanc staticam geometrica in luce collocabit.*
+
+*Sit EF ad FB, vt 2 ad 1, & CF ad FD, vt 3 ad 2; dico ED ad DA esse vt 4 ad 5, & CB ad BA, vt 2 ad 3.*
+
+Ducatur [#f_0027_m1]_ :g:`GH` paralella :g:`EC`. Quoniam :g:`EC` ad GF, est vt CD ad DF, videlicet vt 5 ad 2, & :g:`EC` ad FH, vt 15 ad 5, erit :g:`EC` ad :g:`GH`, vt 15 ad 11; pariterque :g:`AE` ad AG, & :g:`AC` ad AH, vt 15 ad 11; igitur quarum partium :g:`AE` est 15, erit GE 4, similiterque quarum partium :g:`AC` est 15, erit HC 4; cum itaque sit GE ad ED, vt CF ad CD, videlicet vt 3 ad 5; si vt 3 ad 5 ita fiat 4 ad alium numerum, prodibit numerus :math:`\tfrac{20}{3}` pro ED, cuius residuum ex EA 15 erit :math:`\tfrac{25}{3}`; erit igitur ED ad DA, vt 4 ad 5.
+
+Similiter quoniam, quarum partium :g:`AC` est 15, CH est 4, estque CH ad CB, vt 2 ad 3; erit CB 6, & BA 9: quare CB ad BA erit vt 2 ad 3.
+
+.. unit-break:: de_lineis_rectis/liber_primus/prop_07
+
+.. picture:: 0103.g11.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 11: Prop. VII
+
+.. picture:: 0103.g11.png
+   :alt: 1678 copperplate Tabula I Fig. 11: Triangle area comparison
+
+.. picture:: 0103.g12.svg
+   :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 12: Prop. VII Chord DB
+
+.. picture:: 0103.g12.png
+   :alt: 1678 copperplate Tabula I Fig. 12: Pyramid ratio theorem
+
+**PROP. VII. THEOR. I.**
+
+*Recta DB secet vtcumque triangulum EAC, itaut fiat triangulum DAB, & iungantur BE, DC se inuicem secantes in F; dico DF ad FC eam habere rationem, quam habet pyramis, cuius basis triangulum ABD, & altitudo EF ad pyramidem, cuius basis triangulum AEC, & altitudo FB.*
+
+Quoniam [#f_0027_m2]_ ratio ponderis C ad D, rectae videlicet DF ad FC componitur ex rationibus ponderum C ad B ad E ad D, rectarum videlicet AB ad AC, EF ad FB, & AD ad AE: ex ijsdem verò rationibus componitur ratio parallelepipedi contenti rectangulo :g:`AB` in :g:`EF`, tanquam basi, & altitudine :g:`DA`, ad parallelepipedum contentum rectangulo :g:`AC` in :g:`FB`, tanquam basi, altitudine verò :g:`AE`; ergo :g:`DF` ad :g:`FC` est vt parallelepipedum
+
+.. [#f_0027_m1] *Marginalis (1678, p. 10)*: tab. 1. fig. 9 [corrected in contemporary ink to: 10].
+.. [#f_0027_m2] *Marginalis (1678, p. 10)*: tab. 1. fig. 12

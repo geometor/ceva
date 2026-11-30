@@ -1,0 +1,30 @@
+Folio 0012 (Page [ded. 1], Sig. ✠2r) — Transcription & Diplomatic Notes
+========================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0011.png``): Blank verso of 1678 title page.
+- **Current Folio** (``0012.rst``): Unnumbered opening page of the Dedicatory Epistle (*Epistola Dedicatoria*), signed ``✠ 2`` (``✠2r``), catchword ``mor-``. Opens with the woodcut headpiece and salutation to Duke Ferdinando Carlo Gonzaga, and ends mid-sentence at ``super vulgus``.
+- **Following Folio** (``0013.rst``): Page ``[ded. 2]`` (``✠2v``) — continues directly with ``mortalium.``.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0012.g1``** (``0012.g1.png``, registered in ``0012.json``): Baroque woodcut headpiece (1220 x 370 px) depicting two winged putti flanking a central floral urn amidst scrolling acanthus foliage.
+- **Drop-Cap Initial**: 5-line historiated woodcut floral initial ``T`` in ``Timerem``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Signature & Catchword**: Printed signature ``✠ 2`` centered below the final line; catchword ``mor-`` at bottom right anticipating ``mortalium.`` on ``0013.rst``.
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``: ``Sereniſſime``, ``eſſet``, ``præſidio``, ``ſua``, ``Sereniſſimos``, ``ſuper``.
+  - Ligatures ``æ`` → ``ae``: ``MANTVÆ``, ``præfigere``, ``præſidio``.
+  - Preserved 1678 ``u``/``v`` and ``ij`` forms: ``MANTVAE``, ``DVCI``, ``vt``, ``proijcerent``.
+- **Cross-Folio Boundary**: Ends mid-sentence ``super vulgus`` (no terminal punctuation), joining ``mortalium.`` on ``0013.rst``.

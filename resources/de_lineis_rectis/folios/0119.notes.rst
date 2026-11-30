@@ -1,0 +1,17 @@
+Folio 0119 (Tabula IX, Figs. 74–77) — Plate Calibration & Lettering Notes
+==========================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet (``0119.png`` recto; blank verso ``0120.png``), plate crop ``0119.g0.png`` (`985×1365` px).
+- **Engraved Plate Heading**: Roman numeral **·IX·** centered at top inside the double-ruled plate border.
+- **Asset Coverage**: Full sheet ``0119.g0.png`` plus all 4 large figure crops ``0119.g74.png``–``0119.g77.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0119.g74.svg``–``0119.g77.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 74** (engraved ``74``, row 1 left; ``0119.g74.{png,svg}``, `480×640`): Cylindrical ungula (hoof) inside rectangular/prism projection ``B K Q P L``; labels ``B, K, L, F, G, E, N, O, M, I, H, C, D, A, Q, P``.
+- **Fig. 75** (engraved ``75``, row 1 right; ``0119.g75.{png,svg}``, `365×620`): Semicylinder ``ABCIH`` cut by three oblique elliptical planes through ``E, D``; labels ``S, B, T, A, L, N, C, X, Y, E, V, M, F, Z, P, Q, D, R, G, O, I, K, H``.
+- **Fig. 76** (engraved ``76``, row 2 left; ``0119.g76.{png,svg}``, `475×690`): Circle ``BCADE`` (center ``V``) with projected parallel sections extending downward-left; combines uppercase letters ``B, C, A, R, T, D, ℞, M, N, V, L, O, Q, S, E, K, P, F, I, H, G, Y, Z, X`` with Monza's crossed-R ``℞`` and Arabic numeral labels ``9, 2, 7, 3, 4, 8, 6`` along the lower oblique slices.
+- **Fig. 77** (engraved ``77``, row 2 right; ``0119.g77.{png,svg}``, `440×600`): Conjugate hyperbolas ``CBA``, ``EFD`` and asymptotes ``LGH``, ``KGS`` inside axial rectangle ``ACDE`` around vertical axis ``NM``; labels ``A, S, C, L, Q, ℞, V, B, T, W, N, G, ✠, M, O, F, Y, R, Z, P, H, K, D, E``, including both ``℞`` and ``✠`` engraved on the plate as supplemental letters.

@@ -1,0 +1,25 @@
+Folio 0103 (Tabula I, Figs. 1–12) — Plate Calibration & Lettering Notes
+===========================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet bound at the rear of the 1678 volume (``0103.png`` recto; blank verso ``0104.png``), unfolded outward to the right. Double-ruled engraved border frame; plate crop ``0103.g0.png`` (`960×1305` px).
+- **Engraved Plate Heading**: Roman numeral **I** centered at top inside the plate border.
+- **Asset Coverage**: Full sheet ``0103.g0.png`` plus all 12 individual figure crops ``0103.g1.png``–``0103.g12.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0103.g1.svg``–``0103.g12.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 1** (engraved ``1``, row 1 col 1; ``0103.g1.{png,svg}``, `270×270`): Two-armed balance/fulcrum rays meeting at apex ``F``; visible engraved letters ``A`` (upper left), ``F`` (apex), ``B`` (upper right), ``B`` (lower left), ``E`` (lower vertical foot), ``M`` (mid-point on right ray), ``G`` (foot of right ray), ``C`` (lower right).
+- **Fig. 2** (engraved ``2``, row 1 col 2; ``0103.g2.{png,svg}``, `275×270`): Tilted lever ``BHC`` with perpendicular/oblique stem ``EEH``; visible letters ``A`` (upper left), ``E`` (upper tip), ``D`` (upper right), ``E`` (middle of stem), ``B`` (lower left), ``H`` (fulcrum on lever), ``C`` (right).
+- **Fig. 3** (engraved ``3``, row 1 col 3; ``0103.g3.{png,svg}``, `300×235`): Horizontal straight lever ``AFKB``; visible letters ``A``, ``F``, ``K``, ``B``.
+- **Fig. 4** (engraved ``4``, row 2 col 1; ``0103.g4.{png,svg}``, `290×300`): Menelaus sector triangle ``AEC`` with intersecting cevians ``CD``, ``EB`` at ``F``; outer weight letters ``G`` (above ``A``), ``I`` (below ``E``), ``H`` (below ``C``); interior labels ``A, D, B, F, E, C``.
+- **Fig. 5** (engraved ``5``, row 2 col 2; ``0103.g5.{png,svg}``, `300×295`): Interior Ceva concurrency in triangle ``AEC`` with three cevians ``AK``, ``EB``, ``CD`` concurring at ``F``; outer weight letters ``G`` (right of ``A``), ``I`` (below ``E``), ``H`` (below ``C``); triangle labels ``A, D, B, F, E, K, C``.
+- **Fig. 6** (engraved ``6``, row 2 col 3; ``0103.g6.{png,svg}``, `295×300`): Exterior concurrency (Elementum III) with apex ``E`` flanked by ``L`` (left) and ``K`` (right), base ``ABC`` flanked below by ``H`` (left) and ``I`` (right), and interior intersections ``F, G, D``.
+- **Fig. 7** (engraved ``7``, row 3 col 1; ``0103.g7.{png,svg}``, `300×310`): Crossed bowtie ``ACFE`` with vertical ``BDG`` through crossing ``D``; outer weight letters ``I`` (left of ``A``), ``H`` (right of ``C``), ``K`` (below ``E``), ``L`` (below ``F``).
+- **Fig. 8** (engraved ``8``, row 3 col 2; ``0103.g8.{png,svg}``, `290×305`): Quadrilateral ``ACIH`` divided by ``ED`` and ``BG`` meeting at ``F``; outer weight letters ``M`` (above ``A``), ``L`` (right of ``C``), ``N`` (below ``H``), ``K`` (right of ``I``).
+- **Fig. 9** (engraved ``9``, row 3 col 3; ``0103.g9.{png,svg}``, `300×205`): Horizontal line segment ``ABC`` with small engraved ``A``, ``B``, ``C`` (``B`` shows a tight top loop).
+- **Fig. 10** (engraved ``10``, row 4 col 1; ``0103.g10.{png,svg}``, `300×305`): Triangle ``AEC`` with cevians ``CD``, ``EB`` meeting at ``F`` and parallel ``GH`` drawn through ``F`` (Caravaggio Jr.'s Euclidean proof); labels ``A, D, B, G, F, H, E, C``. Note horizontal paper fold crease passes across the upper-middle of row 3/4 without obscuring any labels.
+- **Fig. 11** (engraved ``11``, row 4 col 2; ``0103.g11.{png,svg}``, `280×300`): Triangle ``AEC`` with ``CD``, ``EB`` meeting at ``F``; labels ``A, D, B, F, E, C``.
+- **Fig. 12** (engraved ``12``, row 4 col 3; ``0103.g12.{png,svg}``, `295×300`): Triangle ``AEC`` with ``CD``, ``EB`` meeting at ``F`` and chord ``DB``; labels ``A, D, B, F, E, C``.

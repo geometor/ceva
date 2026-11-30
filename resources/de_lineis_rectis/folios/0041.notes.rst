@@ -1,0 +1,25 @@
+Folio 0041 (Page 24, Sig. C4v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0040.rst``): Page 23 (sig. ``C4r``) — Prop. XVI & Prop. XVII Case I, ending ``Verùm quia CA ad AB`` (catchword ``com-``).
+- **Current Folio** (``0041.rst``): Page 24 (running header ``24   STATICÆ CONSTRUCTIONIS``, unsigned verso ``C4v``, catchword ``trum``). Concludes Case I and presents Cases II–IV and the main construction of Case V of **Proposition XVII** (``de_lineis_rectis/liber_primus/prop_17``).
+- **Following Folio** (``0042.rst``): Page 25 (sig. ``D1r``) — continues mid-word ``trum grauium A 1, F 3`` (completing ``cen-`` as ``centrum``).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``C4v``).
+- **Running Header**: ``24   STATICÆ CONSTRUCTIONIS`` (printed with ``U``).
+- **Catchword**: ``trum`` at bottom right (completing ``cen-`` at the end of the last line).
+- **Marginalia** (left margin):
+  - ``[#f_0041_m1]_`` (Case V): ``tab. 2. fig. 19.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Stacked Fraction & Lowercase Point Label**: Preserved the stacked mixed fraction ``6 2/7`` (in ``11 ad 6 2/7, imò 77 ad 44``) and the lowercase point label ``:g:`h``` in Case V, matching both ``0041.png`` and ``prop_17/la.rst``.
+- **Discrepancies Fixed Against ``prop_17/la.rst``**: Restored ``tab. 2. fig. 19.`` as a left-margin footnote rather than inline parenthetical.
+- **Cross-Folio Word Split**: Ends mid-word ``cen-`` (joining ``trum`` at the top of ``0042.rst``).

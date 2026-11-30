@@ -1,0 +1,25 @@
+Folio 0039 (Page 22, Sig. C3v) — Transcription & Diplomatic Notes
+=================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0038.rst``): Page 21 (sig. ``C3r``) — Prop. XII end & Prop. XIII (catchword ``PROP.``).
+- **Current Folio** (``0039.rst``): Page 22 (running header ``22   STATICÆ CONSTRVCTIONIS``, unsigned verso ``C3v``, catchword ``PROP.``). Presents the complete **Proposition XIV** (*Theor. V*, with Corollary), introduces ``.. unit-break:: de_lineis_rectis/liber_primus/prop_15``, and presents the complete **Proposition XV** (*Theor. VI*).
+- **Following Folio** (``0040.rst``): Page 23 (sig. ``C4r``) — opens **Proposition XVI** (*Theor. VII*).
+
+Signatures, Catchwords & Marginalia
+-----------------------------------
+
+- **Signature**: Unsigned verso (``C3v``).
+- **Running Header**: ``22   STATICÆ CONSTRVCTIONIS`` (printed with ``V``).
+- **Catchword**: ``PROP.`` at bottom right (anticipating ``PROP. XVI. THEOR. VII.`` on p. 23).
+- **Marginalia** (left margin):
+  - ``[#f_0039_m1]_`` (Prop. XV proof line 1): ``tab. 2. fig. 17.``
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Split (``prop_14`` → ``prop_15``)**: ``.. unit-break:: de_lineis_rectis/liber_primus/prop_15`` precedes ``PROP. XV. THEOR. VI.`` and the ``.. picture::`` blocks for Tab. II Fig. 17.
+- **Drop Caps**: 2-line Roman ``R`` in ``REcta`` (Prop. XIV proof) and 2-line Roman ``Q`` in ``QVoniam`` (Prop. XV proof) normalized to sentence case.
+- **Discrepancies Fixed Against ``prop_14/la.rst`` and ``prop_15/la.rst``**: Restored ``tab. 2. fig. 17.`` as a left-margin footnote rather than heading parenthetical; removed editorial ``(`tab. 2. fig. 16.`)`` from Prop. XIV heading (absent on p. 22).

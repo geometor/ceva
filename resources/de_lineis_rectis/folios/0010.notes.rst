@@ -1,0 +1,31 @@
+Folio 0010 (Page [Title], Unsigned [✠1r]) — Transcription & Diplomatic Notes
+===============================================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0009.png``): Blank verso of front flyleaf.
+- **Current Folio** (``0010.rst``): Unnumbered Title Page (unsigned ``[✠1r]``) of the *editio princeps* of Giovanni Ceva's *De lineis rectis se invicem secantibus statica constructio* (Milan: Ludovico Monza, 1678), dedicated to Duke Ferdinando Carlo Gonzaga of Mantua, Montferrat, and Guastalla.
+- **Following Folio** (``0011.png``): Blank verso (``[✠1v]``) of the 1678 title page.
+
+Printed Marginalia (1678)
+-------------------------
+
+- None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0010.g1``** (``0010.g1.png``, registered in ``0010.json``): Full cropped 1678 Milan title page plate (1195 x 1805 px).
+- **``0010.g2``** (``0010.g2.png``, registered in ``0010.json``): Centered woodcut rose vignette of printer Ludovico Monza (260 x 245 px) above a horizontal typographic rule and the Milan imprint.
+- **Library Stamp**: Circular ink ownership stamp of the Biblioteca Nazionale Centrale di Firenze (fleur-de-lis within circular legend) positioned to the right of the woodcut rose ornament.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Display Typography**: Graded Roman display capitals for ``DE / LINEIS RECTIS / SE INVICEM SECANTIBVS / STATICA CONSTRVCTIO.``, ``AD SERENISSIMVM / FERDINANDVM / CAROLVM``, ``AVCTORE / IOANNE CEVA``, and ``MEDIOLANI``; Roman lower-case for ``Ducem Mantuæ, Montisferrati, Guaſtallæ, &c.`` and ``Mediolanenſi.``; italic for ``Ex Typographia Ludouici Montiæ.`` and small italic capitals for ``SVPERIORVM PERMISSV.``.
+- **Orthographic Regularizations (1678 Print → Normalized Latin)**:
+  - Long-s ``ſ`` → ``s``: ``Guaſtallæ`` → ``Guastallae``, ``Mediolanenſi`` → ``Mediolanensi``, ``SVPERIORVM PERMISSV`` preserved with epigraphic ``V``.
+  - Ligatures ``æ`` → ``ae``: ``Mantuæ`` → ``Mantuae``, ``Guaſtallæ`` → ``Guastallae``, ``Montiæ`` → ``Montiae``.
+  - Preserved 1678 ``V``/``u`` conventions: ``SECANTIBVS``, ``CONSTRVCTIO``, ``SERENISSIMVM``, ``FERDINANDVM``, ``CAROLVM``, ``AVCTORE``, ``Ludouici``, ``SVPERIORVM``.
+- **Minor Ink Wear**: Faint terminal period after ``STATICA CONSTRVCTIO.`` and light ink speck below ``IOANNE``.

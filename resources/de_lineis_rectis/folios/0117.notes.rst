@@ -1,0 +1,25 @@
+Folio 0117 (Tabula VIII, Figs. 62–73) — Plate Calibration & Lettering Notes
+============================================================================
+
+Plate Overview
+--------------
+
+- **Physical Format**: Folding copperplate sheet (``0117.png`` recto; blank verso ``0118.png``), plate crop ``0117.g0.png`` (`990×1345` px).
+- **Engraved Plate Heading**: Roman numeral **VIII** centered at top inside the double-ruled plate border.
+- **Asset Coverage**: Full sheet ``0117.g0.png`` plus all 12 individual figure crops ``0117.g62.png``–``0117.g73.png`` paired with calibrated ``.euclid-graphic`` SVGs ``0117.g62.svg``–``0117.g73.svg``.
+
+Figure-by-Figure Calibration & Lettering Inventory
+--------------------------------------------------
+
+- **Fig. 62** (engraved ``62``, row 1 col 1; ``0117.g62.{png,svg}``, `330×345`): Triangle ``ELH`` enclosing three pairwise-tangent circles touching the sides; labels ``E, D, P, F, C, M, O, G, A, N, B, Q, K, I, L, H``.
+- **Fig. 63** (engraved ``63``, row 1 col 2; ``0117.g63.{png,svg}``, `330×355`): Reciprocally inscribed triangles ``ABC`` and ``GEF`` with interior ``H, I, D``.
+- **Fig. 64** (engraved ``64``, row 1 col 3; ``0117.g64.{png,svg}``, `345×350`): Oblique reciprocally inscribed triangles ``ABC`` and ``GEF`` with ``H, D``.
+- **Fig. 65** (engraved ``65``, row 2 col 1; ``0117.g65.{png,svg}``, `315×315`): Reciprocally inscribed triangles ``ABC`` and ``GEF`` with transversal ``CG`` cutting at ``K, I`` and side midpoints ``H, D``.
+- **Fig. 66** (engraved ``66``, row 2 col 2; ``0117.g66.{png,svg}``, `315×330`): Reciprocally inscribed triangles ``ABC`` and ``GEF`` with exterior point ``K`` below ``G``, ``L`` on ``BF``, and ``H, I, D``.
+- **Fig. 67** (engraved ``67``, row 2 col 3; ``0117.g67.{png,svg}``, `340×335`): Parallel segments ``DC`` and ``AK`` cut by vertical ``DBE`` and transversal ``CIB``, with separate auxiliary scale segment ``NOP`` at right.
+- **Fig. 68** (engraved ``68``, row 3 col 1; ``0117.g68.{png,svg}``, `320×265`): Semicircle on ``AC`` with inscribed right triangle ``ABC``, apex ``D``, vertical ``DE``, ``BG``, and interior ``I, H``.
+- **Fig. 69** (engraved ``69``, row 3 col 2; ``0117.g69.{png,svg}``, `285×290`): Circle ``ABC`` with lune/crescent ``GK`` below ``AC``, interior ``E, D``, and side extension ``F, H``.
+- **Fig. 70** (engraved ``70``, row 3 col 3; ``0117.g70.{png,svg}``, `280×300`): Circle ``ABC`` with exterior apex ``E`` above ``B``, interior ``I, D, K, H``, and lower arc ``G``.
+- **Fig. 71** (engraved ``71``, row 4 col 1; ``0117.g71.{png,svg}``, `315×335`): Classic Hippocrates lune on isosceles right triangle ``ABC`` inside circle, with lower crescent ``D``.
+- **Fig. 72** (engraved ``72``, row 4 col 2; ``0117.g72.{png,svg}``, `345×255`): Two unequal lunes ``E`` and ``D`` erected on the legs of right triangle ``ABC`` above semicircle ``ABC``.
+- **Fig. 73** (engraved ``73``, row 4 col 3; ``0117.g73.{png,svg}``, `300×330`): Inscribed trapezoid/semihexagon ``ABEC`` with interior region ``D``, outer arc ``G``, chord ``F``, and lower region ``E``.

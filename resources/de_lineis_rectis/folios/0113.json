@@ -1,0 +1,105 @@
+{
+  "folio": "0113",
+  "page": "Tab. VI",
+  "graphics": [
+    {
+      "id": "g0",
+      "file": "0113.g0.png",
+      "svg_file": "",
+      "type": "plate_sheet",
+      "size": [
+        990,
+        1360
+      ],
+      "caption": "1678 folding copperplate Tabula VI (Figs. 47–54): Liber Secundus Parabola & Conic Tangents"
+    },
+    {
+      "id": "g47",
+      "file": "0113.g47.png",
+      "svg_file": "0113.g47.svg",
+      "type": "diagram",
+      "size": [
+        300,
+        540
+      ],
+      "caption": "1678 copperplate Tabula VI Fig. 47: Lemma IV inscribed conic diameter construction"
+    },
+    {
+      "id": "g48",
+      "file": "0113.g48.png",
+      "svg_file": "0113.g48.svg",
+      "type": "diagram",
+      "size": [
+        300,
+        535
+      ],
+      "caption": "1678 copperplate Tabula VI Fig. 48: Lemma V auxiliary conic chords I"
+    },
+    {
+      "id": "g49",
+      "file": "0113.g49.png",
+      "svg_file": "0113.g49.svg",
+      "type": "diagram",
+      "size": [
+        355,
+        550
+      ],
+      "caption": "1678 copperplate Tabula VI Fig. 49: Lemma V auxiliary conic chords II"
+    },
+    {
+      "id": "g50",
+      "file": "0113.g50.png",
+      "svg_file": "0113.g50.svg",
+      "type": "diagram",
+      "size": [
+        305,
+        355
+      ],
+      "caption": "1678 copperplate Tabula VI Fig. 50: Three tangents to a parabola"
+    },
+    {
+      "id": "g51",
+      "file": "0113.g51.png",
+      "svg_file": "0113.g51.svg",
+      "type": "diagram",
+      "size": [
+        290,
+        280
+      ],
+      "caption": "1678 copperplate Tabula VI Fig. 51: Hyperbola/conic tangent-diameter problem"
+    },
+    {
+      "id": "g52",
+      "file": "0113.g52.png",
+      "svg_file": "0113.g52.svg",
+      "type": "diagram",
+      "size": [
+        345,
+        745
+      ],
+      "caption": "1678 copperplate Tabula VI Fig. 52: Ellipse/circle tangent-diameter construction"
+    },
+    {
+      "id": "g53",
+      "file": "0113.g53.png",
+      "svg_file": "0113.g53.svg",
+      "type": "diagram",
+      "size": [
+        290,
+        425
+      ],
+      "caption": "1678 copperplate Tabula VI Fig. 53: Exterior tangents to circle/ellipse I"
+    },
+    {
+      "id": "g54",
+      "file": "0113.g54.png",
+      "svg_file": "0113.g54.svg",
+      "type": "diagram",
+      "size": [
+        315,
+        575
+      ],
+      "caption": "1678 copperplate Tabula VI Fig. 54: Exterior tangents to circle/ellipse II"
+    }
+  ]
+}

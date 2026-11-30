@@ -1,0 +1,29 @@
+:folio: 0105
+:page: Tab. II
+:book: De lineis rectis (1678)
+:section: appendix_geometrica
+:unit: de_lineis_rectis/appendix_geometrica/tabulae
+:title: Folding Copperplate Tabula II (Figs. 13–24)
+:language: la
+:kind: plate
+:status: ok
+
+**II**
+
+.. picture:: 0105.g0.png
+   :alt: 1678 folding copperplate Tabula II (Figs. 13–24): Liber Primus Props. X–XXI & Cossic Fig. 23
+
+*Tabula II aenea plicatilis* (`fol. 0105r`; verso ``0106`` vacuum). Signatura tabulae incisa: **II**. Figurae duodecim in quatuor ordines dispositae:
+
+- **Fig. 13** (``0105.g13``): Lemma V — Parallel-line construction (*Lib. I*).
+- **Fig. 14** (``0105.g14``): Lemma V — Auxiliary triangle (*Lib. I*).
+- **Fig. 15** (``0105.g15``): Element III — Combinatorial cases (*Lib. I*).
+- **Fig. 16** (``0105.g16``): First pyramid theorem of Element III (*Lib. I*).
+- **Fig. 17** (``0105.g17``): Secant ratio in Element III (*Lib. I*).
+- **Fig. 18** (``0105.g18``): Element IV — Crossed lines (*Lib. I*).
+- **Fig. 19** (``0105.g19``): Projective folding equivalence of Elements III and IV (*Lib. I*).
+- **Fig. 20** (``0105.g20``): First pyramid ratio of Element IV (*Lib. I*).
+- **Fig. 21** (``0105.g21``): Second pyramid ratio of Element IV (*Lib. I*).
+- **Fig. 22** (``0105.g22``): Element V — Quadrilateral cases (*Lib. I*).
+- **Fig. 23** (``0105.g23``): Case XIX — Algebraic solution with cossic notation (*Lib. I*).
+- **Fig. 24** (``0105.g24``): Interior cevian ``AK`` cut by chord ``DE`` at ``I`` (*Lib. I*).
