@@ -2,6 +2,13 @@
 Changelog
 =========
 
+0.2.0 (2026-11-30)
+------------------
+
+- **added**: Visually transcribed all 102 content folios of the 1678 Milan Ludovico Monza *editio princeps* (``0010``, ``0012``–``0102``, plus all 10 folding copperplate rectos ``Tabulae I–X``, ``0103``–``0121``) from BNCF 300-DPI scans into ``resources/de_lineis_rectis/folios/<NNNN>.{rst,notes.rst}``, generated ``structure_map.json`` (126 scans) and ``resources/folio_reviews.json`` (102/102 verified), seeded 15 JSON manifests covering all 101 archival graphics (85 calibrated SVGs, 10 plate sheets, 6 woodcut ornaments including confirmed fruit-basket tailpiece ``0077.g1.png``), built ``src/geometor/ceva/assemble.py`` and ``tests/test_assemble.py``, added book-level ``docsrc/de_lineis_rectis/summary.rst``, and injected GitHub PR provenance tables into all 71 leaf ``notes.rst`` files.
+- **fixed**: Restored omitted Latin clauses and a ratio typo caught by direct scan vision across Book I Props. I/III/VIII/X/XI, Book II Props. IX/XV, and Appendix Prop. IV, recovered all printed marginal citations and 21 Errata rows, and removed 4 duplicate ``.. toctree::`` directives from container landing pages.
+- **removed**: Purged 91 stale raw OCR ``extracted_text/`` dumps.
+
 0.1.5 (2026-11-29)
 ------------------
 
