@@ -1,7 +1,7 @@
 :type: reference
 :year: 1678
 :citation_key: ceva_1678_dlr
-:description: * Ceva (1678) — Giovanni Ceva, De lineis rectis se invicem secantibus statica constructio. Ad Serenissimum Ferdinandum Carolum Ducem Mantuæ, Montisferrati, Guastallæ, &c., Mediolani: Ex Typographia Ludovici…
+:description: Ceva (1678) — Giovanni Ceva, De lineis rectis se invicem secantibus statica constructio. Ad Serenissimum Ferdinandum Carolum Ducem Mantuæ, Montisferrati, Guastallæ, &c., Mediolani: Ex Typographia Ludovici…
 
 .. _cite-ceva-1678-dlr:
 
