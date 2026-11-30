@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_01
 :breadcrumb_title: Prop. I (Elem. I) (Notes)
 :folio: 0019
+:folios: 0019
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-01-notes:
 
 Proposition I: First Element (Menelaus Transversal) — Notes
 ===========================================================
-
-.. folio:: 0019
-   :page: p. 2
 
 **Archival & Mathematical Commentary**:
 

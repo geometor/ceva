@@ -2,16 +2,14 @@
 :order: 13
 :canonical_id: liber_secundus_prop_12
 :breadcrumb_title: Prop. XII (Cubic Ratio) (Latine)
-:folio: 0065
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0065
+:folios: 0065, 0066
 
 .. _liber-secundus-prop-12-la:
 
 Propositio XII · Theorema XI
 ============================
-
-.. folio:: 0065
-   :page: p. 48
 
 .. rst-class:: latin-source
 
@@ -26,6 +24,3 @@ SCHOLIVM.
 ~~~~~~~~~
 
 *Illud etiam sciendum est, quod si in elemento secundo, cuius centrum* :g:`H`, *& grauia suspensa sunt* :g:`GAC`, *duae tantum rationes* *cognoscantur ex illis sex, de quibus iam egimus, praecipuè in problemate septimo primi libri, reliquas quatuor non solum dabimus, verùm etiam omnes alias in superiori figura conspicuas, & hoc quidem ex sexto, septimo, nono, & decimo probl. lib. 1.*
-
-.. folio:: 0066
-   :page: p. 49

@@ -3,15 +3,13 @@
 :canonical_id: statica_prolegomena_dedicatio
 :breadcrumb_title: Dedication (Notes)
 :folio: 0012
+:folios: 0012
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _statica-prolegomena-dedicatio-notes:
 
 Dedication to Duke Ferdinando Carlo — Notes
 ===========================================
-
-.. folio:: 0012
-   :page: Dedicatio [f. ✠2r]
 
 **Typographical & Historical Notes**:
 

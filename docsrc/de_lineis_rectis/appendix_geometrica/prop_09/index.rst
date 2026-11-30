@@ -3,6 +3,7 @@
 :canonical_id: appendix_geometrica_prop_09
 :breadcrumb_title: App. Prop. IX
 :folio: 0088
+:folios: 0088, 0089, 0090
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-09:
@@ -11,14 +12,8 @@
 Proposition IX: General Oblique Cylindrical Portions via Prisms and Pyramid
 ===========================================================================
 
-.. folio:: 0088
-   :page: p. 71
-
 .. picture:: 0119.g76.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 76: Appendix Prop. IX
-
-.. picture:: 0119.g76.png
-   :alt: 1678 copperplate Tabula IX Fig. 76: General oblique cylindrical sections above center V
 
 **Proposition IX · Theorem IX** (pp. 71–73, `Tab. 9, Fig. 76`)
 
@@ -29,12 +24,7 @@ Let a cylinder be divided by two planes so that sections :g:`A98D`, :g:`AGD` are
 and having bisected :g:`AD` at :g:`T`, let :g:`TV` be joined, which we extend on both sides so that it meets circle or ellipse :g:`AGD` at points :g:`C`, :g:`G`; thence having taken :g:`GS` equal to :g:`CT`, through points :g:`V`, :g:`S`, and :g:`G` let parallels to straight line :g:`AD` be drawn, 
 such as :g:`VM℞`, :g:`LSE`, and :g:`HG`, which produced on both sides meet the two joined lines :g:`AL`, :g:`DE` extended at points :g:`I`, and :g:`F`; then draw :g:`G8` a side of the cylinder, and from points :g:`I`, :g:`F` lines :g:`I3`, :g:`F6` parallel to the same side :g:`G8`, meeting 
 the line passing through :g:`8` parallel to :g:`IGF` at points :g:`3`, :g:`6`: moreover having joined lines :g:`3A`, :g:`6D`, :g:`8T`, let us extend through lines :g:`3I`, :g:`IA` a plane cutting the portion of the cylinder intercepted between the proposed segments, and let it make on its convex surface, lying before our eyes, 
-line :g:`9L`. And since :g:`3I` is parallel to side :g:`G8` of the cylinder, indeed to the axis of the same cylinder, and line :g:`ILA` is parallel to :g:`GC`, since
-
-.. folio:: 0089
-   :page: p. 72
-
-plane :g:`C8G` extended through the axis is parallel to the plane through :g:`3I`, :g:`IA`; straight line :g:`9L` will be a side of the cylinder, and therefore parallel to line :g:`G8`; thence having drawn from center :g:`V` line :g:`VK`, namely the diagonal of the parallelogram contained by lines :g:`℞V`, :g:`VG` 
+line :g:`9L`. And since :g:`3I` is parallel to side :g:`G8` of the cylinder, indeed to the axis of the same cylinder, and line :g:`ILA` is parallel to :g:`GC`, since plane :g:`C8G` extended through the axis is parallel to the plane through :g:`3I`, :g:`IA`; straight line :g:`9L` will be a side of the cylinder, and therefore parallel to line :g:`G8`; thence having drawn from center :g:`V` line :g:`VK`, namely the diagonal of the parallelogram contained by lines :g:`℞V`, :g:`VG` 
 in angle :g:`℞VG`, let line :g:`KX` be drawn in the plane of triangle :g:`AI3` parallel to :g:`3I`, and :g:`MX`, :g:`LY` parallel to the same :g:`3A`; and let :g:`MX`, :g:`KX` meet at point :g:`X`; and let line :g:`Y7Z` be parallel to :g:`IF`. These being supposed, let us conceive a prism 
 whose opposite bases are triangles :g:`AI3`, :g:`DF6`; and likewise another having opposite bases triangles :g:`LYI`, :g:`EFZ`; thence a pyramid whose base is triangle :g:`MKX` and vertex point :g:`V`. I say that the aforesaid two prisms, minus the composite of four times the said pyramid and the prism 
 whose base is triangle :g:`AL9` and altitude the same as the aforesaid two prisms have, is equal to the two portions of the cylinder :g:`L98ESG`, :g:`L7ESG`.
@@ -45,12 +35,7 @@ of the smaller prism (for these triangles are mutually similar and similarly des
 likewise taken twice, and this excess is equal to square :g:`QH` - :g:`QP` ✠ :g:`PH`; twice square :g:`NO` will be greater than twice rectangle :g:`RPH` by square :g:`QH` - :g:`QP` ✠ :g:`PH`, or, which is the same, 
 twice square :g:`NO` - :g:`QH` ✠ :g:`QP` - :g:`PH` will be equal to twice rectangle :g:`RPH`; and having added in common squares :g:`RP`, :g:`PH`, square :g:`RH` will be equal to twice square :g:`NO` together with squares :g:`QP`, :g:`RP` - :g:`QH`: 
 for adding square :g:`PH` to - :g:`PH` leaves nothing. Wherefore also triangle :g:`R4H` of the larger prism will be equal to the triangles similar to themselves and similarly described upon the sides of the said squares as bases, namely to twice the triangle 
-whose base is :g:`NO` of the aforesaid pyramid, together with that whose base is :g:`RP` of the cylinder portion inscribed in the larger prism, at the same time
-
-.. folio:: 0090
-   :page: p. 73
-
-with that triangle constructed on base :g:`QP` of the cylinder portion inscribed in the smaller prism, minus triangle :g:`QH2` of the same smaller prism.
+whose base is :g:`NO` of the aforesaid pyramid, together with that whose base is :g:`RP` of the cylinder portion inscribed in the larger prism, at the same time with that triangle constructed on base :g:`QP` of the cylinder portion inscribed in the smaller prism, minus triangle :g:`QH2` of the same smaller prism.
 
 Finally, because square :g:`TG` is equal to itself together with square :g:`SG` minus the same, triangle :g:`TG8` of the larger prism 
 will be equal to the same triangle :g:`TG8` of the larger cylinder portion together with triangle :g:`SG7` of the smaller cylinder portion, minus the same triangle :g:`SG7`, inasmuch as it belongs to the smaller prism; since therefore all triangles :g:`AI3`, :g:`RH4`, :g:`TG8`, etc. 

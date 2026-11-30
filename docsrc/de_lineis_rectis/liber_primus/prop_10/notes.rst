@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_10
 :breadcrumb_title: Prop. X & Lemma V (Notes)
 :folio: 0032
+:folios: 0032
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-10-notes:
 
 Proposition X & Lemma V: Third Perimeter Ratio (Caravaggio Proof) — Notes
 =========================================================================
-
-.. folio:: 0032
-   :page: p. 15
 
 **Archival & Errata Notes**:
 

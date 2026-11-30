@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_01
 :breadcrumb_title: Prop. I (Elem. I)
 :folio: 0019
+:folios: 0019, 0020
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-01:
@@ -11,14 +12,8 @@
 Proposition I: First Element (Menelaus Transversal)
 ===================================================
 
-.. folio:: 0019
-   :page: p. 2
-
 .. picture:: 0103.g4.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. I Elementum I (Tab. I Fig. 4)
-
-.. picture:: 0103.g4.png
-   :alt: 1678 copperplate Tabula I Fig. 4: Elementum I Menelaus sector
 
 **Proposition I · Problem I · Element I**
 
@@ -33,12 +28,7 @@ I say that the straight line :math:`BF` is to :math:`FE` as weight :g:`I` to the
 the center of gravity of the aforesaid weights :g:`G`, :g:`I`, and :g:`H` will lie on the same balance-beam :g:`DC <CD>`. Similarly, because :g:`EB` is another balance-beam, at whose extremity :g:`B` is the center of gravity—and therefore the whole weight of the heavy bodies :g:`G`, :g:`H`—
 while at the other extremity :g:`E` is the other weight :g:`I`, the center of gravity of the aforesaid weights :g:`G`, :g:`H`, and :g:`I` existing in that former position will lie on the same balance-beam :g:`EB`.
 
-(*from the first lemma*) Since therefore the weights :g:`G`, :g:`I`, :g:`H` considered in the same situation have a unique center of gravity, and this has been shown to lie both on the balance-beam :g:`DC <CD>` and on
-
-.. folio:: 0020
-   :page: p. 3
-
-the balance-beam :g:`EB`, it will necessarily exist at the intersection :g:`F`.
+(*from the first lemma*) Since therefore the weights :g:`G`, :g:`I`, :g:`H` considered in the same situation have a unique center of gravity, and this has been shown to lie both on the balance-beam :g:`DC <CD>` and on the balance-beam :g:`EB`, it will necessarily exist at the intersection :g:`F`.
 Therefore (*from the second lemma*) as weight :g:`I` to the two :g:`G`, :g:`H` together, so :math:`BF` to :math:`FE`; similarly as weight :g:`H` to the other two :g:`G`, :g:`I` together, so will :math:`DF` be to :math:`FC`, which was to be done.
 
 **Corollary.** *It is deduced that point* :g:`F` *is the center of gravity of all the heavy bodies* :g:`I`, :g:`G`, :g:`H` *in that position.*

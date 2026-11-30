@@ -3,6 +3,7 @@
 :canonical_id: liber_primus_prop_03
 :breadcrumb_title: Prop. III (Elem. III)
 :folio: 0021
+:folios: 0021, 0022
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-03:
@@ -11,14 +12,8 @@
 Proposition III: Third Element (Exterior Ceva & Negative Weights)
 =================================================================
 
-.. folio:: 0021
-   :page: p. 4
-
 .. picture:: 0103.g6.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. III Elementum III (Tab. I Fig. 6)
-
-.. picture:: 0103.g6.png
-   :alt: 1678 copperplate Tabula I Fig. 6: Elementum III and negative weight Scholium
 
 **Proposition III · Problem III · Element III**
 
@@ -33,9 +28,6 @@ For since :g:`FD` is a certain balance-beam, at whose extremity :g:`F` is the ce
 the center of gravity of the aforesaid weights :g:`H`, :g:`L`, :g:`K`, :g:`I` will lie on the same balance-beam :g:`FD`. Similarly, since :g:`EB` is a balance-beam at whose extremity :g:`E` are the heavy bodies :g:`L`, :g:`K`, while at the other extremity :g:`B` is the weight of the heavy bodies :g:`H`, :g:`I`,
 the center of gravity of the same weights :g:`L`, :g:`K`, :g:`H`, :g:`I`, existing in the same former position, will lie on the same balance-beam :g:`EB`. Since therefore the center of gravity of weights :g:`L`, :g:`K`, :g:`H`, :g:`I` lies both on balance-beam :g:`FD` and on :g:`BE <EB>`, and that center is unique,
 it will lie at the common intersection :g:`G`, and therefore :g:`L`, :g:`K` to :g:`H`, :g:`I` will be as straight line :math:`BG` to :math:`GE`, and as :g:`K`, :g:`I` to :g:`L`, :g:`H`, so :math:`FG` to :math:`GD`, which was &c.
-
-.. folio:: 0022
-   :page: p. 5
 
 **Scholium.**
 

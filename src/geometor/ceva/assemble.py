@@ -26,8 +26,11 @@ try:
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
+        migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
         render_provenance_table,
+        strip_superseded_png_pictures,
+        sync_unit_graphics,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout in monorepo
     _publish_src = Path(__file__).resolve().parents[5] / "photon-platform" / "publish" / "src"
@@ -38,8 +41,11 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
+        migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
         render_provenance_table,
+        strip_superseded_png_pictures,
+        sync_unit_graphics,
     )
 
 EDITION_SLUG = "de_lineis_rectis"
@@ -201,6 +207,54 @@ def inject_provenance_into_notes(
     return updated
 
 
+def _ensure_archival_plate_class(rst_text: str, inverted_files: set[str]) -> str:
+    """Add ``:class: archival-plate`` onto curated inverted ``.. picture::`` directives."""
+    if not inverted_files:
+        return rst_text
+    lines = rst_text.splitlines()
+    out: list[str] = []
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        m = re.match(r"^(\s*)\.\.\s+picture::\s+(\S+)\s*$", line)
+        if m and Path(m.group(2)).name in inverted_files:
+            indent = m.group(1)
+            opt_indent = indent + "   "
+            out.append(line)
+            i += 1
+            opts: list[str] = []
+            while i < len(lines) and (lines[i].startswith(opt_indent) and lines[i].strip().startswith(":")):
+                opts.append(lines[i])
+                i += 1
+            has_class = any(o.strip().startswith(":class:") for o in opts)
+            if not has_class:
+                opts.append(f"{opt_indent}:class: archival-plate")
+            elif not any("archival-plate" in o for o in opts if o.strip().startswith(":class:")):
+                opts = [
+                    f"{o} archival-plate" if o.strip().startswith(":class:") else o
+                    for o in opts
+                ]
+            out.extend(opts)
+            continue
+        out.append(line)
+        i += 1
+    return "\n".join(out) + ("\n" if rst_text.endswith("\n") else "")
+
+
+def _upsert_folio_meta(meta_lines: list[str], folio_ids: list[str]) -> list[str]:
+    """Ensure ``:folio:`` and ``:folios:`` are present and up to date in leaf metadata."""
+    deduped = list(dict.fromkeys(folio_ids))
+    if not deduped:
+        return meta_lines
+    cleaned = [
+        ln for ln in meta_lines
+        if not ln.startswith(":folio:") and not ln.startswith(":folios:")
+    ]
+    cleaned.append(f":folio: {deduped[0]}")
+    cleaned.append(f":folios: {', '.join(deduped)}")
+    return cleaned
+
+
 def assemble_edition(
     repo_root: Path | None = None,
     *,
@@ -210,22 +264,39 @@ def assemble_edition(
     """Audit and compile all 71 atomic leaves of *De lineis rectis* (1678)."""
     root = (repo_root or default_repo_root()).resolve()
     edition_dir = root / "resources" / EDITION_SLUG
+    book_dir = root / "docsrc" / EDITION_SLUG
     audit = audit_edition_structure(edition_dir)
     grouped = collect_edition_folios(root)
     leaves = discover_atomic_leaves(root)
+
+    # Collect all plate-sheet diagram graphics and all curated inverted artworks
+    all_plate_records: list[FolioRecord] = grouped.get(
+        f"{EDITION_SLUG}/appendix_geometrica/tabulae", []
+    )
+    inverted_art_files: set[str] = set()
+    for recs in grouped.values():
+        for rec in recs:
+            for gfx in rec.graphics:
+                if gfx.publish_png and gfx.invert_png:
+                    inverted_art_files.add(gfx.file)
 
     units_report: list[dict[str, Any]] = []
     for unit_id in leaves:
         unit_dir = root / "docsrc" / unit_id
         la_path = unit_dir / "la.rst"
+        en_path = unit_dir / "index.rst"
         notes_path = unit_dir / "notes.rst"
         folios = grouped.get(unit_id, [])
         if not folios:
             raise ValueError(f"No transcribed folios found for unit {unit_id}")
 
+        is_tabulae = unit_id == f"{EDITION_SLUG}/appendix_geometrica/tabulae"
+        folio_ids = [r.folio_id for r in folios]
+
         # Keep tabulae gallery la.rst (which documents all 10 folding sheets + blank versos 0103..0126)
-        if write_la and unit_id != f"{EDITION_SLUG}/appendix_geometrica/tabulae":
+        if write_la and not is_tabulae:
             meta_lines, anchors, heading = _extract_existing_leaf_header(la_path)
+            meta_lines = _upsert_folio_meta(meta_lines, folio_ids)
             compiled = assemble_unit_folios(
                 folios,
                 edition_slug="",
@@ -237,6 +308,9 @@ def assemble_edition(
                 anchor="",
                 skip_leading_headings=False,
             )
+            # Strip superseded diagram PNGs sourced from folding Tabulae sheets
+            compiled = strip_superseded_png_pictures(compiled, [*folios, *all_plate_records])
+            compiled = _ensure_archival_plate_class(compiled, inverted_art_files)
             # Replace generated header block with preserved leaf metadata + anchors
             body_start = compiled.find(f"{heading}\n{'=' * max(3, len(heading))}")
             body_rest = compiled[body_start:] if body_start != -1 else compiled
@@ -248,6 +322,73 @@ def assemble_edition(
             if write:
                 la_path.write_text(final_la, encoding="utf-8")
 
+        if write:
+            if is_tabulae:
+                # Sync ONLY the 10 full-sheet g0 copperplates (inverted) into tabulae/
+                g0_records = [
+                    FolioRecord(
+                        folio_id=r.folio_id,
+                        rst_path=r.rst_path,
+                        png_path=r.png_path,
+                        notes_path=r.notes_path,
+                        json_path=r.json_path,
+                        page=r.page,
+                        book=r.book,
+                        section=r.section,
+                        title=r.title,
+                        language=r.language,
+                        status=r.status,
+                        unit=r.unit,
+                        kind=r.kind,
+                        signature=r.signature,
+                        frontmatter=r.frontmatter,
+                        body_blocks=r.body_blocks,
+                        footnote_blocks=r.footnote_blocks,
+                        graphics=[g for g in r.graphics if g.id == "g0"],
+                    )
+                    for r in folios
+                ]
+                sync_unit_graphics(
+                    g0_records,
+                    unit_dir,
+                    invert_art_pngs=True,
+                    prune_superseded_pngs=True,
+                )
+                for tab_name in ("index.rst", "la.rst"):
+                    tab_path = unit_dir / tab_name
+                    if tab_path.is_file():
+                        txt = tab_path.read_text(encoding="utf-8")
+                        txt = _ensure_archival_plate_class(txt, inverted_art_files)
+                        txt = migrate_inline_folios_to_frontmatter(txt)
+                        tab_path.write_text(txt, encoding="utf-8")
+            else:
+                sync_unit_graphics(
+                    folios,
+                    unit_dir,
+                    invert_art_pngs=True,
+                    prune_superseded_pngs=True,
+                )
+                # Prune any superseded proposition diagram PNGs (01XX.g[1-9]*.png) whose sibling .svg exists
+                for png_path in sorted(unit_dir.glob("*.g*.png")):
+                    if png_path.name not in inverted_art_files and png_path.with_suffix(".svg").is_file():
+                        png_path.unlink()
+                if en_path.is_file():
+                    en_txt = en_path.read_text(encoding="utf-8")
+                    en_txt = strip_superseded_png_pictures(en_txt, [*folios, *all_plate_records])
+                    en_txt = _ensure_archival_plate_class(en_txt, inverted_art_files)
+                    en_txt = migrate_inline_folios_to_frontmatter(
+                        en_txt,
+                        explicit_folios=folio_ids,
+                    )
+                    en_path.write_text(en_txt, encoding="utf-8")
+
+            for aux_name in ("summary.rst", "notes.rst"):
+                aux_path = unit_dir / aux_name
+                if aux_path.is_file():
+                    aux_txt = aux_path.read_text(encoding="utf-8")
+                    aux_txt = migrate_inline_folios_to_frontmatter(aux_txt)
+                    aux_path.write_text(aux_txt, encoding="utf-8")
+
         inject_provenance_into_notes(
             notes_path,
             folios,
@@ -258,9 +399,16 @@ def assemble_edition(
         units_report.append(
             {
                 "unit_id": unit_id,
-                "folios": [r.folio_id for r in folios],
+                "folios": folio_ids,
             }
         )
+
+    if write:
+        for extra_rst in sorted(book_dir.rglob("*.rst")):
+            txt = extra_rst.read_text(encoding="utf-8")
+            if ".. folio::" in txt:
+                migrated = migrate_inline_folios_to_frontmatter(txt)
+                extra_rst.write_text(migrated, encoding="utf-8")
 
     return {"edition": EDITION_SLUG, "audit": audit, "units": units_report}
 

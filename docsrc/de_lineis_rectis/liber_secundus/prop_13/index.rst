@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_13
 :breadcrumb_title: Prop. XIII
 :folio: 0066
+:folios: 0066
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-13:
@@ -11,20 +12,11 @@
 Proposition XIII: Tangent-Diameter Ratio in a Conic Section
 ===========================================================
 
-.. folio:: 0066
-   :page: p. 49
-
 .. picture:: 0113.g51.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VII Fig. 51: Prop. XIII
 
-.. picture:: 0113.g51.png
-   :alt: 1678 copperplate Tabula VI Fig. 51: Hyperbola/conic tangent-diameter problem
-
 .. picture:: 0113.g52.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VII Fig. 52: Prop. XIII Pole-Polar
-
-.. picture:: 0113.g52.png
-   :alt: 1678 copperplate Tabula VI Fig. 52: Ellipse/circle tangent-diameter construction
 
 **Proposition XIII · Problem II** (p. 49, `Tab. 6, Figs. 51 & 52`)
 

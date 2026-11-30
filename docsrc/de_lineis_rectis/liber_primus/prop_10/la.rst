@@ -2,16 +2,14 @@
 :order: 11
 :canonical_id: liber_primus_prop_10
 :breadcrumb_title: Prop. X & Lemma V (Latine)
-:folio: 0032
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0032
+:folios: 0032, 0033, 0034
 
 .. _liber-primus-prop-10-la:
 
 Propositio X · Problema VIII & Lemma V
 ======================================
-
-.. folio:: 0032
-   :page: p. 15
 
 .. rst-class:: latin-source
 
@@ -21,14 +19,8 @@ PROP. X. PROB. VIII.
 .. picture:: 0105.g13.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 13: Prop. X
 
-.. picture:: 0105.g13.png
-   :alt: 1678 copperplate Tabula II Fig. 13: Lemma V parallel-line construction
-
 .. picture:: 0105.g14.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 14: Prop. X Variant
-
-.. picture:: 0105.g14.png
-   :alt: 1678 copperplate Tabula II Fig. 14: Lemma V auxiliary triangle
 
 *Exposita eadem secundi elementi figura, datisque rationibus* :g:`DA` *ad* :g:`AB`, *&* :g:`DE` *ad* :g:`BC` *oporteat rationem* :g:`CK` *ad* :g:`KE` *manifestare.*
 
@@ -40,9 +32,6 @@ Sit ratio :g:`DA` ad :g:`AB`, vt 2 ad 3, & :g:`DE` ad :g:`BC`, vt 5 ad 4; [#f_00
 *Dico* :g:`CK` *ad* :g:`KE` *eandem rationem habere, quam habet rectangulum ex* :g:`AD` *in* :g:`CB` *ad rectangulum ex* :g:`ED` *in* :g:`EB`, *videlicet vt 5 ad 6.*
 
 Quoniam enim vt :g:`AD` ad :g:`DE`, ita triangulum :g:`ACD` ad triangulum :g:`DCE`, vt autem :g:`AD` ad :g:`DE`, ita est triangulum :g:`AFD` ad triangulum :g:`DFE`; [#f_0032_m2]_ ergo vt :g:`AD` ad :g:`DE`, ita erit triangulum :g:`ACF` ad triangulum :g:`FCE`. Similiter erit vt :g:`CB` ad :g:`BA`, ita triangulum :g:`EFC` ad triangulum :g:`EFA`; habet igitur triangulum :g:`AFC` ad triangulum :g:`AFE` rationem compositam ex :g:`AD` ad :g:`DE`, & :g:`CB` ad :g:`BA`; sed vt triangulum :g:`AFC` ad triangulum :g:`AFE`, ita :g:`CK` ad :g:`KE`; igitur :g:`CK` ad :g:`KE` habet rationem compositam ex :g:`AD` ad :g:`DE`, & :g:`CB` ad :g:`BA`; Sed ex ijsdem rationibus componitur ratio, quam habet rectangulum ex :g:`AD` in :g:`BC` ad rectangulum ex :g:`DE` in :g:`BA`; ergo vt rectangulum ex :g:`AD` in :g:`BC` ad rectangulum ex :g:`DE` in :g:`BA`, ita :g:`CK` ad :g:`KE`, quod erat &c.
-
-.. folio:: 0033
-   :page: p. 16
 
 *Idem ego geometricè praestiti nondum tradita mihi solutione Carauaggij, sequenti lemmate praemisso.*
 
@@ -57,9 +46,6 @@ Producantur :g:`BH`, :g:`DI`, donec occurrant in :g:`KL` rectae :g:`LK`. [#f_003
 Ducatur à puncto :g:`A` recta :g:`BC` parallela :g:`HE`; [#f_0033_m5]_ à puncto verò :g:`F` per :g:`KD` ductae rectae :g:`FB`, :g:`FC` secent :g:`BC` in punctis :g:`BC`, ducatur denique ex :g:`A` recta :g:`AG` parallela :g:`CF` occurrens productae :g:`EH` in :g:`G`.
 
 Quoniam :g:`GA` est parallela :g:`FC`, & :g:`AC` parallela :g:`GF`, [#f_0033_m6]_ erit :g:`AF` parallelogrammum, eritque :g:`GF` aequalis :g:`AC`, hoc est :g:`AB`; cùm itaque ratio :g:`EF` ad :g:`FH` componatur ex duabus rationibus :g:`EF` ad :g:`FG`, & :g:`FG` ad :g:`FH`, sitque vt :g:`EF` ad :g:`FG`, ita :g:`ED` ad :g:`DA`, vtque :g:`FG`, hoc est :g:`AB` ad :g:`FH`, ita :g:`AK` ad :g:`KH`, erit ratio :g:`EF` ad :g:`FH` composita ex duabus rationibus :g:`ED` ad :g:`DA`, & :g:`AK` ad :g:`KH`; sed ex [#f_0034_m1]_ ijsdem componitur ratio rectanguli ex :g:`AK` in :g:`DE` ad rectangulum ex :g:`KH` in :g:`AD`, seu ex his duabus alijs :g:`KA` ad :g:`AD`, & :g:`DE` ad :g:`HK`; igitur etiam :g:`EF` ad :g:`FH` componitur ex ijsdem rationibus :g:`KA` ad :g:`AD`, & :g:`DE` ad :g:`KH`, quae cum datae sint, ratio :g:`EF` ad :g:`FH` manifesta erit, quod &c.
-
-.. folio:: 0034
-   :page: p. 17
 
 ----
 

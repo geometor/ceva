@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_22
 :breadcrumb_title: Prop. XXII (Notes)
 :folio: 0047
+:folios: 0047
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-22-notes:
 
 Proposition XXII: Concurrency and Coplanarity in Skew Quadrilaterals — Notes
 ============================================================================
-
-.. folio:: 0047
-   :page: p. 30
 
 **Archival & Errata Notes**:
 

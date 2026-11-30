@@ -3,14 +3,12 @@
 :canonical_id: liber_primus_prop_21
 :breadcrumb_title: Prop. XXI (Summary)
 :folio: 0047
+:folios: 0047
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-21-summary:
 
 Proposition XXI: Ratio Along an Interior Cevian Cut by a Chord — Summary
 ========================================================================
-
-.. folio:: 0047
-   :page: p. 30
 
 *Proposition XXI* (p. 30, `Tab. 2, Fig. 24`) proves that the chord :math:`DB` joining two cevian feet cuts the third cevian :math:`AK` at :math:`L` in exact ratio :math:`KL : LA = 2G : (I + H)` — an effortless two-line static proof of the cevian harmonic configuration.

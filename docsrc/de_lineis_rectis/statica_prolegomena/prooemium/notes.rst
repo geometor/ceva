@@ -3,15 +3,13 @@
 :canonical_id: statica_prolegomena_prooemium
 :breadcrumb_title: Preface (Notes)
 :folio: 0015
+:folios: 0015
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _statica-prolegomena-prooemium-notes:
 
 Preface to the Reader — Notes
 =============================
-
-.. folio:: 0015
-   :page: Prooemium [f. ✠3v]
 
 **Intellectual Context & Sources**:
 

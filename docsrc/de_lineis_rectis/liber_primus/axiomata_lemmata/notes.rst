@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_axiomata_lemmata
 :breadcrumb_title: Axioms & Lemmas I–II (Notes)
 :folio: 0018
+:folios: 0018
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-axiomata-lemmata-notes:
 
 Axioms, Postulate, and Lemmas I–II — Notes
 ==========================================
-
-.. folio:: 0018
-   :page: p. 1
 
 **Archival & Mathematical Commentary**:
 

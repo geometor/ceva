@@ -3,6 +3,7 @@
 :canonical_id: appendix_geometrica_prop_15
 :breadcrumb_title: App. Prop. XV (Infinite Solid)
 :folio: 0096
+:folios: 0096, 0097
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-15:
@@ -11,14 +12,8 @@
 Proposition XV: Finite Volume of an Infinite Hyperbolic Solid
 =============================================================
 
-.. folio:: 0096
-   :page: p. 79
-
 .. picture:: 0121.g82.svg
    :alt: Calibrated interactive SVG of Ceva's Infinite Hyperbolic Solid of Finite Volume (Tab. X Fig. 82)
-
-.. picture:: 0121.g82.png
-   :alt: 1678 copperplate Tabula X Fig. 82: Infinitely extended hyperbolic solid equal to finite cylinder
 
 **Proposition XV · Theorem XV**
 
@@ -30,12 +25,7 @@ then let this composite figure be revolved about axis :g:`FC` so that an infinit
 the said four hyperbolas so constituted will be opposite sections, which are called conjugate, and their two conjugate axes will be equal to each other. Therefore let one of them be :g:`MDH`, and from point :g:`H` having drawn line :g:`HSN` parallel to asymptote :g:`EK`,
 let :g:`NM` be joined, which will be parallel to straight line :g:`DS`, namely to the other asymptote :g:`FC` (for :g:`MH` is to :g:`HD` as :g:`NH` is to :g:`HS`), and since angle :g:`EDC` of rectangle :g:`HSD` is bisected by its diagonal :g:`DH`, rectangle :g:`HSD` will be a square,
 which since it is about diagonal :g:`MH` of the other rectangle :g:`HNM`, this too will be a square; and its side :g:`HN` will be a mean proportional between the whole axis :g:`MH` and its half :g:`HD`.
-I say that the entire solid :g:`EFKC` infinitely extended on the sides :g:`EK` is equal to a right cylinder whose base is equal to the circle about radius :g:`HN`, and whose axis is
-
-.. folio:: 0097
-   :page: p. 80
-
-straight line :g:`DC`, together with cylinder :g:`GI`, whose axis is :g:`FC`. Let there be conceived any number of cylindrical surfaces :g:`BGLI`, :g:`HM`, :g:`QO`, about the same axis :g:`FC` and within the infinitely extended solid :g:`EFKC`;
+I say that the entire solid :g:`EFKC` infinitely extended on the sides :g:`EK` is equal to a right cylinder whose base is equal to the circle about radius :g:`HN`, and whose axis is straight line :g:`DC`, together with cylinder :g:`GI`, whose axis is :g:`FC`. Let there be conceived any number of cylindrical surfaces :g:`BGLI`, :g:`HM`, :g:`QO`, about the same axis :g:`FC` and within the infinitely extended solid :g:`EFKC`;
 and because rectangles :g:`DCI`, :g:`DRN`, :g:`D✠P` are equal to one another (margin: *Conics II.22*), their quadruples too, namely rectangles :g:`LIB`, :g:`MNH`, :g:`OPQ`, will be equal to one another. Now because cylindrical surface :g:`GBIL` is to the circle whose radius is :g:`XZ`
 as rectangle :g:`LIB` is to square :g:`XZ` (margin: *Evangelista Torricelli, De sphaera I.5, etc.*), namely to rectangular square :g:`MNH`, which spaces are equal, the said cylindrical surface :g:`GLIB` will be equal to the circle whose radius is :g:`XZ`;
 by the same reasoning cylindrical surface :g:`MH` will be equal to the circle whose radius is :g:`NH`; and likewise surface :g:`QO` will be equal to the circle whose radius is :g:`TV`; and this always holds wherever points :g:`INP` be taken.

@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_24
 :breadcrumb_title: Prop. XXIV (Notes)
 :folio: 0049
+:folios: 0049
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-24-notes:
 
 Proposition XXIV: Five Concurrent Lines in a Quadrangular Pyramid — Notes
 =========================================================================
-
-.. folio:: 0049
-   :page: p. 32
 
 **Archival & Errata Notes**:
 

@@ -2,6 +2,11 @@
 Changelog
 =========
 
+0.2.1 (2026-11-30)
+------------------
+
+- **changed**: Adopted ``photon-platform/publish`` ``v0.9.0`` + ``v0.10.0`` Book Codex standards — retained and inverted the **16** curated 1678 baroque artworks (6 woodcuts/engravings including the title page ``0010.g1``, rose ornament ``0010.g2``, headpieces ``0012.g1``/``0015.g1``, tailpiece ``0077.g1``, and Ludovico Monza colophon eagle ``0101.g1``, plus all 10 full folding copperplate sheets ``Tabulae I–X`` ``0103.g0``–``0121.g0``) as dark-theme white-on-black plates (``:class: archival-plate``), promoted all **85** proposition diagrams (Figs. 1–85) to vector-only interactive ``.euclid-graphic`` ``.g*.svg`` plates in ``docsrc/`` (preserving all 101 original ink-on-paper crops in ``resources/``), updated the book hero card to ``0103.g5.svg`` (``:media_style: vector``), removed all inline ``.. folio::`` directives across the codex in favor of unbroken prose, and moved all 126 source folio links into ``:folios:`` frontmatter rendered in the Book Codex bottom navigation bar.
+
 0.2.0 (2026-11-30)
 ------------------
 

@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_prop_13
 :breadcrumb_title: App. Prop. XIII (Hemisphere 5:3) (Notes)
 :folio: 0094
+:folios: 0094
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-13-notes:
 
 Proposition XIII: Center of Gravity of a Hemisphere (5:3) — Notes
 =================================================================
-
-.. folio:: 0094
-   :page: p. 77
 
 **Archival & Symbolic Notes**:
 

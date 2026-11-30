@@ -2,24 +2,19 @@
 :order: 22
 :canonical_id: liber_secundus_prop_21
 :breadcrumb_title: Prop. XXI (Rangefinder) (Latine)
-:folio: 0076
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0076
+:folios: 0076, 0077
 
 .. _liber-secundus-prop-21-la:
 
 Propositio XXI · Theorema XVIII, Scholium & Finis Constructionis Staticae
 =========================================================================
 
-.. folio:: 0076
-   :page: p. 59
-
 .. rst-class:: latin-source
 
 .. picture:: 0121.g85.svg
    :alt: Calibrated interactive SVG of Ceva's Single-Station Optical Distance Rangefinder (Tab. X Fig. 85)
-
-.. picture:: 0121.g85.png
-   :alt: 1678 copperplate Tabula X Fig. 85: Ceva's new optical instrument for measuring distances
 
 **PROP. XXI. THEOR. XVIII.**
 
@@ -39,9 +34,6 @@ Circa :g:`DE` sint duae regulae parallela [parallelae], :g:`EL` immobilis circa 
 
 Posito oculo in :g:`E` attollatur, vel deprimatur instrumentum donec linea visualis sit in directum cum regula :g:`EL`, quod continget quando per pinnacidia :g:`EL` videbimus obiectum :g:`K`, tùm verò figatur, & confirmetur in eo situ instrumentum, ne possit in parpartem vllam moueri, & ponatur oculus in :g:`D`, & moueatur regula :g:`DM` circa centrum :g:`D`, donec intueamur per pinnacidia :g:`DM` idem punctum :g:`K` per lineam visualem :g:`DK`, quibus obseruatis notetur diligenter punctum :g:`I`, sectio videlicet linearum :g:`BC`, :g:`DM`.
 
-.. folio:: 0077
-   :page: p. 60
-
 His positis, quia duae rationes :g:`BD` ad :g:`DE`, & :g:`IC` ad :g:`BI`, saltem proximè haberi possunt secundum numeros, dabitur etiam eodem pacto, quae ex ijsdem componitur, ratio videlicet :g:`DC` ad :g:`EK` (ex 20. propositione 2. huius) atque adeò intelligemus quoties :g:`DC` contineatur in :g:`EK`, quae quidem est interuallum visualis :g:`EK` ab oculo ad obiectum; sed eadem ratione (ex 21. propositione 2. huius) sciemus quoties :g:`DI` metiatur ipsam :g:`DK` visualem alteram ab oculo ad obiectum: ergo &c.
 
 Haec à me paucis perstricta, quam latè pateant, vides, benigne lector. Nulla enim sunt adeo implexa rectarum sibi inuicem occurrentium ambages, quae in nostra elementa non resoluantur; modo lineae ea lege se inuicem secent, vt sectione qualibet mutata, caeteras omnes variari necesse sit. Hinc datis duabus, aut tribus rationibus continget saepe innumeras alias patefieri; quod vnusquisque in elemento secundo experiri potest, in quo, iunctis :g:`DB`, :g:`BK`, :g:`KD` [#f_0077_m1]_, ex 51. rationibus, datis duabus quibuslibet inueniet alias 49.
@@ -50,6 +42,7 @@ Haec à me paucis perstricta, quam latè pateant, vides, benigne lector. Nulla e
 
 .. picture:: 0077.g1.png
    :alt: 1678 floral basket woodcut tailpiece marking FINIS CONSTRUCTIONIS STATICAE on p. 60
+   :class: archival-plate
 
 Visum est appendicis loco adijcere his problematibus theoremata quaedam, partim antiquis geometriae legibus, partim Caualleriana methodo à me soluta, quamuis ex superius dictis minimè pendeant. Cum enim in circulo inutiliter quadrando, haec omnia non inutiliter sint inuenta, par erat, vt in eodem volumine luce publica fruerentur, quamuis opportunius suis in tenebris latuissent.
 

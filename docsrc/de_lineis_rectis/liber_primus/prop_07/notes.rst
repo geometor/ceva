@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_07
 :breadcrumb_title: Prop. VII & Lemma IV (Notes)
 :folio: 0027
+:folios: 0027
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-07-notes:
 
 Proposition VII & Lemma IV: Pyramid Ratios and Compound Proportions — Notes
 ===========================================================================
-
-.. folio:: 0027
-   :page: p. 10
 
 **Archival & Errata Notes**:
 

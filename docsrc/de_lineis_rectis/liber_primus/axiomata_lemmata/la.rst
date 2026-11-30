@@ -2,36 +2,25 @@
 :order: 1
 :canonical_id: liber_primus_axiomata_lemmata
 :breadcrumb_title: Axioms & Lemmas I–II (Latine)
-:folio: 0018
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0018
+:folios: 0018, 0019
 
 .. _liber-primus-axiomata-lemmata-la:
 
 Liber Primus · Axiomata, Petitio & Lemmata I–II
 ===============================================
 
-.. folio:: 0018
-   :page: p. 1
-
 .. rst-class:: latin-source
 
 .. picture:: 0103.g1.svg
    :alt: Calibrated interactive SVG of Archimedes Law of the Lever (Tab. I Figs. 1–3)
 
-.. picture:: 0103.g1.png
-   :alt: 1678 copperplate Tabula I Fig. 1: Weighted balance and fulcrum
-
 .. picture:: 0103.g2.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 2: Lemma I
 
-.. picture:: 0103.g2.png
-   :alt: 1678 copperplate Tabula I Fig. 2: Lever with compound weights
-
 .. picture:: 0103.g3.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 3: Lever Segments A-F-K-B
-
-.. picture:: 0103.g3.png
-   :alt: 1678 copperplate Tabula I Fig. 3: Straight lever AFKB
 
 **STATICAE CONSTRVCTIONIS LIBER PRIMVS.**
 
@@ -54,9 +43,6 @@ Sint pondera ABCD [#f_0018_m1]_, quorum omnium grauitatis centrum sit E, illud a
 **COROLLARIVM.**
 
 *Hinc manifestum est, quod si duo grauia BC iungantur libra aliqua BC, eorum centrum grauitatis erit in communi* [#f_0019_m1]_ *sectione H librae BC iungentis centra grauium BC, & lineae FH transeuntis per praedicta centra F, & E. Centrum enim grauium BC tam est in FH, vt probatum est, quam in BC, ergo erit H.*
-
-.. folio:: 0019
-   :page: p. 2
 
 **LEMMA II.**
 

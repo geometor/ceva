@@ -2,16 +2,14 @@
 :order: 16
 :canonical_id: liber_primus_prop_15
 :breadcrumb_title: Prop. XV (Latine)
-:folio: 0039
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0039
+:folios: 0039
 
 .. _liber-primus-prop-15-la:
 
 Propositio XV · Theorema VI
 ===========================
-
-.. folio:: 0039
-   :page: p. 22
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. XV. THEOR. VI.
 
 .. picture:: 0105.g17.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 17: Prop. XV
-
-.. picture:: 0105.g17.png
-   :alt: 1678 copperplate Tabula II Fig. 17: Secant ratio in Element III
 
 *Exposita figura tertij elementi ducantur insuper duae lineae* :g:`AG`, :g:`BF`, *ostendendum est* :g:`GD` *ad* :g:`DF` *esse, vt est pyramis, cuius basis triangulum* :g:`AEG`, *& altitudo* :g:`BC` *ad pyramidem, cuius est basis triangulum* :g:`FEB`, *& altitudo* :g:`AC`.
 

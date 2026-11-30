@@ -2,24 +2,19 @@
 :order: 2
 :canonical_id: liber_primus_prop_01
 :breadcrumb_title: Prop. I (Elem. I) (Latine)
-:folio: 0019
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0019
+:folios: 0019, 0020
 
 .. _liber-primus-prop-01-la:
 
 Propositio I · Problema I · Elementum I
 =======================================
 
-.. folio:: 0019
-   :page: p. 2
-
 .. rst-class:: latin-source
 
 .. picture:: 0103.g4.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. I Elementum I (Tab. I Fig. 4)
-
-.. picture:: 0103.g4.png
-   :alt: 1678 copperplate Tabula I Fig. 4: Elementum I Menelaus sector
 
 **PROP. I. PROB. I. ELEMENTVM I.**
 
@@ -30,9 +25,6 @@ Reperiatur pondus :g:`H` [#f_0019_m3]_ ad quod propositum quoduis :g:`G` illam h
 Quoniam :g:`DC <CD>` [#f_0019_m4]_ est quaedam libra, in cuius extremo :g:`D` est centrum grauitatis, & propterea totum pondus grauium :g:`G` :g:`I`, ac si vnum essent suspensum ex :g:`D`; in alio verò extremo :g:`C` est aliud pondus :g:`H`, erit in eadem libra :g:`DC <CD>` centrum grauitatis praedictorum ponderum :g:`G` :g:`I`, & :g:`H`. Similiter, quia :g:`EB` est alia quaedam libra, in cuius extremo :g:`B` est centrum grauitatis, & propterea totum pondus grauium :g:`G` :g:`H`; in alio verò extremo :g:`E` est aliud pondus :g:`I`, erit in eadem libra :g:`EB` centrum grauitatis praedictorum ponderum :g:`G` :g:`H`, & :g:`I` in priori illa positione existentium.
 
 Cùm itaque [#f_0019_m5]_ pondera :g:`G` :g:`I` :g:`H` in eodem situ considerata vnicum habeant centrum grauitatis; id verò tàm in libra :g:`DC <CD>`, quàm in libra :g:`EB` ostensum fuerit, in sectione :g:`F` necessariò existet. Ergo [#f_0020_m1]_ vt pondus :g:`I` ad duo simul :g:`G` :g:`H`, ita BF ad FE; Similiter vt pondus :g:`H` ad alia duo simul :g:`G` :g:`I`, ita erit DF ad FC, quod erat faciendum.
-
-.. folio:: 0020
-   :page: p. 3
 
 **COROLLARIVM.**
 

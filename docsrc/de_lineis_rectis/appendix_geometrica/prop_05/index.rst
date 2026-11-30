@@ -3,6 +3,7 @@
 :canonical_id: appendix_geometrica_prop_05
 :breadcrumb_title: App. Prop. V
 :folio: 0083
+:folios: 0083
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-05:
@@ -11,14 +12,8 @@
 Proposition V: Generalized Double Lune of Hippocrates
 =====================================================
 
-.. folio:: 0083
-   :page: p. 66
-
 .. picture:: 0117.g72.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 72: Appendix Prop. V Hippocrates Lunes
-
-.. picture:: 0117.g72.png
-   :alt: 1678 copperplate Tabula VIII Fig. 72: Two lunes E and D equal to any right triangle ABC
 
 **Proposition V · Theorem V** (p. 66, `Tab. 8, Fig. 72`)
 

@@ -11,7 +11,9 @@
         980,
         1320
       ],
-      "caption": "1678 folding copperplate Tabula III (Figs. 25–31): Liber Primus 3D Skew Quadrilaterals & Pyramids"
+      "caption": "1678 folding copperplate Tabula III (Figs. 25–31): Liber Primus 3D Skew Quadrilaterals & Pyramids",
+      "publish_png": true,
+      "invert_png": true
     },
     {
       "id": "g25",
@@ -22,7 +24,9 @@
         285,
         335
       ],
-      "caption": "1678 copperplate Tabula III Fig. 25: Skew quadrilateral projection I"
+      "caption": "1678 copperplate Tabula III Fig. 25: Skew quadrilateral projection I",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g26",
@@ -33,7 +37,9 @@
         300,
         345
       ],
-      "caption": "1678 copperplate Tabula III Fig. 26: Skew quadrilateral projection II"
+      "caption": "1678 copperplate Tabula III Fig. 26: Skew quadrilateral projection II",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g27",
@@ -44,7 +50,9 @@
         290,
         340
       ],
-      "caption": "1678 copperplate Tabula III Fig. 27: Skew quadrilateral projection III"
+      "caption": "1678 copperplate Tabula III Fig. 27: Skew quadrilateral projection III",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g28",
@@ -55,7 +63,9 @@
         465,
         470
       ],
-      "caption": "1678 copperplate Tabula III Fig. 28: 3D Tetrahedron seven-line concurrency"
+      "caption": "1678 copperplate Tabula III Fig. 28: 3D Tetrahedron seven-line concurrency",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g29",
@@ -66,7 +76,9 @@
         465,
         465
       ],
-      "caption": "1678 copperplate Tabula III Fig. 29: Quadrangular pyramid five-line concurrency"
+      "caption": "1678 copperplate Tabula III Fig. 29: Quadrangular pyramid five-line concurrency",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g30",
@@ -77,7 +89,9 @@
         470,
         460
       ],
-      "caption": "1678 copperplate Tabula III Fig. 30: Truncated triangular pyramid (frustum) concurrency"
+      "caption": "1678 copperplate Tabula III Fig. 30: Truncated triangular pyramid (frustum) concurrency",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g31",
@@ -88,7 +102,9 @@
         445,
         465
       ],
-      "caption": "1678 copperplate Tabula III Fig. 31: Double opposite pyramid (bipyramid) concurrency"
+      "caption": "1678 copperplate Tabula III Fig. 31: Double opposite pyramid (bipyramid) concurrency",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

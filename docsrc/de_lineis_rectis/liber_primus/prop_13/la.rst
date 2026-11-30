@@ -2,16 +2,14 @@
 :order: 14
 :canonical_id: liber_primus_prop_13
 :breadcrumb_title: Prop. XIII (Latine)
-:folio: 0038
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0038
+:folios: 0038
 
 .. _liber-primus-prop-13-la:
 
 Propositio XIII · Theorema IV
 =============================
-
-.. folio:: 0038
-   :page: p. 21
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. XIII. THEOR. IV.
 
 .. picture:: 0105.g16.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 16: Prop. XIII
-
-.. picture:: 0105.g16.png
-   :alt: 1678 copperplate Tabula II Fig. 16: First pyramid theorem of Element III
 
 *Exposita eiusdem tertij elementi figura iungantur insuper duae lineae* :g:`AD`, :g:`FC`. *Dico* :g:`GD` *ad* :g:`GF` *esse vt est pyramis, cuius basis triangulum* :g:`EAD`, *& altitudo* :g:`BC` *ad pyramidem, cuius basis triangulum* :g:`CEF`, *atque altitudo* :g:`AB`.
 

@@ -9,6 +9,7 @@
 :bibliography_label: Bibliographia
 :glossary_label: Glossarium
 :folio: 0010
+:folios: 0010
 :tracks: English: index | Latin: title-la
 
 .. _de-lineis-rectis-title-la:
@@ -17,9 +18,6 @@ De lineis rectis se invicem secantibus statica constructio
 ==========================================================
 
 .. rubric:: *Ioannes Ceva* — Mediolani, Ex Typographia Ludovici Montiae, MDCLXXVIII
-
-.. folio:: 0010
-   :page: Titulus
 
 .. container:: title-page
 

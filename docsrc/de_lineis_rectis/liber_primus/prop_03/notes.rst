@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_03
 :breadcrumb_title: Prop. III (Elem. III) (Notes)
 :folio: 0021
+:folios: 0021
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-03-notes:
 
 Proposition III: Third Element (Exterior Ceva & Negative Weights) — Notes
 =========================================================================
-
-.. folio:: 0021
-   :page: p. 4
 
 **Archival & Mathematical Commentary**:
 

@@ -2,16 +2,14 @@
 :order: 9
 :canonical_id: liber_secundus_prop_08
 :breadcrumb_title: Prop. VIII (Latine)
-:folio: 0061
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0061
+:folios: 0061
 
 .. _liber-secundus-prop-08-la:
 
 Propositio VIII · Theorema VIII
 ===============================
-
-.. folio:: 0061
-   :page: p. 44
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. VIII. THEOR. VIII.
 
 .. picture:: 0111.g46.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 46: Prop. VIII
-
-.. picture:: 0111.g46.png
-   :alt: 1678 copperplate Tabula V Fig. 46: Cevian segment ratio cut by side chord
 
 *Si, vt supra, diuisa sint tria trianguli latera; duo autem diuisionum puncta vna recta linea iungantur, quae secet aliam lineam ductam ab angulo eiusdem trianguli, non tamen ab eo, cui iuncta linea subtenditur, sic illa per hanc diuidetur, vt ipsius segmenta ex duabus rationibus componantur, quarum altera sit ex partibus intacti lateris, alia verò constet ex portionibus eius lineae, quae segmentum est alterius lateris inter diuisam lineam, ac angulum, cui subtenditur reliquum trianguli latus, interiectum.*
 

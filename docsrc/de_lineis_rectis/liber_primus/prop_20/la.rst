@@ -2,16 +2,14 @@
 :order: 21
 :canonical_id: liber_primus_prop_20
 :breadcrumb_title: Prop. XX (Latine)
-:folio: 0044
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0044
+:folios: 0044, 0045, 0046
 
 .. _liber-primus-prop-20-la:
 
 Propositio XX · Problema XI
 ===========================
-
-.. folio:: 0044
-   :page: p. 27
 
 .. rst-class:: latin-source
 
@@ -21,14 +19,8 @@ PROP. XX. PROB. XI.
 .. picture:: 0105.g22.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 22: Prop. XX
 
-.. picture:: 0105.g22.png
-   :alt: 1678 copperplate Tabula II Fig. 22: Element V quadrilateral cases
-
 .. picture:: 0105.g23.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 23: Prop. XX Weighted Quadrants
-
-.. picture:: 0105.g23.png
-   :alt: 1678 copperplate Tabula II Fig. 23: Case XIX algebraic solution with cossic notation
 
 *Exposita quinti elementi figura, & ex sex rationibus, de quibus in eodem elemento egimus, datis tribus quibuscunque reliquas duas inuenire.*
 
@@ -39,9 +31,6 @@ I. Sint datae tres rationes :g:`CD` ad :g:`DE`, vt 12 ad 8, :g:`EF` ad :g:`FG`, 
 II. III. IV. Si verò tres datae rationes fuerint :g:`EF` ad :g:`FG`; :g:`GH` ad :g:`HA`; :g:`AB` ad :g:`BC`: vel :g:`GH` ad :g:`HA`; :g:`AB` ad :g:`BC`, & :g:`CD` ad :g:`DE`: vel :g:`AB` ad :g:`BC`; :g:`CD` ad :g:`DE`; :g:`EF` ad :g:`FG`, eodem modo, vt supra, absoluemus problema.
 
 V. Sint datae tres rationes :g:`AB` ad :g:`BC`, vt 5 ad 6; :g:`BI` ad :g:`IF` aequalitatis; & :g:`GF` ad :g:`FE`, vt 8 ad 3; oporteatque reliquas notificare. Suspendamus ex angulis grauia :g:`C` :g:`E` :g:`G` :g:`A`, vt docet elementum quintum, erit ergo vt :g:`AB` ad :g:`BC`, hoc est vt 5 ad 6, ita graue :g:`C` ad :g:`A`; si igitur :g:`C` pendit 5, :g:`A` pendet 6. Deindè quia vt :g:`FI` ad :g:`IB`, idest, vt 1 ad 1, ita pondus :g:`B` 11 ad :g:`F`, erit :g:`F` quoque 11; est autem :g:`GF` ad :g:`FE`, vt 8 ad 3; & componendo :g:`GE` ad :g:`FE`, vt 11 ad 3, in
-
-.. folio:: 0045
-   :page: p. 28
 
 qua proportione est etiam pondus :g:`F` ad :g:`G`; ergo cum :g:`F` pendat 11, pendet :g:`G` 3, & reliquum pondus :g:`E` 8; itaque statim habentur reliquae, hoc est :g:`HI` ad :g:`ID`, vt pondus :g:`D` 13 ad pondus :g:`H` 9; itemque :g:`AH` ad :g:`HG`, vt graue :g:`G` 3 ad graue :g:`A` 6, & denique :g:`CD` ad :g:`DE`, vt graue :g:`E` 8 ad graue :g:`C` 5.
 
@@ -56,9 +45,6 @@ XI. Sint vlterius datae tres aliae rationes :g:`GH` ad :g:`HA`, vt 5 ad 17, :g:`
 Quia, vt :g:`GH` ad :g:`HA`, hoc est vt 5 ad 17, ita pondus :g:`A` ad :g:`G`, si graue :g:`A` sit 5, graue :g:`G` erit 17. Item cum :g:`EF` ad :g:`FG`, hoc est 17 ad 15, sit vt pondus :g:`G` ad :g:`E`, & pondus :g:`G` sit 17, pondus :g:`E` erit 15; & denique, quia :g:`BI` ad :g:`IF`, hoc est 16 ad 7; vel 32 ad 14 est vt pondus :g:`F` ad :g:`B`, cumque :g:`F` sit 32, erit :g:`B` 14; sed :g:`B` 14 est pondus grauium :g:`A` 5, & :g:`C`; ergo :g:`C` erit 9, atque adeò :g:`CD` ad :g:`DE` erit vt pondus :g:`E` 15 ad pondus :g:`C` 9; similiter :g:`AB` ad :g:`BC` erit vt :g:`C` 9 ad :g:`A` 5; & deniquè :g:`HI` ad :g:`ID` erit vt :g:`D` 24 ad :g:`H` 22.
 
 XII. XIII. XIV. XV. XVI. XVII. XVIII. Septem alij casus huic praedicto similes eodem modo soluuntur.
-
-.. folio:: 0046
-   :page: p. 29
 
 XIX. Sint datae rationes :g:`GF` ad :g:`FE`, vt 8 ad 9, :g:`HI` ad :g:`ID`, vt 15 ad 19, & :g:`AB` ad :g:`BC`, vt 7 ad 10. [#f_0046_m1]_
 

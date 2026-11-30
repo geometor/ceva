@@ -11,7 +11,9 @@
         990,
         1360
       ],
-      "caption": "1678 folding copperplate Tabula VI (Figs. 47–54): Liber Secundus Parabola & Conic Tangents"
+      "caption": "1678 folding copperplate Tabula VI (Figs. 47–54): Liber Secundus Parabola & Conic Tangents",
+      "publish_png": true,
+      "invert_png": true
     },
     {
       "id": "g47",
@@ -22,7 +24,9 @@
         300,
         540
       ],
-      "caption": "1678 copperplate Tabula VI Fig. 47: Lemma IV inscribed conic diameter construction"
+      "caption": "1678 copperplate Tabula VI Fig. 47: Lemma IV inscribed conic diameter construction",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g48",
@@ -33,7 +37,9 @@
         300,
         535
       ],
-      "caption": "1678 copperplate Tabula VI Fig. 48: Lemma V auxiliary conic chords I"
+      "caption": "1678 copperplate Tabula VI Fig. 48: Lemma V auxiliary conic chords I",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g49",
@@ -44,7 +50,9 @@
         355,
         550
       ],
-      "caption": "1678 copperplate Tabula VI Fig. 49: Lemma V auxiliary conic chords II"
+      "caption": "1678 copperplate Tabula VI Fig. 49: Lemma V auxiliary conic chords II",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g50",
@@ -55,7 +63,9 @@
         305,
         355
       ],
-      "caption": "1678 copperplate Tabula VI Fig. 50: Three tangents to a parabola"
+      "caption": "1678 copperplate Tabula VI Fig. 50: Three tangents to a parabola",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g51",
@@ -66,7 +76,9 @@
         290,
         280
       ],
-      "caption": "1678 copperplate Tabula VI Fig. 51: Hyperbola/conic tangent-diameter problem"
+      "caption": "1678 copperplate Tabula VI Fig. 51: Hyperbola/conic tangent-diameter problem",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g52",
@@ -77,7 +89,9 @@
         345,
         745
       ],
-      "caption": "1678 copperplate Tabula VI Fig. 52: Ellipse/circle tangent-diameter construction"
+      "caption": "1678 copperplate Tabula VI Fig. 52: Ellipse/circle tangent-diameter construction",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g53",
@@ -88,7 +102,9 @@
         290,
         425
       ],
-      "caption": "1678 copperplate Tabula VI Fig. 53: Exterior tangents to circle/ellipse I"
+      "caption": "1678 copperplate Tabula VI Fig. 53: Exterior tangents to circle/ellipse I",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g54",
@@ -99,7 +115,9 @@
         315,
         575
       ],
-      "caption": "1678 copperplate Tabula VI Fig. 54: Exterior tangents to circle/ellipse II"
+      "caption": "1678 copperplate Tabula VI Fig. 54: Exterior tangents to circle/ellipse II",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

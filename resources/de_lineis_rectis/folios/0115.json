@@ -11,7 +11,9 @@
         1000,
         1355
       ],
-      "caption": "1678 folding copperplate Tabula VII (Figs. 55–61): Liber Secundus Incenter (Fig. 57) & Common Tangents"
+      "caption": "1678 folding copperplate Tabula VII (Figs. 55–61): Liber Secundus Incenter (Fig. 57) & Common Tangents",
+      "publish_png": true,
+      "invert_png": true
     },
     {
       "id": "g55",
@@ -22,7 +24,9 @@
         325,
         360
       ],
-      "caption": "1678 copperplate Tabula VII Fig. 55: Three tangents to ellipse concurrency"
+      "caption": "1678 copperplate Tabula VII Fig. 55: Three tangents to ellipse concurrency",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g56",
@@ -33,7 +37,9 @@
         285,
         360
       ],
-      "caption": "1678 copperplate Tabula VII Fig. 56: Three tangents to circle concurrency"
+      "caption": "1678 copperplate Tabula VII Fig. 56: Three tangents to circle concurrency",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g57",
@@ -44,7 +50,9 @@
         325,
         365
       ],
-      "caption": "1678 copperplate Tabula VII Fig. 57: Concurrency of angle bisectors at Incenter"
+      "caption": "1678 copperplate Tabula VII Fig. 57: Concurrency of angle bisectors at Incenter",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g58",
@@ -55,7 +63,9 @@
         600,
         305
       ],
-      "caption": "1678 copperplate Tabula VII Fig. 58: Lemma VI equal circles common tangents"
+      "caption": "1678 copperplate Tabula VII Fig. 58: Lemma VI equal circles common tangents",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g59",
@@ -66,7 +76,9 @@
         330,
         565
       ],
-      "caption": "1678 copperplate Tabula VII Fig. 59: Two circles tangent to two intersecting lines"
+      "caption": "1678 copperplate Tabula VII Fig. 59: Two circles tangent to two intersecting lines",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g60",
@@ -77,7 +89,9 @@
         540,
         295
       ],
-      "caption": "1678 copperplate Tabula VII Fig. 60: Lemma VI internal common tangent"
+      "caption": "1678 copperplate Tabula VII Fig. 60: Lemma VI internal common tangent",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g61",
@@ -88,7 +102,9 @@
         800,
         345
       ],
-      "caption": "1678 copperplate Tabula VII Fig. 61: Lemma VI external common tangent"
+      "caption": "1678 copperplate Tabula VII Fig. 61: Lemma VI external common tangent",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

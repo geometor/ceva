@@ -3,15 +3,13 @@
 :canonical_id: liber_secundus_prop_09
 :breadcrumb_title: Prop. IX & Lemmas IV–V (Notes)
 :folio: 0061
+:folios: 0061
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-09-notes:
 
 Proposition IX & Lemmas IV–V: Inscribing an Ellipse Given Two Contact Points — Notes
 ====================================================================================
-
-.. folio:: 0061
-   :page: p. 44
 
 **Archival & Errata Notes**:
 

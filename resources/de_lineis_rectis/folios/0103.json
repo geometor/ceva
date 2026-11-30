@@ -11,7 +11,9 @@
         960,
         1305
       ],
-      "caption": "1678 folding copperplate Tabula I (Figs. 1–12): Liber Primus Axioms, Elements I–V & Caravaggio"
+      "caption": "1678 folding copperplate Tabula I (Figs. 1–12): Liber Primus Axioms, Elements I–V & Caravaggio",
+      "publish_png": true,
+      "invert_png": true
     },
     {
       "id": "g1",
@@ -22,7 +24,9 @@
         270,
         270
       ],
-      "caption": "1678 copperplate Tabula I Fig. 1: Weighted balance and fulcrum"
+      "caption": "1678 copperplate Tabula I Fig. 1: Weighted balance and fulcrum",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -33,7 +37,9 @@
         275,
         270
       ],
-      "caption": "1678 copperplate Tabula I Fig. 2: Lever with compound weights"
+      "caption": "1678 copperplate Tabula I Fig. 2: Lever with compound weights",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g3",
@@ -44,7 +50,9 @@
         300,
         235
       ],
-      "caption": "1678 copperplate Tabula I Fig. 3: Straight lever AFKB"
+      "caption": "1678 copperplate Tabula I Fig. 3: Straight lever AFKB",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g4",
@@ -55,7 +63,9 @@
         290,
         300
       ],
-      "caption": "1678 copperplate Tabula I Fig. 4: Elementum I Menelaus sector"
+      "caption": "1678 copperplate Tabula I Fig. 4: Elementum I Menelaus sector",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g5",
@@ -66,7 +76,9 @@
         300,
         295
       ],
-      "caption": "1678 copperplate Tabula I Fig. 5: Elementum II Interior Ceva Theorem"
+      "caption": "1678 copperplate Tabula I Fig. 5: Elementum II Interior Ceva Theorem",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g6",
@@ -77,7 +89,9 @@
         295,
         300
       ],
-      "caption": "1678 copperplate Tabula I Fig. 6: Elementum III and negative weight Scholium"
+      "caption": "1678 copperplate Tabula I Fig. 6: Elementum III and negative weight Scholium",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g7",
@@ -88,7 +102,9 @@
         300,
         310
       ],
-      "caption": "1678 copperplate Tabula I Fig. 7: Elementum IV crossed bowtie configuration"
+      "caption": "1678 copperplate Tabula I Fig. 7: Elementum IV crossed bowtie configuration",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g8",
@@ -99,7 +115,9 @@
         290,
         305
       ],
-      "caption": "1678 copperplate Tabula I Fig. 8: Elementum V quadrilateral and 3D skew corollary"
+      "caption": "1678 copperplate Tabula I Fig. 8: Elementum V quadrilateral and 3D skew corollary",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g9",
@@ -110,7 +128,9 @@
         300,
         205
       ],
-      "caption": "1678 copperplate Tabula I Fig. 9: Lemma III ratio construction on line ABC"
+      "caption": "1678 copperplate Tabula I Fig. 9: Lemma III ratio construction on line ABC",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g10",
@@ -121,7 +141,9 @@
         300,
         305
       ],
-      "caption": "1678 copperplate Tabula I Fig. 10: Caravaggio Jr. pure Euclidean proof"
+      "caption": "1678 copperplate Tabula I Fig. 10: Caravaggio Jr. pure Euclidean proof",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g11",
@@ -132,7 +154,9 @@
         280,
         300
       ],
-      "caption": "1678 copperplate Tabula I Fig. 11: Triangle area comparison"
+      "caption": "1678 copperplate Tabula I Fig. 11: Triangle area comparison",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g12",
@@ -143,7 +167,9 @@
         295,
         300
       ],
-      "caption": "1678 copperplate Tabula I Fig. 12: Pyramid ratio theorem"
+      "caption": "1678 copperplate Tabula I Fig. 12: Pyramid ratio theorem",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

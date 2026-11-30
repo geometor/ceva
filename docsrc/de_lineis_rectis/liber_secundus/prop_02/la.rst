@@ -2,16 +2,14 @@
 :order: 3
 :canonical_id: liber_secundus_prop_02
 :breadcrumb_title: Prop. II (Latine)
-:folio: 0056
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0056
+:folios: 0056
 
 .. _liber-secundus-prop-02-la:
 
 Propositio II · Theorema II
 ===========================
-
-.. folio:: 0056
-   :page: p. 39
 
 .. rst-class:: latin-source
 

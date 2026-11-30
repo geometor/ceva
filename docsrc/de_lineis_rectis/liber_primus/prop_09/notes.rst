@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_09
 :breadcrumb_title: Prop. IX (Notes)
 :folio: 0030
+:folios: 0030
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-09-notes:
 
 Proposition IX: Fifteen Combinatorial Cases of Element II — Notes
 =================================================================
-
-.. folio:: 0030
-   :page: p. 13
 
 **Archival & Mathematical Notes**:
 

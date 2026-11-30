@@ -3,6 +3,7 @@
 :canonical_id: appendix_geometrica_prop_13
 :breadcrumb_title: App. Prop. XIII (Hemisphere 5:3)
 :folio: 0094
+:folios: 0094, 0095
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-13:
@@ -11,14 +12,8 @@
 Proposition XIII: Center of Gravity of a Hemisphere (5:3)
 =========================================================
 
-.. folio:: 0094
-   :page: p. 77
-
 .. picture:: 0121.g80.svg
    :alt: Calibrated interactive SVG of Hemisphere 5:3 Center of Gravity (Tab. X Fig. 80)
-
-.. picture:: 0121.g80.png
-   :alt: 1678 copperplate Tabula X Fig. 80: Hemisphere center of gravity dividing axis in ratio 5:3
 
 **Proposition XIII · Theorem XIII** (pp. 77–78, `Tab. 10, Fig. 80`)
 
@@ -31,12 +26,7 @@ and because circle :g:`ED` is equal and concentric to itself; likewise circle :g
 and finally circle :g:`AC` equals itself; there will be on axis :g:`BF`, as on a balance-beam, at point :g:`B` the same weight, whether circle :g:`ED` of cylinder :g:`DA` be suspended there, or circle :g:`DE` of cone :g:`DFE` weigh down at the same point;
 and by the same reasoning there will be at point :g:`Q` the same gravity, whether circle :g:`HG` of cylinder :g:`EC` be suspended from that point, or the magnitude composed of the two circles :g:`KM`, :g:`NI` of the cone and the hemisphere.
 Finally, because circle :g:`AC` of the cylinder weighs equally at :g:`F` as circle :g:`AC` itself of the hemisphere, it is clearly evident that all circles :g:`ED`, :g:`HG`, :g:`AC`, etc. of cylinder :g:`EC` obtain the same center of gravity
-as the composite of all circles :g:`ED`, :g:`KM`, etc. of the cone and all :g:`IN`, :g:`AC`, etc. of the hemisphere; that is, it is evident that cylinder :g:`EC` is concentric
-
-.. folio:: 0095
-   :page: p. 78
-
-with the composite magnitude made of cone :g:`DFE` and hemisphere :g:`CBA` remaining in that described position. Therefore, at point :g:`L`, the midpoint of axis :g:`BF`, will be the center of gravity of the said composite magnitude;
+as the composite of all circles :g:`ED`, :g:`KM`, etc. of the cone and all :g:`IN`, :g:`AC`, etc. of the hemisphere; that is, it is evident that cylinder :g:`EC` is concentric with the composite magnitude made of cone :g:`DFE` and hemisphere :g:`CBA` remaining in that described position. Therefore, at point :g:`L`, the midpoint of axis :g:`BF`, will be the center of gravity of the said composite magnitude;
 and once :g:`BP` is taken as half of :g:`BL`, namely the fourth part of :g:`BF` (margin: *Luca Valerio, De centro gravitatis* I.39), it is evident that point :g:`P` is the center of gravity of cone :g:`DFE`.
 
 Since however :g:`BO` is to :g:`OF` as 5 to 3, :g:`BF` will be to :g:`FO` as 8 to 3, and to :g:`LO` as 8 to 1; wherefore :g:`BL` to :g:`LO` will be as 4 to 1, and :g:`PL` to :g:`LO` as 2 to 1;

@@ -2,16 +2,14 @@
 :order: 11
 :canonical_id: liber_secundus_prop_10
 :breadcrumb_title: Prop. X (Parabola) (Latine)
-:folio: 0064
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folio: 0064
+:folios: 0064
 
 .. _liber-secundus-prop-10-la:
 
 Propositio X · Theorema IX
 ==========================
-
-.. folio:: 0064
-   :page: p. 47
 
 .. rst-class:: latin-source
 
@@ -20,9 +18,6 @@ PROP. X. THEOR. IX.
 
 .. picture:: 0113.g50.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Props. X–XII Three Tangents to a Parabola (Tab. VI Fig. 50)
-
-.. picture:: 0113.g50.png
-   :alt: 1678 copperplate Tabula VI Fig. 50: Three tangents to a parabola
 
 *Si lineae rectae parabolam contingentes inter se conueniant, quae per contactum intercepta tangentis, & concursum duarum reliquarum ducitur linea, sic illam, quae iungit reliquos contactus, secabit, vt eius segmenta inter se rationem eandem obtineant, quam quadrata partium homologè sumptarum vnius tangentis.*
 

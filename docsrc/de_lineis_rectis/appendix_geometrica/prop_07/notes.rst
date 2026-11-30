@@ -3,15 +3,13 @@
 :canonical_id: appendix_geometrica_prop_07
 :breadcrumb_title: App. Prop. VII (Ungula) (Notes)
 :folio: 0084
+:folios: 0084
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-07-notes:
 
 Proposition VII: Cylindrical Hoof as Two-Thirds of Circumscribed Prism — Notes
 ==============================================================================
-
-.. folio:: 0084
-   :page: p. 67
 
 **Archival & Symbolic Notes**:
 

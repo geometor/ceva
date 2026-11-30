@@ -3,15 +3,13 @@
 :canonical_id: liber_primus_prop_16
 :breadcrumb_title: Prop. XVI (Notes)
 :folio: 0040
+:folios: 0040
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-prop-16-notes:
 
 Proposition XVI: Base Ratio in Element III — Notes
 ==================================================
-
-.. folio:: 0040
-   :page: p. 23
 
 **Archival Notes**:
 

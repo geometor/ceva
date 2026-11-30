@@ -11,7 +11,9 @@
         975,
         1325
       ],
-      "caption": "1678 folding copperplate Tabula IIII (Figs. 32–38): Liber Secundus Cylindrical Projection & Prop. I"
+      "caption": "1678 folding copperplate Tabula IIII (Figs. 32–38): Liber Secundus Cylindrical Projection & Prop. I",
+      "publish_png": true,
+      "invert_png": true
     },
     {
       "id": "g32",
@@ -22,7 +24,9 @@
         300,
         345
       ],
-      "caption": "1678 copperplate Tabula IV Fig. 32: Triangle circumscribed about ellipse"
+      "caption": "1678 copperplate Tabula IV Fig. 32: Triangle circumscribed about ellipse",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g33",
@@ -33,7 +37,9 @@
         335,
         350
       ],
-      "caption": "1678 copperplate Tabula IV Fig. 33: Quadrilateral circumscribed about ellipse"
+      "caption": "1678 copperplate Tabula IV Fig. 33: Quadrilateral circumscribed about ellipse",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g34",
@@ -44,7 +50,9 @@
         310,
         335
       ],
-      "caption": "1678 copperplate Tabula IV Fig. 34: Pentagon/quadrilateral circumscribed about circle"
+      "caption": "1678 copperplate Tabula IV Fig. 34: Pentagon/quadrilateral circumscribed about circle",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g35",
@@ -55,7 +63,9 @@
         460,
         450
       ],
-      "caption": "1678 copperplate Tabula IV Fig. 35: Oblique cylindrical projection of circle to ellipse"
+      "caption": "1678 copperplate Tabula IV Fig. 35: Oblique cylindrical projection of circle to ellipse",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g36",
@@ -66,7 +76,9 @@
         475,
         475
       ],
-      "caption": "1678 copperplate Tabula IV Fig. 36: Serenus right cylinder construction"
+      "caption": "1678 copperplate Tabula IV Fig. 36: Serenus right cylinder construction",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g37",
@@ -77,7 +89,9 @@
         455,
         400
       ],
-      "caption": "1678 copperplate Tabula IV Fig. 37: Congruence of ellipses via conjugate diameters"
+      "caption": "1678 copperplate Tabula IV Fig. 37: Congruence of ellipses via conjugate diameters",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g38",
@@ -88,7 +102,9 @@
         500,
         455
       ],
-      "caption": "1678 copperplate Tabula IV Fig. 38: Triangle circumscribed about ellipse and Converse of Ceva"
+      "caption": "1678 copperplate Tabula IV Fig. 38: Triangle circumscribed about ellipse and Converse of Ceva",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

@@ -3,6 +3,7 @@
 :canonical_id: appendix_geometrica_prop_14
 :breadcrumb_title: App. Prop. XIV (Paraboloid 2:1)
 :folio: 0095
+:folios: 0095, 0096
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-14:
@@ -11,14 +12,8 @@
 Proposition XIV: Center of Gravity of a Parabolic Conoid (2:1)
 ==============================================================
 
-.. folio:: 0095
-   :page: p. 78
-
 .. picture:: 0121.g81.svg
    :alt: Calibrated interactive SVG of Parabolic Conoid 2:1 Center of Gravity (Tab. X Fig. 81)
-
-.. picture:: 0121.g81.png
-   :alt: 1678 copperplate Tabula X Fig. 81: Parabolic conoid center of gravity dividing axis in ratio 2:1
 
 **Proposition XIV · Theorem XIV** (pp. 78–79, `Tab. 10, Fig. 81`)
 
@@ -29,12 +24,7 @@ For let a triangle be conceived whose vertex is :g:`B` and base diameter :g:`AC`
 and let the section of the triangle be line :g:`IG`, while that of the portion is the circle whose diameter is :g:`KF`. It is evident that all circles :g:`AC`, :g:`FK`, etc. of the conoid are concentric with all lines :g:`AC`, :g:`GI`, etc. of the triangle.
 Likewise it is manifest that the centers of both magnitudes lie on the same axis :g:`BHD`. Therefore, because square :g:`AD` is to :g:`FH` (margin: *Conics* I.22; *Torricelli, De dimensione parabolae*, Lemma 22),
 namely circle :g:`AC` to :g:`FK`, as line :g:`DB` is to :g:`BH`, indeed as :g:`AC` to :g:`GI`; if axis :g:`BD` be conceived as a balance-beam,
-at the same point of it will be both the center of gravity of the magnitude composed of all circles :g:`AC`, :g:`FK`, etc. of the portion, and that of the magnitude composed
-
-.. folio:: 0096
-   :page: p. 79
-
-of all lines :g:`AC`, :g:`GI`, etc. of the triangle; that is, the portion of the conoid will be concentric with triangle :g:`ABC`.
+at the same point of it will be both the center of gravity of the magnitude composed of all circles :g:`AC`, :g:`FK`, etc. of the portion, and that of the magnitude composed of all lines :g:`AC`, :g:`GI`, etc. of the triangle; that is, the portion of the conoid will be concentric with triangle :g:`ABC`.
 
 .. toctree::
    :hidden:

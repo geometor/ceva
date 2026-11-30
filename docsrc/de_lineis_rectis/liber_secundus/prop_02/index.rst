@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus_prop_02
 :breadcrumb_title: Prop. II
 :folio: 0056
+:folios: 0056
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-prop-02:
@@ -10,9 +11,6 @@
 
 Proposition II: Quadrilateral Circumscribed About a Circle or Ellipse
 =====================================================================
-
-.. folio:: 0056
-   :page: p. 39
 
 **Proposition II · Theorem II** (p. 39, `Tab. 4, Figs. 32–34`)
 

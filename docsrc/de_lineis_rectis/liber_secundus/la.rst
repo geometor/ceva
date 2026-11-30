@@ -3,6 +3,7 @@
 :canonical_id: liber_secundus
 :breadcrumb_title: Liber Secundus (Latine)
 :folio: 0052
+:folios: 0052
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-3-liber-secundus-polygons-solids-la:
@@ -10,9 +11,6 @@
 
 Liber Secundus · Sectiones Conicae, Conuersa Ceuae & Instrumentum
 =================================================================
-
-.. folio:: 0052
-   :page: p. 35
 
 .. rst-class:: latin-source
 

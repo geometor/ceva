@@ -3,6 +3,7 @@
 :canonical_id: statica_prolegomena
 :breadcrumb_title: Statica Prolegomena (Latine)
 :folio: 0010
+:folios: 0010
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _unit-1-statica-foundations-la:
@@ -10,9 +11,6 @@
 
 Statica Prolegomena · Titulus, Dedicatio & Prooemium
 ====================================================
-
-.. folio:: 0010
-   :page: Titulus
 
 .. rst-class:: latin-source
 
