@@ -355,20 +355,93 @@
         "cite-valerio-1604-centro"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/hogendijk-1995-mutaman": {
+      "id": "concordance/hogendijk-1995-mutaman",
+      "docname": "concordance/hogendijk-1995-mutaman",
+      "type": "reference",
+      "title": "Hogendijk 1995 Mutaman",
+      "url": "https://geometor.github.io/ceva/concordance/hogendijk-1995-mutaman.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Hogendijk (1995) (1995) Hogendijk (1995) — Jan P. Hogendijk, Al-Mu’taman ibn Hūd, 11th Century King of Saragossa and Brilliant Mathematician, Historia Mathematica 22(1) (1995), pp. 1–18.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Hogendijk 1995 Mutaman",
+      "facets": {
+        "year": "1995",
+        "year_sort": 1995,
+        "year_display": "1995",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hogendijk_1995_mutaman"
+      },
+      "labels": [
+        "cite-hogendijk-1995-mutaman"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/ceva/concordance.html",
+      "url": "https://geometor.github.io/ceva/concordance/",
       "kicker": "GEOMETOR • ceva",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following ceva.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
-      "image_alt": "Concordance",
+      "image_alt": "Concordance"
+    },
+    "concordance/moebius-1827-barycentr": {
+      "id": "concordance/moebius-1827-barycentr",
+      "docname": "concordance/moebius-1827-barycentr",
+      "type": "reference",
+      "title": "Moebius 1827 Barycentr",
+      "url": "https://geometor.github.io/ceva/concordance/moebius-1827-barycentr.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Möbius (1827) (1827) Möbius (1827) — August Ferdinand Möbius, Der barycentrische Calcul: ein neues Hülfsmittel zur analytischen Behandlung der Geometrie, Leipzig: Johann Ambrosius Barth, 1827.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Moebius 1827 Barycentr",
+      "facets": {
+        "year": "1827",
+        "year_sort": 1827,
+        "year_display": "1827",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "moebius_1827_barycentr"
+      },
       "labels": [
-        "cite-moebius-1827-barycentr",
-        "cite-hogendijk-1995-mutaman",
+        "cite-moebius-1827-barycentr"
+      ]
+    },
+    "concordance/wildberger-2005-divine": {
+      "id": "concordance/wildberger-2005-divine",
+      "docname": "concordance/wildberger-2005-divine",
+      "type": "reference",
+      "title": "Wildberger 2005 Divine",
+      "url": "https://geometor.github.io/ceva/concordance/wildberger-2005-divine.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Wildberger (2005) (2005) Wildberger (2005) — Norman J. Wildberger, Divine Proportions: Rational Trigonometry to Universal Geometry, Sydney: Wild Egg, 2005; geometor/wildberger.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Wildberger 2005 Divine",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "wildberger_2005_divine"
+      },
+      "labels": [
         "cite-wildberger-2005-divine"
       ]
     },
@@ -7913,6 +7986,9 @@
           "Latin"
         ]
       },
+      "bib": {
+        "citation_key": "ceva_1678_bncf"
+      },
       "labels": [
         "source-ceva-1678-bncf"
       ]
@@ -8012,9 +8088,9 @@
     "cite-serenus-cylindri": "bibliography/serenus-cylindri",
     "cite-torricelli-1644-opera": "bibliography/torricelli-1644-opera",
     "cite-valerio-1604-centro": "bibliography/valerio-1604-centro",
-    "cite-moebius-1827-barycentr": "concordance",
-    "cite-hogendijk-1995-mutaman": "concordance",
-    "cite-wildberger-2005-divine": "concordance",
+    "cite-hogendijk-1995-mutaman": "concordance/hogendijk-1995-mutaman",
+    "cite-moebius-1827-barycentr": "concordance/moebius-1827-barycentr",
+    "cite-wildberger-2005-divine": "concordance/wildberger-2005-divine",
     "appendix-geometrica-colophon": "de_lineis_rectis/appendix_geometrica/colophon/index",
     "appendix-geometrica-colophon-en": "de_lineis_rectis/appendix_geometrica/colophon/index",
     "appendix-geometrica-colophon-la": "de_lineis_rectis/appendix_geometrica/colophon/la",
