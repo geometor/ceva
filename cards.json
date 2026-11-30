@@ -28,6 +28,350 @@
         "ceva-about"
       ]
     },
+    "bibliography/archimedes-equipond": {
+      "id": "bibliography/archimedes-equipond",
+      "docname": "bibliography/archimedes-equipond",
+      "type": "reference",
+      "title": "De planorum aequilibriis",
+      "url": "https://geometor.github.io/ceva/bibliography/archimedes-equipond.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Archimedes of Syracuse — De planorum aequilibriis (On the Equilibrium of Planes, Book I, Props. 4–7; Opera Omnia, ed. J. L. Heiberg); Digital Scriptorium geometor/archimedes.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "De planorum aequilibriis",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_equipond"
+      },
+      "labels": [
+        "cite-archimedes-equipond"
+      ]
+    },
+    "bibliography/borelli-1661-apollonius": {
+      "id": "bibliography/borelli-1661-apollonius",
+      "docname": "bibliography/borelli-1661-apollonius",
+      "type": "reference",
+      "title": "Borelli (1661)",
+      "url": "https://geometor.github.io/ceva/bibliography/borelli-1661-apollonius.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Borelli (1661) — Giovanni Alfonso Borelli, Apollonii Pergaei Conicorum Lib. V, VI, et VII & Archimedis Assumptorum Liber, Florence: Iosephus Cocchinus, 1661.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Borelli (1661)",
+      "facets": {
+        "year": "1661",
+        "year_sort": 1661,
+        "year_display": "1661"
+      },
+      "bib": {
+        "citation_key": "borelli_1661_apollonius"
+      },
+      "labels": [
+        "cite-borelli-1661-apollonius"
+      ]
+    },
+    "bibliography/cavalieri-1635-indivis": {
+      "id": "bibliography/cavalieri-1635-indivis",
+      "docname": "bibliography/cavalieri-1635-indivis",
+      "type": "reference",
+      "title": "Cavalieri (1635)",
+      "url": "https://geometor.github.io/ceva/bibliography/cavalieri-1635-indivis.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Cavalieri (1635) — Bonaventura Cavalieri, O.S.H., Geometria indivisibilibus continuorum nova quadam ratione promota, Bologna: Typis Clementis Ferronii, 1635.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Cavalieri (1635)",
+      "facets": {
+        "year": "1635",
+        "year_sort": 1635,
+        "year_display": "1635"
+      },
+      "bib": {
+        "citation_key": "cavalieri_1635_indivis"
+      },
+      "labels": [
+        "cite-cavalieri-1635-indivis"
+      ]
+    },
+    "bibliography/ceva-1678-dlr": {
+      "id": "bibliography/ceva-1678-dlr",
+      "docname": "bibliography/ceva-1678-dlr",
+      "type": "reference",
+      "title": "Ceva (1678)",
+      "url": "https://geometor.github.io/ceva/bibliography/ceva-1678-dlr.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Ceva (1678) — Giovanni Ceva, De lineis rectis se invicem secantibus statica constructio. Ad Serenissimum Ferdinandum Carolum Ducem Mantuæ, Montisferrati, Guastallæ, &c., Mediolani: Ex Typographia Ludovici…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Ceva (1678)",
+      "facets": {
+        "year": "1678",
+        "year_sort": 1678,
+        "year_display": "1678"
+      },
+      "bib": {
+        "citation_key": "ceva_1678_dlr"
+      },
+      "labels": [
+        "cite-ceva-1678-dlr"
+      ]
+    },
+    "bibliography/clavius-1589-euclides": {
+      "id": "bibliography/clavius-1589-euclides",
+      "docname": "bibliography/clavius-1589-euclides",
+      "type": "reference",
+      "title": "Clavius (1589)",
+      "url": "https://geometor.github.io/ceva/bibliography/clavius-1589-euclides.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Clavius (1589) — Christoph Clavius, S.J., Euclidis Elementorum Libri XV, Rome: Apud Bartholomaeum Grassium, 1589 (2nd rev. ed.).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Clavius (1589)",
+      "facets": {
+        "year": "1589",
+        "year_sort": 1589,
+        "year_display": "1589"
+      },
+      "bib": {
+        "citation_key": "clavius_1589_euclides"
+      },
+      "labels": [
+        "cite-clavius-1589-euclides"
+      ]
+    },
+    "bibliography/commandino-1565-centro": {
+      "id": "bibliography/commandino-1565-centro",
+      "docname": "bibliography/commandino-1565-centro",
+      "type": "reference",
+      "title": "Commandino (1565)",
+      "url": "https://geometor.github.io/ceva/bibliography/commandino-1565-centro.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Commandino (1565) — Federico Commandino, Liber de centro gravitatis solidorum, Bologna: Ex Officina Alexandri Benacii, 1565.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Commandino (1565)",
+      "facets": {
+        "year": "1565",
+        "year_sort": 1565,
+        "year_display": "1565"
+      },
+      "bib": {
+        "citation_key": "commandino_1565_centro"
+      },
+      "labels": [
+        "cite-commandino-1565-centro"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Stoicheia",
+      "url": "https://geometor.github.io/ceva/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Euclid — Stoicheia (Elements, ed. J. L. Heiberg / trans. T. L. Heath), Books I, V, VI, XI, XII; Digital Scriptorium geometor/euclid & geometor/elements.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Stoicheia",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/ceva/bibliography/",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Works cited and referenced inside the original treatises (through 1734).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "ceva-bibliography",
+        "bibliography"
+      ]
+    },
+    "bibliography/menelaus-sphaerica": {
+      "id": "bibliography/menelaus-sphaerica",
+      "docname": "bibliography/menelaus-sphaerica",
+      "type": "reference",
+      "title": "Sphaerica",
+      "url": "https://geometor.github.io/ceva/bibliography/menelaus-sphaerica.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Menelaus of Alexandria — Sphaerica, Book III, Lemma 1; Digital Scriptorium geometor/menelaus.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Sphaerica",
+      "facets": {
+        "author": "Menelaus of Alexandria",
+        "year": "100",
+        "year_sort": 100,
+        "year_label": "ca. 100 CE",
+        "year_display": "ca. 100 CE"
+      },
+      "bib": {
+        "citation_key": "menelaus_sphaerica"
+      },
+      "labels": [
+        "cite-menelaus-sphaerica"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Mathematicae Collectiones",
+      "url": "https://geometor.github.io/ceva/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Pappus of Alexandria — Mathematicae Collectiones (Synagoge, Books VII & VIII, trans. Federico Commandino, Pesaro: Hieronymus Concordia, 1588); Digital Scriptorium geometor/pappus.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Mathematicae Collectiones",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1588"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/ptolemy-almagest": {
+      "id": "bibliography/ptolemy-almagest",
+      "docname": "bibliography/ptolemy-almagest",
+      "type": "reference",
+      "title": "Syntaxis Mathematica",
+      "url": "https://geometor.github.io/ceva/bibliography/ptolemy-almagest.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Claudius Ptolemy — Syntaxis Mathematica (Almagest), Book I, Ch. 13; Digital Scriptorium geometor/ptolemy.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Syntaxis Mathematica",
+      "facets": {
+        "author": "Claudius Ptolemy",
+        "year": "150",
+        "year_sort": 150,
+        "year_label": "ca. 150 CE",
+        "year_display": "ca. 150 CE"
+      },
+      "bib": {
+        "citation_key": "ptolemy_almagest"
+      },
+      "labels": [
+        "cite-ptolemy-almagest"
+      ]
+    },
+    "bibliography/serenus-cylindri": {
+      "id": "bibliography/serenus-cylindri",
+      "docname": "bibliography/serenus-cylindri",
+      "type": "reference",
+      "title": "De sectione cylindri",
+      "url": "https://geometor.github.io/ceva/bibliography/serenus-cylindri.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Serenus of Antinoöpolis — De sectione cylindri (trans. Federico Commandino, Bologna: Alexander Benacius, 1566).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "De sectione cylindri",
+      "facets": {
+        "author": "Serenus of Antinoöpolis",
+        "year": "1566",
+        "year_sort": 1566,
+        "year_display": "1566"
+      },
+      "bib": {
+        "citation_key": "serenus_cylindri"
+      },
+      "labels": [
+        "cite-serenus-cylindri"
+      ]
+    },
+    "bibliography/torricelli-1644-opera": {
+      "id": "bibliography/torricelli-1644-opera",
+      "docname": "bibliography/torricelli-1644-opera",
+      "type": "reference",
+      "title": "Torricelli (1644)",
+      "url": "https://geometor.github.io/ceva/bibliography/torricelli-1644-opera.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Torricelli (1644) — Evangelista Torricelli, Opera geometrica, Florence: Typis Amatoris Massae & Laurentii de Landis, 1644.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Torricelli (1644)",
+      "facets": {
+        "year": "1644",
+        "year_sort": 1644,
+        "year_display": "1644"
+      },
+      "bib": {
+        "citation_key": "torricelli_1644_opera"
+      },
+      "labels": [
+        "cite-torricelli-1644-opera"
+      ]
+    },
+    "bibliography/valerio-1604-centro": {
+      "id": "bibliography/valerio-1604-centro",
+      "docname": "bibliography/valerio-1604-centro",
+      "type": "reference",
+      "title": "Valerio (1604)",
+      "url": "https://geometor.github.io/ceva/bibliography/valerio-1604-centro.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Valerio (1604) — Luca Valerio, De centro gravitatis solidorum libri tres, Rome: Bartholomaeus Bonfadinus, 1604.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Valerio (1604)",
+      "facets": {
+        "year": "1604",
+        "year_sort": 1604,
+        "year_display": "1604"
+      },
+      "bib": {
+        "citation_key": "valerio_1604_centro"
+      },
+      "labels": [
+        "cite-valerio-1604-centro"
+      ]
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/ceva/concordance.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following ceva.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "cite-moebius-1827-barycentr",
+        "cite-hogendijk-1995-mutaman",
+        "cite-wildberger-2005-divine"
+      ]
+    },
     "de_lineis_rectis/appendix_geometrica/colophon/index": {
       "id": "de_lineis_rectis/appendix_geometrica/colophon/index",
       "docname": "de_lineis_rectis/appendix_geometrica/colophon/index",
@@ -1807,40 +2151,6 @@
       },
       "labels": [
         "appendix-geometrica-tabulae-summary"
-      ]
-    },
-    "de_lineis_rectis/bibliography": {
-      "id": "de_lineis_rectis/bibliography",
-      "docname": "de_lineis_rectis/bibliography",
-      "type": "article",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/ceva/de_lineis_rectis/bibliography.html",
-      "kicker": "GEOMETOR • ceva",
-      "description": "Ceva (1678) — Giovanni Ceva, De lineis rectis se invicem secantibus statica constructio. Ad Serenissimum Ferdinandum Carolum Ducem Mantuæ, Montisferrati, Guastallæ, &c., Mediolani: Ex Typographia Ludovici Montiae, 1678 ([16], 104 pp., 10…",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
-      "image_alt": "Bibliography",
-      "labels": [
-        "ceva-bibliography",
-        "bibliography",
-        "cite-ceva-1678-dlr",
-        "cite-ceva-1682-opuscula",
-        "cite-ceva-1692-motus",
-        "cite-euclid-elements",
-        "cite-archimedes-equipond",
-        "cite-menelaus-sphaerica",
-        "cite-ptolemy-almagest",
-        "cite-serenus-cylindri",
-        "cite-pappus-synagoge",
-        "cite-commandino-1565-centro",
-        "cite-clavius-1589-euclides",
-        "cite-valerio-1604-centro",
-        "cite-cavalieri-1635-indivis",
-        "cite-torricelli-1644-opera",
-        "cite-borelli-1661-apollonius",
-        "cite-moebius-1827-barycentr",
-        "cite-hogendijk-1995-mutaman",
-        "cite-wildberger-2005-divine"
       ]
     },
     "de_lineis_rectis/concordance": {
@@ -7607,6 +7917,52 @@
         "source-ceva-1678-bncf"
       ]
     },
+    "sources/ceva-1682-opuscula": {
+      "id": "sources/ceva-1682-opuscula",
+      "docname": "sources/ceva-1682-opuscula",
+      "type": "source_record",
+      "title": "Ceva (1682)",
+      "url": "https://geometor.github.io/ceva/sources/ceva-1682-opuscula.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Ceva (1682) — Giovanni Ceva, Opuscula mathematica de potentiis obliquis, de pendulis, de vasis, et de fluminibus, Mediolani: Ex Typographia Ludovici Montiae, 1682. (Public Domain.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Ceva (1682)",
+      "facets": {
+        "year": "1682",
+        "year_sort": 1682,
+        "year_display": "1682"
+      },
+      "bib": {
+        "citation_key": "ceva_1682_opuscula"
+      },
+      "labels": [
+        "cite-ceva-1682-opuscula"
+      ]
+    },
+    "sources/ceva-1692-motus": {
+      "id": "sources/ceva-1692-motus",
+      "docname": "sources/ceva-1692-motus",
+      "type": "source_record",
+      "title": "Ceva (1692)",
+      "url": "https://geometor.github.io/ceva/sources/ceva-1692-motus.html",
+      "kicker": "GEOMETOR • ceva",
+      "description": "Ceva (1692) — Giovanni Ceva, Geometria motus: opusculum geometricum in gratiam aquarum excogitatum, Bononiae: Typis HH. Antonii Pisarii, 1692. (Public Domain.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
+      "image_alt": "Ceva (1692)",
+      "facets": {
+        "year": "1692",
+        "year_sort": 1692,
+        "year_display": "1692"
+      },
+      "bib": {
+        "citation_key": "ceva_1692_motus"
+      },
+      "labels": [
+        "cite-ceva-1692-motus"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -7641,6 +7997,24 @@
     "about": "about/index",
     "about-index": "about/index",
     "ceva-about": "about/index",
+    "cite-archimedes-equipond": "bibliography/archimedes-equipond",
+    "cite-borelli-1661-apollonius": "bibliography/borelli-1661-apollonius",
+    "cite-cavalieri-1635-indivis": "bibliography/cavalieri-1635-indivis",
+    "cite-ceva-1678-dlr": "bibliography/ceva-1678-dlr",
+    "cite-clavius-1589-euclides": "bibliography/clavius-1589-euclides",
+    "cite-commandino-1565-centro": "bibliography/commandino-1565-centro",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "ceva-bibliography": "bibliography/index",
+    "bibliography": "bibliography/index",
+    "cite-menelaus-sphaerica": "bibliography/menelaus-sphaerica",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-ptolemy-almagest": "bibliography/ptolemy-almagest",
+    "cite-serenus-cylindri": "bibliography/serenus-cylindri",
+    "cite-torricelli-1644-opera": "bibliography/torricelli-1644-opera",
+    "cite-valerio-1604-centro": "bibliography/valerio-1604-centro",
+    "cite-moebius-1827-barycentr": "concordance",
+    "cite-hogendijk-1995-mutaman": "concordance",
+    "cite-wildberger-2005-divine": "concordance",
     "appendix-geometrica-colophon": "de_lineis_rectis/appendix_geometrica/colophon/index",
     "appendix-geometrica-colophon-en": "de_lineis_rectis/appendix_geometrica/colophon/index",
     "appendix-geometrica-colophon-la": "de_lineis_rectis/appendix_geometrica/colophon/la",
@@ -7746,26 +8120,6 @@
     "appendix-geometrica-tabulae-la": "de_lineis_rectis/appendix_geometrica/tabulae/la",
     "appendix-geometrica-tabulae-notes": "de_lineis_rectis/appendix_geometrica/tabulae/notes",
     "appendix-geometrica-tabulae-summary": "de_lineis_rectis/appendix_geometrica/tabulae/summary",
-    "ceva-bibliography": "de_lineis_rectis/bibliography",
-    "bibliography": "de_lineis_rectis/bibliography",
-    "cite-ceva-1678-dlr": "de_lineis_rectis/bibliography",
-    "cite-ceva-1682-opuscula": "de_lineis_rectis/bibliography",
-    "cite-ceva-1692-motus": "de_lineis_rectis/bibliography",
-    "cite-euclid-elements": "de_lineis_rectis/bibliography",
-    "cite-archimedes-equipond": "de_lineis_rectis/bibliography",
-    "cite-menelaus-sphaerica": "de_lineis_rectis/bibliography",
-    "cite-ptolemy-almagest": "de_lineis_rectis/bibliography",
-    "cite-serenus-cylindri": "de_lineis_rectis/bibliography",
-    "cite-pappus-synagoge": "de_lineis_rectis/bibliography",
-    "cite-commandino-1565-centro": "de_lineis_rectis/bibliography",
-    "cite-clavius-1589-euclides": "de_lineis_rectis/bibliography",
-    "cite-valerio-1604-centro": "de_lineis_rectis/bibliography",
-    "cite-cavalieri-1635-indivis": "de_lineis_rectis/bibliography",
-    "cite-torricelli-1644-opera": "de_lineis_rectis/bibliography",
-    "cite-borelli-1661-apollonius": "de_lineis_rectis/bibliography",
-    "cite-moebius-1827-barycentr": "de_lineis_rectis/bibliography",
-    "cite-hogendijk-1995-mutaman": "de_lineis_rectis/bibliography",
-    "cite-wildberger-2005-divine": "de_lineis_rectis/bibliography",
     "ceva-concordance": "de_lineis_rectis/concordance",
     "ceva-glossary": "de_lineis_rectis/glossary",
     "term-statica-constructio": "de_lineis_rectis/glossary",
@@ -8107,6 +8461,8 @@
     "de-lineis-rectis-title-la": "de_lineis_rectis/title-la",
     "ceva-modules": "modules/index",
     "source-ceva-1678-bncf": "sources/ceva-1678-bncf",
+    "cite-ceva-1682-opuscula": "sources/ceva-1682-opuscula",
+    "cite-ceva-1692-motus": "sources/ceva-1692-motus",
     "sources": "sources/index",
     "usage": "usage/index"
   }

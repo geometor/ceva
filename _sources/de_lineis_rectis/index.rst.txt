@@ -41,7 +41,6 @@ Table of Contents
    :caption: Scholarly Apparatus
 
    concordance
-   bibliography
    people/index
    glossary
 

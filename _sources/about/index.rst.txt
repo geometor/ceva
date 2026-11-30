@@ -61,4 +61,4 @@ Scholarly Apparatus & References:
 * :doc:`De Lineis Rectis Codex </de_lineis_rectis/index>`
 * :doc:`Exact Symbolic Demonstrations </demos/index>`
 * :doc:`Biographical Register of Persons </de_lineis_rectis/people/index>`
-* :doc:`Systematic Bibliography </de_lineis_rectis/bibliography>`
+* :doc:`Systematic Bibliography </bibliography/index>`
