@@ -1,0 +1,312 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>geometor.ceva.assemble — Giovanni Ceva • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/ceva/modules/api/geometor/ceva/assemble/" />
+  <meta name="description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Ceva." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="geometor.ceva.assemble — Giovanni Ceva • GEOMETOR" />
+  <meta property="og:description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Ceva." />
+  <meta property="og:url" content="https://geometor.github.io/ceva/modules/api/geometor/ceva/assemble/" />
+  <meta property="og:image" content="https://geometor.github.io/ceva/_static/social/banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Giovanni Ceva — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="geometor.ceva.assemble — Giovanni Ceva • GEOMETOR" />
+  <meta name="twitter:description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Ceva." />
+  <meta name="twitter:image" content="https://geometor.github.io/ceva/_static/social/banner.png" />
+  <meta name="twitter:image:alt" content="Giovanni Ceva — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=74ac3328" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/ceva_codex.css?v=bd145ad9" />
+  <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../../../../index.html" title="Home">
+        <img src="../../../../../_static/logo.png" class="logo" alt="GEOMETOR ceva"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">ceva</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../../../../de_lineis_rectis/index.html"  >On Straight Lines</a>
+        </li>
+        <li>
+          <a href="../../../../../de_lineis_rectis/people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../../../de_lineis_rectis/bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../../../de_lineis_rectis/concordance.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../../../../de_lineis_rectis/glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../../../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../../../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../../../index.html">Modules</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">geometor.ceva.assemble</span>
+          </nav>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="module-geometor.ceva.assemble">
+        <span id="geometor-ceva-assemble"></span><h1>geometor.ceva.assemble<a class="headerlink" href="#module-geometor.ceva.assemble" title="Link to this heading">¶</a></h1>
+        <p>Auditable folio-to-codex assembly pipeline for GEOMETOR Ceva.</p>
+        <p>Compiles the 102 visually verified 1678 Latin folio transcriptions under
+        <code class="docutils literal notranslate"><span class="pre">resources/de_lineis_rectis/folios/</span></code> into the 71 Book Codex leaves under
+        <code class="docutils literal notranslate"><span class="pre">docsrc/de_lineis_rectis/</span></code>, synchronizes archival copperplate crops and
+        calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs, and injects live GitHub scholar-audit
+        provenance tables into every leaf’s <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p>
+        <p>Usage:</p>
+        <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">ceva</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">check</span>
+        <span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">ceva</span><span class="o">.</span><span class="n">assemble</span>
+        </pre></div>
+        </div>
+        <section class="level-2" id="attributes">
+        <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ceva.assemble.EDITION_SLUG" title="geometor.ceva.assemble.EDITION_SLUG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EDITION_SLUG</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ceva.assemble.PROVENANCE_BEGIN" title="geometor.ceva.assemble.PROVENANCE_BEGIN"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PROVENANCE_BEGIN</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ceva.assemble.PROVENANCE_END" title="geometor.ceva.assemble.PROVENANCE_END"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PROVENANCE_END</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="functions">
+        <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ceva.assemble.default_repo_root" title="geometor.ceva.assemble.default_repo_root"><code class="xref py py-obj docutils literal notranslate"><span class="pre">default_repo_root</span></code></a>() → pathlib.Path</p></td>
+        <td><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/ceva</span></code> repository.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ceva.assemble.collect_edition_folios" title="geometor.ceva.assemble.collect_edition_folios"><code class="xref py py-obj docutils literal notranslate"><span class="pre">collect_edition_folios</span></code></a>(repo_root) → dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]</p></td>
+        <td><p>Load all 102 transcribed content folios and group them by canonical unit ID.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ceva.assemble.discover_atomic_leaves" title="geometor.ceva.assemble.discover_atomic_leaves"><code class="xref py py-obj docutils literal notranslate"><span class="pre">discover_atomic_leaves</span></code></a>(repo_root) → list[str]</p></td>
+        <td><p>Return ordered list of all 71 atomic leaf unit IDs under <code class="docutils literal notranslate"><span class="pre">docsrc/de_lineis_rectis/</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ceva.assemble.inject_provenance_into_notes" title="geometor.ceva.assemble.inject_provenance_into_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inject_provenance_into_notes</span></code></a>(notes_path, folios, *, ...) → str</p></td>
+        <td><p>Insert or refresh the GitHub scholar-audit provenance table in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ceva.assemble.assemble_edition" title="geometor.ceva.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write, write_la]) → dict[str, Any]</p></td>
+        <td><p>Audit and compile all 71 atomic leaves of <em>De lineis rectis</em> (1678).</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ceva.assemble.main" title="geometor.ceva.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
+        <td><p>CLI entry point for the GEOMETOR Ceva folio-to-codex assembler.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="module-contents">
+        <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.ceva.assemble.EDITION_SLUG">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.assemble.</span></span><span class="sig-name descname"><span class="pre">EDITION_SLUG</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'de_lineis_rectis'</span></span><a class="headerlink" href="#geometor.ceva.assemble.EDITION_SLUG" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.ceva.assemble.PROVENANCE_BEGIN">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.assemble.</span></span><span class="sig-name descname"><span class="pre">PROVENANCE_BEGIN</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'..</span> <span class="pre">BEGIN_FOLIO_PROVENANCE'</span></span><a class="headerlink" href="#geometor.ceva.assemble.PROVENANCE_BEGIN" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.ceva.assemble.PROVENANCE_END">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.assemble.</span></span><span class="sig-name descname"><span class="pre">PROVENANCE_END</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'..</span> <span class="pre">END_FOLIO_PROVENANCE'</span></span><a class="headerlink" href="#geometor.ceva.assemble.PROVENANCE_END" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.assemble.default_repo_root">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.assemble.</span></span><span class="sig-name descname"><span class="pre">default_repo_root</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#geometor.ceva.assemble.default_repo_root" title="Link to this definition">¶</a></dt>
+        <dd><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/ceva</span></code> repository.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.assemble.collect_edition_folios">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.assemble.</span></span><span class="sig-name descname"><span class="pre">collect_edition_folios</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ceva.assemble.collect_edition_folios" title="Link to this definition">¶</a></dt>
+        <dd><p>Load all 102 transcribed content folios and group them by canonical unit ID.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.assemble.discover_atomic_leaves">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.assemble.</span></span><span class="sig-name descname"><span class="pre">discover_atomic_leaves</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ceva.assemble.discover_atomic_leaves" title="Link to this definition">¶</a></dt>
+        <dd><p>Return ordered list of all 71 atomic leaf unit IDs under <code class="docutils literal notranslate"><span class="pre">docsrc/de_lineis_rectis/</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.assemble.inject_provenance_into_notes">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.assemble.</span></span><span class="sig-name descname"><span class="pre">inject_provenance_into_notes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">notes_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit_rel_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.ceva.assemble.inject_provenance_into_notes" title="Link to this definition">¶</a></dt>
+        <dd><p>Insert or refresh the GitHub scholar-audit provenance table in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.assemble.assemble_edition">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_la</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ceva.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
+        <dd><p>Audit and compile all 71 atomic leaves of <em>De lineis rectis</em> (1678).</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.assemble.main">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.assemble.</span></span><span class="sig-name descname"><span class="pre">main</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">argv</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#geometor.ceva.assemble.main" title="Link to this definition">¶</a></dt>
+        <dd><p>CLI entry point for the GEOMETOR Ceva folio-to-codex assembler.</p>
+        </dd></dl>
+
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../../../../index.html">Modules</a>
+          </div>
+          <div class="book-nav-next">
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../log/26.334-034300/index.html">Auditable 102-Folio 1678 Milan Vision Pipeline & Assembly (v0.2.0)</a></li>
+        <li><a href="../../../../../log/26.316-154500/index.html">Initial Bilingual Book Codex & Symbolic Engine of Ceva’s De Lineis Rectis Statica Constructio</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../../../../tags/barycentrics.html">barycentrics</a></li>
+        <li><a href="../../../../../tags/ceva.html">ceva</a></li>
+        <li><a href="../../../../../tags/folio-audit.html">folio-audit</a></li>
+        <li><a href="../../../../../tags/indivisibles.html">indivisibles</a></li>
+        <li><a href="../../../../../tags/isotomic-conjugate.html">isotomic-conjugate</a></li>
+        <li><a href="../../../../../tags/menelaus.html">menelaus</a></li>
+        <li><a href="../../../../../tags/release.html">release</a></li>
+        <li><a href="../../../../../tags/scriptorium.html">scriptorium</a></li>
+        <li><a href="../../../../../tags/tetrahedron.html">tetrahedron</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../../../../categories/codex.html">codex</a></li>
+        <li><a href="../../../../../categories/symbolic-geometry.html">symbolic-geometry</a></li>
+        <li><a href="../../../../../categories/translation.html">translation</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../types/book_title.html">book_title</a></li>
+        <li><a href="../../../../../types/log.html">log</a></li>
+        <li><a href="../../../../../types/person.html">person</a></li>
+        <li><a href="../../../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../../../usage/index.html"  >Usage</a></li>
+        <li><a href="https://github.com/geometor/ceva" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/ceva/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 1678 Ludovico Monza (Milan) · Digital Codex & Symbolic Engine GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../../../_static/js/collection_controls.js?v=35d67a15"></script>
+  <script src="../../../../../_static/js/collection_directory.js?v=0928c9d3"></script>
+  <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

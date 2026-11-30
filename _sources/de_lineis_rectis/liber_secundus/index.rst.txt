@@ -26,32 +26,3 @@ Book II: Conic Sections, Converse of Ceva & Optical Mensuration
 
 .. collection::
    :sort: order
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes
-   lemmata_conica/index
-   prop_01/index
-   prop_02/index
-   prop_03/index
-   prop_04/index
-   prop_05/index
-   prop_06/index
-   prop_07/index
-   prop_08/index
-   prop_09/index
-   prop_10/index
-   prop_11/index
-   prop_12/index
-   prop_13/index
-   prop_14/index
-   prop_15/index
-   prop_16/index
-   prop_17/index
-   prop_18/index
-   prop_19/index
-   prop_20/index
-   prop_21/index

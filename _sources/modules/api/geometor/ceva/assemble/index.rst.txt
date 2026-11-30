@@ -1,0 +1,90 @@
+geometor.ceva.assemble
+======================
+
+.. py:module:: geometor.ceva.assemble
+
+.. autoapi-nested-parse::
+
+   Auditable folio-to-codex assembly pipeline for GEOMETOR Ceva.
+
+   Compiles the 102 visually verified 1678 Latin folio transcriptions under
+   ``resources/de_lineis_rectis/folios/`` into the 71 Book Codex leaves under
+   ``docsrc/de_lineis_rectis/``, synchronizes archival copperplate crops and
+   calibrated ``.euclid-graphic`` SVGs, and injects live GitHub scholar-audit
+   provenance tables into every leaf's ``notes.rst``.
+
+   Usage::
+
+       python -m geometor.ceva.assemble --check
+       python -m geometor.ceva.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.ceva.assemble.EDITION_SLUG
+   geometor.ceva.assemble.PROVENANCE_BEGIN
+   geometor.ceva.assemble.PROVENANCE_END
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.ceva.assemble.default_repo_root
+   geometor.ceva.assemble.collect_edition_folios
+   geometor.ceva.assemble.discover_atomic_leaves
+   geometor.ceva.assemble.inject_provenance_into_notes
+   geometor.ceva.assemble.assemble_edition
+   geometor.ceva.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'de_lineis_rectis'
+
+
+.. py:data:: PROVENANCE_BEGIN
+   :value: '.. BEGIN_FOLIO_PROVENANCE'
+
+
+.. py:data:: PROVENANCE_END
+   :value: '.. END_FOLIO_PROVENANCE'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/ceva`` repository.
+
+
+.. py:function:: collect_edition_folios(repo_root: pathlib.Path) -> dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]
+
+   Load all 102 transcribed content folios and group them by canonical unit ID.
+
+
+.. py:function:: discover_atomic_leaves(repo_root: pathlib.Path) -> list[str]
+
+   Return ordered list of all 71 atomic leaf unit IDs under ``docsrc/de_lineis_rectis/``.
+
+
+.. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
+
+   Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True, write_la: bool = True) -> dict[str, Any]
+
+   Audit and compile all 71 atomic leaves of *De lineis rectis* (1678).
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entry point for the GEOMETOR Ceva folio-to-codex assembler.
+
+

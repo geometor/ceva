@@ -28,29 +28,3 @@ The *Appendix Geometrica* (printed pp. 61–83, folios ``0078``–``0100``, foll
 
 .. collection::
    :sort: order
-
-.. toctree::
-   :hidden:
-
-   la
-   summary
-   notes
-   prop_01/index
-   prop_02/index
-   prop_03/index
-   prop_04/index
-   prop_05/index
-   prop_06/index
-   prop_07/index
-   prop_08/index
-   prop_09/index
-   prop_10/index
-   prop_11/index
-   prop_12/index
-   prop_13/index
-   prop_14/index
-   prop_15/index
-   prop_16/index
-   scholium_indivisibilia/index
-   colophon/index
-   tabulae/index
