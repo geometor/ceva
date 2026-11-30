@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <de_lineis_rectis/people/index>` — Profiles of Giovanni Ceva, Archimedes, Menelaus, Pietro Paolo Caravaggio, and August Ferdinand Möbius
-      * :doc:`Bibliography <de_lineis_rectis/bibliography>` — 1678 Milan *editio princeps* (BNCF Florence) and historical references
+      * :doc:`Bibliography </bibliography/index>` — 1678 Milan *editio princeps* (BNCF Florence) and historical references
       * :doc:`Concordance <de_lineis_rectis/concordance>` & :doc:`Glossary <de_lineis_rectis/glossary>` — Cross-corpus links to Archimedes, Menelaus, Pappus, ETC, and Wildberger
 
    .. container:: home-col
@@ -71,9 +71,10 @@ Reference & Project
 
    de_lineis_rectis/index
    de_lineis_rectis/people/index
-   de_lineis_rectis/bibliography
+   bibliography/index
    about/index
    usage/index
    demos/index
    log/index
    modules/index
+   concordance
