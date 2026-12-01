@@ -5,6 +5,7 @@
 :folio: 0098
 :folios: 0098, 0099, 0100
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Closes the treatise with Ceva's spherical-surface counterexample exposing the limits of Cavalieri's indivisibles, followed by the 20-line Errata table and Monza's Printer's Note on the plus cross.
 
 .. _appendix-geometrica-scholium-indivisibilia:
 .. _appendix-geometrica-scholium-indivisibilia-en:

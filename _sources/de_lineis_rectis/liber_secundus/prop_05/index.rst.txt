@@ -5,6 +5,7 @@
 :folio: 0057
 :folios: 0057, 0058
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Demonstrates that iterated nested Ceva triangles preserve concurrency along a shared cevian axis through repeated static weight composition.
 
 .. _liber-secundus-prop-05:
 .. _liber-secundus-prop-05-en:

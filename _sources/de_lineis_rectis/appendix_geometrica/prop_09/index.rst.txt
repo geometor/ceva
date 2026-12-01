@@ -5,6 +5,7 @@
 :folio: 0088
 :folios: 0088, 0089, 0090
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Generalizes cylindrical hoof cubature to off-center oblique sections, equating the sum of two curved cylindrical portions to an explicit combination of prisms and a pyramid.
 
 .. _appendix-geometrica-prop-09:
 .. _appendix-geometrica-prop-09-en:

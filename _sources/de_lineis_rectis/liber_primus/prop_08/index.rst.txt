@@ -5,6 +5,9 @@
 :folio: 0029
 :folios: 0029, 0030
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Derives the symmetric four-triangle area proportion in Element I by compounding static lever ratios around a common vertex angle, turning weight balance into pure area invariants.
+:card_image: de_lineis_rectis/liber_primus/prop_07/0103.g12.svg
+:media_style: vector
 
 .. _liber-primus-prop-08:
 .. _liber-primus-prop-08-en:

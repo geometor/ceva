@@ -5,6 +5,9 @@
 :folio: 0039
 :folios: 0039
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Dual pyramid theorem of Element III: establishes the complementary Euclidean solid and area proportion governing the interior cevian segment ratio.
+:card_image: de_lineis_rectis/liber_primus/prop_13/0105.g16.svg
+:media_style: vector
 
 .. _liber-primus-prop-14:
 .. _liber-primus-prop-14-en:

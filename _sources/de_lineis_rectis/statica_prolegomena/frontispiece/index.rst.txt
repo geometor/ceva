@@ -5,6 +5,7 @@
 :folio: 0010
 :folios: 0010
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Bibliographic witness of Ludovico Monza's 1678 Milan title page announcing De lineis rectis se invicem secantibus statica constructio under the patronage of Duke Ferdinando Carlo Gonzaga.
 
 .. _statica-prolegomena-frontispiece:
 .. _statica-prolegomena-frontispiece-en:

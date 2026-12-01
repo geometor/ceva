@@ -5,6 +5,7 @@
 :folio: 0066
 :folios: 0066, 0067, 0068
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Establishes concurrency for a triangle formed by three tangents to an externally touching circle or ellipse, extending Book II Proposition I to exterior tangency.
 
 .. _liber-secundus-prop-14:
 .. _liber-secundus-prop-14-en:

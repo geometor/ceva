@@ -32,4 +32,4 @@ Esto :g:`C` centrum conisectionis :g:`AB` [#f_0066_m1]_, quam contingat linea :g
 
 .. [#f_0066_m2] *Marginalis (1678, p. 49)*: 1. 3. conic.
 
-.. [#f_0066_m3] *Marginalis (1678, p. 49)*: 14. 6. Euc.
+.. [#f_0066_m3] *Marginalis (1678, p. 49)*: :ref:`14. 6. Euc. <euclid:vi.14>`

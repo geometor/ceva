@@ -5,6 +5,7 @@
 :folio: 0070
 :folios: 0070
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves an equal-rectangle relation for two circles simultaneously tangent to the same pair of intersecting straight lines.
 
 .. _liber-secundus-prop-18:
 .. _liber-secundus-prop-18-en:

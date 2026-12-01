@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Second pyramid theorem of Element IV: delivers the complementary Euclidean solid and area ratio law pairing with Proposition XVIII.
 
 .. _liber-primus-prop-19:
 .. _liber-primus-prop-19-en:

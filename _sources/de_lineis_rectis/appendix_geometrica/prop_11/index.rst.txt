@@ -5,6 +5,7 @@
 :folio: 0092
 :folios: 0092, 0093
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Computes the exact volume of a hyperbolic conoid as its asymptotic cone minus an apical cone and an inscribed cylinder, applying Apollonius Conics II.10.
 
 .. _appendix-geometrica-prop-11:
 .. _appendix-geometrica-prop-11-en:

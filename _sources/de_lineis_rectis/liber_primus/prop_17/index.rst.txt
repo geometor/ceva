@@ -5,6 +5,7 @@
 :folio: 0040
 :folios: 0040, 0041, 0042
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Resolves all ten combinatorial ratio cases of Element IV and proves in its Corollary that Elements III and IV are projectively equivalent under reflection through the concurrency center.
 
 .. _liber-primus-prop-17:
 .. _liber-primus-prop-17-en:

@@ -5,6 +5,7 @@
 :folio: 0049
 :folios: 0049, 0050
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Extends 3D static equilibrium from the tetrahedron to a quadrangular pyramid, proving that five spatial lines joining complementary vertex subsets meet at a single center.
 
 .. _liber-primus-prop-24:
 .. _liber-primus-prop-24-en:

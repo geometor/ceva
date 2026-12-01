@@ -5,6 +5,7 @@
 :folio: 0019
 :folios: 0019, 0020
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: First Element (Menelaus sector): balances three vertex weights on a triangle cut by two intersecting lines to resolve cevian segment ratios and recover Menelaus's transversal theorem.
 
 .. _liber-primus-prop-01:
 .. _liber-primus-prop-01-en:

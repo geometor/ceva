@@ -5,6 +5,7 @@
 :folio: 0084
 :folios: 0084, 0085, 0086
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves via Cavalieri's indivisibles and Apollonius Conics I.21 that a cylindrical hoof (ungula) equals exactly two-thirds of its circumscribed triangular prism.
 
 .. _appendix-geometrica-prop-07:
 .. _appendix-geometrica-prop-07-en:

@@ -5,6 +5,7 @@
 :folio: 0047
 :folios: 0047, 0048
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Bridges planar statics and solid geometry by proving spatial concurrency and coplanarity criteria for skew quadrilaterals whose sides are divided proportionally.
 
 .. _liber-primus-prop-22:
 .. _liber-primus-prop-22-en:

@@ -5,6 +5,7 @@
 :folio: 0083
 :folios: 0083
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves the generalized double lune of Hippocrates: for any right triangle, the sum of the two lunes constructed upon its legs equals the area of the right triangle.
 
 .. _appendix-geometrica-prop-05:
 .. _appendix-geometrica-prop-05-en:

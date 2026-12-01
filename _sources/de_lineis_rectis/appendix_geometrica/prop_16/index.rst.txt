@@ -5,6 +5,7 @@
 :folio: 0097
 :folios: 0097, 0098
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Combines Proposition XV with Torricelli's moment lemma to locate the exact finite center of gravity of an infinitely long hyperbolic plane region.
 
 .. _appendix-geometrica-prop-16:
 .. _appendix-geometrica-prop-16-en:
