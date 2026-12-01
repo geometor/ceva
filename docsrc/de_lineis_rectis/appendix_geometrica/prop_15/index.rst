@@ -5,6 +5,7 @@
 :folio: 0096
 :folios: 0096, 0097
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves via Torricelli's cylindrical-shell indivisibles that an infinitely extended hyperbolic solid of revolution possesses an exact finite volume equal to a right cylinder.
 
 .. _appendix-geometrica-prop-15:
 .. _appendix-geometrica-prop-15-en:

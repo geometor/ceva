@@ -5,6 +5,9 @@
 :folio: 0064
 :folios: 0064, 0065
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves that lines joining the vertices of a triangle circumscribed about a parabola to the opposite points of tangency concur at a single point, anticipating Brianchon's theorem.
+:card_image: de_lineis_rectis/liber_secundus/prop_10/0113.g50.svg
+:media_style: vector
 
 .. _liber-secundus-prop-11:
 .. _liber-secundus-prop-11-en:

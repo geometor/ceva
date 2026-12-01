@@ -5,6 +5,7 @@
 :folio: 0060
 :folios: 0060, 0061
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves an iterated cevian concurrency theorem: lines drawn from the outer vertices of a triangle to the side midpoints of any inscribed Ceva triangle concur inside the inner triangle.
 
 .. _liber-secundus-prop-07:
 .. _liber-secundus-prop-07-en:

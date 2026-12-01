@@ -5,6 +5,7 @@
 :folio: 0047
 :folios: 0047
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves in two static steps that the chord joining two cevian feet divides the third cevian in an exact weight ratio, yielding a direct static proof of the cevian harmonic division.
 
 .. _liber-primus-prop-21:
 .. _liber-primus-prop-21-en:

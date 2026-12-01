@@ -5,6 +5,7 @@
 :folio: 0039
 :folios: 0039
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Isolates the part-to-whole secant ratio along the exterior transversal of Element III by compounding Euclidean area and solid proportions.
 
 .. _liber-primus-prop-15:
 .. _liber-primus-prop-15-en:

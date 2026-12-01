@@ -29,4 +29,4 @@ factum ex rectangulo :g:`AB` in :g:`EF`, altitudine :g:`DA`, ad parallelepipedum
 
 Sint quotlibet rationes, puta septem expositae :g:`A` ad :g:`B`, :g:`C` ad :g:`D`, :g:`E` ad :g:`F`, :g:`G` ad :g:`H`, ``†`` ad :g:`I`, :g:`K` ad :g:`L`, & :g:`M` ad :g:`N`: ratio verò ex ipsis composita sit :g:`O` ad :g:`P`. Perturbato iam ordine antecedentium
 
-.. [#f_0028_m1] *Marginalis (1678, p. 11)*: Ex Federico Command. in 23. 6.
+.. [#f_0028_m1] *Marginalis (1678, p. 11)*: Ex Federico Command. in :ref:`23. 6. <euclid:vi.23>`

@@ -5,6 +5,7 @@
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Solves all ten combinatorial inverse ratio problems for Element III using Ceva's signed negative-weight calculus across interior and exterior segment divisions.
 
 .. _liber-primus-prop-12:
 .. _liber-primus-prop-12-en:

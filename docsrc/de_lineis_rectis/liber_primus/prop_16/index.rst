@@ -5,6 +5,9 @@
 :folio: 0040
 :folios: 0040
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Completes the four Euclidean area-ratio theorems for Element III by expressing the base ratio through compounded triangles and pyramids.
+:card_image: de_lineis_rectis/liber_primus/prop_15/0105.g17.svg
+:media_style: vector
 
 .. _liber-primus-prop-16:
 .. _liber-primus-prop-16-en:

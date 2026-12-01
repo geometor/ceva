@@ -5,6 +5,9 @@
 :folio: 0018
 :folios: 0018
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Book I (pp. 1–34) builds Ceva's static calculus from Archimedean lever axioms through the five planar Elements, Ceva's Theorem, signed negative weights, Caravaggio's Euclidean proofs, and 3D tetrahedral concurrency.
+:card_image: prop_02/0103.g5.svg
+:media_style: vector
 
 .. _unit-2-liber-primus-ceva-menelaus:
 .. _unit-2-liber-primus-ceva-menelaus-en:

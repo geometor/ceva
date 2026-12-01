@@ -5,6 +5,9 @@
 :folio: 0056
 :folios: 0056
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Extends Lemma I to quadrilaterals circumscribed about a circle or ellipse, proving that chords joining opposite points of contact instantiate the Fifth Element.
+:card_image: de_lineis_rectis/liber_secundus/lemmata_conica/0109.g33.svg
+:media_style: vector
 
 .. _liber-secundus-prop-02:
 .. _liber-secundus-prop-02-en:

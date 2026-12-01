@@ -5,6 +5,7 @@
 :folio: 0075
 :folios: 0075
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Determines the ratio of two parallel segments cut by a transversal solely from two local segment ratios, furnishing the geometric principle of Ceva's optical rangefinder.
 
 .. _liber-secundus-prop-20:
 .. _liber-secundus-prop-20-en:

@@ -5,6 +5,9 @@
 :folio: 0068
 :folios: 0068
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Derives the metric rectangle proportion along exterior conic tangents directly from the three-tangent concurrency proved in Proposition XIV.
+:card_image: de_lineis_rectis/liber_secundus/prop_14/0115.g56.svg
+:media_style: vector
 
 .. _liber-secundus-prop-15:
 .. _liber-secundus-prop-15-en:

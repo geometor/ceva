@@ -5,6 +5,7 @@
 :folio: 0071
 :folios: 0071, 0072, 0073, 0074
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Exhaustively resolves fifteen inverse ratio cases for two reciprocally inscribed triangles, showcasing how Ceva's five Elements compose across multi-triangle networks.
 
 .. _liber-secundus-prop-19:
 .. _liber-secundus-prop-19-en:

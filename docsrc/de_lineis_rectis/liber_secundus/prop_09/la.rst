@@ -42,7 +42,7 @@ LEMMA V.
 .. picture:: 0113.g49.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VI Fig. 49: Prop. IX Case III
 
-Si ellipsis, cuius centrum :g:`G` contingens duas :g:`BFA`, :g:`BEC` rectas lineas in :g:`EF` [#f_0063_m7]_, non tangit etiam :g:`ADC` in :g:`D`, esto linea sectionem tangens :g:`ARO`; & quia :g:`OR` ad :g:`RA` componitur ex rationibus :g:`BF` ad :g:`FA`, & :g:`OB` [:g:`OE`] ad :g:`EB`, constat punctum contactus esse in :g:`R`; itaque cum :g:`AF`, :g:`AR` tangant ellipsim, diameter :g:`AG` bifariam diuidet :g:`FR`, quae iungit contactus; sed etiam :g:`FD` secta fuit bifariam ex suppositione in :g:`N`; ergo :g:`RE` [:g:`RD`] parallela erit diametro :g:`AG`, quare etiam :g:`FL` ab ipsa diametro secabitur bifariam in centro :g:`G` (erit enim ex 2. l. 6., vt :g:`FN` ad :g:`ND`, ita :g:`FG` ad :g:`GL`;) & ideo linea :g:`GF`, hoc est :g:`GP` aequalis erit ipsi :g:`GL`, totum parti, quod est absurdum, est enim punctum :g:`L` intra ellipsim, & ideo intra lineam :g:`GP`.
+Si ellipsis, cuius centrum :g:`G` contingens duas :g:`BFA`, :g:`BEC` rectas lineas in :g:`EF` [#f_0063_m7]_, non tangit etiam :g:`ADC` in :g:`D`, esto linea sectionem tangens :g:`ARO`; & quia :g:`OR` ad :g:`RA` componitur ex rationibus :g:`BF` ad :g:`FA`, & :g:`OB` [:g:`OE`] ad :g:`EB`, constat punctum contactus esse in :g:`R`; itaque cum :g:`AF`, :g:`AR` tangant ellipsim, diameter :g:`AG` bifariam diuidet :g:`FR`, quae iungit contactus; sed etiam :g:`FD` secta fuit bifariam ex suppositione in :g:`N`; ergo :g:`RE` [:g:`RD`] parallela erit diametro :g:`AG`, quare etiam :g:`FL` ab ipsa diametro secabitur bifariam in centro :g:`G` (erit enim ex :ref:`2. l. 6. <euclid:vi.2>`, vt :g:`FN` ad :g:`ND`, ita :g:`FG` ad :g:`GL`;) & ideo linea :g:`GF`, hoc est :g:`GP` aequalis erit ipsi :g:`GL`, totum parti, quod est absurdum, est enim punctum :g:`L` intra ellipsim, & ideo intra lineam :g:`GP`.
 
 ----
 
@@ -58,7 +58,7 @@ Si ellipsis, cuius centrum :g:`G` contingens duas :g:`BFA`, :g:`BEC` rectas line
 
 .. [#f_0063_m2] *Marginalis (1678, p. 46)*: 30. secundi conic.
 
-.. [#f_0063_m3] *Marginalis (1678, p. 46)*: 2. sexti.
+.. [#f_0063_m3] *Marginalis (1678, p. 46)*: :ref:`2. sexti. <euclid:vi.2>`
 
 .. [#f_0063_m4] *Marginalis (1678, p. 46)*: 7. huius
 

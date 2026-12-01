@@ -5,6 +5,7 @@
 :folio: 0064
 :folios: 0064
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Combines Apollonius Conics III.41 with static ratio compounding to prove the squared segment proportion along three tangents to a parabola.
 
 .. _liber-secundus-prop-10:
 .. _liber-secundus-prop-10-en:

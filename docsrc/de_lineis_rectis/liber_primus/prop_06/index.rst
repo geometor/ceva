@@ -5,6 +5,7 @@
 :folio: 0024
 :folios: 0024, 0025, 0026, 0027
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Lemma III and Proposition VI solve all six combinatorial inverse ratio cases of Element I, preserving Pietro Paolo Caravaggio Jr.'s purely Euclidean parallel-line proof of Case I.
 
 .. _liber-primus-prop-06:
 .. _liber-primus-prop-06-en:

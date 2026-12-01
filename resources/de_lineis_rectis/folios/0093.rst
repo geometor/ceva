@@ -30,5 +30,5 @@ iunctis deinde lineis :g:`AC`, :g:`AD` concipiamus conum, cuius triangulum per a
 Sumatur in axe :g:`CF` quodlibet punctum :g:`O`, perque illud agatur planum basi :g:`AE` parallelum, quo plano secentur tria illa, concepta solida, sectiones autem sint circuli :g:`IN`, :g:`LH`, :g:`IP`.
 
 (in marg. *16. tertij conic.*) Quoniam, vt quadratum contingentis :g:`CB` ad id contingentis :g:`BA`, ita est rectangulum :g:`HIL` ad quadratum :g:`IA`, erit permutando quadratum :g:`BC` ad rectangulum :g:`HIL`, vt quadratum :g:`BA` ad ipsum :g:`AI`, vel, vt quadratum :g:`BC` ad ipsum :g:`IK`,
-quadratum igitur :g:`BC` ad rectangulum :g:`HIL` eandem habet rationem, quam ad quadratum :g:`IK`; & propterea quadratum :g:`IK` aequabitur rectangulo :g:`HIL`. verùm (in marg. *6. secundi.*) rectangulum :g:`HIL`, vnà cum quadrato :g:`LO` aequale est quadrato :g:`IO`;
+quadratum igitur :g:`BC` ad rectangulum :g:`HIL` eandem habet rationem, quam ad quadratum :g:`IK`; & propterea quadratum :g:`IK` aequabitur rectangulo :g:`HIL`. verùm (in marg. :ref:`6. secundi. <euclid:ii.6>`) rectangulum :g:`HIL`, vnà cum quadrato :g:`LO` aequale est quadrato :g:`IO`;
 quadratum igitur :g:`IO` aequale erit duobus quadratis :g:`LO`, :g:`IK` simul sumptis; quare etiam circulus :g:`IN`, cuius radius :g:`IO` aequalis erit duobus circulis :g:`IP`, :g:`LH`, quorum radij :g:`IL`, :g:`LO`.

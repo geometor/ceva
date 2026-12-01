@@ -5,6 +5,7 @@
 :folio: 0021
 :folios: 0021, 0022
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Third Element (exterior concurrency): resolves a triangle cut by an exterior transversal and introduces subtractive negative weights (F - A) in its landmark Scholium, anticipating barycentric coordinates.
 
 .. _liber-primus-prop-03:
 .. _liber-primus-prop-03-en:

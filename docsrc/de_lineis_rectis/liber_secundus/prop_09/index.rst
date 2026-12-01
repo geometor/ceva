@@ -5,6 +5,7 @@
 :folio: 0061
 :folios: 0061, 0062, 0063
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Constructs the unique ellipse inscribed in a given triangle touching two prescribed side points by locating the third contact via Ceva concurrency, verified by reductio Lemmas IV–V.
 
 .. _liber-secundus-prop-09:
 .. _liber-secundus-prop-09-en:
@@ -50,7 +51,7 @@ If the ellipse :g:`FED` passing through point :g:`E` does not touch line :g:`BC`
 
 **Lemma V.** (*Tab. 6, Figs. 48, 49*, p. 46)
 
-If an ellipse whose center is :g:`G`, touching two straight lines :g:`BFA` and :g:`BEC` at :g:`E` and :g:`F`, does not also touch :g:`ADC` at :g:`D`, let :g:`ARO` be the line touching the section. And because :g:`OR` to :g:`RA` is compounded of the ratios :g:`BF` to :g:`FA` and :g:`OE` to :g:`EB`, it is established that the point of contact is at :g:`R`. Therefore, since :g:`AF` and :g:`AR` touch the ellipse, the diameter :g:`AG` will bisect :g:`FR`, which joins the contacts; yet :g:`FD` was also bisected by hypothesis at :g:`N`. Therefore :g:`RD` will be parallel to diameter :g:`AG`, wherefore :g:`FL` too will be bisected by that same diameter at center :g:`G` (for by Euclid VI.2, as :g:`FN` to :g:`ND`, so :g:`FG` to :g:`GL`); and hence line :g:`GF`, that is :g:`GP`, will be equal to :g:`GL`, the whole to its part, which is absurd, since point :g:`L` lies within the ellipse and therefore within line :g:`GP`.
+If an ellipse whose center is :g:`G`, touching two straight lines :g:`BFA` and :g:`BEC` at :g:`E` and :g:`F`, does not also touch :g:`ADC` at :g:`D`, let :g:`ARO` be the line touching the section. And because :g:`OR` to :g:`RA` is compounded of the ratios :g:`BF` to :g:`FA` and :g:`OE` to :g:`EB`, it is established that the point of contact is at :g:`R`. Therefore, since :g:`AF` and :g:`AR` touch the ellipse, the diameter :g:`AG` will bisect :g:`FR`, which joins the contacts; yet :g:`FD` was also bisected by hypothesis at :g:`N`. Therefore :g:`RD` will be parallel to diameter :g:`AG`, wherefore :g:`FL` too will be bisected by that same diameter at center :g:`G` (for by :ref:`Euclid VI.2 <euclid:vi.2>`, as :g:`FN` to :g:`ND`, so :g:`FG` to :g:`GL`); and hence line :g:`GF`, that is :g:`GP`, will be equal to :g:`GL`, the whole to its part, which is absurd, since point :g:`L` lies within the ellipse and therefore within line :g:`GP`.
 
 .. toctree::
    :hidden:

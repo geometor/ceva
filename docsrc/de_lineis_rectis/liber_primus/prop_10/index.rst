@@ -5,6 +5,7 @@
 :folio: 0032
 :folios: 0032, 0033, 0034
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Resolves mixed-segment data in Element II, pairing static compounding with a second purely Euclidean proof by Caravaggio Jr. and Ceva's own parallel-line Lemma V.
 
 .. _liber-primus-prop-10:
 .. _liber-primus-prop-10-en:

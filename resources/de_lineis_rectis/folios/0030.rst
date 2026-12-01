@@ -28,5 +28,5 @@ III. Si verò essent duae datae rationes :g:`CK` ad :g:`KE`, vt 6 ad 7, & :g:`ED
 
 IV. Sint datae duae rationes :g:`AF` ad :g:`FK`, vt 21 ad 13; & :g:`EK` ad :g:`KC`, vt 10 ad 11, debemus quatuor reliquas inuenire, nempè :g:`ED` ad :g:`DA`; :g:`AB` ad :g:`BC`; :g:`EF` ad :g:`FB`, & :g:`CF` ad :g:`FD`. Quoniam in primo elemento, cuius vertex :g:`C` centrum :g:`F` sunt datae duae rationes :g:`AF` ad :g:`FK`, vt 21 ad 13; :g:`EK` ad :g:`KC`, vt 10 ad 11; dabuntur duae reli-
 
-.. [#f_0030_m1] *Marginalis (1678, p. 13)*: 23. 6.
+.. [#f_0030_m1] *Marginalis (1678, p. 13)*: :ref:`23. 6. <euclid:vi.23>`
 .. [#f_0030_m2] *Marginalis (1678, p. 13)*: tab. 1. fig. 5.

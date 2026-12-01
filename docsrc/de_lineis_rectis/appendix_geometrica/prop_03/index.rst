@@ -5,6 +5,9 @@
 :folio: 0081
 :folios: 0081, 0082
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Identifies exact 3:4 and 1:4 squared-segment ratios isolating twelfth-semicircle (15-degree) arcs to prepare the classical quadratures of Hippocrates' lunes.
+:card_image: de_lineis_rectis/appendix_geometrica/prop_02/0117.g69.svg
+:media_style: vector
 
 .. _appendix-geometrica-prop-03:
 .. _appendix-geometrica-prop-03-en:

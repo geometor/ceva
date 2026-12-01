@@ -11,4 +11,4 @@
 Proposition II: Rectilinear Quadrature of Circular Lunes — Summary
 ==================================================================
 
-*Appendix Prop. II* (pp. 63–64, `Tab. 8, Figs. 69–70`) proves rectilinear quadratures for circular lunes and mixed curvilinear figures using Euclid XII.2.
+*Appendix Prop. II* (pp. 63–64, `Tab. 8, Figs. 69–70`) proves rectilinear quadratures for circular lunes and mixed curvilinear figures using :ref:`Euclid XII.2 <euclid:xii.2>`.

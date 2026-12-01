@@ -5,6 +5,7 @@
 :folio: 0020
 :folios: 0020, 0021
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Second Element (Ceva's Theorem): groups three interior triangle vertex weights pairwise to prove that three concurrent cevians satisfy the fundamental unit product of segment ratios.
 
 .. _liber-primus-prop-02:
 .. _liber-primus-prop-02-en:

@@ -5,6 +5,7 @@
 :folio: 0050
 :folios: 0050, 0051
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves three-dimensional static concurrency of three spatial transversals inside a truncated triangular pyramid (pyramidal frustum) with proportionally divided edges.
 
 .. _liber-primus-prop-25:
 .. _liber-primus-prop-25-en:

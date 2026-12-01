@@ -5,6 +5,7 @@
 :folio: 0101
 :folios: 0101, 0102
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Records the Milanese ecclesiastical and senatorial Imprimatur approvals alongside printer Ludovico Monza's Baroque eagle-and-putto woodcut colophon (HINC MICAT INDE FERIT).
 
 .. _appendix-geometrica-colophon:
 .. _appendix-geometrica-colophon-en:

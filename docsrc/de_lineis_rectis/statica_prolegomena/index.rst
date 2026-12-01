@@ -5,6 +5,9 @@
 :folio: 0010
 :folios: 0010
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Preliminary leaves of the 1678 Milan editio princeps: BNCF Magliabechiano title page, dedicatory epistle to Duke Ferdinando Carlo Gonzaga, and Ceva's Prooemium introducing his static construction.
+:card_image: frontispiece/0010.g1.png
+:media_style: dark-plate
 
 .. _unit-1-statica-foundations:
 .. _unit-1-statica-foundations-en:

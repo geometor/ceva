@@ -5,6 +5,7 @@
 :folio: 0103
 :folios: 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124, 0125, 0126
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Archival gallery and proposition concordance of all ten folding copperplate plates (Tabulae I–X, Figs. 1–85) bound at the close of the 1678 Milan editio princeps.
 
 .. _appendix-geometrica-tabulae:
 .. _appendix-geometrica-tabulae-en:

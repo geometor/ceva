@@ -5,6 +5,7 @@
 :folio: 0055
 :folios: 0055
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves that vertex-to-contact cevians of a triangle circumscribed about a circle or ellipse concur at the generalized Gergonne point, and deduces the explicit Converse of Ceva's Theorem in its Corollary.
 
 .. _liber-secundus-prop-01:
 .. _liber-secundus-prop-01-en:

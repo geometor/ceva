@@ -5,6 +5,7 @@
 :folio: 0048
 :folios: 0048, 0049
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Crowning 3D theorem of Book I: in any arbitrarily weighted tetrahedron, the four vertex-to-face cevians and three opposite-edge bimedians (seven lines in all) concur at one spatial center of gravity.
 
 .. _liber-primus-prop-23:
 .. _liber-primus-prop-23-en:

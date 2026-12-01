@@ -5,6 +5,7 @@
 :folio: 0038
 :folios: 0038
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: First pyramid theorem of Element III: translates the static transversal ratio into a Euclidean ratio of triangular pyramids with an immediate planar area corollary.
 
 .. _liber-primus-prop-13:
 .. _liber-primus-prop-13-en:

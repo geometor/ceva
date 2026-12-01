@@ -5,6 +5,9 @@
 :folio: 0052
 :folios: 0052
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Book II (pp. 35–60) applies static construction to conic sections, proving inscribed-conic concurrency, the Converse of Ceva's Theorem, parabola tangent laws, incenter concurrency, and an optical rangefinder.
+:card_image: prop_01/0109.g38.svg
+:media_style: vector
 
 .. _unit-3-liber-secundus-polygons-solids:
 .. _unit-3-liber-secundus-polygons-solids-en:

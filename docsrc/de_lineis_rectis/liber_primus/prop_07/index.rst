@@ -5,6 +5,7 @@
 :folio: 0027
 :folios: 0027, 0028, 0029
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proposition VII converts Element I weight ratios into pyramid and area ratios via Commandino on Euclid VI.23, while Lemma IV proves permutation invariance for compound ratios citing Clavius.
 
 .. _liber-primus-prop-07:
 .. _liber-primus-prop-07-en:

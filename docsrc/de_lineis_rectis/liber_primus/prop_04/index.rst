@@ -5,6 +5,7 @@
 :folio: 0022
 :folios: 0022
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Fourth Element (crossed bowtie lines): establishes four-weight static equilibrium on three lines concurring across crossed segments and defines Ceva's algebraic addition notation using Monza's cross glyph.
 
 .. _liber-primus-prop-04:
 .. _liber-primus-prop-04-en:

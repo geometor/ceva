@@ -54,5 +54,5 @@ Sit ellipsis, vel circuli circumferentia :g:`ABC` [#f_0066_m4]_, quam contingant
 
 .. [#f_0066_m1] *Marginalis (1678, p. 49)*: tab. 6. fig. 51. & 52.
 .. [#f_0066_m2] *Marginalis (1678, p. 49)*: 1. 3. conic.
-.. [#f_0066_m3] *Marginalis (1678, p. 49)*: 14. 6. Euc.
+.. [#f_0066_m3] *Marginalis (1678, p. 49)*: :ref:`14. 6. Euc. <euclid:vi.14>`
 .. [#f_0066_m4] *Marginalis (1678, p. 49)*: tab. 6. fig. 52. & 54.

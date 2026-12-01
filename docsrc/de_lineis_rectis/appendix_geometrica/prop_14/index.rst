@@ -5,6 +5,7 @@
 :folio: 0095
 :folios: 0095, 0096
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves via Cavalieri slices and Torricelli that a parabolic conoid's center of gravity coincides with its axial triangle's centroid, dividing the axis in the exact ratio 2:1.
 
 .. _appendix-geometrica-prop-14:
 .. _appendix-geometrica-prop-14-en:
