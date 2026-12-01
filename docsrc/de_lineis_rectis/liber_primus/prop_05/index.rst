@@ -5,6 +5,7 @@
 :folio: 0023
 :folios: 0023, 0024
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Fifth Element (planar and skew quadrilaterals): proves four-vertex static balance on opposite-side joins and deduces that the four edge fulcrums of a 3D skew quadrilateral are strictly coplanar.
 
 .. _liber-primus-prop-05:
 .. _liber-primus-prop-05-en:

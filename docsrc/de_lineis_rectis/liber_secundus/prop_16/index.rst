@@ -5,6 +5,7 @@
 :folio: 0068
 :folios: 0068, 0069
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Gives a concise static proof that the three angle bisectors of any triangle concur at the Incenter, followed by Lemma VI on external and internal common tangents to two circles.
 
 .. _liber-secundus-prop-16:
 .. _liber-secundus-prop-16-en:

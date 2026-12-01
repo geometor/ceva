@@ -19,7 +19,7 @@ Bidirectional concordance mapping every landmark proposition in :person:`Giovann
      - Symbolic Verifier (``geometor.ceva``)
    * - :ref:`Lib. I, Axioms & Lemmas I–II <liber-primus-axiomata-lemmata>` (pp. 1–2; ``0018``–``0019``; `Tab. 1, Figs. 1–3`)
      - Uniqueness of :term:`centrum gravitatis <centrum-gravitatis>` & Archimedes' Lever Law (:math:`u \cdot \overline{AF} = v \cdot \overline{FB}`)
-     - ``archimedes`` *Equipond.* I.6; ``euclid`` V–VI
+     - ``archimedes`` *Equipond.* I.6; :ref:`Euclid Book V <euclid:book-v>`, :ref:`VI <euclid:book-vi>`
      - ``static_barycentrics.solve_static_barycentrics``
    * - :ref:`Lib. I, Prop. I (Elem. I) <liber-primus-prop-01>` & :ref:`Prop. VI <liber-primus-prop-06>` (pp. 2–3, 7–10; ``0019``–``0027``; `Tab. 1, Figs. 4, 10`)
      - Static :person:`Menelaus <menelaus>` sector & :person:`Caravaggio Jr.'s <caravaggio>` pure parallel-line proof (p. 10)
@@ -51,7 +51,7 @@ Bidirectional concordance mapping every landmark proposition in :person:`Giovann
      - ``polygon_tetrahedron.prove_circumscribed_polygon_lemma``
    * - :ref:`Lib. II, Props. IX–XVI <liber-secundus-prop-09>` (pp. 44–52; ``0061``–``0069``; `Tab. 5–7, Figs. 44–61`)
      - Inscribed ellipses, 3-tangent parabola concurrency & cubic area law, Incenter `Tab. 7, Fig. 57`
-     - ``apollonius`` III.41; ``euclid`` VI.3; ``etc`` :math:`X(1)`
+     - ``apollonius`` III.41; :ref:`Euclid VI.3 <euclid:vi.3>`; ``etc`` :math:`X(1)`
      - ``static_barycentrics.construct_isotomic_conjugate``
    * - :ref:`Lib. II, Props. XIX–XXI <liber-secundus-prop-21>` (pp. 54–60; ``0071``–``0077``; `Tab. 8 & 10, Figs. 63–67, 85`)
      - Reciprocally inscribed triangles & single-station optical distance rangefinder (`Fig. 85`)
@@ -59,5 +59,5 @@ Bidirectional concordance mapping every landmark proposition in :person:`Giovann
      - ``polygon_tetrahedron.construct_pentagon_ceva``
    * - :ref:`Appendix, Props. I–XVI & Scholium <appendix-geometrica-prop-04>` (pp. 61–83; ``0078``–``0100``; `Tab. 8–10, Figs. 68–84`)
      - Hippocrates' Lunes, :term:`Ungula <ungula-cylindrica>` :math:`= \frac{2}{3}` prism, :math:`5:3` & :math:`2:1` centroids, Torricelli infinite solid, :term:`Indivisibles Caution <indivisibilia-cautio>` & p. 83 Printer's Note on ``✠``
-     - ``euclid`` XII.2; ``archimedes``; ``hoenen``
+     - :ref:`Euclid XII.2 <euclid:xii.2>`; ``archimedes``; ``hoenen``
      - ``polygon_tetrahedron.verify_appendix_invariants``

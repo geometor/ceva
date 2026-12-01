@@ -5,6 +5,7 @@
 :folio: 0082
 :folios: 0082, 0083
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves the classical quadrature of Hippocrates' lune: the circular lune erected on the leg of an inscribed isosceles right triangle equals the triangle identically.
 
 .. _appendix-geometrica-prop-04:
 .. _appendix-geometrica-prop-04-en:

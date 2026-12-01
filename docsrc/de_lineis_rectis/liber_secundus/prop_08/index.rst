@@ -5,6 +5,7 @@
 :folio: 0061
 :folios: 0061
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Determines the exact segment ratio cut along a cevian by an interior chord joining two side-division points in an inscribed triangle configuration.
 
 .. _liber-secundus-prop-08:
 .. _liber-secundus-prop-08-en:

@@ -5,6 +5,7 @@
 :folio: 0052
 :folios: 0052, 0053, 0054
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Lemmas I–III establish contact-ratio invariance for polygons circumscribed about circles and ellipses via oblique cylindrical projection, citing Borelli, Serenus, and Apollonius.
 
 .. _liber-secundus-lemmata-conica:
 .. _liber-secundus-lemmata-conica-en:

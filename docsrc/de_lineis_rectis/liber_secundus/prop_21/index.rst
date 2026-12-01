@@ -5,6 +5,7 @@
 :folio: 0076
 :folios: 0076, 0077
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Concludes Book II with Ceva's single-station optical rangefinder for measuring remote distances, followed by his epilogue on 51 interlocking ratios and FINIS CONSTRUCTIONIS STATICAE.
 
 .. _liber-secundus-prop-21:
 .. _liber-secundus-prop-21-en:

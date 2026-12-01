@@ -5,6 +5,7 @@
 :folio: 0080
 :folios: 0080, 0081
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Constructs rectilinear quadratures for circular lunes and mixed curvilinear spaces using Euclid XII.2 on the ratio of circular areas to squared radii.
 
 .. _appendix-geometrica-prop-02:
 .. _appendix-geometrica-prop-02-en:

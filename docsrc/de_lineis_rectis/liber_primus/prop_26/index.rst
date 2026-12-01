@@ -5,6 +5,7 @@
 :folio: 0051
 :folios: 0051
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Concludes Book I with a 3D double-pyramid theorem proving that three spatial lines joining edge-division points concur at a single point on the extended central axis.
 
 .. _liber-primus-prop-26:
 .. _liber-primus-prop-26-en:

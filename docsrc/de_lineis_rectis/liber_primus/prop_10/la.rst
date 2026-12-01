@@ -51,18 +51,18 @@ Quoniam :g:`GA` est parallela :g:`FC`, & :g:`AC` parallela :g:`GF`, [#f_0033_m6]
 
 .. [#f_0032_m1] *Marginalis (1678, p. 15)*: tab. 1. fig. 5.
 
-.. [#f_0032_m2] *Marginalis (1678, p. 15)*: 19. 5.
+.. [#f_0032_m2] *Marginalis (1678, p. 15)*: :ref:`19. 5. <euclid:v.19>`
 
-.. [#f_0033_m1] *Marginalis (1678, p. 16)*: tab. 2. fig. 13.; 2. 6.; 11. 5.
+.. [#f_0033_m1] *Marginalis (1678, p. 16)*: tab. 2. fig. 13.; :ref:`2. 6. <euclid:vi.2>`; :ref:`11. 5. <euclid:v.11>`
 
-.. [#f_0033_m2] *Marginalis (1678, p. 16)*: 11. 5.
+.. [#f_0033_m2] *Marginalis (1678, p. 16)*: :ref:`11. 5. <euclid:v.11>`
 
-.. [#f_0033_m3] *Marginalis (1678, p. 16)*: 11. 5.
+.. [#f_0033_m3] *Marginalis (1678, p. 16)*: :ref:`11. 5. <euclid:v.11>`
 
-.. [#f_0033_m4] *Marginalis (1678, p. 16)*: 9. 5.
+.. [#f_0033_m4] *Marginalis (1678, p. 16)*: :ref:`9. 5. <euclid:v.9>`
 
 .. [#f_0033_m5] *Marginalis (1678, p. 16)*: tab. 2. fig. 14.
 
-.. [#f_0033_m6] *Marginalis (1678, p. 16)*: 34. 1.; ex lem. 5.
+.. [#f_0033_m6] *Marginalis (1678, p. 16)*: :ref:`34. 1. <euclid:i.34>`; ex lem. 5.
 
-.. [#f_0034_m1] *Marginalis (1678, p. 17)*: 22. 5.
+.. [#f_0034_m1] *Marginalis (1678, p. 17)*: :ref:`22. 5. <euclid:v.22>`

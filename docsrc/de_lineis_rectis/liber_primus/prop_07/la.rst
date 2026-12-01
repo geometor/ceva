@@ -49,6 +49,6 @@ Nam [#f_0029_m1]_ ex multiplicatione laterum ``A C E G † K M``, vel ipsorum ``
 
 .. [#f_0027_m2] *Marginalis (1678, p. 10)*: tab. 1. fig. 12
 
-.. [#f_0028_m1] *Marginalis (1678, p. 11)*: Ex Federico Command. in 23. 6.
+.. [#f_0028_m1] *Marginalis (1678, p. 11)*: Ex Federico Command. in :ref:`23. 6. <euclid:vi.23>`
 
-.. [#f_0029_m1] *Marginalis (1678, p. 12)*: Ex Clau. ad prop. 19. 8.
+.. [#f_0029_m1] *Marginalis (1678, p. 12)*: Ex Clau. ad :ref:`prop. 19. 8. <euclid:viii.19>`

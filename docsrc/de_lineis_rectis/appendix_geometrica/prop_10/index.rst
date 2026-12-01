@@ -5,6 +5,7 @@
 :folio: 0091
 :folios: 0091, 0092
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves via Cavalieri's circular slices and Apollonius Conics II.11 that a revolved hyperbolic annulus equals exactly two-thirds of its asymptotic cylinder.
 
 .. _appendix-geometrica-prop-10:
 .. _appendix-geometrica-prop-10-en:

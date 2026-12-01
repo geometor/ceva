@@ -5,6 +5,7 @@
 :folio: 0044
 :folios: 0044, 0045, 0046
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Completes the planar inventory by solving all twenty inverse ratio cases of Element V, culminating in Case XIX where Ceva uses cossic radical algebra to solve a quadratic weight equation.
 
 .. _liber-primus-prop-20:
 .. _liber-primus-prop-20-en:

@@ -5,6 +5,7 @@
 :folio: 0087
 :folios: 0087, 0088
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Applies Proposition VII to three coaxial oblique planes slicing a semicylinder, proving that the resulting cylindrical hoof volumes scale linearly with their vertex spacing.
 
 .. _appendix-geometrica-prop-08:
 .. _appendix-geometrica-prop-08-en:

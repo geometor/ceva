@@ -5,6 +5,7 @@
 :folio: 0018
 :folios: 0018, 0019
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Foundational Axioms I–II, Postulate, and Lemmas I–II establishing uniqueness of the center of gravity, associative weight composition, free weight assignment, and Archimedes' reciprocal lever law.
 
 .. _liber-primus-axiomata-lemmata:
 .. _liber-primus-axiomata-lemmata-en:

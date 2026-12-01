@@ -5,6 +5,7 @@
 :folio: 0015
 :folios: 0015, 0016, 0017
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Ceva's preface narrating how youthful attempts at circle quadrature led him to substitute Archimedean weights for straight lines, acknowledging Cavalieri, Rossetti, Caravaggio Sr., and Borelli.
 
 .. _statica-prolegomena-prooemium:
 .. _statica-prolegomena-prooemium-en:

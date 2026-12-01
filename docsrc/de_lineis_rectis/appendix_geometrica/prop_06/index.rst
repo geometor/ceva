@@ -5,6 +5,7 @@
 :folio: 0083
 :folios: 0083, 0084
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Completes the circle-quadrature group with Hippocrates' semihexagon identity, equating a regular half-hexagon to three lunes plus a scaled circular segment.
 
 .. _appendix-geometrica-prop-06:
 .. _appendix-geometrica-prop-06-en:

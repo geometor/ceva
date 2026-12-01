@@ -5,6 +5,7 @@
 :folio: 0057
 :folios: 0057
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Generalizes the proportional-division concurrency criterion of Proposition III to four-sided figures whose opposite sides are divided in matching ratios, forming Element V.
 
 .. _liber-secundus-prop-04:
 .. _liber-secundus-prop-04-en:

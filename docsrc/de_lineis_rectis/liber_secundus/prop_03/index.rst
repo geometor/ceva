@@ -5,6 +5,7 @@
 :folio: 0056
 :folios: 0056
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves the trapezoid-median concurrency theorem: a parallel chord cutting two sides of a triangle generates crossed lines intersecting directly upon the bisected-base median.
 
 .. _liber-secundus-prop-03:
 .. _liber-secundus-prop-03-en:

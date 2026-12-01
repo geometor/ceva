@@ -5,6 +5,7 @@
 :folio: 0058
 :folios: 0058, 0059, 0060
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Uses static balance on midpoint transversals and an exterior vertex ray to deduce exact parallelism between opposite chord and base segments.
 
 .. _liber-secundus-prop-06:
 .. _liber-secundus-prop-06-en:

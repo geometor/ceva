@@ -5,6 +5,9 @@
 :folio: 0030
 :folios: 0030, 0031, 0032
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Exhaustively solves all fifteen pairwise inverse ratio cases of Element II (Ceva's interior triangle), demonstrating the algorithmic completeness of the three-weight static method.
+:card_image: de_lineis_rectis/liber_primus/prop_02/0103.g5.svg
+:media_style: vector
 
 .. _liber-primus-prop-09:
 .. _liber-primus-prop-09-en:

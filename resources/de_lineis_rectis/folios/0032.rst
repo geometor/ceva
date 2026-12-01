@@ -41,4 +41,4 @@ Sit ratio :g:`DA` ad :g:`AB`, vt 2 ad 3, & :g:`DE` ad :g:`BC`, vt 5 ad 4; [#f_00
 Quoniam enim vt :g:`AD` ad :g:`DE`, ita triangulum :g:`ACD` ad triangulum :g:`DCE`, vt autem :g:`AD` ad :g:`DE`, ita est triangulum :g:`AFD` ad triangulum :g:`DFE`; [#f_0032_m2]_ ergo vt :g:`AD` ad :g:`DE`, ita erit triangulum :g:`ACF` ad triangulum :g:`FCE`. Similiter erit vt :g:`CB` ad :g:`BA`, ita triangulum :g:`EFC` ad triangulum :g:`EFA`; habet igitur triangulum :g:`AFC` ad triangulum :g:`AFE` rationem compositam ex :g:`AD` ad :g:`DE`, & :g:`CB` ad :g:`BA`; sed vt triangulum :g:`AFC` ad triangulum :g:`AFE`, ita :g:`CK` ad :g:`KE`; igitur :g:`CK` ad :g:`KE` habet rationem compo-
 
 .. [#f_0032_m1] *Marginalis (1678, p. 15)*: tab. 1. fig. 5.
-.. [#f_0032_m2] *Marginalis (1678, p. 15)*: 19. 5.
+.. [#f_0032_m2] *Marginalis (1678, p. 15)*: :ref:`19. 5. <euclid:v.19>`

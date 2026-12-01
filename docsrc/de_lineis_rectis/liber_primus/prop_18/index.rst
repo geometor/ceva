@@ -5,6 +5,7 @@
 :folio: 0043
 :folios: 0043
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: First pyramid theorem of Element IV: establishes the Euclidean solid and area proportion determining the central transversal ratio in the crossed-line configuration.
 
 .. _liber-primus-prop-18:
 .. _liber-primus-prop-18-en:

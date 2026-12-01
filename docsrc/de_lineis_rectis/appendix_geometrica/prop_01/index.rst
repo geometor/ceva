@@ -5,6 +5,7 @@
 :folio: 0078
 :folios: 0078, 0079
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Opens the Appendix Geometrica by proving an inequality relating squared legs and opposite acute angles in a right triangle, citing Ptolemy's Almagest.
 
 .. _appendix-geometrica-prop-01:
 .. _appendix-geometrica-prop-01-en:

@@ -5,6 +5,7 @@
 :folio: 0070
 :folios: 0070
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Applies Lemma VI and Proposition XVI to three circles inscribed and pairwise tangent within a triangle, proving concurrency of their contact transversals.
 
 .. _liber-secundus-prop-17:
 .. _liber-secundus-prop-17-en:

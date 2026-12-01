@@ -5,6 +5,7 @@
 :folio: 0094
 :folios: 0094, 0095
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Proves via concentric cylindrical and conical slices and Luca Valerio's center-of-gravity lemma that a solid hemisphere's centroid divides its axis in the ratio 5:3 from the vertex.
 
 .. _appendix-geometrica-prop-13:
 .. _appendix-geometrica-prop-13-en:

@@ -5,6 +5,9 @@
 :folio: 0034
 :folios: 0034, 0035
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Expresses the ratio of outer triangle sides in Element II as a compound ratio of interior sub-triangles and rectangles formed on the cevian feet.
+:card_image: de_lineis_rectis/liber_primus/prop_02/0103.g5.svg
+:media_style: vector
 
 .. _liber-primus-prop-11:
 .. _liber-primus-prop-11-en:

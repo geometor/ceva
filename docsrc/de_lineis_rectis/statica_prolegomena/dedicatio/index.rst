@@ -5,6 +5,7 @@
 :folio: 0012
 :folios: 0012, 0013, 0014
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Ceva's dedicatory epistle to Duke Ferdinando Carlo Gonzaga of Mantua, presenting his geometric discovery and anticipating his lifelong appointment as ducal mathematician.
 
 .. _statica-prolegomena-dedicatio:
 .. _statica-prolegomena-dedicatio-en:

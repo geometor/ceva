@@ -21,6 +21,6 @@ Ratio [#f_0029_m2]_ trianguli :g:`EAC` ad triangulum :g:`DAB` componitur ex rati
 
 ----
 
-.. [#f_0029_m2] *Marginalis (1678, p. 12)*: tab. 1. fig. 10. 23. 6.
+.. [#f_0029_m2] *Marginalis (1678, p. 12)*: tab. 1. fig. 10. :ref:`23. 6. <euclid:vi.23>`
 
-.. [#f_0030_m1] *Marginalis (1678, p. 13)*: 23. 6.
+.. [#f_0030_m1] *Marginalis (1678, p. 13)*: :ref:`23. 6. <euclid:vi.23>`
