@@ -8070,7 +8070,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/ceva/sources/",
       "kicker": "GEOMETOR • ceva",
-      "description_source": "empty",
+      "description": "On Straight Lines Mutually Intersecting is transcribed directly from Public Domain archival scans indexed in resources/de_lineis_rectis/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/ceva/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
