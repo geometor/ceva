@@ -34,7 +34,7 @@ from geometor.ceva.static_barycentrics import (
     verify_spread_ceva,
 )
 
-__version__ = "0.2.2"
+__version__ = "0.2.3"
 
 __all__ = [
     "CANONICAL_CENTERS",

@@ -988,5 +988,159 @@
       "kind": "blank",
       "note": "Rear pastedown endpaper"
     }
-  }
+  },
+  "collections": [
+    {
+      "path": "appendix_geometrica",
+      "meta": {
+        "layout": "book",
+        "order": "4",
+        "breadcrumb_title": "Appendix Geometrica",
+        "title": "Appendix Geometrica: Lunes, Solids, Centroids, Indivisibles & Plates",
+        "tracks": "English: index | Latin: la | Summary: summary | Notes: notes",
+        "folios": "0078",
+        "folio": "0078",
+        "excerpt": "The Appendix Geometrica (pp. 61–83) collects sixteen theorems on Hippocrates' lunes, cylindrical hooves, hyperbolic solids, and centers of gravity, closing with Ceva's critique of Cavalieri's indivisibles and ten folding plates.",
+        "card_image": "prop_07/0119.g74.svg",
+        "media_style": "vector",
+        "canonical_id": "appendix_geometrica"
+      },
+      "anchors": [
+        "unit-4-appendix-geometrica",
+        "unit-4-appendix-geometrica-en",
+        "appendix-geometrica",
+        "appendix-geometrica-en"
+      ],
+      "title": "Appendix Geometrica: Lunes, Solids, Centroids, Indivisibles & Plates",
+      "intro": "The *Appendix Geometrica* (printed pp. 61–83, folios ``0078``–``0100``, followed by the *Imprimatur* & Monza Colophon ``0101``–``0102`` and all ten folding copperplates ``0103``–``0126``) collects **16 standalone theorems** born from Ceva's youthful circle-quadrature investigations alongside a celebrated closing critique of :person:`Cavalieri's <cavalieri>` indivisibles:\n\n1. **Hippocrates's Lunes & Circle Quadratures (`Props. I–VI`, pp. 61–67)**: Right-triangle inequalities, Hippocrates's single and double lunes, and semihexagon quadrature.\n2. **Cylindrical Hooves & Hyperbolic Solids (`Props. VII–XII`, pp. 67–77)**: The cylindrical ungula (:math:`2/3` of its circumscribed triangular prism), oblique hooves, hyperbolic annulus (:math:`2/3` of asymptotic cylinder), and hyperbolic conoids.\n3. **Centers of Gravity & Infinite Solids (`Props. XIII–XVI`, pp. 77–81)**: Hemisphere centroid (:math:`5:3`, citing :person:`Luca Valerio <valerio>`), paraboloid centroid (:math:`2:1`, citing :person:`Torricelli <torricelli>`), finite volume of an infinitely extended hyperbolic solid (*Torricelli's Trumpet* analog), and centroid of an infinite hyperbolic plane.\n4. **Indivisibles Paradox, Errata, Colophon & Plates (`pp. 81–83`, folios ``0098``–``0126``)**: Ceva's sphere-surface counterexample exposing the limits of naive indivisibles, the 20-line *Errata* table with Monza's authentic **Printer's Note on ``✠``**, Ludovico Monza's colophon, and the complete gallery of all 10 folding copperplates (`Tabulae I–X`).\n\n.. picture:: /_static/figures/fig08_appendix_ungula_indivisibles.svg\n   :alt: Ceva Appendix Geometrica Hippocrates Lune Cylindrical Ungula and Hemisphere Paraboloid Centroids",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": "1",
+        "nav_title": "On Straight Lines",
+        "breadcrumb_title": "On Straight Lines",
+        "title": "On Straight Lines Mutually Intersecting",
+        "book_title": "On Straight Lines Mutually Intersecting",
+        "book_subtitle": "De lineis rectis se invicem secantibus statica constructio — Giovanni Ceva (Milan, 1678)",
+        "author": "Giovanni Ceva",
+        "year": "1678",
+        "tracks": "English: index | Latin: title-la",
+        "folio": "0010",
+        "kicker": "Editio Princeps · Milan, 1678 · 4 Units · 4 Synchronized Tracks",
+        "description": "On Straight Lines Mutually Intersecting (De lineis rectis se invicem secantibus statica constructio).",
+        "excerpt": "Giovanni Ceva's landmark 1678 Milan treatise applying Archimedean statics and the law of the lever to geometric concurrency and ratio geometry.",
+        "card_image": "de_lineis_rectis/liber_primus/prop_02/0103.g5.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "de-lineis-rectis-codex"
+      ],
+      "title": "On Straight Lines Mutually Intersecting",
+      "rubric": "*De Lineis Rectis Se Invicem Secantibus Statica Constructio* — Giovanni Ceva (Milan, 1678)",
+      "title_page_lines": [
+        "| **Author:** :person:`Giovanni Ceva <ceva>` (Milan, 1647 – Mantua, 1734)",
+        "| **First Latin Edition (Milan, 1678):** *De Lineis Rectis Se Invicem Secantibus Statica Constructio* (Ex Typographia Ludovici Montiae; BNCF Florence ``ita-bnc-mag-00001346-001``)."
+      ],
+      "separator_before_collection": false,
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   concordance\n   people/index\n   glossary\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title Pages\n\n   title-la"
+      ]
+    },
+    {
+      "path": "liber_primus",
+      "meta": {
+        "layout": "book",
+        "order": "2",
+        "breadcrumb_title": "Book I",
+        "title": "Book I: Static Elements, Ceva's Theorem & 3D Equilibrium",
+        "tracks": "English: index | Latin: la | Summary: summary | Notes: notes",
+        "folios": "0018",
+        "folio": "0018",
+        "excerpt": "Book I (pp. 1–34) builds Ceva's static calculus from Archimedean lever axioms through the five planar Elements, Ceva's Theorem, signed negative weights, Caravaggio's Euclidean proofs, and 3D tetrahedral concurrency.",
+        "card_image": "prop_02/0103.g5.svg",
+        "media_style": "vector",
+        "canonical_id": "liber_primus"
+      },
+      "anchors": [
+        "unit-2-liber-primus-ceva-menelaus",
+        "unit-2-liber-primus-ceva-menelaus-en",
+        "liber-primus",
+        "liber-primus-en"
+      ],
+      "title": "Book I: Static Elements, Ceva's Theorem & 3D Equilibrium",
+      "intro": "*Liber Primus* (printed pp. 1–34, folios ``0018``–``0051``, `Tabulae I–III, Figs. 1–31`) constructs the complete static geometry of intersecting lines from two Axioms, one Postulate, five Lemmas, and **26 Propositions**. Beginning with :person:`Archimedes's <archimedes>` Law of the Lever (:ref:`Axioms & Lemmas I–II <liber-primus-axiomata-lemmata>`), Ceva establishes his five planar *Elementa*—encompassing :person:`Menelaus's <menelaus>` sector (*Prop. I*), **Ceva's interior concurrency theorem** (*Prop. II*), **analytic negative weights** ``F - A`` (*Prop. III*), the **addition sign** ``✠`` (*Prop. IV*), and the **3D skew-quadrilateral corollary** (*Prop. V*). After recording pure Euclidean parallel-line proofs from :person:`Pietro Paolo Caravaggio Jr. <caravaggio>` (*Props. VI & X*) and exhausting all combinatorial ratio cases (*Props. VI–XXI*), Book I ascends into three dimensions to prove **seven-line concurrency in a tetrahedron** (*Prop. XXIII*) and concurrency in quadrangular pyramids, frusta, and bipyramids (*Props. XXIV–XXVI*).\n\n.. picture:: /_static/figures/fig01_statica_lever_elements.svg\n   :alt: Archimedes Law of the Lever and Ceva Elementum II Three-Weight Triangle Equilibrium\n\n.. picture:: /_static/figures/fig02_ceva_interior_exterior.svg\n   :alt: Caravaggio Parallel-Line Euclidean Proof vs Ceva Exterior Negative Weight Concurrency\n\n.. picture:: /_static/figures/fig03_menelaus_harmonic_quadrangle.svg\n   :alt: Concurrent Cevians and Menelaus Transversal Harmonic Range\n\n.. picture:: /_static/figures/fig05_spread_ceva_heronian.svg\n   :alt: Canonical Rational Triangle Centers and Spread Ceva Theorem on Heronian 13-14-15 Triangle\n\n.. picture:: /_static/figures/fig07_tetrahedron_seven_lines.svg\n   :alt: Ceva Liber Primus Prop XXIII 3D Tetrahedron Seven-Line Static Equilibrium at Center O",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_secundus",
+      "meta": {
+        "layout": "book",
+        "order": "3",
+        "breadcrumb_title": "Book II",
+        "title": "Book II: Conic Sections, Converse of Ceva & Optical Mensuration",
+        "tracks": "English: index | Latin: la | Summary: summary | Notes: notes",
+        "folios": "0052",
+        "folio": "0052",
+        "excerpt": "Book II (pp. 35–60) applies static construction to conic sections, proving inscribed-conic concurrency, the Converse of Ceva's Theorem, parabola tangent laws, incenter concurrency, and an optical rangefinder.",
+        "card_image": "prop_01/0109.g38.svg",
+        "media_style": "vector",
+        "canonical_id": "liber_secundus"
+      },
+      "anchors": [
+        "unit-3-liber-secundus-polygons-solids",
+        "unit-3-liber-secundus-polygons-solids-en",
+        "liber-secundus",
+        "liber-secundus-en"
+      ],
+      "title": "Book II: Conic Sections, Converse of Ceva & Optical Mensuration",
+      "intro": "*Liber Secundus* (printed pp. 35–60, folios ``0052``–``0077``, `Tabulae IV–VIII & X, Figs. 32–67 & 85`) extends static construction from linear polygons to **conic sections, triangle geometry, and practical instrumentation** across six Lemmas and **21 Propositions**. Opening with oblique cylindrical projection (*Lemmas I–III*, citing :person:`Borelli <borelli>`, :person:`Serenus <serenus>`, and :person:`Apollonius <apollonius>`), Ceva proves inscribed-conic concurrency (generalized Gergonne point :math:`X(7)`) and deduces the explicit **Converse of Ceva's Theorem** (*Prop. I Corollary*, p. 38). He goes on to construct ellipses inscribed in triangles (*Prop. IX*), prove Brianchon-type concurrency and a cubic area law for three tangents to a parabola (*Props. X–XII*), establish the concurrency of triangle angle bisectors at the Incenter (*Prop. XVI*, `Tab. 7, Fig. 57`), solve 15 cases of reciprocally inscribed triangles (*Prop. XIX*), and conclude *FINIS CONSTRUCTIONIS STATICAE* with his **single-station optical rangefinder** (*Prop. XXI Scholium*, `Tab. 10, Fig. 85`).\n\n.. picture:: /_static/figures/fig04_isotomic_gergonne_nagel.svg\n   :alt: Isotomic Conjugation Between Gergonne Point X(7) and Nagel Point X(8) on Heronian Triangle\n\n.. picture:: /_static/figures/fig06_pentagon_multilateral_ceva.svg\n   :alt: Multilateral Odd-Polygon Ceva Concurrency on Rational Pentagon",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "statica_prolegomena",
+      "meta": {
+        "layout": "book",
+        "order": "1",
+        "breadcrumb_title": "Prolegomena",
+        "title": "Prolegomena: Title Page, Dedication & Preface",
+        "tracks": "English: index | Latin: la | Summary: summary | Notes: notes",
+        "folios": "0010",
+        "folio": "0010",
+        "excerpt": "Preliminary leaves of the 1678 Milan editio princeps: BNCF Magliabechiano title page, dedicatory epistle to Duke Ferdinando Carlo Gonzaga, and Ceva's Prooemium introducing his static construction.",
+        "card_image": "frontispiece/0010.g1.png",
+        "media_style": "dark-plate",
+        "canonical_id": "statica_prolegomena"
+      },
+      "anchors": [
+        "unit-1-statica-foundations",
+        "unit-1-statica-foundations-en",
+        "statica-prolegomena",
+        "statica-prolegomena-en"
+      ],
+      "title": "Prolegomena: Title Page, Dedication & Preface",
+      "intro": "The preliminary leaves of :person:`Giovanni Ceva's <ceva>` *De Lineis Rectis Se Invicem Secantibus Statica Constructio* (:cite:`Milan: Ludovico Monza, 1678 <ceva:1678:dlr>`, folios ``0001``–``0017``) frame the entire treatise: the BNCF Florence Magliabechiano binding and title page dedicated to :person:`Duke Ferdinando Carlo Gonzaga <gonzaga>`, the dedicatory epistle signed by Ceva, and the *Prooemium* narrating how the substitution of Archimedean weights for straight lines (*substitutisque linearum vice ponderibus*) gave birth to his :term:`static construction <statica-constructio>`.",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ]
 }
