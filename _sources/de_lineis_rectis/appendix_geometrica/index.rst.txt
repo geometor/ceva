@@ -1,13 +1,14 @@
 :layout: book
 :order: 4
-:canonical_id: appendix_geometrica
 :breadcrumb_title: Appendix Geometrica
-:folio: 0078
-:folios: 0078
+:title: Appendix Geometrica: Lunes, Solids, Centroids, Indivisibles & Plates
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folios: 0078
+:folio: 0078
 :excerpt: The Appendix Geometrica (pp. 61–83) collects sixteen theorems on Hippocrates' lunes, cylindrical hooves, hyperbolic solids, and centers of gravity, closing with Ceva's critique of Cavalieri's indivisibles and ten folding plates.
 :card_image: prop_07/0119.g74.svg
 :media_style: vector
+:canonical_id: appendix_geometrica
 
 .. _unit-4-appendix-geometrica:
 .. _unit-4-appendix-geometrica-en:

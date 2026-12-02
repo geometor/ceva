@@ -1,13 +1,14 @@
 :layout: book
 :order: 3
-:canonical_id: liber_secundus
 :breadcrumb_title: Book II
-:folio: 0052
-:folios: 0052
+:title: Book II: Conic Sections, Converse of Ceva & Optical Mensuration
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folios: 0052
+:folio: 0052
 :excerpt: Book II (pp. 35–60) applies static construction to conic sections, proving inscribed-conic concurrency, the Converse of Ceva's Theorem, parabola tangent laws, incenter concurrency, and an optical rangefinder.
 :card_image: prop_01/0109.g38.svg
 :media_style: vector
+:canonical_id: liber_secundus
 
 .. _unit-3-liber-secundus-polygons-solids:
 .. _unit-3-liber-secundus-polygons-solids-en:

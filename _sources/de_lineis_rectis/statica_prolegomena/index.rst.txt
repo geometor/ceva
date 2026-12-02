@@ -1,13 +1,14 @@
 :layout: book
 :order: 1
-:canonical_id: statica_prolegomena
 :breadcrumb_title: Prolegomena
-:folio: 0010
-:folios: 0010
+:title: Prolegomena: Title Page, Dedication & Preface
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:folios: 0010
+:folio: 0010
 :excerpt: Preliminary leaves of the 1678 Milan editio princeps: BNCF Magliabechiano title page, dedicatory epistle to Duke Ferdinando Carlo Gonzaga, and Ceva's Prooemium introducing his static construction.
 :card_image: frontispiece/0010.g1.png
 :media_style: dark-plate
+:canonical_id: statica_prolegomena
 
 .. _unit-1-statica-foundations:
 .. _unit-1-statica-foundations-en:
