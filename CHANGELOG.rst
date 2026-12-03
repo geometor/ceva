@@ -2,6 +2,11 @@
 Changelog
 =========
 
+0.2.4 (2026-12-03)
+------------------
+
+- **Right Margin Rail Marginalia Pilot (``publish v0.13.0``)**: Migrated all **11** 1678 printed marginalia in *De lineis rectis* Book II, Prop. IX & Lemmas IV–V (``resources/de_lineis_rectis/folios/0062.rst``–``0063.rst``) from bottom footnotes to native ``:margin:`` sidenotes (including live InterSphinx cross-reference ``2. sexti. <euclid:vi.2>``), deterministically reassembled ``docsrc/de_lineis_rectis/liber_secundus/prop_09/la.rst``, and verified zero Sphinx warnings.
+
 0.2.3 (2026-12-01)
 ------------------
 
