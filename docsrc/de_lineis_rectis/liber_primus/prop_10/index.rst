@@ -1,7 +1,8 @@
 :layout: book
 :order: 11
 :canonical_id: liber_primus_prop_10
-:breadcrumb_title: Prop. X & Lemma V
+:title: Proposition X — Problem VIII and Lemma V
+:breadcrumb_title: Prop. X
 :folio: 0032
 :folios: 0032, 0033, 0034
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-10:
 .. _liber-primus-prop-10-en:
 
-Proposition X & Lemma V: Third Perimeter Ratio (Caravaggio Proof)
-=================================================================
+Proposition X — Problem VIII and Lemma V
+========================================
 
 .. picture:: 0105.g13.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 13: Prop. X

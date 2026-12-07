@@ -1,7 +1,8 @@
 :layout: book
 :order: 13
 :canonical_id: liber_secundus_prop_12
-:breadcrumb_title: Prop. XII (Cubic Ratio) (Latine)
+:title: Propositio XII · Theorema XI
+:breadcrumb_title: Prop. XII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0065
 :folios: 0065, 0066

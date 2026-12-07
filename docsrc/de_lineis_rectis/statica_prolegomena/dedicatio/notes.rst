@@ -1,15 +1,18 @@
 :layout: book
 :order: 2
 :canonical_id: statica_prolegomena_dedicatio
+:title: Dedication · Notes
 :breadcrumb_title: Dedication (Notes)
 :folio: 0012
-:folios: 0012
+:folios: 0012, 0013, 0014
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _statica-prolegomena-dedicatio-notes:
 
-Dedication to Duke Ferdinando Carlo — Notes
-===========================================
+Dedication · Notes
+==================
+
+.. rubric:: Dedicatory Epistle to Duke Ferdinando Carlo Gonzaga
 
 **Typographical & Historical Notes**:
 
@@ -21,32 +24,8 @@ Dedication to Duke Ferdinando Carlo — Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0012``
-     - [ded. 1]
-     - ✠ 2
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0012.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0012.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0012.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0012.json>`_
-   * - ``0013``
-     - [ded. 2]
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0013.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0013.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0013.notes.rst>`_
-   * - ``0014``
-     - [ded. 3]
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0014.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0014.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0014.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_lineis_rectis/statica_prolegomena/dedicatio <https://github.com/geometor/ceva/blob/main/docsrc/de_lineis_rectis/statica_prolegomena/dedicatio>`_.
+   **Archival Provenance:** Folios ``0012``–``0014`` (pp. [ded. 1]–[ded. 3]) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ceva/tree/main/resources/de_lineis_rectis/folios>`_ · `Edit this unit <https://github.com/geometor/ceva/tree/main/docsrc/de_lineis_rectis/statica_prolegomena/dedicatio>`_.
 
 .. END_FOLIO_PROVENANCE

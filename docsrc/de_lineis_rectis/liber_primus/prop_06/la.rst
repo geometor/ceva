@@ -1,15 +1,16 @@
 :layout: book
 :order: 7
 :canonical_id: liber_primus_prop_06
-:breadcrumb_title: Prop. VI & Lemma III (Latine)
+:title: Lemma III et Propositio VI · Problema VI
+:breadcrumb_title: Prop. VI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0024
 :folios: 0024, 0025, 0026, 0027
 
 .. _liber-primus-prop-06-la:
 
-Lemma III & Propositio VI · Problema VI
-=======================================
+Lemma III et Propositio VI · Problema VI
+========================================
 
 .. rst-class:: latin-source
 

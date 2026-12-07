@@ -1,6 +1,7 @@
 :layout: book
 :order: 18
 :canonical_id: liber_primus_prop_17
+:title: Proposition XVII — Problem X
 :breadcrumb_title: Prop. XVII
 :folio: 0040
 :folios: 0040, 0041, 0042
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-17:
 .. _liber-primus-prop-17-en:
 
-Proposition XVII: Ten Cases of Element IV & Folding Equivalence
-===============================================================
+Proposition XVII — Problem X
+============================
 
 .. picture:: 0105.g18.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 18: Prop. XVII

@@ -1,15 +1,18 @@
 :layout: book
 :order: 10
 :canonical_id: appendix_geometrica_prop_10
-:breadcrumb_title: App. Prop. X (Annulus) (Notes)
+:title: Proposition X — Theorem X · Notes
+:breadcrumb_title: Prop. X (Notes)
 :folio: 0091
-:folios: 0091
+:folios: 0091, 0092
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-10-notes:
 
-Proposition X: Hyperbolic Annulus as Two-Thirds of Asymptotic Cylinder — Notes
-==============================================================================
+Proposition X — Theorem X · Notes
+=================================
+
+.. rubric:: Hyperbolic Annulus as Two-Thirds of Asymptotic Cylinder
 
 **Archival & Errata Notes**:
 
@@ -20,28 +23,8 @@ Proposition X: Hyperbolic Annulus as Two-Thirds of Asymptotic Cylinder — Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0091``
-     - 74
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0091.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0091.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0091.notes.rst>`_
-   * - ``0092``
-     - 75
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0092.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0092.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0092.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_lineis_rectis/appendix_geometrica/prop_10 <https://github.com/geometor/ceva/blob/main/docsrc/de_lineis_rectis/appendix_geometrica/prop_10>`_.
+   **Archival Provenance:** Folios ``0091``–``0092`` (pp. 74–75) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ceva/tree/main/resources/de_lineis_rectis/folios>`_ · `Edit this unit <https://github.com/geometor/ceva/tree/main/docsrc/de_lineis_rectis/appendix_geometrica/prop_10>`_.
 
 .. END_FOLIO_PROVENANCE

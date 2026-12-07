@@ -1,15 +1,16 @@
 :layout: book
 :order: 13
 :canonical_id: appendix_geometrica_prop_13
-:breadcrumb_title: App. Prop. XIII (Hemisphere 5:3) (Latine)
+:title: Propositio XIII · Theorema XIII
+:breadcrumb_title: Prop. XIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0094
 :folios: 0094, 0095
 
 .. _appendix-geometrica-prop-13-la:
 
-Propositio XIII · Theorema XIII (Centrum Grauitatis Hemisphaerij)
-=================================================================
+Propositio XIII · Theorema XIII
+===============================
 
 .. rst-class:: latin-source
 

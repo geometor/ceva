@@ -1,6 +1,7 @@
 :layout: book
 :order: 16
 :canonical_id: liber_primus_prop_15
+:title: Proposition XV — Theorem VI
 :breadcrumb_title: Prop. XV
 :folio: 0039
 :folios: 0039
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-15:
 .. _liber-primus-prop-15-en:
 
-Proposition XV: Secant Segment Ratio in Element III
-===================================================
+Proposition XV — Theorem VI
+===========================
 
 .. picture:: 0105.g17.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 17: Prop. XV

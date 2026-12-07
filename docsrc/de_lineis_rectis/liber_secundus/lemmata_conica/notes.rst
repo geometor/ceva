@@ -1,15 +1,18 @@
 :layout: book
 :order: 1
 :canonical_id: liber_secundus_lemmata_conica
-:breadcrumb_title: Lemmas I–III (Conics) (Notes)
+:title: Lemmas I–III · Notes
+:breadcrumb_title: Lemmas I–III (Notes)
 :folio: 0052
-:folios: 0052
+:folios: 0052, 0053, 0054
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-secundus-lemmata-conica-notes:
 
-Lemmas I–III: Polygons Circumscribed About Circles and Ellipses — Notes
-=======================================================================
+Lemmas I–III · Notes
+====================
+
+.. rubric:: Polygons Circumscribed About Circles and Ellipses
 
 **Archival & Symbolic Notes**:
 
@@ -21,32 +24,8 @@ Lemmas I–III: Polygons Circumscribed About Circles and Ellipses — Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0052``
-     - 35
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0052.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0052.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0052.notes.rst>`_
-   * - ``0053``
-     - 36
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0053.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0053.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0053.notes.rst>`_
-   * - ``0054``
-     - 37
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0054.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0054.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0054.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_lineis_rectis/liber_secundus/lemmata_conica <https://github.com/geometor/ceva/blob/main/docsrc/de_lineis_rectis/liber_secundus/lemmata_conica>`_.
+   **Archival Provenance:** Folios ``0052``–``0054`` (pp. 35–37) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ceva/tree/main/resources/de_lineis_rectis/folios>`_ · `Edit this unit <https://github.com/geometor/ceva/tree/main/docsrc/de_lineis_rectis/liber_secundus/lemmata_conica>`_.
 
 .. END_FOLIO_PROVENANCE

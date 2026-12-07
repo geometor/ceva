@@ -1,7 +1,8 @@
 :layout: book
 :order: 13
 :canonical_id: appendix_geometrica_prop_13
-:breadcrumb_title: App. Prop. XIII (Hemisphere 5:3)
+:title: Proposition XIII — Theorem XIII
+:breadcrumb_title: Prop. XIII
 :folio: 0094
 :folios: 0094, 0095
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-13:
 .. _appendix-geometrica-prop-13-en:
 
-Proposition XIII: Center of Gravity of a Hemisphere (5:3)
-=========================================================
+Proposition XIII — Theorem XIII
+===============================
 
 .. picture:: 0121.g80.svg
    :alt: Calibrated interactive SVG of Hemisphere 5:3 Center of Gravity (Tab. X Fig. 80)

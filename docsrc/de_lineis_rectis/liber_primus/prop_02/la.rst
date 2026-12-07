@@ -1,7 +1,8 @@
 :layout: book
 :order: 3
 :canonical_id: liber_primus_prop_02
-:breadcrumb_title: Prop. II (Elem. II) (Latine)
+:title: Propositio II · Problema II · Elementum II
+:breadcrumb_title: Prop. II
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0020
 :folios: 0020, 0021

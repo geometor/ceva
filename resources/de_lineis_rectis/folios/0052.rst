@@ -8,14 +8,10 @@
 :kind: body
 :status: ok
 
-STATICÆ CONSTRUCTIONIS
-======================
-
-LIBER SECVNDVS.
----------------
+**STATICÆ CONSTRVCTIONIS LIBER SECVNDVS.**
 
 LEMMA I.
-~~~~~~~~
+--------
 
 .. picture:: 0109.g32.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IV Fig. 32: Inscribed Conic in Triangle

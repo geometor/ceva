@@ -1,6 +1,7 @@
 :layout: book
 :order: 16
 :canonical_id: liber_secundus_prop_15
+:title: Proposition XV — Theorem XIII · Notes
 :breadcrumb_title: Prop. XV (Notes)
 :folio: 0068
 :folios: 0068
@@ -8,8 +9,10 @@
 
 .. _liber-secundus-prop-15-notes:
 
-Proposition XV: Rectangle Ratio Along Conic Tangents — Notes
-============================================================
+Proposition XV — Theorem XIII · Notes
+=====================================
+
+.. rubric:: Rectangle Ratio Along Conic Tangents
 
 **Archival Notes**:
 
@@ -19,24 +22,8 @@ Proposition XV: Rectangle Ratio Along Conic Tangents — Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0068``
-     - 51
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0068.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0068.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0068.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_lineis_rectis/liber_secundus/prop_15 <https://github.com/geometor/ceva/blob/main/docsrc/de_lineis_rectis/liber_secundus/prop_15>`_.
+   **Archival Provenance:** Folio ``0068`` (p. 51) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ceva/tree/main/resources/de_lineis_rectis/folios>`_ · `Edit this unit <https://github.com/geometor/ceva/tree/main/docsrc/de_lineis_rectis/liber_secundus/prop_15>`_.
 
 .. END_FOLIO_PROVENANCE

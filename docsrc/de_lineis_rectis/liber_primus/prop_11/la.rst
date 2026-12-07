@@ -1,7 +1,8 @@
 :layout: book
 :order: 12
 :canonical_id: liber_primus_prop_11
-:breadcrumb_title: Prop. XI (Latine)
+:title: Propositio XI · Theorema III
+:breadcrumb_title: Prop. XI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0034
 :folios: 0034, 0035

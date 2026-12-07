@@ -1,7 +1,8 @@
 :layout: book
 :order: 12
 :canonical_id: liber_secundus_prop_11
-:breadcrumb_title: Prop. XI (Parabola Concurrency) (Latine)
+:title: Propositio XI · Theorema X
+:breadcrumb_title: Prop. XI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0064
 :folios: 0064, 0065

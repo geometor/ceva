@@ -1,7 +1,8 @@
 :layout: book
 :order: 17
 :canonical_id: appendix_geometrica_scholium_indivisibilia
-:breadcrumb_title: Scholium & Errata
+:title: Scholium and Errata
+:breadcrumb_title: Scholium and Errata
 :folio: 0098
 :folios: 0098, 0099, 0100
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-scholium-indivisibilia:
 .. _appendix-geometrica-scholium-indivisibilia-en:
 
-Closing Scholium on Indivisibles, Errata & Printer's Note on ✠
-==============================================================
+Scholium and Errata
+===================
 
 .. picture:: 0121.g84.svg
    :alt: Calibrated interactive SVG of Ceva's Sphere Surface Indivisibles Counterexample (Tab. X Fig. 84)

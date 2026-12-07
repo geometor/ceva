@@ -1,15 +1,16 @@
 :layout: book
 :order: 18
 :canonical_id: appendix_geometrica_colophon
-:breadcrumb_title: Imprimatur & Colophon (Latine)
+:title: Imprimatur et Colophon
+:breadcrumb_title: Imprimatur et Colophon
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0101
 :folios: 0101, 0102
 
 .. _appendix-geometrica-colophon-la:
 
-Imprimatur & Colophon Ludouici Montiae
-======================================
+Imprimatur et Colophon
+======================
 
 .. rst-class:: latin-source
 

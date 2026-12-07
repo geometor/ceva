@@ -9,17 +9,9 @@
 Sources
 =======
 
-.. rubric:: Primary Witnesses, Semantic Assembly & Graphics Provenance
+.. rubric:: Primary Archival Witnesses & Critical Editions
 
-*On Straight Lines Mutually Intersecting* is transcribed directly from Public Domain archival scans indexed in ``resources/de_lineis_rectis/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/de_lineis_rectis/`` compile into synchronized reading tracks (EN · LA · Summary · Notes) with bottom-bar folio links and GitHub provenance tables.
-* **Vectors & Archival Plates** — Geometric diagrams are calibrated as interactive ``.euclid-graphic`` SVGs linked to prose via inline bindings, while historical engravings and plates are preserved as dark-mode archival plates.
-
-.. include:: _stats.rst.inc
+*On Straight Lines Mutually Intersecting* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------

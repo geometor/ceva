@@ -1,7 +1,8 @@
 :layout: book
 :order: 19
 :canonical_id: appendix_geometrica_tabulae
-:breadcrumb_title: Tabulae I–X (Plates)
+:title: Plates I–X
+:breadcrumb_title: Plates I–X
 :folio: 0103
 :folios: 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124, 0125, 0126
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-tabulae:
 .. _appendix-geometrica-tabulae-en:
 
-Ten Folding Copperplate Plates (Tabulae I–X, Figs. 1–85)
-========================================================
+Plates I–X
+==========
 
 .. picture:: 0103.g0.png
    :alt: 1678 folding copperplate Tabula I (Figs. 1–12): Liber Primus Axioms, Elements I–V & Caravaggio

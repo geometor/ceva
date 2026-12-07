@@ -1,7 +1,8 @@
 :layout: book
 :order: 19
 :canonical_id: liber_secundus_prop_18
-:breadcrumb_title: Prop. XVIII (Latine)
+:title: Propositio XVIII · Theorema XVI
+:breadcrumb_title: Prop. XVIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0070
 :folios: 0070

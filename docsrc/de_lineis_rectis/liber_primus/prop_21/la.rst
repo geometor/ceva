@@ -1,7 +1,8 @@
 :layout: book
 :order: 22
 :canonical_id: liber_primus_prop_21
-:breadcrumb_title: Prop. XXI (Latine)
+:title: Propositio XXI · Theorema X
+:breadcrumb_title: Prop. XXI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0047
 :folios: 0047

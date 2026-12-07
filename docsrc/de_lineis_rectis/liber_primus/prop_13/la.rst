@@ -1,7 +1,8 @@
 :layout: book
 :order: 14
 :canonical_id: liber_primus_prop_13
-:breadcrumb_title: Prop. XIII (Latine)
+:title: Propositio XIII · Theorema IV
+:breadcrumb_title: Prop. XIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0038
 :folios: 0038

@@ -1,7 +1,8 @@
 :layout: book
 :order: 2
 :canonical_id: appendix_geometrica_prop_02
-:breadcrumb_title: App. Prop. II
+:title: Proposition II — Theorem II
+:breadcrumb_title: Prop. II
 :folio: 0080
 :folios: 0080, 0081
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-02:
 .. _appendix-geometrica-prop-02-en:
 
-Proposition II: Rectilinear Quadrature of Circular Lunes
-========================================================
+Proposition II — Theorem II
+===========================
 
 .. picture:: 0117.g69.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 69: Appendix Prop. II Case I

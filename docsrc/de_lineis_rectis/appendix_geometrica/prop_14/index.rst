@@ -1,7 +1,8 @@
 :layout: book
 :order: 14
 :canonical_id: appendix_geometrica_prop_14
-:breadcrumb_title: App. Prop. XIV (Paraboloid 2:1)
+:title: Proposition XIV — Theorem XIV
+:breadcrumb_title: Prop. XIV
 :folio: 0095
 :folios: 0095, 0096
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-14:
 .. _appendix-geometrica-prop-14-en:
 
-Proposition XIV: Center of Gravity of a Parabolic Conoid (2:1)
-==============================================================
+Proposition XIV — Theorem XIV
+=============================
 
 .. picture:: 0121.g81.svg
    :alt: Calibrated interactive SVG of Parabolic Conoid 2:1 Center of Gravity (Tab. X Fig. 81)

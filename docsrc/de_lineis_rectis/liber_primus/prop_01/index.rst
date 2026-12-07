@@ -1,7 +1,8 @@
 :layout: book
 :order: 2
 :canonical_id: liber_primus_prop_01
-:breadcrumb_title: Prop. I (Elem. I)
+:title: Proposition I — Problem I, Element I
+:breadcrumb_title: Prop. I
 :folio: 0019
 :folios: 0019, 0020
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-01:
 .. _liber-primus-prop-01-en:
 
-Proposition I: First Element (Menelaus Transversal)
-===================================================
+Proposition I — Problem I, Element I
+====================================
 
 .. picture:: 0103.g4.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. I Elementum I (Tab. I Fig. 4)

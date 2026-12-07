@@ -1,15 +1,16 @@
 :layout: book
 :order: 15
 :canonical_id: appendix_geometrica_prop_15
-:breadcrumb_title: App. Prop. XV (Infinite Solid) (Latine)
+:title: Propositio XV · Theorema XV
+:breadcrumb_title: Prop. XV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0096
 :folios: 0096, 0097
 
 .. _appendix-geometrica-prop-15-la:
 
-Propositio XV · Theorema XV (Solidum Hyperbolicum Infinite Latum)
-=================================================================
+Propositio XV · Theorema XV
+===========================
 
 .. rst-class:: latin-source
 

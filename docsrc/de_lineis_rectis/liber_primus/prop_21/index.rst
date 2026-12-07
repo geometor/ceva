@@ -1,6 +1,7 @@
 :layout: book
 :order: 22
 :canonical_id: liber_primus_prop_21
+:title: Proposition XXI — Theorem X
 :breadcrumb_title: Prop. XXI
 :folio: 0047
 :folios: 0047
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-21:
 .. _liber-primus-prop-21-en:
 
-Proposition XXI: Ratio Along an Interior Cevian Cut by a Chord
-==============================================================
+Proposition XXI — Theorem X
+===========================
 
 .. picture:: 0105.g24.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. XXI (Tab. II Fig. 24)

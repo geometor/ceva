@@ -1,7 +1,8 @@
 :layout: book
 :order: 13
 :canonical_id: liber_primus_prop_12
-:breadcrumb_title: Prop. XII (Latine)
+:title: Propositio XII · Problema IX
+:breadcrumb_title: Prop. XII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038

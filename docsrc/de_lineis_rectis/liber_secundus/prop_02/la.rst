@@ -1,7 +1,8 @@
 :layout: book
 :order: 3
 :canonical_id: liber_secundus_prop_02
-:breadcrumb_title: Prop. II (Latine)
+:title: Propositio II · Theorema II
+:breadcrumb_title: Prop. II
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0056
 :folios: 0056

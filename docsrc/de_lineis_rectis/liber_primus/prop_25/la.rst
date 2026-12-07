@@ -1,7 +1,8 @@
 :layout: book
 :order: 26
 :canonical_id: liber_primus_prop_25
-:breadcrumb_title: Prop. XXV (Latine)
+:title: Propositio XXV · Theorema XIV
+:breadcrumb_title: Prop. XXV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0050
 :folios: 0050, 0051

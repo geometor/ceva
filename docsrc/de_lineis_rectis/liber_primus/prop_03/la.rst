@@ -1,7 +1,8 @@
 :layout: book
 :order: 4
 :canonical_id: liber_primus_prop_03
-:breadcrumb_title: Prop. III (Elem. III) (Latine)
+:title: Propositio III · Problema III · Elementum III
+:breadcrumb_title: Prop. III
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0021
 :folios: 0021, 0022

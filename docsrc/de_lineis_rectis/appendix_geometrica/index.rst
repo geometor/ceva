@@ -1,7 +1,7 @@
 :layout: book
 :order: 4
-:breadcrumb_title: Appendix Geometrica
-:title: Appendix Geometrica: Lunes, Solids, Centroids, Indivisibles & Plates
+:breadcrumb_title: Geometric Appendix
+:title: Geometric Appendix
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folios: 0078
 :folio: 0078
@@ -15,8 +15,8 @@
 .. _appendix-geometrica:
 .. _appendix-geometrica-en:
 
-Appendix Geometrica: Lunes, Solids, Centroids, Indivisibles & Plates
-====================================================================
+Geometric Appendix
+==================
 
 The *Appendix Geometrica* (printed pp. 61–83, folios ``0078``–``0100``, followed by the *Imprimatur* & Monza Colophon ``0101``–``0102`` and all ten folding copperplates ``0103``–``0126``) collects **16 standalone theorems** born from Ceva's youthful circle-quadrature investigations alongside a celebrated closing critique of :person:`Cavalieri's <cavalieri>` indivisibles:
 

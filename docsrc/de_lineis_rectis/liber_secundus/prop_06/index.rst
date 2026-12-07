@@ -1,6 +1,7 @@
 :layout: book
 :order: 7
 :canonical_id: liber_secundus_prop_06
+:title: Proposition VI — Theorem VI
 :breadcrumb_title: Prop. VI
 :folio: 0058
 :folios: 0058, 0059, 0060
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-06:
 .. _liber-secundus-prop-06-en:
 
-Proposition VI: Parallelism via Midpoints and Exterior Vertex Line
-==================================================================
+Proposition VI — Theorem VI
+===========================
 
 .. picture:: 0111.g42.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 42: Prop. VI

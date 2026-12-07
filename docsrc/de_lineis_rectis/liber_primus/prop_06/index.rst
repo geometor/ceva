@@ -1,7 +1,8 @@
 :layout: book
 :order: 7
 :canonical_id: liber_primus_prop_06
-:breadcrumb_title: Prop. VI & Lemma III
+:title: Lemma III and Proposition VI — Problem VI
+:breadcrumb_title: Prop. VI
 :folio: 0024
 :folios: 0024, 0025, 0026, 0027
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-06:
 .. _liber-primus-prop-06-en:
 
-Lemma III & Proposition VI: Six Cases of Element I (Caravaggio Proof)
-=====================================================================
+Lemma III and Proposition VI — Problem VI
+=========================================
 
 .. picture:: 0103.g10.svg
    :alt: Calibrated interactive SVG of Caravaggio Jr. pure geometric parallel-line proof (Tab. I Fig. 10)

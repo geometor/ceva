@@ -1,6 +1,7 @@
 :type: book_title
 :layout: book
 :title: De lineis rectis se invicem secantibus statica constructio
+:breadcrumb_title: De lineis rectis
 :book_title: De lineis rectis se invicem secantibus statica constructio
 :book_subtitle: Ioannes Ceva (Mediolani, MDCLXXVIII)
 :author: Ioannes Ceva
@@ -29,23 +30,23 @@ De lineis rectis se invicem secantibus statica constructio
 Conspectus Totius Operis
 ------------------------
 
-Statica Prolegomena · Titulus, Dedicatio et Prooemium
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Prolegomena
+~~~~~~~~~~~
 
 :ref:`Latin <unit-1-statica-foundations-la>` · :ref:`English <unit-1-statica-foundations-en>`
 
-Liber Primus · Axiomata, Elementa Quinque et Statica Solidorum (pp. 1–34)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Liber Primus
+~~~~~~~~~~~~
 
 :ref:`Latin <unit-2-liber-primus-ceva-menelaus-la>` · :ref:`English <unit-2-liber-primus-ceva-menelaus-en>`
 
-Liber Secundus · Sectiones Conicae, Conuersa Ceuae et Instrumentum (pp. 35–60)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Liber Secundus
+~~~~~~~~~~~~~~
 
 :ref:`Latin <unit-3-liber-secundus-polygons-solids-la>` · :ref:`English <unit-3-liber-secundus-polygons-solids-en>`
 
-Appendix Geometrica · Menisci, Solida, Centra Grauitatis, Errata et Tabulae (pp. 61–83)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Appendix Geometrica
+~~~~~~~~~~~~~~~~~~~
 
 :ref:`Latin <unit-4-appendix-geometrica-la>` · :ref:`English <unit-4-appendix-geometrica-en>`
 

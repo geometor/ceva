@@ -1,7 +1,8 @@
 :layout: book
 :order: 11
 :canonical_id: appendix_geometrica_prop_11
-:breadcrumb_title: App. Prop. XI
+:title: Proposition XI — Theorem XI
+:breadcrumb_title: Prop. XI
 :folio: 0092
 :folios: 0092, 0093
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-11:
 .. _appendix-geometrica-prop-11-en:
 
-Proposition XI: Volume of a Hyperbolic Conoid
-=============================================
+Proposition XI — Theorem XI
+===========================
 
 .. picture:: 0121.g78.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 78: Appendix Prop. XI

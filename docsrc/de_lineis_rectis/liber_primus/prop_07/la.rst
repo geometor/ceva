@@ -1,15 +1,16 @@
 :layout: book
 :order: 8
 :canonical_id: liber_primus_prop_07
-:breadcrumb_title: Prop. VII & Lemma IV (Latine)
+:title: Propositio VII · Theorema I et Lemma IV
+:breadcrumb_title: Prop. VII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0027
 :folios: 0027, 0028, 0029
 
 .. _liber-primus-prop-07-la:
 
-Propositio VII · Theorema I & Lemma IV
-======================================
+Propositio VII · Theorema I et Lemma IV
+=======================================
 
 .. rst-class:: latin-source
 

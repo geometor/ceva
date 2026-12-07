@@ -1,7 +1,8 @@
 :layout: book
 :order: 12
 :canonical_id: appendix_geometrica_prop_12
-:breadcrumb_title: App. Prop. XII (Latine)
+:title: Propositio XII · Theorema XII
+:breadcrumb_title: Prop. XII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0093
 :folios: 0093, 0094

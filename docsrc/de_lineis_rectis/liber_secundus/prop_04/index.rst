@@ -1,6 +1,7 @@
 :layout: book
 :order: 5
 :canonical_id: liber_secundus_prop_04
+:title: Proposition IV — Theorem IV
 :breadcrumb_title: Prop. IV
 :folio: 0057
 :folios: 0057
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-04:
 .. _liber-secundus-prop-04-en:
 
-Proposition IV: Proportionally Divided Quadrilateral
-====================================================
+Proposition IV — Theorem IV
+===========================
 
 .. picture:: 0111.g40.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 40: Prop. IV

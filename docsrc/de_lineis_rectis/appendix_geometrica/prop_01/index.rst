@@ -1,7 +1,8 @@
 :layout: book
 :order: 1
 :canonical_id: appendix_geometrica_prop_01
-:breadcrumb_title: App. Prop. I
+:title: Proposition I — Theorem I
+:breadcrumb_title: Prop. I
 :folio: 0078
 :folios: 0078, 0079
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-01:
 .. _appendix-geometrica-prop-01-en:
 
-Proposition I: Squared Sides and Opposite Angles of a Right Triangle
-====================================================================
+Proposition I — Theorem I
+=========================
 
 .. picture:: 0117.g68.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 68: Appendix Prop. I

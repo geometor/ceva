@@ -1,15 +1,16 @@
 :layout: book
 :order: 22
 :canonical_id: liber_secundus_prop_21
-:breadcrumb_title: Prop. XXI (Rangefinder) (Latine)
+:title: Propositio XXI · Theorema XVIII et Scholium
+:breadcrumb_title: Prop. XXI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0076
 :folios: 0076, 0077
 
 .. _liber-secundus-prop-21-la:
 
-Propositio XXI · Theorema XVIII, Scholium & Finis Constructionis Staticae
-=========================================================================
+Propositio XXI · Theorema XVIII et Scholium
+===========================================
 
 .. rst-class:: latin-source
 
@@ -32,7 +33,7 @@ Hinc cuique fas erit instrumentum elaborare, cuius beneficio, radiorum visualium
 
 Circa :g:`DE` sint duae regulae parallela [parallelae], :g:`EL` immobilis circa :g:`E`, :g:`BM` verò mobilis circa :g:`D` tanquam centrum, & ex puncto :g:`C` sit ducta alia linea immobilis, quae secet vbilibet lineam :g:`DE`, dummodo punctum sectionis sit inter extrema :g:`DE`, cuiusmodi est linea :g:`CB` [#f_0076_m3]_. Propositum igitur sit obiectum :g:`K`.
 
-Posito oculo in :g:`E` attollatur, vel deprimatur instrumentum donec linea visualis sit in directum cum regula :g:`EL`, quod continget quando per pinnacidia :g:`EL` videbimus obiectum :g:`K`, tùm verò figatur, & confirmetur in eo situ instrumentum, ne possit in parpartem vllam moueri, & ponatur oculus in :g:`D`, & moueatur regula :g:`DM` circa centrum :g:`D`, donec intueamur per pinnacidia :g:`DM` idem punctum :g:`K` per lineam visualem :g:`DK`, quibus obseruatis notetur diligenter punctum :g:`I`, sectio videlicet linearum :g:`BC`, :g:`DM`.
+Posito oculo in :g:`E` attollatur, vel deprimatur instrumentum donec linea visualis sit in directum cum regula :g:`EL`, quod continget quando per pinnacidia :g:`EL` videbimus obiectum :g:`K`, tùm verò figatur, & confirmetur in eo situ instrumentum, ne possit in partem vllam moueri, & ponatur oculus in :g:`D`, & moueatur regula :g:`DM` circa centrum :g:`D`, donec intueamur per pinnacidia :g:`DM` idem punctum :g:`K` per lineam visualem :g:`DK`, quibus obseruatis notetur diligenter punctum :g:`I`, sectio videlicet linearum :g:`BC`, :g:`DM`.
 
 His positis, quia duae rationes :g:`BD` ad :g:`DE`, & :g:`IC` ad :g:`BI`, saltem proximè haberi possunt secundum numeros, dabitur etiam eodem pacto, quae ex ijsdem componitur, ratio videlicet :g:`DC` ad :g:`EK` (ex 20. propositione 2. huius) atque adeò intelligemus quoties :g:`DC` contineatur in :g:`EK`, quae quidem est interuallum visualis :g:`EK` ab oculo ad obiectum; sed eadem ratione (ex 21. propositione 2. huius) sciemus quoties :g:`DI` metiatur ipsam :g:`DK` visualem alteram ab oculo ad obiectum: ergo &c.
 

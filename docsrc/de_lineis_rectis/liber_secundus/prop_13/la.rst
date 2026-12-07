@@ -1,7 +1,8 @@
 :layout: book
 :order: 14
 :canonical_id: liber_secundus_prop_13
-:breadcrumb_title: Prop. XIII (Latine)
+:title: Propositio XIII · Problema II
+:breadcrumb_title: Prop. XIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0066
 :folios: 0066

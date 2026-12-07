@@ -30,7 +30,7 @@ Hinc cuique fas erit instrumentum elaborare, cuius beneficio, radiorum visualium
 
 Circa :g:`DE` sint duae regulae parallela [parallelae], :g:`EL` immobilis circa :g:`E`, :g:`BM` verò mobilis circa :g:`D` tanquam centrum, & ex puncto :g:`C` sit ducta alia linea immobilis, quae secet vbilibet lineam :g:`DE`, dummodo punctum sectionis sit inter extrema :g:`DE`, cuiusmodi est linea :g:`CB` [#f_0076_m3]_. Propositum igitur sit obiectum :g:`K`.
 
-Posito oculo in :g:`E` attollatur, vel deprimatur instrumentum donec linea visualis sit in directum cum regula :g:`EL`, quod continget quando per pinnacidia :g:`EL` videbimus obiectum :g:`K`, tùm verò figatur, & confirmetur in eo situ instrumentum, ne possit in par-
+Posito oculo in :g:`E` attollatur, vel deprimatur instrumentum donec linea visualis sit in directum cum regula :g:`EL`, quod continget quando per pinnacidia :g:`EL` videbimus obiectum :g:`K`, tùm verò figatur, & confirmetur in eo situ instrumentum, ne possit in
 
 .. [#f_0076_m1] *Marginalis*: tab. 8. fig. 67.
 .. [#f_0076_m2] *Marginalis*: tab. 10. fig. 85.

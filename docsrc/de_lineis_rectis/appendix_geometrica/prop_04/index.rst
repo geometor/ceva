@@ -1,7 +1,8 @@
 :layout: book
 :order: 4
 :canonical_id: appendix_geometrica_prop_04
-:breadcrumb_title: App. Prop. IV (Lune)
+:title: Proposition IV — Theorem IV
+:breadcrumb_title: Prop. IV
 :folio: 0082
 :folios: 0082, 0083
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-04:
 .. _appendix-geometrica-prop-04-en:
 
-Proposition IV: Hippocrates' Lune on an Isosceles Right Triangle
-================================================================
+Proposition IV — Theorem IV
+===========================
 
 .. picture:: 0117.g71.svg
    :alt: Calibrated interactive SVG of Hippocrates Lune on Isosceles Right Triangle (Tab. VIII Fig. 71)

@@ -1,15 +1,16 @@
 :layout: book
 :order: 11
 :canonical_id: liber_primus_prop_10
-:breadcrumb_title: Prop. X & Lemma V (Latine)
+:title: Propositio X · Problema VIII et Lemma V
+:breadcrumb_title: Prop. X
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0032
 :folios: 0032, 0033, 0034
 
 .. _liber-primus-prop-10-la:
 
-Propositio X · Problema VIII & Lemma V
-======================================
+Propositio X · Problema VIII et Lemma V
+=======================================
 
 .. rst-class:: latin-source
 
