@@ -1,15 +1,16 @@
 :layout: book
 :order: 11
 :canonical_id: appendix_geometrica_prop_11
-:breadcrumb_title: App. Prop. XI (Latine)
+:title: Propositio XI · Theorema XI
+:breadcrumb_title: Prop. XI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0092
 :folios: 0092, 0093
 
 .. _appendix-geometrica-prop-11-la:
 
-Propositio XI · Theorema XI (Conoides Hyperbolicum)
-===================================================
+Propositio XI · Theorema XI
+===========================
 
 .. rst-class:: latin-source
 

@@ -1,15 +1,16 @@
 :layout: book
 :order: 4
 :canonical_id: appendix_geometrica_prop_04
-:breadcrumb_title: App. Prop. IV (Lune) (Latine)
+:title: Propositio IV · Theorema IV
+:breadcrumb_title: Prop. IV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0082
 :folios: 0082, 0083
 
 .. _appendix-geometrica-prop-04-la:
 
-Propositio IV · Theorema IV (Meniscus Hippocratis)
-==================================================
+Propositio IV · Theorema IV
+===========================
 
 .. rst-class:: latin-source
 

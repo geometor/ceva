@@ -1,6 +1,7 @@
 :layout: book
 :order: 14
 :canonical_id: liber_secundus_prop_13
+:title: Proposition XIII — Problem II
 :breadcrumb_title: Prop. XIII
 :folio: 0066
 :folios: 0066
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-13:
 .. _liber-secundus-prop-13-en:
 
-Proposition XIII: Tangent-Diameter Ratio in a Conic Section
-===========================================================
+Proposition XIII — Problem II
+=============================
 
 .. picture:: 0113.g51.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VII Fig. 51: Prop. XIII

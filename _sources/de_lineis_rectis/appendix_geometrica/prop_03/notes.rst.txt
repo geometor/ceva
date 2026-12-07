@@ -1,15 +1,18 @@
 :layout: book
 :order: 3
 :canonical_id: appendix_geometrica_prop_03
-:breadcrumb_title: App. Prop. III (Notes)
+:title: Proposition III — Theorem III · Notes
+:breadcrumb_title: Prop. III (Notes)
 :folio: 0081
-:folios: 0081
+:folios: 0081, 0082
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _appendix-geometrica-prop-03-notes:
 
-Proposition III: Twelfth-Semicircle Arcs from Squared Side Ratios — Notes
-=========================================================================
+Proposition III — Theorem III · Notes
+=====================================
+
+.. rubric:: Twelfth-Semicircle Arcs from Squared Side Ratios
 
 **Archival Notes**:
 
@@ -19,28 +22,8 @@ Proposition III: Twelfth-Semicircle Arcs from Squared Side Ratios — Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0081``
-     - 64
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0081.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0081.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0081.notes.rst>`_
-   * - ``0082``
-     - 65
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0082.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0082.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0082.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_lineis_rectis/appendix_geometrica/prop_03 <https://github.com/geometor/ceva/blob/main/docsrc/de_lineis_rectis/appendix_geometrica/prop_03>`_.
+   **Archival Provenance:** Folios ``0081``–``0082`` (pp. 64–65) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ceva/tree/main/resources/de_lineis_rectis/folios>`_ · `Edit this unit <https://github.com/geometor/ceva/tree/main/docsrc/de_lineis_rectis/appendix_geometrica/prop_03>`_.
 
 .. END_FOLIO_PROVENANCE

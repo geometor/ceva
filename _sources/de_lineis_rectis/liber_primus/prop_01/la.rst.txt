@@ -1,7 +1,8 @@
 :layout: book
 :order: 2
 :canonical_id: liber_primus_prop_01
-:breadcrumb_title: Prop. I (Elem. I) (Latine)
+:title: Propositio I · Problema I · Elementum I
+:breadcrumb_title: Prop. I
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0019
 :folios: 0019, 0020

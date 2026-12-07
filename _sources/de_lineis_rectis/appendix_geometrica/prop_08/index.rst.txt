@@ -1,7 +1,8 @@
 :layout: book
 :order: 8
 :canonical_id: appendix_geometrica_prop_08
-:breadcrumb_title: App. Prop. VIII
+:title: Proposition VIII — Theorem VIII
+:breadcrumb_title: Prop. VIII
 :folio: 0087
 :folios: 0087, 0088
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-08:
 .. _appendix-geometrica-prop-08-en:
 
-Proposition VIII: Ratio of Oblique Cylindrical Hooves
-=====================================================
+Proposition VIII — Theorem VIII
+===============================
 
 .. picture:: 0119.g75.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 75: Appendix Prop. VIII Cylindrical Ungula

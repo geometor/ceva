@@ -1,7 +1,8 @@
 :layout: book
 :order: 21
 :canonical_id: liber_primus_prop_20
-:breadcrumb_title: Prop. XX (Latine)
+:title: Propositio XX · Problema XI
+:breadcrumb_title: Prop. XX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0044
 :folios: 0044, 0045, 0046

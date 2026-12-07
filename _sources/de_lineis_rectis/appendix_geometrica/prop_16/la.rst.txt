@@ -1,7 +1,8 @@
 :layout: book
 :order: 16
 :canonical_id: appendix_geometrica_prop_16
-:breadcrumb_title: App. Prop. XVI (Latine)
+:title: Propositio XVI · Theorema XVI
+:breadcrumb_title: Prop. XVI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0097
 :folios: 0097, 0098

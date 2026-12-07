@@ -1,15 +1,16 @@
 :layout: book
 :order: 17
 :canonical_id: appendix_geometrica_scholium_indivisibilia
-:breadcrumb_title: Scholium & Errata (Latine)
+:title: Scholium et Errata
+:breadcrumb_title: Scholium et Errata
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0098
 :folios: 0098, 0099, 0100
 
 .. _appendix-geometrica-scholium-indivisibilia-la:
 
-Scholium de Methodo Indiuisibilium, FINIS & Errata
-==================================================
+Scholium et Errata
+==================
 
 .. rst-class:: latin-source
 

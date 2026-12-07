@@ -1,6 +1,7 @@
 :layout: book
 :order: 16
 :canonical_id: liber_secundus_prop_15
+:title: Proposition XV — Theorem XIII
 :breadcrumb_title: Prop. XV
 :folio: 0068
 :folios: 0068
@@ -12,8 +13,8 @@
 .. _liber-secundus-prop-15:
 .. _liber-secundus-prop-15-en:
 
-Proposition XV: Rectangle Ratio Along Conic Tangents
-====================================================
+Proposition XV — Theorem XIII
+=============================
 
 **Proposition XV · Theorem XIII** (p. 51, `Tab. 7, Fig. 56`)
 

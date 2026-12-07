@@ -1,6 +1,7 @@
 :layout: book
 :order: 3
 :canonical_id: statica_prolegomena_prooemium
+:title: Preface
 :breadcrumb_title: Preface
 :folio: 0015
 :folios: 0015, 0016, 0017
@@ -10,8 +11,8 @@
 .. _statica-prolegomena-prooemium:
 .. _statica-prolegomena-prooemium-en:
 
-Preface to the Reader
-=====================
+Preface
+=======
 
 .. picture:: 0015.g1.png
    :alt: 1678 arabesque floral headpiece opening Ceva's Prooemium

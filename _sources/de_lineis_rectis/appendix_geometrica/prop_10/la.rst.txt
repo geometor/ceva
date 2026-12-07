@@ -1,15 +1,16 @@
 :layout: book
 :order: 10
 :canonical_id: appendix_geometrica_prop_10
-:breadcrumb_title: App. Prop. X (Annulus) (Latine)
+:title: Propositio X · Theorema X
+:breadcrumb_title: Prop. X
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0091
 :folios: 0091, 0092
 
 .. _appendix-geometrica-prop-10-la:
 
-Propositio X · Theorema X (Annulus Hyperbolicus)
-================================================
+Propositio X · Theorema X
+=========================
 
 .. rst-class:: latin-source
 

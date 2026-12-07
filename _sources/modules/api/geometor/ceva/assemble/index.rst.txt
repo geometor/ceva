@@ -8,10 +8,12 @@ geometor.ceva.assemble
    Auditable folio-to-codex assembly pipeline for GEOMETOR Ceva.
 
    Compiles the 102 visually verified 1678 Latin folio transcriptions under
-   ``resources/de_lineis_rectis/folios/`` into the 71 Book Codex leaves under
-   ``docsrc/de_lineis_rectis/``, synchronizes archival copperplate crops and
-   calibrated ``.euclid-graphic`` SVGs, and injects live GitHub scholar-audit
-   provenance tables into every leaf's ``notes.rst``.
+   ``resources/de_lineis_rectis/folios/`` into the 71 Book Codex leaves and
+   section containers under ``docsrc/de_lineis_rectis/``, enforces primary-source
+   1678 title parity from ``resources/de_lineis_rectis/structure_map.json``,
+   synchronizes archival copperplate crops and calibrated ``.euclid-graphic``
+   SVGs, and injects zero-table archival provenance colophons into every leaf's
+   ``notes.rst``.
 
    Usage::
 
@@ -73,14 +75,14 @@ Module Contents
    Return ordered list of all 71 atomic leaf unit IDs under ``docsrc/de_lineis_rectis/``.
 
 
-.. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
+.. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, base_text: str | None = None, write: bool = True) -> str
 
-   Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
+   Insert or refresh the zero-table GitHub provenance colophon in ``notes_path``.
 
 
 .. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True, write_la: bool = True) -> dict[str, Any]
 
-   Audit and compile all 71 atomic leaves of *De lineis rectis* (1678).
+   Audit and compile all 71 atomic leaves and containers of *De lineis rectis* (1678).
 
 
 .. py:function:: main(argv: list[str] | None = None) -> int

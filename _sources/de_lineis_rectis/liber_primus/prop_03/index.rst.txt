@@ -1,7 +1,8 @@
 :layout: book
 :order: 4
 :canonical_id: liber_primus_prop_03
-:breadcrumb_title: Prop. III (Elem. III)
+:title: Proposition III — Problem III, Element III
+:breadcrumb_title: Prop. III
 :folio: 0021
 :folios: 0021, 0022
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-03:
 .. _liber-primus-prop-03-en:
 
-Proposition III: Third Element (Exterior Ceva & Negative Weights)
-=================================================================
+Proposition III — Problem III, Element III
+==========================================
 
 .. picture:: 0103.g6.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. III Elementum III (Tab. I Fig. 6)

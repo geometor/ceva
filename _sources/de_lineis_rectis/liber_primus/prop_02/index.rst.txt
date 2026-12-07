@@ -1,7 +1,8 @@
 :layout: book
 :order: 3
 :canonical_id: liber_primus_prop_02
-:breadcrumb_title: Prop. II (Elem. II)
+:title: Proposition II — Problem II, Element II
+:breadcrumb_title: Prop. II
 :folio: 0020
 :folios: 0020, 0021
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-02:
 .. _liber-primus-prop-02-en:
 
-Proposition II: Second Element (Interior Ceva Concurrency)
-==========================================================
+Proposition II — Problem II, Element II
+=======================================
 
 .. picture:: 0103.g5.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. II Elementum II (Tab. I Fig. 5)

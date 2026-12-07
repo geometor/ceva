@@ -1,6 +1,7 @@
 :layout: book
 :order: 25
 :canonical_id: liber_primus_prop_24
+:title: Proposition XXIV — Theorem XIII
 :breadcrumb_title: Prop. XXIV
 :folio: 0049
 :folios: 0049, 0050
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-24:
 .. _liber-primus-prop-24-en:
 
-Proposition XXIV: Five Concurrent Lines in a Quadrangular Pyramid
-=================================================================
+Proposition XXIV — Theorem XIII
+===============================
 
 .. picture:: 0107.g29.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 29: Prop. XXIV

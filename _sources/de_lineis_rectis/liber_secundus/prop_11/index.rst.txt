@@ -1,7 +1,8 @@
 :layout: book
 :order: 12
 :canonical_id: liber_secundus_prop_11
-:breadcrumb_title: Prop. XI (Parabola Concurrency)
+:title: Proposition XI — Theorem X
+:breadcrumb_title: Prop. XI
 :folio: 0064
 :folios: 0064, 0065
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -12,8 +13,8 @@
 .. _liber-secundus-prop-11:
 .. _liber-secundus-prop-11-en:
 
-Proposition XI: Concurrency on Three Tangents to a Parabola
-===========================================================
+Proposition XI — Theorem X
+==========================
 
 **Proposition XI · Theorem X** (pp. 47–48, `Tab. 6, Fig. 50`)
 

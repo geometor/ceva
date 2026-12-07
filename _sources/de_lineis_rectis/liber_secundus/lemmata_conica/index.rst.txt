@@ -1,7 +1,8 @@
 :layout: book
 :order: 1
 :canonical_id: liber_secundus_lemmata_conica
-:breadcrumb_title: Lemmas I–III (Conics)
+:title: Lemmas I–III
+:breadcrumb_title: Lemmas I–III
 :folio: 0052
 :folios: 0052, 0053, 0054
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-secundus-lemmata-conica:
 .. _liber-secundus-lemmata-conica-en:
 
-Lemmas I–III: Polygons Circumscribed About Circles and Ellipses
-===============================================================
+Lemmas I–III
+============
 
 .. picture:: 0109.g35.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Lemma I Oblique Cylinder Projection (Tab. IV Fig. 35)

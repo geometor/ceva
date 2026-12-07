@@ -1,7 +1,8 @@
 :layout: book
 :order: 17
 :canonical_id: liber_primus_prop_16
-:breadcrumb_title: Prop. XVI (Latine)
+:title: Propositio XVI · Theorema VII
+:breadcrumb_title: Prop. XVI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0040
 :folios: 0040

@@ -1,7 +1,8 @@
 :layout: book
 :order: 7
 :canonical_id: liber_secundus_prop_06
-:breadcrumb_title: Prop. VI (Latine)
+:title: Propositio VI · Theorema VI
+:breadcrumb_title: Prop. VI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0058
 :folios: 0058, 0059, 0060

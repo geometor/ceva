@@ -1,7 +1,8 @@
 :layout: book
 :order: 22
 :canonical_id: liber_secundus_prop_21
-:breadcrumb_title: Prop. XXI (Rangefinder)
+:title: Proposition XXI — Theorem XVIII and Scholium
+:breadcrumb_title: Prop. XXI
 :folio: 0076
 :folios: 0076, 0077
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-21:
 .. _liber-secundus-prop-21-en:
 
-Proposition XXI & Scholium: Optical Rangefinder & End of Static Construction
-============================================================================
+Proposition XXI — Theorem XVIII and Scholium
+============================================
 
 .. picture:: 0121.g85.svg
    :alt: Calibrated interactive SVG of Ceva's Single-Station Optical Distance Rangefinder (Tab. X Fig. 85)

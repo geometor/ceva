@@ -1,7 +1,8 @@
 :layout: book
 :order: 9
 :canonical_id: appendix_geometrica_prop_09
-:breadcrumb_title: App. Prop. IX
+:title: Proposition IX — Theorem IX
+:breadcrumb_title: Prop. IX
 :folio: 0088
 :folios: 0088, 0089, 0090
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-09:
 .. _appendix-geometrica-prop-09-en:
 
-Proposition IX: General Oblique Cylindrical Portions via Prisms and Pyramid
-===========================================================================
+Proposition IX — Theorem IX
+===========================
 
 .. picture:: 0119.g76.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 76: Appendix Prop. IX

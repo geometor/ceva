@@ -1,7 +1,8 @@
 :layout: book
 :order: 8
 :canonical_id: appendix_geometrica_prop_08
-:breadcrumb_title: App. Prop. VIII (Latine)
+:title: Propositio VIII · Theorema VIII
+:breadcrumb_title: Prop. VIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0087
 :folios: 0087, 0088

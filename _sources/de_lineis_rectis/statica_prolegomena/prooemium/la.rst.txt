@@ -1,15 +1,16 @@
 :layout: book
 :order: 3
 :canonical_id: statica_prolegomena_prooemium
-:breadcrumb_title: Preface (Latine)
+:title: Prooemium
+:breadcrumb_title: Prooemium
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0015
 :folios: 0015, 0016, 0017
 
 .. _statica-prolegomena-prooemium-la:
 
-Prooemium ad Lectorem
-=====================
+Prooemium
+=========
 
 .. rst-class:: latin-source
 

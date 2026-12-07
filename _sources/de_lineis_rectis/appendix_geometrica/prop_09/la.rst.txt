@@ -1,7 +1,8 @@
 :layout: book
 :order: 9
 :canonical_id: appendix_geometrica_prop_09
-:breadcrumb_title: App. Prop. IX (Latine)
+:title: Propositio IX · Theorema IX
+:breadcrumb_title: Prop. IX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0088
 :folios: 0088, 0089, 0090

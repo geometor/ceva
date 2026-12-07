@@ -1,20 +1,20 @@
 :layout: book
 :order: 1
 :canonical_id: appendix_geometrica_prop_01
-:breadcrumb_title: App. Prop. I (Latine)
+:title: Propositio I · Theorema I
+:breadcrumb_title: Prop. I
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0078
 :folios: 0078, 0079
 
 .. _appendix-geometrica-prop-01-la:
 
-Appendix Geometrica · Propositio I · Theorema I
-===============================================
+Propositio I · Theorema I
+=========================
 
 .. rst-class:: latin-source
 
-APPENDIX GEOMETRICA.
-====================
+**APPENDIX GEOMETRICA.**
 
 .. picture:: 0117.g68.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 68: Appendix Prop. I

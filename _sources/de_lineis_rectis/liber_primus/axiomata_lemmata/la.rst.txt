@@ -1,15 +1,16 @@
 :layout: book
 :order: 1
 :canonical_id: liber_primus_axiomata_lemmata
-:breadcrumb_title: Axioms & Lemmas I–II (Latine)
+:title: Axiomata, Petitio et Lemmata I–II
+:breadcrumb_title: Axiomata et Lemmata I–II
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0018
 :folios: 0018, 0019
 
 .. _liber-primus-axiomata-lemmata-la:
 
-Liber Primus · Axiomata, Petitio & Lemmata I–II
-===============================================
+Axiomata, Petitio et Lemmata I–II
+=================================
 
 .. rst-class:: latin-source
 

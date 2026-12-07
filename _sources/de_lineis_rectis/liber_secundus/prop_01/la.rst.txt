@@ -1,15 +1,16 @@
 :layout: book
 :order: 2
 :canonical_id: liber_secundus_prop_01
-:breadcrumb_title: Prop. I (Converse & Conics) (Latine)
+:title: Propositio I · Theorema I
+:breadcrumb_title: Prop. I
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0055
 :folios: 0055
 
 .. _liber-secundus-prop-01-la:
 
-Propositio I · Theorema I & Corollarium (Conuersa Ceuae)
-========================================================
+Propositio I · Theorema I
+=========================
 
 .. rst-class:: latin-source
 

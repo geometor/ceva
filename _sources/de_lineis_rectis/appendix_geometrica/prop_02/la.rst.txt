@@ -1,7 +1,8 @@
 :layout: book
 :order: 2
 :canonical_id: appendix_geometrica_prop_02
-:breadcrumb_title: App. Prop. II (Latine)
+:title: Propositio II · Theorema II
+:breadcrumb_title: Prop. II
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0080
 :folios: 0080, 0081

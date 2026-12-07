@@ -1,7 +1,8 @@
 :layout: book
 :order: 20
 :canonical_id: liber_secundus_prop_19
-:breadcrumb_title: Prop. XIX (Latine)
+:title: Propositio XIX · Problema III
+:breadcrumb_title: Prop. XIX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0071
 :folios: 0071, 0072, 0073, 0074

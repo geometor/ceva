@@ -1,6 +1,7 @@
 :layout: book
 :order: 19
 :canonical_id: liber_primus_prop_18
+:title: Proposition XVIII — Theorem VIII
 :breadcrumb_title: Prop. XVIII
 :folio: 0043
 :folios: 0043
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-18:
 .. _liber-primus-prop-18-en:
 
-Proposition XVIII: First Pyramid Ratio of Element IV
-====================================================
+Proposition XVIII — Theorem VIII
+================================
 
 .. picture:: 0105.g20.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 20: Prop. XVIII

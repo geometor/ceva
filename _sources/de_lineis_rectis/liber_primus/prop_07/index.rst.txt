@@ -1,7 +1,8 @@
 :layout: book
 :order: 8
 :canonical_id: liber_primus_prop_07
-:breadcrumb_title: Prop. VII & Lemma IV
+:title: Proposition VII — Theorem I and Lemma IV
+:breadcrumb_title: Prop. VII
 :folio: 0027
 :folios: 0027, 0028, 0029
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-07:
 .. _liber-primus-prop-07-en:
 
-Proposition VII & Lemma IV: Pyramid Ratios and Compound Proportions
-===================================================================
+Proposition VII — Theorem I and Lemma IV
+========================================
 
 .. picture:: 0103.g11.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 11: Prop. VII

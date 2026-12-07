@@ -1,6 +1,7 @@
 :layout: book
 :order: 19
 :canonical_id: liber_secundus_prop_18
+:title: Proposition XVIII — Theorem XVI
 :breadcrumb_title: Prop. XVIII
 :folio: 0070
 :folios: 0070
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-18:
 .. _liber-secundus-prop-18-en:
 
-Proposition XVIII: Equal Rectangles on Two Circles Tangent to Two Lines
-=======================================================================
+Proposition XVIII — Theorem XVI
+===============================
 
 .. picture:: 0115.g59.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 59: Prop. XVIII

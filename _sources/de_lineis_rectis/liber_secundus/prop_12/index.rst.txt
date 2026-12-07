@@ -1,7 +1,8 @@
 :layout: book
 :order: 13
 :canonical_id: liber_secundus_prop_12
-:breadcrumb_title: Prop. XII (Cubic Ratio)
+:title: Proposition XII — Theorem XI
+:breadcrumb_title: Prop. XII
 :folio: 0065
 :folios: 0065, 0066
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -12,8 +13,8 @@
 .. _liber-secundus-prop-12:
 .. _liber-secundus-prop-12-en:
 
-Proposition XII: Cubic Area Ratio on Three Parabola Tangents
-============================================================
+Proposition XII — Theorem XI
+============================
 
 **Proposition XII · Theorem XI** (pp. 48–49, `Tab. 6, Fig. 50`)
 

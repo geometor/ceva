@@ -1,7 +1,8 @@
 :layout: book
 :order: 3
 :canonical_id: appendix_geometrica_prop_03
-:breadcrumb_title: App. Prop. III (Latine)
+:title: Propositio III · Theorema III
+:breadcrumb_title: Prop. III
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0081
 :folios: 0081, 0082

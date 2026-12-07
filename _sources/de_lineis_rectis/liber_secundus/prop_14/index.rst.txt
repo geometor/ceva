@@ -1,6 +1,7 @@
 :layout: book
 :order: 15
 :canonical_id: liber_secundus_prop_14
+:title: Proposition XIV — Theorem XII
 :breadcrumb_title: Prop. XIV
 :folio: 0066
 :folios: 0066, 0067, 0068
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-14:
 .. _liber-secundus-prop-14-en:
 
-Proposition XIV: Concurrency on Three Tangents to a Circle or Ellipse
-=====================================================================
+Proposition XIV — Theorem XII
+=============================
 
 .. picture:: 0113.g53.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VII Fig. 53: Prop. XIV Case I

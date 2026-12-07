@@ -1,6 +1,7 @@
 :layout: book
 :order: 20
 :canonical_id: liber_secundus_prop_19
+:title: Proposition XIX — Problem III
 :breadcrumb_title: Prop. XIX
 :folio: 0071
 :folios: 0071, 0072, 0073, 0074
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-19:
 .. _liber-secundus-prop-19-en:
 
-Proposition XIX: Fifteen Cases of Reciprocally Inscribed Triangles
-==================================================================
+Proposition XIX — Problem III
+=============================
 
 .. picture:: 0117.g63.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 63: Prop. XIX Case I

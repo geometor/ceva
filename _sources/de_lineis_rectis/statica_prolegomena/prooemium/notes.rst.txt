@@ -1,15 +1,18 @@
 :layout: book
 :order: 3
 :canonical_id: statica_prolegomena_prooemium
+:title: Preface · Notes
 :breadcrumb_title: Preface (Notes)
 :folio: 0015
-:folios: 0015
+:folios: 0015, 0016, 0017
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _statica-prolegomena-prooemium-notes:
 
-Preface to the Reader — Notes
-=============================
+Preface · Notes
+===============
+
+.. rubric:: Ceva's Preface Introducing Static Construction
 
 **Intellectual Context & Sources**:
 
@@ -21,32 +24,8 @@ Preface to the Reader — Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0015``
-     - [prooem. 1]
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0015.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0015.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0015.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0015.json>`_
-   * - ``0016``
-     - [prooem. 2]
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0016.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0016.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0016.notes.rst>`_
-   * - ``0017``
-     - [prooem. 3]
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0017.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0017.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0017.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_lineis_rectis/statica_prolegomena/prooemium <https://github.com/geometor/ceva/blob/main/docsrc/de_lineis_rectis/statica_prolegomena/prooemium>`_.
+   **Archival Provenance:** Folios ``0015``–``0017`` (pp. [prooem. 1]–[prooem. 3]) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ceva/tree/main/resources/de_lineis_rectis/folios>`_ · `Edit this unit <https://github.com/geometor/ceva/tree/main/docsrc/de_lineis_rectis/statica_prolegomena/prooemium>`_.
 
 .. END_FOLIO_PROVENANCE

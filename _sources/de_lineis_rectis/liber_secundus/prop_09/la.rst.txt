@@ -1,15 +1,16 @@
 :layout: book
 :order: 10
 :canonical_id: liber_secundus_prop_09
-:breadcrumb_title: Prop. IX & Lemmas IV–V (Latine)
+:title: Propositio IX · Problema I et Lemmata IV–V
+:breadcrumb_title: Prop. IX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0061
 :folios: 0061, 0062, 0063
 
 .. _liber-secundus-prop-09-la:
 
-Propositio IX · Problema I & Lemmata IV–V
-=========================================
+Propositio IX · Problema I et Lemmata IV–V
+==========================================
 
 .. rst-class:: latin-source
 

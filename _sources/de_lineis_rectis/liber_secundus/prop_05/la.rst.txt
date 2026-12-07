@@ -1,7 +1,8 @@
 :layout: book
 :order: 6
 :canonical_id: liber_secundus_prop_05
-:breadcrumb_title: Prop. V (Latine)
+:title: Propositio V · Theorema V
+:breadcrumb_title: Prop. V
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0057
 :folios: 0057, 0058

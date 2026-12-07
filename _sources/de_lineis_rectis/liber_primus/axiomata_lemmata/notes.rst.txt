@@ -1,15 +1,18 @@
 :layout: book
 :order: 1
 :canonical_id: liber_primus_axiomata_lemmata
-:breadcrumb_title: Axioms & Lemmas I–II (Notes)
+:title: Axioms, Postulate, and Lemmas I–II · Notes
+:breadcrumb_title: Axioms and Lemmas I–II (Notes)
 :folio: 0018
-:folios: 0018
+:folios: 0018, 0019
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _liber-primus-axiomata-lemmata-notes:
 
-Axioms, Postulate, and Lemmas I–II — Notes
+Axioms, Postulate, and Lemmas I–II · Notes
 ==========================================
+
+.. rubric:: Archimedean Law of the Lever and Uniqueness of the Center of Gravity
 
 **Archival & Mathematical Commentary**:
 
@@ -21,28 +24,8 @@ Axioms, Postulate, and Lemmas I–II — Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0018``
-     - 1
-     - A
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0018.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0018.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0018.notes.rst>`_
-   * - ``0019``
-     - 2
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0019.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0019.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0019.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_lineis_rectis/liber_primus/axiomata_lemmata <https://github.com/geometor/ceva/blob/main/docsrc/de_lineis_rectis/liber_primus/axiomata_lemmata>`_.
+   **Archival Provenance:** Folios ``0018``–``0019`` (pp. 1–2) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ceva/tree/main/resources/de_lineis_rectis/folios>`_ · `Edit this unit <https://github.com/geometor/ceva/tree/main/docsrc/de_lineis_rectis/liber_primus/axiomata_lemmata>`_.
 
 .. END_FOLIO_PROVENANCE

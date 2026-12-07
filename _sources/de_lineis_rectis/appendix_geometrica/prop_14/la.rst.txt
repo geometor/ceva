@@ -1,15 +1,16 @@
 :layout: book
 :order: 14
 :canonical_id: appendix_geometrica_prop_14
-:breadcrumb_title: App. Prop. XIV (Paraboloid 2:1) (Latine)
+:title: Propositio XIV · Theorema XIV
+:breadcrumb_title: Prop. XIV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0095
 :folios: 0095, 0096
 
 .. _appendix-geometrica-prop-14-la:
 
-Propositio XIV · Theorema XIV (Conoides Parabolicum)
-====================================================
+Propositio XIV · Theorema XIV
+=============================
 
 .. rst-class:: latin-source
 

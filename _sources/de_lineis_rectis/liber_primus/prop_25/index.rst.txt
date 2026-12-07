@@ -1,6 +1,7 @@
 :layout: book
 :order: 26
 :canonical_id: liber_primus_prop_25
+:title: Proposition XXV — Theorem XIV
 :breadcrumb_title: Prop. XXV
 :folio: 0050
 :folios: 0050, 0051
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-25:
 .. _liber-primus-prop-25-en:
 
-Proposition XXV: Concurrent Lines in a Pyramidal Frustum
-========================================================
+Proposition XXV — Theorem XIV
+=============================
 
 .. picture:: 0107.g30.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 30: Prop. XXV

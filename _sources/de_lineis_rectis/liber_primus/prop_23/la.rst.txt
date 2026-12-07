@@ -1,7 +1,8 @@
 :layout: book
 :order: 24
 :canonical_id: liber_primus_prop_23
-:breadcrumb_title: Prop. XXIII (Tetrahedron) (Latine)
+:title: Propositio XXIII · Theorema XII
+:breadcrumb_title: Prop. XXIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0048
 :folios: 0048, 0049

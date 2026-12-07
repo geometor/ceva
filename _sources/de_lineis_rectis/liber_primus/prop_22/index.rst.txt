@@ -1,6 +1,7 @@
 :layout: book
 :order: 23
 :canonical_id: liber_primus_prop_22
+:title: Proposition XXII — Theorem XI
 :breadcrumb_title: Prop. XXII
 :folio: 0047
 :folios: 0047, 0048
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-22:
 .. _liber-primus-prop-22-en:
 
-Proposition XXII: Concurrency and Coplanarity in Skew Quadrilaterals
-====================================================================
+Proposition XXII — Theorem XI
+=============================
 
 .. picture:: 0107.g25.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 25: Prop. XXII

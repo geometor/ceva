@@ -1,7 +1,8 @@
 :layout: book
 :order: 15
 :canonical_id: liber_primus_prop_14
-:breadcrumb_title: Prop. XIV (Latine)
+:title: Propositio XIV · Theorema V
+:breadcrumb_title: Prop. XIV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0039
 :folios: 0039

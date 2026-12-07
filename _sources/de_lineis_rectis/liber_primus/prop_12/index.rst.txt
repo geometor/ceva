@@ -1,6 +1,7 @@
 :layout: book
 :order: 13
 :canonical_id: liber_primus_prop_12
+:title: Proposition XII — Problem IX
 :breadcrumb_title: Prop. XII
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-12:
 .. _liber-primus-prop-12-en:
 
-Proposition XII: Ten Combinatorial Cases of Element III
-=======================================================
+Proposition XII — Problem IX
+============================
 
 .. picture:: 0105.g15.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 15: Prop. XII

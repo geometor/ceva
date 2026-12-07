@@ -1,7 +1,8 @@
 :layout: book
 :order: 6
 :canonical_id: liber_primus_prop_05
-:breadcrumb_title: Prop. V (Elem. V) (Latine)
+:title: Propositio V · Problema V · Elementum V
+:breadcrumb_title: Prop. V
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0023
 :folios: 0023, 0024

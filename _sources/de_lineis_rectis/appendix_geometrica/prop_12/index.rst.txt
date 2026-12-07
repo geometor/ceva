@@ -1,7 +1,8 @@
 :layout: book
 :order: 12
 :canonical_id: appendix_geometrica_prop_12
-:breadcrumb_title: App. Prop. XII
+:title: Proposition XII — Theorem XII
+:breadcrumb_title: Prop. XII
 :folio: 0093
 :folios: 0093, 0094
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-12:
 .. _appendix-geometrica-prop-12-en:
 
-Proposition XII: Hyperbolic Conoid Inscribed in a Conical Frustum
-=================================================================
+Proposition XII — Theorem XII
+=============================
 
 .. picture:: 0121.g79.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 79: Appendix Prop. XII

@@ -1,6 +1,7 @@
 :layout: book
 :order: 1
 :canonical_id: statica_prolegomena_frontispiece
+:title: Title Page
 :breadcrumb_title: Title Page
 :folio: 0010
 :folios: 0010
@@ -10,8 +11,8 @@
 .. _statica-prolegomena-frontispiece:
 .. _statica-prolegomena-frontispiece-en:
 
-Title Page & BNCF Witness Binding
-=================================
+Title Page
+==========
 
 .. picture:: 0010.g1.png
    :alt: 1678 Milan Title Page of Giovanni Ceva's De Lineis Rectis Se Invicem Secantibus Statica Constructio

@@ -1,7 +1,8 @@
 :layout: book
 :order: 25
 :canonical_id: liber_primus_prop_24
-:breadcrumb_title: Prop. XXIV (Latine)
+:title: Propositio XXIV · Theorema XIII
+:breadcrumb_title: Prop. XXIV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0049
 :folios: 0049, 0050

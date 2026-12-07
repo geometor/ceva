@@ -1,7 +1,8 @@
 :layout: book
 :order: 5
 :canonical_id: liber_primus_prop_04
-:breadcrumb_title: Prop. IV (Elem. IV)
+:title: Proposition IV — Problem IV, Element IV
+:breadcrumb_title: Prop. IV
 :folio: 0022
 :folios: 0022
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-04:
 .. _liber-primus-prop-04-en:
 
-Proposition IV: Fourth Element (Crossed Lines & the Sign ✠)
-===========================================================
+Proposition IV — Problem IV, Element IV
+=======================================
 
 .. picture:: 0103.g7.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. IV Elementum IV (Tab. I Fig. 7)

@@ -1,7 +1,8 @@
 :layout: book
 :order: 18
 :canonical_id: liber_secundus_prop_17
-:breadcrumb_title: Prop. XVII (Latine)
+:title: Propositio XVII · Theorema XV
+:breadcrumb_title: Prop. XVII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0070
 :folios: 0070

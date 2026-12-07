@@ -1,7 +1,8 @@
 :layout: book
 :order: 11
 :canonical_id: liber_secundus_prop_10
-:breadcrumb_title: Prop. X (Parabola) (Latine)
+:title: Propositio X · Theorema IX
+:breadcrumb_title: Prop. X
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0064
 :folios: 0064

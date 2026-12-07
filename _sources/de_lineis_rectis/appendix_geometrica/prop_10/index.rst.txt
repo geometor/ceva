@@ -1,7 +1,8 @@
 :layout: book
 :order: 10
 :canonical_id: appendix_geometrica_prop_10
-:breadcrumb_title: App. Prop. X (Annulus)
+:title: Proposition X — Theorem X
+:breadcrumb_title: Prop. X
 :folio: 0091
 :folios: 0091, 0092
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-10:
 .. _appendix-geometrica-prop-10-en:
 
-Proposition X: Hyperbolic Annulus as Two-Thirds of Asymptotic Cylinder
-======================================================================
+Proposition X — Theorem X
+=========================
 
 .. picture:: 0119.g77.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 77: Appendix Prop. X Hyperbolas

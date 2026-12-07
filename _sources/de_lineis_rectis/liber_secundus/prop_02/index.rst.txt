@@ -1,6 +1,7 @@
 :layout: book
 :order: 3
 :canonical_id: liber_secundus_prop_02
+:title: Proposition II — Theorem II
 :breadcrumb_title: Prop. II
 :folio: 0056
 :folios: 0056
@@ -12,8 +13,8 @@
 .. _liber-secundus-prop-02:
 .. _liber-secundus-prop-02-en:
 
-Proposition II: Quadrilateral Circumscribed About a Circle or Ellipse
-=====================================================================
+Proposition II — Theorem II
+===========================
 
 **Proposition II · Theorem II** (p. 39, `Tab. 4, Figs. 32–34`)
 

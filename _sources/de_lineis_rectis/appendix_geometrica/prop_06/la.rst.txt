@@ -1,7 +1,8 @@
 :layout: book
 :order: 6
 :canonical_id: appendix_geometrica_prop_06
-:breadcrumb_title: App. Prop. VI (Latine)
+:title: Propositio VI · Theorema VI
+:breadcrumb_title: Prop. VI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0083
 :folios: 0083, 0084

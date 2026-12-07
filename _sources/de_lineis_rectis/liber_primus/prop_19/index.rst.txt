@@ -1,6 +1,7 @@
 :layout: book
 :order: 20
 :canonical_id: liber_primus_prop_19
+:title: Proposition XIX — Theorem IX
 :breadcrumb_title: Prop. XIX
 :folio: 0043
 :folios: 0043
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-19:
 .. _liber-primus-prop-19-en:
 
-Proposition XIX: Second Pyramid Ratio of Element IV
-===================================================
+Proposition XIX — Theorem IX
+============================
 
 .. picture:: 0105.g21.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 21: Prop. XIX

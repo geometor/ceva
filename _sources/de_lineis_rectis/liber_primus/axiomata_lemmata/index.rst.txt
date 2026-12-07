@@ -1,7 +1,8 @@
 :layout: book
 :order: 1
 :canonical_id: liber_primus_axiomata_lemmata
-:breadcrumb_title: Axioms & Lemmas I–II
+:title: Axioms, Postulate, and Lemmas I–II
+:breadcrumb_title: Axioms and Lemmas I–II
 :folio: 0018
 :folios: 0018, 0019
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
