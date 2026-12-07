@@ -1,7 +1,8 @@
 :layout: book
 :order: 24
 :canonical_id: liber_primus_prop_23
-:breadcrumb_title: Prop. XXIII (Tetrahedron)
+:title: Proposition XXIII — Theorem XII
+:breadcrumb_title: Prop. XXIII
 :folio: 0048
 :folios: 0048, 0049
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-23:
 .. _liber-primus-prop-23-en:
 
-Proposition XXIII: Seven Concurrent Lines in a Tetrahedron
-==========================================================
+Proposition XXIII — Theorem XII
+===============================
 
 .. picture:: 0107.g28.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. XXIII 3D Tetrahedron 7-Line Concurrency (Tab. III Fig. 28)

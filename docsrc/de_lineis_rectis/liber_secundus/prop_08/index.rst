@@ -1,6 +1,7 @@
 :layout: book
 :order: 9
 :canonical_id: liber_secundus_prop_08
+:title: Proposition VIII — Theorem VIII
 :breadcrumb_title: Prop. VIII
 :folio: 0061
 :folios: 0061
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-08:
 .. _liber-secundus-prop-08-en:
 
-Proposition VIII: Segment Ratio on a Cevian Intersecting a Chord
-================================================================
+Proposition VIII — Theorem VIII
+===============================
 
 .. picture:: 0111.g46.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 46: Prop. VIII

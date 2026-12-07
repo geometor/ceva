@@ -1,7 +1,8 @@
 :layout: book
 :order: 6
 :canonical_id: liber_primus_prop_05
-:breadcrumb_title: Prop. V (Elem. V)
+:title: Proposition V — Problem V, Element V
+:breadcrumb_title: Prop. V
 :folio: 0023
 :folios: 0023, 0024
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-05:
 .. _liber-primus-prop-05-en:
 
-Proposition V: Fifth Element (Planar & Skew Quadrilateral)
-==========================================================
+Proposition V — Problem V, Element V
+====================================
 
 .. picture:: 0103.g8.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. V Elementum V (Tab. I Fig. 8)

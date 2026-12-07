@@ -1,7 +1,8 @@
 :layout: book
 :order: 6
 :canonical_id: appendix_geometrica_prop_06
-:breadcrumb_title: App. Prop. VI
+:title: Proposition VI — Theorem VI
+:breadcrumb_title: Prop. VI
 :folio: 0083
 :folios: 0083, 0084
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-06:
 .. _appendix-geometrica-prop-06-en:
 
-Proposition VI: Semihexagon Quadrature with Lune and Circular Segment
-=====================================================================
+Proposition VI — Theorem VI
+===========================
 
 .. picture:: 0117.g73.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 73: Appendix Prop. VI

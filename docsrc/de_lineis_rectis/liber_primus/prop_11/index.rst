@@ -1,6 +1,7 @@
 :layout: book
 :order: 12
 :canonical_id: liber_primus_prop_11
+:title: Proposition XI — Theorem III
 :breadcrumb_title: Prop. XI
 :folio: 0034
 :folios: 0034, 0035
@@ -12,8 +13,8 @@
 .. _liber-primus-prop-11:
 .. _liber-primus-prop-11-en:
 
-Proposition XI: Side Ratio via Triangles and Rectangles
-=======================================================
+Proposition XI — Theorem III
+============================
 
 **Proposition XI · Theorem III** (`Tab. 1, Fig. 5`)
 

@@ -1,7 +1,8 @@
 :layout: book
 :order: 5
 :canonical_id: appendix_geometrica_prop_05
-:breadcrumb_title: App. Prop. V
+:title: Proposition V — Theorem V
+:breadcrumb_title: Prop. V
 :folio: 0083
 :folios: 0083
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-05:
 .. _appendix-geometrica-prop-05-en:
 
-Proposition V: Generalized Double Lune of Hippocrates
-=====================================================
+Proposition V — Theorem V
+=========================
 
 .. picture:: 0117.g72.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 72: Appendix Prop. V Hippocrates Lunes

@@ -1,7 +1,8 @@
 :layout: book
 :order: 5
 :canonical_id: liber_secundus_prop_04
-:breadcrumb_title: Prop. IV (Latine)
+:title: Propositio IV · Theorema IV
+:breadcrumb_title: Prop. IV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0057
 :folios: 0057

@@ -1,15 +1,16 @@
 :layout: book
 :order: 17
 :canonical_id: liber_secundus_prop_16
-:breadcrumb_title: Prop. XVI (Incenter) (Latine)
+:title: Propositio XVI · Theorema XIV et Lemma VI
+:breadcrumb_title: Prop. XVI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0068
 :folios: 0068, 0069
 
 .. _liber-secundus-prop-16-la:
 
-Propositio XVI · Theorema XIV & Lemma VI
-========================================
+Propositio XVI · Theorema XIV et Lemma VI
+=========================================
 
 .. rst-class:: latin-source
 

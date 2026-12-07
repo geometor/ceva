@@ -1,6 +1,7 @@
 :layout: book
 :order: 21
 :canonical_id: liber_primus_prop_20
+:title: Proposition XX — Problem XI
 :breadcrumb_title: Prop. XX
 :folio: 0044
 :folios: 0044, 0045, 0046
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-20:
 .. _liber-primus-prop-20-en:
 
-Proposition XX: Twenty Combinatorial Cases of Element V
-=======================================================
+Proposition XX — Problem XI
+===========================
 
 .. picture:: 0105.g22.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 22: Prop. XX

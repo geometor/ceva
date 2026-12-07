@@ -1,7 +1,8 @@
 :layout: book
 :order: 2
 :canonical_id: liber_primus
-:breadcrumb_title: Liber Primus (Latine)
+:title: Liber Primus
+:breadcrumb_title: Liber Primus
 :folio: 0018
 :folios: 0018
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -9,24 +10,24 @@
 .. _unit-2-liber-primus-ceva-menelaus-la:
 .. _liber-primus-la:
 
-Liber Primus · Axiomata, Elementa Quinque & Statica Solidorum
-=============================================================
+Liber Primus
+============
 
 .. rst-class:: latin-source
 
 *Liber Primus* editionis Mediolanensis anni MDCLXXVIII (pp. 1–34; folia ``0018``–``0051``; `Tab. I–III, Figs. 1–31`) complectitur Axiomata duo, Petitionem, Lemmata quinque, atque **Propositiones XXVI** ab Elementis planis vsque ad pyramidum solidarum concursum.
 
-* :ref:`Liber Primus · Axiomata, Petitio & Lemmata I–II <liber-primus-axiomata-lemmata-la>` (``0018``)
+* :ref:`Axiomata, Petitio et Lemmata I–II <liber-primus-axiomata-lemmata-la>` (``0018``)
 * :ref:`Propositio I · Problema I · Elementum I <liber-primus-prop-01-la>` (``0019``)
 * :ref:`Propositio II · Problema II · Elementum II <liber-primus-prop-02-la>` (``0020``)
 * :ref:`Propositio III · Problema III · Elementum III <liber-primus-prop-03-la>` (``0021``)
 * :ref:`Propositio IV · Problema IV · Elementum IV <liber-primus-prop-04-la>` (``0022``)
 * :ref:`Propositio V · Problema V · Elementum V <liber-primus-prop-05-la>` (``0023``)
-* :ref:`Lemma III & Propositio VI · Problema VI <liber-primus-prop-06-la>` (``0024``)
-* :ref:`Propositio VII · Theorema I & Lemma IV <liber-primus-prop-07-la>` (``0027``)
+* :ref:`Lemma III et Propositio VI · Problema VI <liber-primus-prop-06-la>` (``0024``)
+* :ref:`Propositio VII · Theorema I et Lemma IV <liber-primus-prop-07-la>` (``0027``)
 * :ref:`Propositio VIII · Theorema II <liber-primus-prop-08-la>` (``0029``)
 * :ref:`Propositio IX · Problema VII <liber-primus-prop-09-la>` (``0030``)
-* :ref:`Propositio X · Problema VIII & Lemma V <liber-primus-prop-10-la>` (``0032``)
+* :ref:`Propositio X · Problema VIII et Lemma V <liber-primus-prop-10-la>` (``0032``)
 * :ref:`Propositio XI · Theorema III <liber-primus-prop-11-la>` (``0034``)
 * :ref:`Propositio XII · Problema IX <liber-primus-prop-12-la>` (``0035``)
 * :ref:`Propositio XIII · Theorema IV <liber-primus-prop-13-la>` (``0038``)

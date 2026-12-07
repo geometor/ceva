@@ -1,15 +1,16 @@
 :layout: book
 :order: 2
 :canonical_id: statica_prolegomena_dedicatio
-:breadcrumb_title: Dedication (Latine)
+:title: Dedicatio
+:breadcrumb_title: Dedicatio
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0012
 :folios: 0012, 0013, 0014
 
 .. _statica-prolegomena-dedicatio-la:
 
-Dedicatio · Serenissimo Mantuae Duci Ferdinando Carolo
-======================================================
+Dedicatio
+=========
 
 .. rst-class:: latin-source
 

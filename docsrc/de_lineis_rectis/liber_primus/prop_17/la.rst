@@ -1,7 +1,8 @@
 :layout: book
 :order: 18
 :canonical_id: liber_primus_prop_17
-:breadcrumb_title: Prop. XVII (Latine)
+:title: Propositio XVII · Problema X
+:breadcrumb_title: Prop. XVII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0040
 :folios: 0040, 0041, 0042

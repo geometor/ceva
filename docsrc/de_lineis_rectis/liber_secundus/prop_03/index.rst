@@ -1,6 +1,7 @@
 :layout: book
 :order: 4
 :canonical_id: liber_secundus_prop_03
+:title: Proposition III — Theorem III
 :breadcrumb_title: Prop. III
 :folio: 0056
 :folios: 0056
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-03:
 .. _liber-secundus-prop-03-en:
 
-Proposition III: Proportional Side Divisions and Bisected Base
-==============================================================
+Proposition III — Theorem III
+=============================
 
 .. picture:: 0111.g39.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 39: Prop. III

@@ -1,7 +1,8 @@
 :layout: book
 :order: 8
 :canonical_id: liber_secundus_prop_07
-:breadcrumb_title: Prop. VII (Latine)
+:title: Propositio VII · Theorema VII
+:breadcrumb_title: Prop. VII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0060
 :folios: 0060, 0061

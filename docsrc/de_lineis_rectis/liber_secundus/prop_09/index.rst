@@ -1,7 +1,8 @@
 :layout: book
 :order: 10
 :canonical_id: liber_secundus_prop_09
-:breadcrumb_title: Prop. IX & Lemmas IV–V
+:title: Proposition IX — Problem I and Lemmas IV–V
+:breadcrumb_title: Prop. IX
 :folio: 0061
 :folios: 0061, 0062, 0063
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-09:
 .. _liber-secundus-prop-09-en:
 
-Proposition IX & Lemmas IV–V: Inscribing an Ellipse Given Two Contact Points
-============================================================================
+Proposition IX — Problem I and Lemmas IV–V
+==========================================
 
 .. picture:: 0111.g44.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. IX Inscribing an Ellipse in a Triangle (Tab. V Fig. 44)

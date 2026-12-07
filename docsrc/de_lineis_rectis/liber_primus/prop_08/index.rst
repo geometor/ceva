@@ -1,6 +1,7 @@
 :layout: book
 :order: 9
 :canonical_id: liber_primus_prop_08
+:title: Proposition VIII — Theorem II
 :breadcrumb_title: Prop. VIII
 :folio: 0029
 :folios: 0029, 0030
@@ -12,8 +13,8 @@
 .. _liber-primus-prop-08:
 .. _liber-primus-prop-08-en:
 
-Proposition VIII: Area Proportionality in Element I
-===================================================
+Proposition VIII — Theorem II
+=============================
 
 **Proposition VIII · Theorem II** (`Tab. 1, Fig. 12`; Euclid :just:`VI.23`)
 

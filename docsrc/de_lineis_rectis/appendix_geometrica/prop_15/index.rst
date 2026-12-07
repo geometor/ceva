@@ -1,7 +1,8 @@
 :layout: book
 :order: 15
 :canonical_id: appendix_geometrica_prop_15
-:breadcrumb_title: App. Prop. XV (Infinite Solid)
+:title: Proposition XV — Theorem XV
+:breadcrumb_title: Prop. XV
 :folio: 0096
 :folios: 0096, 0097
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-15:
 .. _appendix-geometrica-prop-15-en:
 
-Proposition XV: Finite Volume of an Infinite Hyperbolic Solid
-=============================================================
+Proposition XV — Theorem XV
+===========================
 
 .. picture:: 0121.g82.svg
    :alt: Calibrated interactive SVG of Ceva's Infinite Hyperbolic Solid of Finite Volume (Tab. X Fig. 82)

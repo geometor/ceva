@@ -1,6 +1,7 @@
 :layout: book
 :order: 8
 :canonical_id: liber_secundus_prop_07
+:title: Proposition VII — Theorem VII
 :breadcrumb_title: Prop. VII
 :folio: 0060
 :folios: 0060, 0061
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-07:
 .. _liber-secundus-prop-07-en:
 
-Proposition VII: Concurrency of Outer Vertices with Inscribed Midpoints
-=======================================================================
+Proposition VII — Theorem VII
+=============================
 
 .. picture:: 0111.g43.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 43: Prop. VII

@@ -1,7 +1,8 @@
 :layout: book
 :order: 9
 :canonical_id: liber_primus_prop_08
-:breadcrumb_title: Prop. VIII (Latine)
+:title: Propositio VIII · Theorema II
+:breadcrumb_title: Prop. VIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0029
 :folios: 0029, 0030

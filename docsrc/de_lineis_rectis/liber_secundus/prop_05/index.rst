@@ -1,6 +1,7 @@
 :layout: book
 :order: 6
 :canonical_id: liber_secundus_prop_05
+:title: Proposition V — Theorem V
 :breadcrumb_title: Prop. V
 :folio: 0057
 :folios: 0057, 0058
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-05:
 .. _liber-secundus-prop-05-en:
 
-Proposition V: Iterated Nested Ceva Triangles
-=============================================
+Proposition V — Theorem V
+=========================
 
 .. picture:: 0111.g41.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. V Nested Ceva Triangles (Tab. V Fig. 41)

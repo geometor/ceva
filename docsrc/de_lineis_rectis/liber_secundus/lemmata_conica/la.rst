@@ -1,26 +1,23 @@
 :layout: book
 :order: 1
 :canonical_id: liber_secundus_lemmata_conica
-:breadcrumb_title: Lemmas I–III (Conics) (Latine)
+:title: Lemmata I–III
+:breadcrumb_title: Lemmata I–III
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0052
 :folios: 0052, 0053, 0054
 
 .. _liber-secundus-lemmata-conica-la:
 
-Liber Secundus · Lemmata I–III de Sectionibus Conicis
-=====================================================
+Lemmata I–III
+=============
 
 .. rst-class:: latin-source
 
-STATICÆ CONSTRUCTIONIS
-======================
-
-LIBER SECVNDVS.
----------------
+**STATICÆ CONSTRVCTIONIS LIBER SECVNDVS.**
 
 LEMMA I.
-~~~~~~~~
+--------
 
 .. picture:: 0109.g32.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IV Fig. 32: Inscribed Conic in Triangle

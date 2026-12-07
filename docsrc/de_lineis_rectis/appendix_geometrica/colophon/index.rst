@@ -1,7 +1,8 @@
 :layout: book
 :order: 18
 :canonical_id: appendix_geometrica_colophon
-:breadcrumb_title: Imprimatur & Colophon
+:title: Imprimatur and Colophon
+:breadcrumb_title: Imprimatur and Colophon
 :folio: 0101
 :folios: 0101, 0102
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-colophon:
 .. _appendix-geometrica-colophon-en:
 
-Imprimatur and Ludovico Monza Colophon
-======================================
+Imprimatur and Colophon
+=======================
 
 .. picture:: 0101.g1.png
    :alt: 1678 woodcut printer's device of Ludovico Monza: HINC MICAT / INDE FERIT (LM)

@@ -1,6 +1,7 @@
 :layout: book
 :order: 3
 :canonical_id: liber_secundus
+:title: Book II · Summary
 :breadcrumb_title: Book II (Summary)
 :folio: 0052
 :folios: 0052
@@ -9,8 +10,10 @@
 .. _unit-3-liber-secundus-polygons-solids-summary:
 .. _liber-secundus-summary:
 
-Book II — Summary
+Book II · Summary
 =================
+
+.. rubric:: Conic Sections, Converse of Ceva, and Optical Mensuration
 
 *Liber Secundus* (pp. 35–60, folios ``0052``–``0077``) spans 22 atomic leaves across four major themes:
 

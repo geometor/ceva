@@ -1,6 +1,7 @@
 :layout: book
 :order: 17
 :canonical_id: liber_primus_prop_16
+:title: Proposition XVI — Theorem VII · Notes
 :breadcrumb_title: Prop. XVI (Notes)
 :folio: 0040
 :folios: 0040
@@ -8,8 +9,10 @@
 
 .. _liber-primus-prop-16-notes:
 
-Proposition XVI: Base Ratio in Element III — Notes
-==================================================
+Proposition XVI — Theorem VII · Notes
+=====================================
+
+.. rubric:: Base Ratio in Element III
 
 **Archival Notes**:
 
@@ -19,24 +22,8 @@ Proposition XVI: Base Ratio in Element III — Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0040``
-     - 23
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/ceva/main/resources/de_lineis_rectis/folios/0040.png>`_ · `Transcription (.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0040.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/ceva/blob/main/resources/de_lineis_rectis/folios/0040.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_lineis_rectis/liber_primus/prop_16 <https://github.com/geometor/ceva/blob/main/docsrc/de_lineis_rectis/liber_primus/prop_16>`_.
+   **Archival Provenance:** Folio ``0040`` (p. 23) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/ceva/tree/main/resources/de_lineis_rectis/folios>`_ · `Edit this unit <https://github.com/geometor/ceva/tree/main/docsrc/de_lineis_rectis/liber_primus/prop_16>`_.
 
 .. END_FOLIO_PROVENANCE

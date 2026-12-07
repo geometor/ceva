@@ -1,7 +1,8 @@
 :layout: book
 :order: 5
 :canonical_id: appendix_geometrica_prop_05
-:breadcrumb_title: App. Prop. V (Latine)
+:title: Propositio V · Theorema V
+:breadcrumb_title: Prop. V
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0083
 :folios: 0083

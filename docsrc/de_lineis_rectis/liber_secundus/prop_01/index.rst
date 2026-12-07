@@ -1,7 +1,8 @@
 :layout: book
 :order: 2
 :canonical_id: liber_secundus_prop_01
-:breadcrumb_title: Prop. I (Converse & Conics)
+:title: Proposition I — Theorem I
+:breadcrumb_title: Prop. I
 :folio: 0055
 :folios: 0055
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-01:
 .. _liber-secundus-prop-01-en:
 
-Proposition I: Inscribed Conic Concurrency & Converse of Ceva's Theorem
-=======================================================================
+Proposition I — Theorem I
+=========================
 
 .. picture:: 0109.g38.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. I Inscribed Ellipse & Converse of Ceva (Tab. IV Fig. 38)

@@ -1,7 +1,8 @@
 :layout: book
 :order: 5
 :canonical_id: liber_primus_prop_04
-:breadcrumb_title: Prop. IV (Elem. IV) (Latine)
+:title: Propositio IV · Problema IV · Elementum IV
+:breadcrumb_title: Prop. IV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0022
 :folios: 0022

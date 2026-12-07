@@ -1,6 +1,7 @@
 :layout: book
 :order: 18
 :canonical_id: liber_secundus_prop_17
+:title: Proposition XVII — Theorem XV
 :breadcrumb_title: Prop. XVII
 :folio: 0070
 :folios: 0070
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-17:
 .. _liber-secundus-prop-17-en:
 
-Proposition XVII: Concurrency from Three Inscribed Pairwise Tangent Circles
-===========================================================================
+Proposition XVII — Theorem XV
+=============================
 
 .. picture:: 0117.g62.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 62: Prop. XVII Three Circles

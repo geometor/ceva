@@ -1,6 +1,7 @@
 :layout: book
 :order: 2
 :canonical_id: statica_prolegomena_dedicatio
+:title: Dedication
 :breadcrumb_title: Dedication
 :folio: 0012
 :folios: 0012, 0013, 0014
@@ -10,8 +11,8 @@
 .. _statica-prolegomena-dedicatio:
 .. _statica-prolegomena-dedicatio-en:
 
-Dedication to Duke Ferdinando Carlo
-===================================
+Dedication
+==========
 
 .. picture:: 0012.g1.png
    :alt: 1678 woodcut headpiece with winged putti and floral urn atop Ceva's Dedication

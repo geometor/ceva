@@ -1,7 +1,8 @@
 :layout: book
 :order: 10
 :canonical_id: liber_primus_prop_09
-:breadcrumb_title: Prop. IX (Latine)
+:title: Propositio IX · Problema VII
+:breadcrumb_title: Prop. IX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0030
 :folios: 0030, 0031, 0032

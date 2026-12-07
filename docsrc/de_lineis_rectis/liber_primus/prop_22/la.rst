@@ -1,7 +1,8 @@
 :layout: book
 :order: 23
 :canonical_id: liber_primus_prop_22
-:breadcrumb_title: Prop. XXII (Latine)
+:title: Propositio XXII · Theorema XI
+:breadcrumb_title: Prop. XXII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0047
 :folios: 0047, 0048

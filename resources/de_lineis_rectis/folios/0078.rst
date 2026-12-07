@@ -8,8 +8,7 @@
 :kind: body
 :status: ok
 
-APPENDIX GEOMETRICA.
-====================
+**APPENDIX GEOMETRICA.**
 
 .. picture:: 0117.g68.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 68: Appendix Prop. I

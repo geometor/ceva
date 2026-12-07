@@ -1,6 +1,7 @@
 :layout: book
 :order: 27
 :canonical_id: liber_primus_prop_26
+:title: Proposition XXVI — Theorem XV
 :breadcrumb_title: Prop. XXVI
 :folio: 0051
 :folios: 0051
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-26:
 .. _liber-primus-prop-26-en:
 
-Proposition XXVI: Concurrent Lines in a Double Pyramid
-======================================================
+Proposition XXVI — Theorem XV
+=============================
 
 .. picture:: 0107.g31.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 31: Prop. XXVI

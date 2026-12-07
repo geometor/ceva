@@ -1,6 +1,7 @@
 :layout: book
 :order: 21
 :canonical_id: liber_secundus_prop_20
+:title: Proposition XX — Theorem XVII
 :breadcrumb_title: Prop. XX
 :folio: 0075
 :folios: 0075
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-20:
 .. _liber-secundus-prop-20-en:
 
-Proposition XX: Parallel Segments Cut by a Transversal
-======================================================
+Proposition XX — Theorem XVII
+=============================
 
 .. picture:: 0117.g67.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 67: Prop. XX

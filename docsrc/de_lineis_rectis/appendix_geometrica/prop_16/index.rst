@@ -1,7 +1,8 @@
 :layout: book
 :order: 16
 :canonical_id: appendix_geometrica_prop_16
-:breadcrumb_title: App. Prop. XVI
+:title: Proposition XVI — Theorem XVI
+:breadcrumb_title: Prop. XVI
 :folio: 0097
 :folios: 0097, 0098
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _appendix-geometrica-prop-16:
 .. _appendix-geometrica-prop-16-en:
 
-Proposition XVI: Center of Gravity of an Infinite Hyperbolic Plane
-==================================================================
+Proposition XVI — Theorem XVI
+=============================
 
 .. picture:: 0121.g83.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 83: Appendix Prop. XVI Hyperbolic Solid

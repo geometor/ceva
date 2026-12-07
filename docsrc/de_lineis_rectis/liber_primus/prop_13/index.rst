@@ -1,6 +1,7 @@
 :layout: book
 :order: 14
 :canonical_id: liber_primus_prop_13
+:title: Proposition XIII — Theorem IV
 :breadcrumb_title: Prop. XIII
 :folio: 0038
 :folios: 0038
@@ -10,8 +11,8 @@
 .. _liber-primus-prop-13:
 .. _liber-primus-prop-13-en:
 
-Proposition XIII: First Pyramid Theorem of Element III
-======================================================
+Proposition XIII — Theorem IV
+=============================
 
 .. picture:: 0105.g16.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 16: Prop. XIII

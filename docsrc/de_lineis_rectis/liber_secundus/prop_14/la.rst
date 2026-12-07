@@ -1,7 +1,8 @@
 :layout: book
 :order: 15
 :canonical_id: liber_secundus_prop_14
-:breadcrumb_title: Prop. XIV (Latine)
+:title: Propositio XIV · Theorema XII
+:breadcrumb_title: Prop. XIV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0066
 :folios: 0066, 0067, 0068

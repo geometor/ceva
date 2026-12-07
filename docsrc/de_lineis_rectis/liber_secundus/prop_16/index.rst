@@ -1,7 +1,8 @@
 :layout: book
 :order: 17
 :canonical_id: liber_secundus_prop_16
-:breadcrumb_title: Prop. XVI (Incenter)
+:title: Proposition XVI — Theorem XIV and Lemma VI
+:breadcrumb_title: Prop. XVI
 :folio: 0068
 :folios: 0068, 0069
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
@@ -10,8 +11,8 @@
 .. _liber-secundus-prop-16:
 .. _liber-secundus-prop-16-en:
 
-Proposition XVI & Lemma VI: Concurrency of Angle Bisectors (Incenter)
-=====================================================================
+Proposition XVI — Theorem XIV and Lemma VI
+==========================================
 
 .. picture:: 0115.g57.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. XVI Angle Bisectors and Incenter (Tab. VII Fig. 57)

@@ -1,15 +1,16 @@
 :layout: book
 :order: 7
 :canonical_id: appendix_geometrica_prop_07
-:breadcrumb_title: App. Prop. VII (Ungula) (Latine)
+:title: Propositio VII · Theorema VII
+:breadcrumb_title: Prop. VII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0084
 :folios: 0084, 0085, 0086
 
 .. _appendix-geometrica-prop-07-la:
 
-Propositio VII · Theorema VII (Vngula Cylindrica)
-=================================================
+Propositio VII · Theorema VII
+=============================
 
 .. rst-class:: latin-source
 

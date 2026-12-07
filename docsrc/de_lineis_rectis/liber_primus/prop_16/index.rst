@@ -1,6 +1,7 @@
 :layout: book
 :order: 17
 :canonical_id: liber_primus_prop_16
+:title: Proposition XVI — Theorem VII
 :breadcrumb_title: Prop. XVI
 :folio: 0040
 :folios: 0040
@@ -12,8 +13,8 @@
 .. _liber-primus-prop-16:
 .. _liber-primus-prop-16-en:
 
-Proposition XVI: Base Ratio in Element III
-==========================================
+Proposition XVI — Theorem VII
+=============================
 
 **Proposition XVI · Theorem VII** (p. 23, `Tab. 2, Fig. 17`)
 
