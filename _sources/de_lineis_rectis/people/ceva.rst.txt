@@ -5,7 +5,7 @@
 :lifespan: 1647 – 1734
 :site_url: https://geometor.github.io/ceva/
 :github_url: https://github.com/geometor/ceva
-:excerpt: Milanese geometer, statician, and court mathematician to Ferdinando Carlo Gonzaga at Mantua; author of De lineis rectis se invicem secantibus statica constructio (Milan, 1678), Opuscula mathematica (1682), Geometria…
+:excerpt: Milanese geometer, statician, and court mathematician to Ferdinando Carlo Gonzaga at Mantua; author of De lineis rectis se invicem secantibus statica constructio (Milan, 1678), Opuscula mathematica (1682), Geometria motus (1692), and De re numaria (1711).
 
 .. _person-ceva:
 
