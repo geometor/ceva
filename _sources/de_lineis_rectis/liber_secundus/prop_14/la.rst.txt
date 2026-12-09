@@ -1,21 +1,19 @@
 :layout: book
 :order: 15
 :canonical_id: liber_secundus_prop_14
-:title: Propositio XIV · Theorema XII
-:breadcrumb_title: Prop. XIV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XIV
+:breadcrumb_title: Prop. XIV
+:subtitle: Theorema XII
 :folio: 0066
 :folios: 0066, 0067, 0068
 
 .. _liber-secundus-prop-14-la:
 
-Propositio XIV · Theorema XII
-=============================
+Propositio XIV
+==============
 
 .. rst-class:: latin-source
-
-PROP. XIV. THEOR. XII.
-----------------------
 
 .. picture:: 0113.g53.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VII Fig. 53: Prop. XIV Case I
@@ -23,7 +21,9 @@ PROP. XIV. THEOR. XII.
 .. picture:: 0113.g54.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VII Fig. 54: Prop. XIV Case II
 
-*Si duae lineae circulum, vel ellipsim contingentes productae conueniant, & ab alio in sectione assumpto puncto ducatur tangens alia, priores duas diuidens, quarum contactus, ac diuisionum puncta duabus se inuicem secantibus lineis coniungantur; inde à puncto sectionis ad priorum tangentium occursus linea ducatur, haec producta (cum opus sit) transibit per reliquum contactum, adeout figura inde resultans resoluatur saltem in duas figuras primi elementi.*
+.. enunciation::
+
+   Si duae lineae circulum, vel ellipsim contingentes productae conueniant, & ab alio in sectione assumpto puncto ducatur tangens alia, priores duas diuidens, quarum contactus, ac diuisionum puncta duabus se inuicem secantibus lineis coniungantur; inde à puncto sectionis ad priorum tangentium occursus linea ducatur, haec producta (cum opus sit) transibit per reliquum contactum, adeout figura inde resultans resoluatur saltem in duas figuras primi elementi.
 
 Sit ellipsis, vel circuli circumferentia :g:`ABC` [#f_0066_m4]_, quam contingant duae lineae :g:`AF`, :g:`CD`, quae productae conueniant in :g:`E`; ducta insuper alia contingente :g:`FBD` secante tangentem :g:`AE` in :g:`F`, atque :g:`CE` in :g:`D`, iungantur duae lineae :g:`AD`, :g:`CF` diuidentes sese in :g:`G`. Iam acta :g:`EG`, & producta (cum opus sit) dico illam transire per reliquum contactum :g:`B`.
 

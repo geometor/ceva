@@ -1,25 +1,26 @@
 :layout: book
 :order: 13
 :canonical_id: appendix_geometrica_prop_13
-:title: Proposition XIII — Theorem XIII
+:title: Proposition XIII
 :breadcrumb_title: Prop. XIII
 :folio: 0094
 :folios: 0094, 0095
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Proves via concentric cylindrical and conical slices and Luca Valerio's center-of-gravity lemma that a solid hemisphere's centroid divides its axis in the ratio 5:3 from the vertex.
+:subtitle: Theorem XIII
 
 .. _appendix-geometrica-prop-13:
 .. _appendix-geometrica-prop-13-en:
 
-Proposition XIII — Theorem XIII
-===============================
+Proposition XIII
+================
 
 .. picture:: 0121.g80.svg
    :alt: Calibrated interactive SVG of Hemisphere 5:3 Center of Gravity (Tab. X Fig. 80)
 
-**Proposition XIII · Theorem XIII** (pp. 77–78, `Tab. 10, Fig. 80`)
+.. enunciation::
 
-*The center of gravity of a hemisphere is that point in which the axis is so divided that the part which is toward the vertex is to the remaining part as 5 to 3.*
+   The center of gravity of a hemisphere is that point in which the axis is so divided that the part which is toward the vertex is to the remaining part as 5 to 3.
 
 Let there be a hemisphere :g:`ABC`, and let its axis :g:`FB` be cut at :g:`O`, so that :g:`BO` has to :g:`OF` that ratio which 5 has to 3. I say that point :g:`O` is the center of gravity of the said hemisphere.
 On the same base :g:`AC` and around the same axis :g:`BF` let there be conceived cylinder :g:`AD`, and likewise cone :g:`EFD` whose base is :g:`ED`; and let these solids be cut by the same plane :g:`HIKMNG` parallel to base :g:`AC` or :g:`ED`.
@@ -33,8 +34,6 @@ and once :g:`BP` is taken as half of :g:`BL`, namely the fourth part of :g:`BF` 
 
 Since however :g:`BO` is to :g:`OF` as 5 to 3, :g:`BF` will be to :g:`FO` as 8 to 3, and to :g:`LO` as 8 to 1; wherefore :g:`BL` to :g:`LO` will be as 4 to 1, and :g:`PL` to :g:`LO` as 2 to 1;
 and cone :g:`DFE` is to hemisphere :g:`CBA` as 1 to 2; therefore, since inversely as cone :g:`DFE` is to hemisphere :g:`CBA`, so is length :g:`OL` to :g:`LP`, it is clear that point :g:`O` is the center of gravity of hemisphere :g:`CBA`, which was to be demonstrated.
-
-**SCHOLIUM.**
 
 *By altogether the same reasoning which we used above, the center of gravity of a hyperbolic conoid is found, namely with attention to the eleventh proposition of this appendix, or even the twelfth.*
 

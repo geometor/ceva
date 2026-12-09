@@ -1,23 +1,22 @@
 :layout: book
 :order: 9
 :canonical_id: appendix_geometrica_prop_09
-:title: Propositio IX · Theorema IX
-:breadcrumb_title: Prop. IX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio IX
+:breadcrumb_title: Prop. IX
+:subtitle: Theorema IX
 :folio: 0088
 :folios: 0088, 0089, 0090
 
 .. _appendix-geometrica-prop-09-la:
 
-Propositio IX · Theorema IX
-===========================
+Propositio IX
+=============
 
 .. rst-class:: latin-source
 
 .. picture:: 0119.g76.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 76: Appendix Prop. IX
-
-**PROP. IX. THEOR. IX.**
 
 *Ostendendum est in hac sequenti figura, quod prisma, cuius oppositae bases sunt triangula* :g:`AI3`, :g:`DF6`, *vnà cum eo prismate, cuius oppositae bases sunt triangula* :g:`LYI`, :g:`EFZ`, *dempto quadruplo pyramidis, cuius basis* :g:`KXM`, *& vertex* :g:`V`, *cum illo prismate item ablato, cuius basis triangulum* :g:`AL9`, *vnumque latus recta* :g:`AD`, *aequale est duabus cylindri portionibus* :g:`L98ESG`, *&* :g:`L7ESG`.
 

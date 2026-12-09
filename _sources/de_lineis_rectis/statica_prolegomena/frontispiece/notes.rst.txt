@@ -2,6 +2,7 @@
 :order: 1
 :canonical_id: statica_prolegomena_frontispiece
 :title: Title Page · Notes
+:subtitle: 1678 Milan Editio Princeps Title Page & BNCF Witness Binding
 :breadcrumb_title: Title Page (Notes)
 :folio: 0010
 :folios: 0010, 0001, 0002, 0003, 0004, 0005, 0006, 0007, 0008, 0009, 0011
@@ -11,8 +12,6 @@
 
 Title Page · Notes
 ==================
-
-.. rubric:: 1678 Milan Editio Princeps Title Page & BNCF Witness Binding
 
 **Archival Witness**: Biblioteca Nazionale Centrale di Firenze, Fondo Magliabechiano, ``CFMAGL. 1.7.137`` (Internet Archive ``ita-bnc-mag-00001346-001``).
 

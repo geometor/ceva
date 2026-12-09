@@ -2,6 +2,7 @@
 :order: 18
 :canonical_id: liber_primus_prop_17
 :title: Proposition XVII — Problem X · Notes
+:subtitle: Ten Combinatorial Cases of Element IV & Folding Equivalence
 :breadcrumb_title: Prop. XVII (Notes)
 :folio: 0040
 :folios: 0040, 0041, 0042
@@ -11,8 +12,6 @@
 
 Proposition XVII — Problem X · Notes
 ====================================
-
-.. rubric:: Ten Combinatorial Cases of Element IV & Folding Equivalence
 
 **Archival Notes**:
 

@@ -2,6 +2,7 @@
 :order: 11
 :canonical_id: liber_secundus_prop_10
 :title: Proposition X — Theorem IX · Summary
+:subtitle: Squared Segment Ratios on Three Parabola Tangents
 :breadcrumb_title: Prop. X (Summary)
 :folio: 0064
 :folios: 0064
@@ -11,7 +12,5 @@
 
 Proposition X — Theorem IX · Summary
 ====================================
-
-.. rubric:: Squared Segment Ratios on Three Parabola Tangents
 
 *Book II, Proposition X* (p. 47, `Tab. 6, Fig. 50`) combines :person:`Apollonius <apollonius>` (*Conics* III.41) with static ratios to prove the squared segment law on three tangents to a parabola.

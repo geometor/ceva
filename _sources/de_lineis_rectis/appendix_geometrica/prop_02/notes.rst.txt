@@ -2,6 +2,7 @@
 :order: 2
 :canonical_id: appendix_geometrica_prop_02
 :title: Proposition II — Theorem II · Notes
+:subtitle: Rectilinear Quadrature of Circular Lunes
 :breadcrumb_title: Prop. II (Notes)
 :folio: 0080
 :folios: 0080, 0081
@@ -11,8 +12,6 @@
 
 Proposition II — Theorem II · Notes
 ===================================
-
-.. rubric:: Rectilinear Quadrature of Circular Lunes
 
 **Archival Notes**:
 

@@ -2,6 +2,7 @@
 :order: 15
 :canonical_id: liber_primus_prop_14
 :title: Proposition XIV — Theorem V · Notes
+:subtitle: Dual Pyramid Theorem of Element III
 :breadcrumb_title: Prop. XIV (Notes)
 :folio: 0039
 :folios: 0039
@@ -11,8 +12,6 @@
 
 Proposition XIV — Theorem V · Notes
 ===================================
-
-.. rubric:: Dual Pyramid Theorem of Element III
 
 **Archival Notes**:
 

@@ -2,6 +2,7 @@
 :order: 25
 :canonical_id: liber_primus_prop_24
 :title: Proposition XXIV — Theorem XIII · Notes
+:subtitle: Five Concurrent Lines in a Quadrangular Pyramid
 :breadcrumb_title: Prop. XXIV (Notes)
 :folio: 0049
 :folios: 0049, 0050
@@ -11,8 +12,6 @@
 
 Proposition XXIV — Theorem XIII · Notes
 =======================================
-
-.. rubric:: Five Concurrent Lines in a Quadrangular Pyramid
 
 **Archival & Errata Notes**:
 

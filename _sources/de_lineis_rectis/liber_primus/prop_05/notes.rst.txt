@@ -2,6 +2,7 @@
 :order: 6
 :canonical_id: liber_primus_prop_05
 :title: Proposition V — Problem V, Element V · Notes
+:subtitle: Fifth Element — Planar & 3D Skew Quadrilateral
 :breadcrumb_title: Prop. V (Notes)
 :folio: 0023
 :folios: 0023, 0024
@@ -11,8 +12,6 @@
 
 Proposition V — Problem V, Element V · Notes
 ============================================
-
-.. rubric:: Fifth Element — Planar & 3D Skew Quadrilateral
 
 **Archival & Symbolic Notes**:
 

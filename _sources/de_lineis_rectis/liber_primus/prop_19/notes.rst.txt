@@ -2,6 +2,7 @@
 :order: 20
 :canonical_id: liber_primus_prop_19
 :title: Proposition XIX — Theorem IX · Notes
+:subtitle: Second Pyramid Ratio of Element IV
 :breadcrumb_title: Prop. XIX (Notes)
 :folio: 0043
 :folios: 0043
@@ -11,8 +12,6 @@
 
 Proposition XIX — Theorem IX · Notes
 ====================================
-
-.. rubric:: Second Pyramid Ratio of Element IV
 
 **Archival Notes**:
 

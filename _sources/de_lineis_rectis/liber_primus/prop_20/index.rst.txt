@@ -1,18 +1,19 @@
 :layout: book
 :order: 21
 :canonical_id: liber_primus_prop_20
-:title: Proposition XX — Problem XI
+:title: Proposition XX
 :breadcrumb_title: Prop. XX
 :folio: 0044
 :folios: 0044, 0045, 0046
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Completes the planar inventory by solving all twenty inverse ratio cases of Element V, culminating in Case XIX where Ceva uses cossic radical algebra to solve a quadratic weight equation.
+:subtitle: Problem XI
 
 .. _liber-primus-prop-20:
 .. _liber-primus-prop-20-en:
 
-Proposition XX — Problem XI
-===========================
+Proposition XX
+==============
 
 .. picture:: 0105.g22.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 22: Prop. XX
@@ -20,9 +21,9 @@ Proposition XX — Problem XI
 .. picture:: 0105.g23.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 23: Prop. XX Weighted Quadrants
 
-**Proposition XX · Problem XI**
+.. enunciation::
 
-*The figure of the Fifth Element being set forth, and out of the six ratios of which we treated in the same Element, any three being given, to find the remaining two.*
+   The figure of the Fifth Element being set forth, and out of the six ratios of which we treated in the same Element, any three being given, to find the remaining two.
 
 This problem has twenty cases; for multiplying 6 by 5 makes 30, from half of which, 15, multiplied by 4 makes 60; the third part of this is 20, namely the number of all triples arising from the number 6.
 

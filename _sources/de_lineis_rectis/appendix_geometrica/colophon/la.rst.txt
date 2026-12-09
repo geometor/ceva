@@ -1,9 +1,9 @@
 :layout: book
 :order: 18
 :canonical_id: appendix_geometrica_colophon
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :title: Imprimatur et Colophon
 :breadcrumb_title: Imprimatur et Colophon
-:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0101
 :folios: 0101, 0102
 

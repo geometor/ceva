@@ -2,6 +2,7 @@
 :order: 5
 :canonical_id: liber_secundus_prop_04
 :title: Proposition IV — Theorem IV · Notes
+:subtitle: Proportionally Divided Quadrilateral
 :breadcrumb_title: Prop. IV (Notes)
 :folio: 0057
 :folios: 0057
@@ -11,8 +12,6 @@
 
 Proposition IV — Theorem IV · Notes
 ===================================
-
-.. rubric:: Proportionally Divided Quadrilateral
 
 **Archival Notes**:
 

@@ -2,6 +2,7 @@
 :order: 16
 :canonical_id: liber_primus_prop_15
 :title: Proposition XV — Theorem VI · Notes
+:subtitle: Secant Segment Ratio in Element III
 :breadcrumb_title: Prop. XV (Notes)
 :folio: 0039
 :folios: 0039
@@ -11,8 +12,6 @@
 
 Proposition XV — Theorem VI · Notes
 ===================================
-
-.. rubric:: Secant Segment Ratio in Element III
 
 **Archival Notes**:
 

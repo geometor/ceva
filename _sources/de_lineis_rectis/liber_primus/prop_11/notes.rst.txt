@@ -2,6 +2,7 @@
 :order: 12
 :canonical_id: liber_primus_prop_11
 :title: Proposition XI — Theorem III · Notes
+:subtitle: Side Ratio via Sub-Triangles and Rectangles
 :breadcrumb_title: Prop. XI (Notes)
 :folio: 0034
 :folios: 0034, 0035
@@ -11,8 +12,6 @@
 
 Proposition XI — Theorem III · Notes
 ====================================
-
-.. rubric:: Side Ratio via Sub-Triangles and Rectangles
 
 **Archival Notes**:
 

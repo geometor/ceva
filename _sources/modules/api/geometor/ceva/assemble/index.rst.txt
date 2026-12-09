@@ -7,13 +7,12 @@ geometor.ceva.assemble
 
    Auditable folio-to-codex assembly pipeline for GEOMETOR Ceva.
 
-   Compiles the 102 visually verified 1678 Latin folio transcriptions under
-   ``resources/de_lineis_rectis/folios/`` into the 71 Book Codex leaves and
-   section containers under ``docsrc/de_lineis_rectis/``, enforces primary-source
-   1678 title parity from ``resources/de_lineis_rectis/structure_map.json``,
-   synchronizes archival copperplate crops and calibrated ``.euclid-graphic``
-   SVGs, and injects zero-table archival provenance colophons into every leaf's
-   ``notes.rst``.
+   Compiles 100% of ``docsrc/de_lineis_rectis/`` strictly from visually verified 1678
+   Latin folio transcriptions (``resources/de_lineis_rectis/folios/``), resource tracks
+   (``en/``, ``la/``, ``summary/``, ``notes/``, ``apparatus/``), and
+   ``resources/de_lineis_rectis/structure_map.json`` metadata, synchronizing archival
+   copperplate crops and calibrated ``.euclid-graphic`` SVGs, and injecting zero-table
+   archival provenance colophons into every leaf's ``notes.rst``.
 
    Usage::
 
@@ -72,7 +71,7 @@ Module Contents
 
 .. py:function:: discover_atomic_leaves(repo_root: pathlib.Path) -> list[str]
 
-   Return ordered list of all 71 atomic leaf unit IDs under ``docsrc/de_lineis_rectis/``.
+   Return ordered list of all 71 atomic leaf unit IDs strictly from ``structure_map.json``.
 
 
 .. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, base_text: str | None = None, write: bool = True) -> str
@@ -82,7 +81,7 @@ Module Contents
 
 .. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True, write_la: bool = True) -> dict[str, Any]
 
-   Audit and compile all 71 atomic leaves and containers of *De lineis rectis* (1678).
+   Audit and compile all 71 atomic leaves and containers strictly from ``resources/de_lineis_rectis/``.
 
 
 .. py:function:: main(argv: list[str] | None = None) -> int

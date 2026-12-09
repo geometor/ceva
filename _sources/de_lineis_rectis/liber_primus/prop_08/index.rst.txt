@@ -1,7 +1,7 @@
 :layout: book
 :order: 9
 :canonical_id: liber_primus_prop_08
-:title: Proposition VIII — Theorem II
+:title: Proposition VIII
 :breadcrumb_title: Prop. VIII
 :folio: 0029
 :folios: 0029, 0030
@@ -9,14 +9,13 @@
 :excerpt: Derives the symmetric four-triangle area proportion in Element I by compounding static lever ratios around a common vertex angle, turning weight balance into pure area invariants.
 :card_image: de_lineis_rectis/liber_primus/prop_07/0103.g12.svg
 :media_style: vector
+:subtitle: Theorem II
 
 .. _liber-primus-prop-08:
 .. _liber-primus-prop-08-en:
 
-Proposition VIII — Theorem II
-=============================
-
-**Proposition VIII · Theorem II** (`Tab. 1, Fig. 12`; Euclid :just:`VI.23`)
+Proposition VIII
+================
 
 *Let the same figure of the seventh proposition be set out. I say that triangle* :g:`EAC` *is to triangle* :g:`DAB` *as triangle* :g:`EFC` *is to triangle* :g:`DFB`.
 

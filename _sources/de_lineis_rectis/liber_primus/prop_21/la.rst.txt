@@ -1,21 +1,19 @@
 :layout: book
 :order: 22
 :canonical_id: liber_primus_prop_21
-:title: Propositio XXI · Theorema X
-:breadcrumb_title: Prop. XXI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XXI
+:breadcrumb_title: Prop. XXI
+:subtitle: Theorema X
 :folio: 0047
 :folios: 0047
 
 .. _liber-primus-prop-21-la:
 
-Propositio XXI · Theorema X
-===========================
+Propositio XXI
+==============
 
 .. rst-class:: latin-source
-
-PROP. XXI. THEOR. X.
---------------------
 
 .. picture:: 0105.g24.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. XXI (Tab. II Fig. 24)

@@ -1,7 +1,7 @@
 :layout: book
 :order: 12
 :canonical_id: liber_secundus_prop_11
-:title: Proposition XI — Theorem X
+:title: Proposition XI
 :breadcrumb_title: Prop. XI
 :folio: 0064
 :folios: 0064, 0065
@@ -9,14 +9,13 @@
 :excerpt: Proves that lines joining the vertices of a triangle circumscribed about a parabola to the opposite points of tangency concur at a single point, anticipating Brianchon's theorem.
 :card_image: de_lineis_rectis/liber_secundus/prop_10/0113.g50.svg
 :media_style: vector
+:subtitle: Theorem X
 
 .. _liber-secundus-prop-11:
 .. _liber-secundus-prop-11-en:
 
-Proposition XI — Theorem X
-==========================
-
-**Proposition XI · Theorem X** (pp. 47–48, `Tab. 6, Fig. 50`)
+Proposition XI
+==============
 
 *The same things remaining, let* :g:`AD`, :g:`CF` *be joined, cutting one another at* :g:`H`; *I say that point* :g:`H` *is on line* :g:`GEB`.
 

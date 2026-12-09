@@ -2,6 +2,7 @@
 :order: 15
 :canonical_id: liber_secundus_prop_14
 :title: Proposition XIV — Theorem XII · Summary
+:subtitle: Concurrency on Three Tangents to a Circle or Ellipse
 :breadcrumb_title: Prop. XIV (Summary)
 :folio: 0066
 :folios: 0066, 0067, 0068
@@ -11,7 +12,5 @@
 
 Proposition XIV — Theorem XII · Summary
 =======================================
-
-.. rubric:: Concurrency on Three Tangents to a Circle or Ellipse
 
 *Book II, Proposition XIV* (pp. 49–51, `Tab. 6–7, Figs. 53–56`) establishes concurrency for triangles with an externally tangent circle or ellipse (excircle / ex-conic), extending Book II Prop. I to exterior tangency configurations.

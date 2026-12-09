@@ -1,26 +1,27 @@
 :layout: book
 :order: 12
 :canonical_id: appendix_geometrica_prop_12
-:title: Proposition XII — Theorem XII
+:title: Proposition XII
 :breadcrumb_title: Prop. XII
 :folio: 0093
 :folios: 0093, 0094
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Expresses the volume of a hyperbolic conoid inscribed within a tangent conical frustum simply as the frustum minus the inverted cone on their common base.
+:subtitle: Theorem XII
 
 .. _appendix-geometrica-prop-12:
 .. _appendix-geometrica-prop-12-en:
 
-Proposition XII — Theorem XII
-=============================
+Proposition XII
+===============
 
 .. picture:: 0121.g79.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 79: Appendix Prop. XII
 
-**Proposition XII · Theorem XII** (pp. 76–77, `Tab. 10, Fig. 79`)
+.. enunciation::
 
-*If a frustum of a cone intercepted between two parallel planes encloses a portion of a hyperbolic conoid so that both solids stand on the same base and touch each other along the circumference of this base,*
- *the portion of the conoid will be equal to the frustum of the cone minus that cone whose altitude is common with the portion, and whose base is the common circle.*
+   If a frustum of a cone intercepted between two parallel planes encloses a portion of a hyperbolic conoid so that both solids stand on the same base and touch each other along the circumference of this base,
+    the portion of the conoid will be equal to the frustum of the cone minus that cone whose altitude is common with the portion, and whose base is the common circle.
 
 Around the same axis :g:`CF` let there be conceived a portion of a hyperbolic conoid and a frustum of a cone, and let their generating figures be hyperbola :g:`ACE` and trapezium :g:`ABDE`, so that the two sides :g:`AB`, :g:`DE` touch the hyperbola at points :g:`A`, :g:`E`, and side :g:`BD` parallel to :g:`AE` at point :g:`C`;
 then, having joined lines :g:`AC`, :g:`AD`, let us conceive a cone whose triangle through axis :g:`AC` is :g:`BAD`. I say that portion :g:`ACE` of the conoid is equal to frustum :g:`ABDE` of the cone minus cone :g:`BAD`.

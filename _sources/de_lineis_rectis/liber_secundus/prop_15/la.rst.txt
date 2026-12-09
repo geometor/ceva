@@ -1,23 +1,23 @@
 :layout: book
 :order: 16
 :canonical_id: liber_secundus_prop_15
-:title: Propositio XV · Theorema XIII
-:breadcrumb_title: Prop. XV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XV
+:breadcrumb_title: Prop. XV
+:subtitle: Theorema XIII
 :folio: 0068
 :folios: 0068
 
 .. _liber-secundus-prop-15-la:
 
-Propositio XV · Theorema XIII
-=============================
+Propositio XV
+=============
 
 .. rst-class:: latin-source
 
-PROP. XV. THEOR. XIII.
-----------------------
+.. enunciation::
 
-*Si duae tangentes circulum, inter se conueniant, quas secet tangens alia inter earum occursum, & contactus; rectangula ex prioribus tangentibus ad occursum vsque acceptis, & portionibus inter earum contactus, atque alteram tangentem interiectis, constantia, erunt inter sese, vt sunt portiones modò dictae tangentis, adeout homologa sint contermina.*
+   Si duae tangentes circulum, inter se conueniant, quas secet tangens alia inter earum occursum, & contactus; rectangula ex prioribus tangentibus ad occursum vsque acceptis, & portionibus inter earum contactus, atque alteram tangentem interiectis, constantia, erunt inter sese, vt sunt portiones modò dictae tangentis, adeout homologa sint contermina.
 
 Sit circulus :g:`ABC` [#f_0068_m2]_, quem contingant :g:`AE`, :g:`CE` in punctis :g:`AC`, & ducatur alia :g:`FBD`, quae circulum tangat in :g:`B`; secet verò :g:`AE` in :g:`F`, & :g:`CE` in :g:`D`. Dico :g:`FB` ad :g:`BD` esse vt rectangulum :g:`EAF` ad rectangulum :g:`ECD`.
 

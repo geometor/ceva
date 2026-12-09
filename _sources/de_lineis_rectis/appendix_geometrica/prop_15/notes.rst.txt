@@ -2,6 +2,7 @@
 :order: 15
 :canonical_id: appendix_geometrica_prop_15
 :title: Proposition XV — Theorem XV · Notes
+:subtitle: Finite Volume of an Infinite Hyperbolic Solid
 :breadcrumb_title: Prop. XV (Notes)
 :folio: 0096
 :folios: 0096, 0097
@@ -11,8 +12,6 @@
 
 Proposition XV — Theorem XV · Notes
 ===================================
-
-.. rubric:: Finite Volume of an Infinite Hyperbolic Solid
 
 **Archival Notes**:
 

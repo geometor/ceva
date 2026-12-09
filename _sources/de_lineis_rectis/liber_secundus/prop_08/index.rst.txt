@@ -1,27 +1,28 @@
 :layout: book
 :order: 9
 :canonical_id: liber_secundus_prop_08
-:title: Proposition VIII — Theorem VIII
+:title: Proposition VIII
 :breadcrumb_title: Prop. VIII
 :folio: 0061
 :folios: 0061
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Determines the exact segment ratio cut along a cevian by an interior chord joining two side-division points in an inscribed triangle configuration.
+:subtitle: Theorem VIII
 
 .. _liber-secundus-prop-08:
 .. _liber-secundus-prop-08-en:
 
-Proposition VIII — Theorem VIII
-===============================
+Proposition VIII
+================
 
 .. picture:: 0111.g46.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 46: Prop. VIII
 
-**Proposition VIII · Theorem VIII** (p. 44, `Tab. 5, Fig. 46`)
+.. enunciation::
 
-*If, as above, three sides of a triangle be divided; and two points of division be joined by one straight line, which cuts another line drawn from an angle of the same triangle, yet not from that to which the joined line is subtended,* 
-*so will that line be divided by this one that its segments are compounded of two ratios, one of which is from the parts of the untouched side,* 
-*while the other consists of the portions of that line which is the segment of the other side intercepted between the divided line and the angle to which the remaining side of the triangle is subtended.*
+   If, as above, three sides of a triangle be divided; and two points of division be joined by one straight line, which cuts another line drawn from an angle of the same triangle, yet not from that to which the joined line is subtended, 
+   so will that line be divided by this one that its segments are compounded of two ratios, one of which is from the parts of the untouched side, 
+   while the other consists of the portions of that line which is the segment of the other side intercepted between the divided line and the angle to which the remaining side of the triangle is subtended.
 
 Let there be triangle :g:`ACF`, 
 whose three sides :g:`AF`, :g:`FC`, :g:`CA` are divided in order at :g:`G`, :g:`D`, :g:`B`, so that the ratio :g:`AG` to :g:`GF` is compounded of the two ratios :g:`CD` to :g:`DF`, and :g:`AB` to :g:`BC`, and let :g:`GD` joined cut :g:`AE` drawn at :g:`H`; 

@@ -2,6 +2,7 @@
 :order: 4
 :canonical_id: appendix_geometrica_prop_04
 :title: Proposition IV — Theorem IV · Notes
+:subtitle: Hippocrates's Lune on an Isosceles Right Triangle
 :breadcrumb_title: Prop. IV (Notes)
 :folio: 0082
 :folios: 0082, 0083
@@ -11,8 +12,6 @@
 
 Proposition IV — Theorem IV · Notes
 ===================================
-
-.. rubric:: Hippocrates's Lune on an Isosceles Right Triangle
 
 **Archival & Symbolic Notes**:
 

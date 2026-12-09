@@ -1,7 +1,7 @@
 :layout: book
 :order: 3
 :canonical_id: appendix_geometrica_prop_03
-:title: Proposition III — Theorem III
+:title: Proposition III
 :breadcrumb_title: Prop. III
 :folio: 0081
 :folios: 0081, 0082
@@ -9,16 +9,17 @@
 :excerpt: Identifies exact 3:4 and 1:4 squared-segment ratios isolating twelfth-semicircle (15-degree) arcs to prepare the classical quadratures of Hippocrates' lunes.
 :card_image: de_lineis_rectis/appendix_geometrica/prop_02/0117.g69.svg
 :media_style: vector
+:subtitle: Theorem III
 
 .. _appendix-geometrica-prop-03:
 .. _appendix-geometrica-prop-03-en:
 
-Proposition III — Theorem III
-=============================
+Proposition III
+===============
 
-**Proposition III · Theorem III** (`Tab. 8, Figs. 69–70`)
+.. enunciation::
 
-*With the same things supposed, if in the first case DA to AE be in square in the subsesquitertian ratio, and in the second in the subquadruple ratio, arc CH will be the twelfth part of the semicircumference of that circle.*
+   With the same things supposed, if in the first case DA to AE be in square in the subsesquitertian ratio, and in the second in the subquadruple ratio, arc CH will be the twelfth part of the semicircumference of that circle.
 
 Because first, in the first case, the square on :g:`DA` is placed to the square :g:`EA` as 3 to 4, arc :g:`HKA` will be to the semicircumference of the circle of the same arc as 3 to 4, that is, as 9 to 12.
 Again, because :g:`DA` in square is subsesquitertian of :g:`EA` itself, and triangle :g:`DEA` stands in the semicircle (since the angle at :g:`B` is right), :g:`DA` will be the side of an inscribed equilateral triangle, and therefore angle :g:`DEA` will be the sixth part of four right angles;

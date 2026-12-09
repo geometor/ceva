@@ -2,6 +2,7 @@
 :order: 3
 :canonical_id: liber_secundus
 :title: Book II · Summary
+:subtitle: Conic Sections, Converse of Ceva, and Optical Mensuration
 :breadcrumb_title: Book II (Summary)
 :folio: 0052
 :folios: 0052
@@ -12,8 +13,6 @@
 
 Book II · Summary
 =================
-
-.. rubric:: Conic Sections, Converse of Ceva, and Optical Mensuration
 
 *Liber Secundus* (pp. 35–60, folios ``0052``–``0077``) spans 22 atomic leaves across four major themes:
 

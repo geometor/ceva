@@ -2,6 +2,7 @@
 :order: 8
 :canonical_id: liber_primus_prop_07
 :title: Proposition VII — Theorem I and Lemma IV · Notes
+:subtitle: Pyramid Ratios and Permutation of Compound Proportions
 :breadcrumb_title: Prop. VII (Notes)
 :folio: 0027
 :folios: 0027, 0028, 0029
@@ -11,8 +12,6 @@
 
 Proposition VII — Theorem I and Lemma IV · Notes
 ================================================
-
-.. rubric:: Pyramid Ratios and Permutation of Compound Proportions
 
 **Archival & Errata Notes**:
 

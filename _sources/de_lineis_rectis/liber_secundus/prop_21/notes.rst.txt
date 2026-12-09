@@ -2,6 +2,7 @@
 :order: 22
 :canonical_id: liber_secundus_prop_21
 :title: Proposition XXI — Theorem XVIII and Scholium · Notes
+:subtitle: Single-Station Optical Rangefinder & End of Static Construction
 :breadcrumb_title: Prop. XXI (Notes)
 :folio: 0076
 :folios: 0076, 0077
@@ -11,8 +12,6 @@
 
 Proposition XXI — Theorem XVIII and Scholium · Notes
 ====================================================
-
-.. rubric:: Single-Station Optical Rangefinder & End of Static Construction
 
 **Archival & Historical Discovery**:
 

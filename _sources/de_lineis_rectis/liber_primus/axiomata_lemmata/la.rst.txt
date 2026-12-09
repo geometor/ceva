@@ -1,9 +1,9 @@
 :layout: book
 :order: 1
 :canonical_id: liber_primus_axiomata_lemmata
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :title: Axiomata, Petitio et Lemmata I–II
 :breadcrumb_title: Axiomata et Lemmata I–II
-:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0018
 :folios: 0018, 0019
 
@@ -33,7 +33,9 @@ Axiomata, Petitio et Lemmata I–II
 
 **PETITIO.**
 
-*Proposito quolibet pondere aliud reperiri posse ad quod habeat datum pondus quamlibet imperatam rationem.*
+.. enunciation::
+
+   Proposito quolibet pondere aliud reperiri posse ad quod habeat datum pondus quamlibet imperatam rationem.
 
 **LEMMA I.**
 

@@ -1,21 +1,19 @@
 :layout: book
 :order: 8
 :canonical_id: liber_secundus_prop_07
-:title: Propositio VII · Theorema VII
-:breadcrumb_title: Prop. VII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio VII
+:breadcrumb_title: Prop. VII
+:subtitle: Theorema VII
 :folio: 0060
 :folios: 0060, 0061
 
 .. _liber-secundus-prop-07-la:
 
-Propositio VII · Theorema VII
-=============================
+Propositio VII
+==============
 
 .. rst-class:: latin-source
-
-PROP. VII. THEOR. VII.
-----------------------
 
 .. picture:: 0111.g43.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 43: Prop. VII
@@ -23,7 +21,9 @@ PROP. VII. THEOR. VII.
 .. picture:: 0111.g45.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 45: Prop. VII Case II
 
-*Si tria triangula [trianguli] latera eomodo sint diuisa quo fuere latera trianguli elementi secundi, & iungantur diuisionum puncta tribus rectis lineis, quae bifariam secentur, & ad earum sectiones ab angulis correspondentibus lineas deducamus, si hae producantur se inuicem secabunt in eodem puncto, hoc autem punctum erit intra triangulum constans ex prioribus iunctis lineis.*
+.. enunciation::
+
+   Si tria triangula [trianguli] latera eomodo sint diuisa quo fuere latera trianguli elementi secundi, & iungantur diuisionum puncta tribus rectis lineis, quae bifariam secentur, & ad earum sectiones ab angulis correspondentibus lineas deducamus, si hae producantur se inuicem secabunt in eodem puncto, hoc autem punctum erit intra triangulum constans ex prioribus iunctis lineis.
 
 Sit triangulum :g:`ABC`, cuius latera ita diuisa sint in :g:`DFE` [#f_0060_m1]_, vt ratio :g:`CF` ad :g:`FA` fiat ex rationibus :g:`BE` ad :g:`EA`, & :g:`CD` ad :g:`DB`; iungantur verò :g:`FD`, :g:`DE`, :g:`EF`, quae secentur bifariam in :g:`KHG`. Dico iam, si iungamus etiam lineas :g:`AG`, :g:`CH`, :g:`BK`, in eodem puncto sibi omnes occurrere, & quidem intrà triangulum :g:`DEF`.
 

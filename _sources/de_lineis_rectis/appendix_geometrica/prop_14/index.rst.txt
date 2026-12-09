@@ -1,25 +1,26 @@
 :layout: book
 :order: 14
 :canonical_id: appendix_geometrica_prop_14
-:title: Proposition XIV — Theorem XIV
+:title: Proposition XIV
 :breadcrumb_title: Prop. XIV
 :folio: 0095
 :folios: 0095, 0096
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Proves via Cavalieri slices and Torricelli that a parabolic conoid's center of gravity coincides with its axial triangle's centroid, dividing the axis in the exact ratio 2:1.
+:subtitle: Theorem XIV
 
 .. _appendix-geometrica-prop-14:
 .. _appendix-geometrica-prop-14-en:
 
-Proposition XIV — Theorem XIV
-=============================
+Proposition XIV
+===============
 
 .. picture:: 0121.g81.svg
    :alt: Calibrated interactive SVG of Parabolic Conoid 2:1 Center of Gravity (Tab. X Fig. 81)
 
-**Proposition XIV · Theorem XIV** (pp. 78–79, `Tab. 10, Fig. 81`)
+.. enunciation::
 
-*The center of gravity of every portion of a parabolic conoid is that point in which the axis is so divided that the part which is toward the vertex is double the remainder.*
+   The center of gravity of every portion of a parabolic conoid is that point in which the axis is so divided that the part which is toward the vertex is double the remainder.
 
 Let there be a portion of a parabolic conoid :g:`ABC`, whose axis :g:`BD` is cut at :g:`E`, so that :g:`BE` is double :g:`ED`. I say that point :g:`E` is the center of gravity of the same portion.
 For let a triangle be conceived whose vertex is :g:`B` and base diameter :g:`AC`, which triangle together with the portion of the conoid is cut off by the same plane :g:`FK` parallel to base :g:`AC`;

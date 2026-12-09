@@ -1,18 +1,19 @@
 :layout: book
 :order: 18
 :canonical_id: liber_primus_prop_17
-:title: Proposition XVII — Problem X
+:title: Proposition XVII
 :breadcrumb_title: Prop. XVII
 :folio: 0040
 :folios: 0040, 0041, 0042
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Resolves all ten combinatorial ratio cases of Element IV and proves in its Corollary that Elements III and IV are projectively equivalent under reflection through the concurrency center.
+:subtitle: Problem X
 
 .. _liber-primus-prop-17:
 .. _liber-primus-prop-17-en:
 
-Proposition XVII — Problem X
-============================
+Proposition XVII
+================
 
 .. picture:: 0105.g18.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 18: Prop. XVII
@@ -20,9 +21,9 @@ Proposition XVII — Problem X
 .. picture:: 0105.g19.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 19: Prop. XVII Bowtie
 
-**Proposition XVII · Problem X** (pp. 23–25, `Tab. 2, Figs. 18–19` & `Tab. 1, Fig. 7`)
+.. enunciation::
 
-*With the figure of the Fourth Element set forth, out of the five ratios of which we treated in that very element, any three being given, it is proposed to investigate the remaining two.*
+   With the figure of the Fourth Element set forth, out of the five ratios of which we treated in that very element, any three being given, it is proposed to investigate the remaining two.
 
 This problem has ten cases, like the preceding.
 

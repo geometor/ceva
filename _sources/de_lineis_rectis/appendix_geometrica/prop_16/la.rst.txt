@@ -1,21 +1,19 @@
 :layout: book
 :order: 16
 :canonical_id: appendix_geometrica_prop_16
-:title: Propositio XVI · Theorema XVI
-:breadcrumb_title: Prop. XVI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XVI
+:breadcrumb_title: Prop. XVI
+:subtitle: Theorema XVI
 :folio: 0097
 :folios: 0097, 0098
 
 .. _appendix-geometrica-prop-16-la:
 
-Propositio XVI · Theorema XVI
-=============================
+Propositio XVI
+==============
 
 .. rst-class:: latin-source
-
-PROP. XVI. THEOR. XVI.
-----------------------
 
 .. picture:: 0121.g83.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 83: Appendix Prop. XVI Hyperbolic Solid

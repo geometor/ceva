@@ -2,6 +2,7 @@
 :order: 1
 :canonical_id: appendix_geometrica_prop_01
 :title: Proposition I — Theorem I · Notes
+:subtitle: Squared Sides and Opposite Angles of a Right Triangle
 :breadcrumb_title: Prop. I (Notes)
 :folio: 0078
 :folios: 0078, 0079
@@ -11,8 +12,6 @@
 
 Proposition I — Theorem I · Notes
 =================================
-
-.. rubric:: Squared Sides and Opposite Angles of a Right Triangle
 
 **Archival Notes**:
 

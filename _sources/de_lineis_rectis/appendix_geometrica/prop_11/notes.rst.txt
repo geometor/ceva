@@ -2,6 +2,7 @@
 :order: 11
 :canonical_id: appendix_geometrica_prop_11
 :title: Proposition XI — Theorem XI · Notes
+:subtitle: Volume of a Hyperbolic Conoid
 :breadcrumb_title: Prop. XI (Notes)
 :folio: 0092
 :folios: 0092, 0093
@@ -11,8 +12,6 @@
 
 Proposition XI — Theorem XI · Notes
 ===================================
-
-.. rubric:: Volume of a Hyperbolic Conoid
 
 **Archival Notes**:
 

@@ -1,16 +1,17 @@
 :layout: book
 :order: 8
 :canonical_id: liber_primus_prop_07
-:title: Propositio VII · Theorema I et Lemma IV
-:breadcrumb_title: Prop. VII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio VII
+:breadcrumb_title: Prop. VII
+:subtitle: Theorema I et Lemma IV
 :folio: 0027
 :folios: 0027, 0028, 0029
 
 .. _liber-primus-prop-07-la:
 
-Propositio VII · Theorema I et Lemma IV
-=======================================
+Propositio VII
+==============
 
 .. rst-class:: latin-source
 
@@ -20,17 +21,13 @@ Propositio VII · Theorema I et Lemma IV
 .. picture:: 0103.g12.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 12: Prop. VII Chord DB
 
-**PROP. VII. THEOR. I.**
+.. enunciation::
 
-*Recta DB secet vtcumque triangulum EAC, itaut fiat triangulum DAB, & iungantur BE, DC se inuicem secantes in F; dico DF ad FC eam habere rationem, quam habet pyramis, cuius basis triangulum ABD, & altitudo EF ad pyramidem, cuius basis triangulum AEC, & altitudo FB.*
+   Recta DB secet vtcumque triangulum EAC, itaut fiat triangulum DAB, & iungantur BE, DC se inuicem secantes in F; dico DF ad FC eam habere rationem, quam habet pyramis, cuius basis triangulum ABD, & altitudo EF ad pyramidem, cuius basis triangulum AEC, & altitudo FB.
 
 Quoniam [#f_0027_m2]_ ratio ponderis C ad D, rectae videlicet DF ad FC componitur ex rationibus ponderum C ad B ad E ad D, rectarum videlicet AB ad AC, EF ad FB, & AD ad AE: ex ijsdem verò rationibus componitur ratio parallelepipedi contenti rectangulo :g:`AB` in :g:`EF`, tanquam basi, & altitudine :g:`DA`, ad parallelepipedum contentum rectangulo :g:`AC` in :g:`FB`, tanquam basi, altitudine verò :g:`AE`; ergo :g:`DF` ad :g:`FC` est vt parallelepipedum factum ex rectangulo :g:`AB` in :g:`EF`, altitudine :g:`DA`, ad parallelepipedum ex :g:`AC` in :g:`FB` rectangulo, & altitudine :g:`AE`, seu vt parallelepipedum contentum rectangulo :g:`DAB`, altitudine :g:`EF`, ad parallelepipedum contentum rectangulo :g:`CAE`, & altitudine :g:`FB`: componitur autem ratio horum duorum parallelepipedorum ex ratione, quam habet rectangulum :g:`DAB` basis vnius, ad rectangulum :g:`CAE` basim alterius, & altitudo :g:`EF` ad altitudinem :g:`FB`; rectangulum verò :g:`DAB` ad rectangulum :g:`CAE` componitur ex rationibus rectarum :g:`AB` ad :g:`AC`, & :g:`DA` ad :g:`AE`, ex quibus componitur etiam triangulum :g:`DAB` ad triangulum :g:`AEC`, cum angulus :g:`A` ad verticem communis sit; ergo :g:`DF` ad :g:`FC` componitur ex rationibus trianguli :g:`DAB` ad triangulum :g:`EAC`, & rectae :g:`EF` ad :g:`FB`; hoc est :g:`DF` ad :g:`FC` est in ea ratione in qua est pyramis, cuius basis triangulum :g:`DAB`, & altitudo :g:`EF`, ad pyramidem, cuius basis triangulum :g:`AEC`, & altitudo :g:`FB`, quod &c. [#f_0028_m1]_
 
-**COROLLARIVM.**
-
 *Hinc constat, si* :g:`EF` *fuerit aequalis ipsi* :g:`FB`, *esse triangulum* :g:`DAB` *ad triangulum* :g:`AEC`, *vt est recta* :g:`DF` *ad* :g:`FC`. Cum enim rectae :g:`EF`, :g:`FB` sint aequales altitudines praedictarum pyramidum, erunt iccirco inter se vt bases.
-
-**LEMMA IV.**
 
 *Si aliqua proportio fuerit composita ex pluribus deinceps rationibus, inde perturbato antecedentium, vel consequentium ordine, siue etiam vtroque, vt fiant totidem aliae rationes, component istae eandem priorem rationem.*
 

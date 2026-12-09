@@ -1,28 +1,29 @@
 :layout: book
 :order: 27
 :canonical_id: liber_primus_prop_26
-:title: Proposition XXVI — Theorem XV
+:title: Proposition XXVI
 :breadcrumb_title: Prop. XXVI
 :folio: 0051
 :folios: 0051
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Concludes Book I with a 3D double-pyramid theorem proving that three spatial lines joining edge-division points concur at a single point on the extended central axis.
+:subtitle: Theorem XV
 
 .. _liber-primus-prop-26:
 .. _liber-primus-prop-26-en:
 
-Proposition XXVI — Theorem XV
-=============================
+Proposition XXVI
+================
 
 .. picture:: 0107.g31.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 31: Prop. XXVI
 
-**Proposition XXVI · Theorem XV** (p. 34, `Tab. 3, Fig. 31`)
+.. enunciation::
 
-*Let there be a pyramid whose vertex is* :g:`H`, *and whose base is triangle* :g:`AEC`; *and with the planes of triangles* :g:`AHE`, :g:`EHC`, :g:`CHA` *produced beyond point* :g:`H`, *let them be cut by another plane; and let the common sections of these planes be lines* :g:`AHI`, :g:`CHN`, :g:`EHL`, :g:`NL`, :g:`NI`, :g:`IL`;
-*and with a figure of the Second Element* :g:`AFEDCBG` *constructed on the base of the proposed pyramid, let lines* :g:`FH`, :g:`DH`, :g:`BH` *be joined, which produced meet the sides of the opposite triangle; thus let them meet at points* :g:`K`, :g:`M`, :g:`O` *in order, and let lines* :g:`NK`, :g:`IM`, :g:`LO` *be joined;*
-*I say that these intersect one another at the same point* :g:`P`, *and moreover, if* :g:`GH` *being joined be produced, it meets the opposite triangle at the aforesaid point* :g:`P`. *Now that this may be made manifest, let us suspend from the angles of the two triangles* :g:`NLI`, :g:`AEC` *in the reciprocal ratio of the lengths,*
-*the weights* :g:`Q`, :g:`S`, :g:`R`, :g:`X`, :g:`V`, :g:`T`, *which will so most beautifully correspond to one another that one to one, or two to one, or two to two, or three to three, are among themselves reciprocally as the lengths from which they hang.*
+   Let there be a pyramid whose vertex is :g:`H`, and whose base is triangle :g:`AEC`; and with the planes of triangles :g:`AHE`, :g:`EHC`, :g:`CHA` produced beyond point :g:`H`, let them be cut by another plane; and let the common sections of these planes be lines :g:`AHI`, :g:`CHN`, :g:`EHL`, :g:`NL`, :g:`NI`, :g:`IL`;
+   and with a figure of the Second Element :g:`AFEDCBG` constructed on the base of the proposed pyramid, let lines :g:`FH`, :g:`DH`, :g:`BH` be joined, which produced meet the sides of the opposite triangle; thus let them meet at points :g:`K`, :g:`M`, :g:`O` in order, and let lines :g:`NK`, :g:`IM`, :g:`LO` be joined;
+   I say that these intersect one another at the same point :g:`P`, and moreover, if :g:`GH` being joined be produced, it meets the opposite triangle at the aforesaid point :g:`P`. Now that this may be made manifest, let us suspend from the angles of the two triangles :g:`NLI`, :g:`AEC` in the reciprocal ratio of the lengths,
+   the weights :g:`Q`, :g:`S`, :g:`R`, :g:`X`, :g:`V`, :g:`T`, which will so most beautifully correspond to one another that one to one, or two to one, or two to two, or three to three, are among themselves reciprocally as the lengths from which they hang.
 
 (`Tab. 3, Fig. 31`) Let it be made as :g:`ED` to :g:`DC`, so weight :g:`R` to :g:`S`; as :g:`AF` to :g:`FE`, so :g:`S` to :g:`Q`; as :g:`NH` to :g:`HC`, so :g:`R` to :g:`X`; as :g:`LH` to :g:`HE`, so :g:`S` to :g:`V`; and as :g:`IH` to :g:`HA`, so :g:`Q` to :g:`T`;
 and let :g:`R` be at :g:`C`, :g:`S` at :g:`E`, :g:`Q` at :g:`A`, :g:`T` at :g:`I`, :g:`V` at :g:`L`, and :g:`X` at :g:`N`;

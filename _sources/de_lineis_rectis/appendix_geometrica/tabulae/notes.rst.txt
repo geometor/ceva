@@ -2,6 +2,7 @@
 :order: 19
 :canonical_id: appendix_geometrica_tabulae
 :title: Plates I–X · Notes
+:subtitle: Ten Folding Copperplate Plates (Tabulae I–X, Figs. 1–85)
 :breadcrumb_title: Plates I–X (Notes)
 :folio: 0103
 :folios: 0103, 0105, 0107, 0109, 0111, 0113, 0115, 0117, 0119, 0121
@@ -11,8 +12,6 @@
 
 Plates I–X · Notes
 ==================
-
-.. rubric:: Ten Folding Copperplate Plates (Tabulae I–X, Figs. 1–85)
 
 **Archival Plate Inventory**:
 

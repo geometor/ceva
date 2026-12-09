@@ -2,6 +2,7 @@
 :order: 7
 :canonical_id: liber_secundus_prop_06
 :title: Proposition VI — Theorem VI · Notes
+:subtitle: Parallelism via Midpoints and Exterior Vertex Line
 :breadcrumb_title: Prop. VI (Notes)
 :folio: 0058
 :folios: 0058, 0059, 0060
@@ -11,8 +12,6 @@
 
 Proposition VI — Theorem VI · Notes
 ===================================
-
-.. rubric:: Parallelism via Midpoints and Exterior Vertex Line
 
 **Archival & Errata Notes**:
 

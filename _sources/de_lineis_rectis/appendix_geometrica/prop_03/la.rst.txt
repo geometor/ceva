@@ -1,22 +1,23 @@
 :layout: book
 :order: 3
 :canonical_id: appendix_geometrica_prop_03
-:title: Propositio III · Theorema III
-:breadcrumb_title: Prop. III
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio III
+:breadcrumb_title: Prop. III
+:subtitle: Theorema III
 :folio: 0081
 :folios: 0081, 0082
 
 .. _appendix-geometrica-prop-03-la:
 
-Propositio III · Theorema III
-=============================
+Propositio III
+==============
 
 .. rst-class:: latin-source
 
-**PROP. III. THEOR. III.**
+.. enunciation::
 
-*Ijsdem positis si in primo casu DA ad AE fuerit potentia in subsesquitertia, & in secundo subquadrupla proportione, erit arcus CH duodecima pars semiperipheriae ipsius circuli.*
+   Ijsdem positis si in primo casu DA ad AE fuerit potentia in subsesquitertia, & in secundo subquadrupla proportione, erit arcus CH duodecima pars semiperipheriae ipsius circuli.
 
 Quia primùm in primo casu ponitur quadratum ex :g:`DA` ad quadratum :g:`EA`, vt 3 ad 4; erit arcus :g:`HKA` ad semiperipheriam circuli eiusdem arcus, vt 3 ad 4, hoc est vt 9 ad 12. Rursus quia :g:`DA` quadratum subsesquitertium est ipsius :g:`EA`; & triangulum :g:`DEA` in semicirculo existit (quod angulus ad :g:`B` rectus sit) erit :g:`DA` latus inscripti trianguli aequilateri, & propterea angulus :g:`DEA` sexta pars erit quatuor rectorum; ipsius verò duplum, tertia pars erit quatuor rectorum; sed duorum rectorum :math:`\frac{2}{3}` partes erit; quare etiam circumferentia :g:`CKA` ad semiperipheriam circuli eiusdem arcus erit, vt 2 ad 3; imò vt 8 ad 12; at inuertendo eadem semiperipheria ad eundem arcum erit, vt 12 ad 8; verùm arcus :g:`HKA` ad eandem semiperipheriam fuit, vt 9 ad 12; ergo ex aequali arcus :g:`HKA` ad arcum :g:`CKA` erit vt 9 ad 8; indè per conuersionem rationis, & conuertendo erit differentia ipsorum, nimirùm arcus :g:`CH` ad arcum :g:`CKA`, vt 1 ad 8; idem verò arcus :g:`CKA` ad semiperipheriam eiusdem circuli, cuius arcus est :g:`HC` ad hunc est, vt 8 ad 12; ergo rursus ex aequali erit arcus :g:`HC` ad semiperipheriam circuli, vt 1 ad 12.
 

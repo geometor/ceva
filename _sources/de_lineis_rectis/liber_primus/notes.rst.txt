@@ -2,6 +2,7 @@
 :order: 2
 :canonical_id: liber_primus
 :title: Book I · Notes
+:subtitle: Scholarly & Symbolic Commentary
 :breadcrumb_title: Book I (Notes)
 :folio: 0018
 :folios: 0018
@@ -12,8 +13,6 @@
 
 Book I · Notes
 ==============
-
-.. rubric:: Scholarly & Symbolic Commentary
 
 **Archival Provenance**: Printed pp. 1–34 (folios ``0018``–``0051``), accompanied by folding copperplate plates `Tabula I` (``0103``, Figs. 1–12), `Tabula II` (``0105``, Figs. 13–24), and `Tabula III` (``0107``, Figs. 25–31).
 

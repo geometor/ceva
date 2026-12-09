@@ -2,6 +2,7 @@
 :order: 22
 :canonical_id: liber_primus_prop_21
 :title: Proposition XXI — Theorem X · Notes
+:subtitle: Ratio Along an Interior Cevian Cut by a Chord
 :breadcrumb_title: Prop. XXI (Notes)
 :folio: 0047
 :folios: 0047
@@ -11,8 +12,6 @@
 
 Proposition XXI — Theorem X · Notes
 ===================================
-
-.. rubric:: Ratio Along an Interior Cevian Cut by a Chord
 
 **Archival & Mathematical Notes**:
 

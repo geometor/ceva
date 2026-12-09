@@ -2,6 +2,7 @@
 :order: 3
 :canonical_id: appendix_geometrica_prop_03
 :title: Proposition III — Theorem III · Notes
+:subtitle: Twelfth-Semicircle Arcs from Squared Side Ratios
 :breadcrumb_title: Prop. III (Notes)
 :folio: 0081
 :folios: 0081, 0082
@@ -11,8 +12,6 @@
 
 Proposition III — Theorem III · Notes
 =====================================
-
-.. rubric:: Twelfth-Semicircle Arcs from Squared Side Ratios
 
 **Archival Notes**:
 

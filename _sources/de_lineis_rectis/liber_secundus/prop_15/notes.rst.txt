@@ -2,6 +2,7 @@
 :order: 16
 :canonical_id: liber_secundus_prop_15
 :title: Proposition XV — Theorem XIII · Notes
+:subtitle: Rectangle Ratio Along Conic Tangents
 :breadcrumb_title: Prop. XV (Notes)
 :folio: 0068
 :folios: 0068
@@ -11,8 +12,6 @@
 
 Proposition XV — Theorem XIII · Notes
 =====================================
-
-.. rubric:: Rectangle Ratio Along Conic Tangents
 
 **Archival Notes**:
 

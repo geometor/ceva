@@ -2,6 +2,7 @@
 :order: 9
 :canonical_id: liber_primus_prop_08
 :title: Proposition VIII — Theorem II · Notes
+:subtitle: Area Proportionality in Element I
 :breadcrumb_title: Prop. VIII (Notes)
 :folio: 0029
 :folios: 0029, 0030
@@ -11,8 +12,6 @@
 
 Proposition VIII — Theorem II · Notes
 =====================================
-
-.. rubric:: Area Proportionality in Element I
 
 **Archival & Errata Notes**:
 

@@ -2,6 +2,7 @@
 :order: 13
 :canonical_id: liber_primus_prop_12
 :title: Proposition XII — Problem IX · Notes
+:subtitle: Ten Combinatorial Cases of Element III
 :breadcrumb_title: Prop. XII (Notes)
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038
@@ -11,8 +12,6 @@
 
 Proposition XII — Problem IX · Notes
 ====================================
-
-.. rubric:: Ten Combinatorial Cases of Element III
 
 **Archival & Errata Notes**:
 

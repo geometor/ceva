@@ -2,6 +2,7 @@
 :order: 13
 :canonical_id: liber_secundus_prop_12
 :title: Proposition XII — Theorem XI · Notes
+:subtitle: Cubic Area Ratio on Three Parabola Tangents
 :breadcrumb_title: Prop. XII (Notes)
 :folio: 0065
 :folios: 0065, 0066
@@ -11,8 +12,6 @@
 
 Proposition XII — Theorem XI · Notes
 ====================================
-
-.. rubric:: Cubic Area Ratio on Three Parabola Tangents
 
 **Archival Notes**:
 

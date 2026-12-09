@@ -2,6 +2,7 @@
 :order: 20
 :canonical_id: liber_secundus_prop_19
 :title: Proposition XIX — Problem III · Notes
+:subtitle: Fifteen Cases of Reciprocally Inscribed Triangles
 :breadcrumb_title: Prop. XIX (Notes)
 :folio: 0071
 :folios: 0071, 0072, 0073, 0074
@@ -11,8 +12,6 @@
 
 Proposition XIX — Problem III · Notes
 =====================================
-
-.. rubric:: Fifteen Cases of Reciprocally Inscribed Triangles
 
 **Archival Notes**:
 

@@ -1,21 +1,19 @@
 :layout: book
 :order: 17
 :canonical_id: liber_primus_prop_16
-:title: Propositio XVI · Theorema VII
-:breadcrumb_title: Prop. XVI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XVI
+:breadcrumb_title: Prop. XVI
+:subtitle: Theorema VII
 :folio: 0040
 :folios: 0040
 
 .. _liber-primus-prop-16-la:
 
-Propositio XVI · Theorema VII
-=============================
+Propositio XVI
+==============
 
 .. rst-class:: latin-source
-
-PROP. XVI. THEOR. VII.
-----------------------
 
 *Iisdem positis dico* :g:`BC` *ad* :g:`CA` *esse, vt est pyramis, cuius basis triangulum* :g:`FEB`, *altitudo* :g:`GD` *ad pyramidem, cuius basis triangulum* :g:`EAG`, *& altitudo* :g:`FD`.
 

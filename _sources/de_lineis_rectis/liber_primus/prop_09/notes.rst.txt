@@ -2,6 +2,7 @@
 :order: 10
 :canonical_id: liber_primus_prop_09
 :title: Proposition IX — Problem VII · Notes
+:subtitle: Fifteen Combinatorial Cases of Element II
 :breadcrumb_title: Prop. IX (Notes)
 :folio: 0030
 :folios: 0030, 0031, 0032
@@ -11,8 +12,6 @@
 
 Proposition IX — Problem VII · Notes
 ====================================
-
-.. rubric:: Fifteen Combinatorial Cases of Element II
 
 **Archival & Mathematical Notes**:
 

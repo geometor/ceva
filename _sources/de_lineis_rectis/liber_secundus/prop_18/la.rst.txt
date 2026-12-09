@@ -1,21 +1,19 @@
 :layout: book
 :order: 19
 :canonical_id: liber_secundus_prop_18
-:title: Propositio XVIII · Theorema XVI
-:breadcrumb_title: Prop. XVIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XVIII
+:breadcrumb_title: Prop. XVIII
+:subtitle: Theorema XVI
 :folio: 0070
 :folios: 0070
 
 .. _liber-secundus-prop-18-la:
 
-Propositio XVIII · Theorema XVI
-===============================
+Propositio XVIII
+================
 
 .. rst-class:: latin-source
-
-PROP. XVIII. THEOR. XVI.
-------------------------
 
 .. picture:: 0115.g59.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 59: Prop. XVIII

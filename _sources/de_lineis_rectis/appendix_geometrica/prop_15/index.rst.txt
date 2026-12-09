@@ -1,25 +1,26 @@
 :layout: book
 :order: 15
 :canonical_id: appendix_geometrica_prop_15
-:title: Proposition XV — Theorem XV
+:title: Proposition XV
 :breadcrumb_title: Prop. XV
 :folio: 0096
 :folios: 0096, 0097
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Proves via Torricelli's cylindrical-shell indivisibles that an infinitely extended hyperbolic solid of revolution possesses an exact finite volume equal to a right cylinder.
+:subtitle: Theorem XV
 
 .. _appendix-geometrica-prop-15:
 .. _appendix-geometrica-prop-15-en:
 
-Proposition XV — Theorem XV
-===========================
+Proposition XV
+==============
 
 .. picture:: 0121.g82.svg
    :alt: Calibrated interactive SVG of Ceva's Infinite Hyperbolic Solid of Finite Volume (Tab. X Fig. 82)
 
-**Proposition XV · Theorem XV**
+.. enunciation::
 
-*An infinitely wide hyperbolic round solid is equal to the cylinder whose opposite bases are common, together with another right cylinder whose altitude is the semi-axis of the solid, while the radius of its base is a line equal to the mean proportional between the whole axis and its half of the opposite sections which are called conjugate, and those are the ones which are seen in the same plane passed through the axis of the solid.*
+   An infinitely wide hyperbolic round solid is equal to the cylinder whose opposite bases are common, together with another right cylinder whose altitude is the semi-axis of the solid, while the radius of its base is a line equal to the mean proportional between the whole axis and its half of the opposite sections which are called conjugate, and those are the ones which are seen in the same plane passed through the axis of the solid.
 
 Let there be hyperbola :g:`EB`, and let its asymptotes :g:`ED`, :g:`DC` contain a right angle :g:`EDC` (margin: *Tab. 10, Fig. 82*), and having taken any point :g:`B` on hyperbola :g:`EB`, from it let :g:`BC` be drawn parallel to :g:`DE`;
 and opposite to figure :g:`EBCDE` of infinite length toward :g:`E` let there be conceived :g:`EDFGE` similarly equal to the aforesaid, so that line :g:`FDC` is a single straight line and the figure composed of both is :g:`EBCFGE` endlessly long;

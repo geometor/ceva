@@ -1,23 +1,22 @@
 :layout: book
 :order: 9
 :canonical_id: appendix_geometrica_prop_09
-:title: Proposition IX — Theorem IX
+:title: Proposition IX
 :breadcrumb_title: Prop. IX
 :folio: 0088
 :folios: 0088, 0089, 0090
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Generalizes cylindrical hoof cubature to off-center oblique sections, equating the sum of two curved cylindrical portions to an explicit combination of prisms and a pyramid.
+:subtitle: Theorem IX
 
 .. _appendix-geometrica-prop-09:
 .. _appendix-geometrica-prop-09-en:
 
-Proposition IX — Theorem IX
-===========================
+Proposition IX
+==============
 
 .. picture:: 0119.g76.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 76: Appendix Prop. IX
-
-**Proposition IX · Theorem IX** (pp. 71–73, `Tab. 9, Fig. 76`)
 
 *It is to be shown in this following figure that the prism whose opposite bases are triangles* :g:`AI3`, :g:`DF6`, *together with that prism whose opposite bases are triangles* :g:`LYI`, :g:`EFZ`, *minus* 
 *four times the pyramid whose base is* :g:`KXM` *and vertex* :g:`V`, *with that prism likewise removed whose base is triangle* :g:`AL9` *and one side is straight line* :g:`AD`, *is equal to the two portions of the cylinder* :g:`L98ESG` *and* :g:`L7ESG`.

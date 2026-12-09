@@ -1,16 +1,17 @@
 :layout: book
 :order: 7
 :canonical_id: liber_primus_prop_06
-:title: Lemma III et Propositio VI · Problema VI
-:breadcrumb_title: Prop. VI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Lemma III et Propositio VI
+:breadcrumb_title: Prop. VI
+:subtitle: Problema VI
 :folio: 0024
 :folios: 0024, 0025, 0026, 0027
 
 .. _liber-primus-prop-06-la:
 
-Lemma III et Propositio VI · Problema VI
-========================================
+Lemma III et Propositio VI
+==========================
 
 .. rst-class:: latin-source
 
@@ -20,11 +21,7 @@ Lemma III et Propositio VI · Problema VI
 .. picture:: 0103.g9.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 9: Prop. VI Collinear Balance
 
-**LEMMA III.**
-
 Sit [#f_0024_m1]_ B centrum grauitatis ponderum A C. Dico pondus B, aggregatum videlicet grauium A C ponderantium in B esse ad pondus C, vt AC ad BA. Quoniam B est centrum grauitatis ponderum A C, erit A ad C, vt CB ad BA, ergo componendo erit pondus B ad C, vt CA ad BA, quod &c.
-
-**PROP. VI. PROB. VI.**
 
 *Exposita primi elementi figura* :g:`A` :g:`E` :g:`C` :g:`F`, *intelligantur in* :g:`A` :g:`E` :g:`C` *pondera disposita* :g:`A` :g:`E` :g:`C` *eo modo, quo ibi exposita fuere pondera G I H, ita vt* :g:`D` *sit centrum grauitatis ponderum* :g:`A` :g:`E`; :g:`B` *ponderum* :g:`A` :g:`C`, :g:`F` *omnium; erunt itaque quatuor rationes AB ad BC, AD ad DE, EF ad FB, & CF ad FD, quarum duae quaelibet si secundùm numeros dentur, reliquas duas inuestigabimus.*
 

@@ -1,7 +1,7 @@
 :layout: book
 :order: 16
 :canonical_id: liber_secundus_prop_15
-:title: Proposition XV — Theorem XIII
+:title: Proposition XV
 :breadcrumb_title: Prop. XV
 :folio: 0068
 :folios: 0068
@@ -9,17 +9,18 @@
 :excerpt: Derives the metric rectangle proportion along exterior conic tangents directly from the three-tangent concurrency proved in Proposition XIV.
 :card_image: de_lineis_rectis/liber_secundus/prop_14/0115.g56.svg
 :media_style: vector
+:subtitle: Theorem XIII
 
 .. _liber-secundus-prop-15:
 .. _liber-secundus-prop-15-en:
 
-Proposition XV — Theorem XIII
-=============================
+Proposition XV
+==============
 
-**Proposition XV · Theorem XIII** (p. 51, `Tab. 7, Fig. 56`)
+.. enunciation::
 
-*If two tangents to a circle meet one another, and another tangent cuts them between their meeting point and their points of contact; the rectangles formed from the former tangents taken up to their meeting point,*
-*and the portions intercepted between their contacts and the other tangent, will stand to one another as do the portions of the just-mentioned tangent, so that homologous terms are coterminous.*
+   If two tangents to a circle meet one another, and another tangent cuts them between their meeting point and their points of contact; the rectangles formed from the former tangents taken up to their meeting point,
+   and the portions intercepted between their contacts and the other tangent, will stand to one another as do the portions of the just-mentioned tangent, so that homologous terms are coterminous.
 
 Let :g:`ABC` be a circle touched by :g:`AE` and :g:`CE` at points :g:`A` and :g:`C`,
 and let another line :g:`FBD` be drawn touching the circle at :g:`B`, cutting :g:`AE` at :g:`F` and :g:`CE` at :g:`D`. I say that :g:`FB` is to :g:`BD` as rectangle :g:`EAF` to rectangle :g:`ECD`.

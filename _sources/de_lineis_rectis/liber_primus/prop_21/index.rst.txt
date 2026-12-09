@@ -1,23 +1,22 @@
 :layout: book
 :order: 22
 :canonical_id: liber_primus_prop_21
-:title: Proposition XXI — Theorem X
+:title: Proposition XXI
 :breadcrumb_title: Prop. XXI
 :folio: 0047
 :folios: 0047
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Proves in two static steps that the chord joining two cevian feet divides the third cevian in an exact weight ratio, yielding a direct static proof of the cevian harmonic division.
+:subtitle: Theorem X
 
 .. _liber-primus-prop-21:
 .. _liber-primus-prop-21-en:
 
-Proposition XXI — Theorem X
-===========================
+Proposition XXI
+===============
 
 .. picture:: 0105.g24.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. XXI (Tab. II Fig. 24)
-
-**Proposition XXI · Theorem X**
 
 *With the figure of the Second Element set forth, let* :g:`DB` *also be joined, cutting* :g:`AK` *at* :g:`L`. *I say that* :g:`BL` *is to* :g:`LD` *as weight* :g:`D` *to* :g:`B`; *and* :g:`KL` *to* :g:`LA` *as double the weight* :g:`G` *to weight* :g:`K`.
 

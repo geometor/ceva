@@ -2,6 +2,7 @@
 :order: 1
 :canonical_id: statica_prolegomena
 :title: Prolegomena · Notes
+:subtitle: Archival & Historical Commentary
 :breadcrumb_title: Prolegomena (Notes)
 :folio: 0010
 :folios: 0010
@@ -12,8 +13,6 @@
 
 Prolegomena · Notes
 ===================
-
-.. rubric:: Archival & Historical Commentary
 
 **Primary Source Witness**: Biblioteca Nazionale Centrale di Firenze, Fondo Magliabechiano ``CFMAGL. 1.7.137`` (Internet Archive ``ita-bnc-mag-00001346-001``; 126 digitized scans).
 

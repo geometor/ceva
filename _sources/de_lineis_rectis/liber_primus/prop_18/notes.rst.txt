@@ -2,6 +2,7 @@
 :order: 19
 :canonical_id: liber_primus_prop_18
 :title: Proposition XVIII — Theorem VIII · Notes
+:subtitle: First Pyramid Ratio of Element IV
 :breadcrumb_title: Prop. XVIII (Notes)
 :folio: 0043
 :folios: 0043
@@ -11,8 +12,6 @@
 
 Proposition XVIII — Theorem VIII · Notes
 ========================================
-
-.. rubric:: First Pyramid Ratio of Element IV
 
 **Archival Notes**:
 

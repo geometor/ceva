@@ -2,6 +2,7 @@
 :order: 12
 :canonical_id: liber_secundus_prop_11
 :title: Proposition XI — Theorem X · Notes
+:subtitle: Concurrency on Three Tangents to a Parabola
 :breadcrumb_title: Prop. XI (Notes)
 :folio: 0064
 :folios: 0064, 0065
@@ -11,8 +12,6 @@
 
 Proposition XI — Theorem X · Notes
 ==================================
-
-.. rubric:: Concurrency on Three Tangents to a Parabola
 
 **Archival Notes**:
 

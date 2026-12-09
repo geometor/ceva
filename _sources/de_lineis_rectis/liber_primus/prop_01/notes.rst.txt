@@ -2,6 +2,7 @@
 :order: 2
 :canonical_id: liber_primus_prop_01
 :title: Proposition I — Problem I, Element I · Notes
+:subtitle: First Element — Menelaus Transversal & Three-Weight Sector
 :breadcrumb_title: Prop. I (Notes)
 :folio: 0019
 :folios: 0019, 0020
@@ -11,8 +12,6 @@
 
 Proposition I — Problem I, Element I · Notes
 ============================================
-
-.. rubric:: First Element — Menelaus Transversal & Three-Weight Sector
 
 **Archival & Mathematical Commentary**:
 

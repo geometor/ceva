@@ -1,21 +1,19 @@
 :layout: book
 :order: 11
 :canonical_id: liber_primus_prop_10
-:title: Propositio X · Problema VIII et Lemma V
-:breadcrumb_title: Prop. X
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio X
+:breadcrumb_title: Prop. X
+:subtitle: Problema VIII et Lemma V
 :folio: 0032
 :folios: 0032, 0033, 0034
 
 .. _liber-primus-prop-10-la:
 
-Propositio X · Problema VIII et Lemma V
-=======================================
+Propositio X
+============
 
 .. rst-class:: latin-source
-
-PROP. X. PROB. VIII.
---------------------
 
 .. picture:: 0105.g13.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 13: Prop. X
@@ -23,7 +21,9 @@ PROP. X. PROB. VIII.
 .. picture:: 0105.g14.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 14: Prop. X Variant
 
-*Exposita eadem secundi elementi figura, datisque rationibus* :g:`DA` *ad* :g:`AB`, *&* :g:`DE` *ad* :g:`BC` *oporteat rationem* :g:`CK` *ad* :g:`KE` *manifestare.*
+.. enunciation::
+
+   Exposita eadem secundi elementi figura, datisque rationibus :g:`DA` ad :g:`AB`, & :g:`DE` ad :g:`BC` oporteat rationem :g:`CK` ad :g:`KE` manifestare.
 
 Sit ratio :g:`DA` ad :g:`AB`, vt 2 ad 3, & :g:`DE` ad :g:`BC`, vt 5 ad 4; [#f_0032_m1]_ quia proportio :g:`CK` ad :g:`KE`, ponderis videlicet :g:`E` ad :g:`C` componitur ex rationibus ponderum :g:`E` ad :g:`A` ad :g:`C`, rectarum videlicet :g:`AD` ad :g:`DE`, & :g:`CB` ad :g:`BA`; ex his autem rationibus componitur etiam rectangulum ex :g:`AD` in :g:`CB`, ad rectangulum ex :g:`DE` in :g:`BA`; quae quidem rectangula componuntur etiam ex duabus rationibus :g:`DA` ad :g:`BA`, & :g:`CB` ad :g:`DE`, hoc est ex duabus 2 ad 3, & 4 ad 5; erit :g:`DA` ad :g:`AB`, vt 8 ad 15, nempè vt productum ex :g:`DA` in :g:`CB` ad productum ex :g:`BA` in :g:`DE`, quod erat &c.
 
@@ -35,8 +35,6 @@ Sit ratio :g:`DA` ad :g:`AB`, vt 2 ad 3, & :g:`DE` ad :g:`BC`, vt 5 ad 4; [#f_00
 Quoniam enim vt :g:`AD` ad :g:`DE`, ita triangulum :g:`ACD` ad triangulum :g:`DCE`, vt autem :g:`AD` ad :g:`DE`, ita est triangulum :g:`AFD` ad triangulum :g:`DFE`; [#f_0032_m2]_ ergo vt :g:`AD` ad :g:`DE`, ita erit triangulum :g:`ACF` ad triangulum :g:`FCE`. Similiter erit vt :g:`CB` ad :g:`BA`, ita triangulum :g:`EFC` ad triangulum :g:`EFA`; habet igitur triangulum :g:`AFC` ad triangulum :g:`AFE` rationem compositam ex :g:`AD` ad :g:`DE`, & :g:`CB` ad :g:`BA`; sed vt triangulum :g:`AFC` ad triangulum :g:`AFE`, ita :g:`CK` ad :g:`KE`; igitur :g:`CK` ad :g:`KE` habet rationem compositam ex :g:`AD` ad :g:`DE`, & :g:`CB` ad :g:`BA`; Sed ex ijsdem rationibus componitur ratio, quam habet rectangulum ex :g:`AD` in :g:`BC` ad rectangulum ex :g:`DE` in :g:`BA`; ergo vt rectangulum ex :g:`AD` in :g:`BC` ad rectangulum ex :g:`DE` in :g:`BA`, ita :g:`CK` ad :g:`KE`, quod erat &c.
 
 *Idem ego geometricè praestiti nondum tradita mihi solutione Carauaggij, sequenti lemmate praemisso.*
-
-**LEMMA V.**
 
 *Sit triangulum* :g:`ABD`, *in quo se inuicem secent lineae* :g:`DGI`, :g:`BGH`, :g:`AGC` *in* :g:`G`; *ex puncto autem* :g:`A` *ducta* :g:`FE` *parallela* :g:`BD` *occurrat in punctis* :g:`FE` *lineis* :g:`CIF`, *&* :g:`CHE`; *dico rectam* :g:`FA` *esse aequalem* :g:`AE`.*
 

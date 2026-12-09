@@ -2,6 +2,7 @@
 :order: 1
 :canonical_id: liber_secundus_lemmata_conica
 :title: Lemmas I–III · Notes
+:subtitle: Polygons Circumscribed About Circles and Ellipses
 :breadcrumb_title: Lemmas I–III (Notes)
 :folio: 0052
 :folios: 0052, 0053, 0054
@@ -11,8 +12,6 @@
 
 Lemmas I–III · Notes
 ====================
-
-.. rubric:: Polygons Circumscribed About Circles and Ellipses
 
 **Archival & Symbolic Notes**:
 

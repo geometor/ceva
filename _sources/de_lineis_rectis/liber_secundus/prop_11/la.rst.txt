@@ -1,21 +1,19 @@
 :layout: book
 :order: 12
 :canonical_id: liber_secundus_prop_11
-:title: Propositio XI · Theorema X
-:breadcrumb_title: Prop. XI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XI
+:breadcrumb_title: Prop. XI
+:subtitle: Theorema X
 :folio: 0064
 :folios: 0064, 0065
 
 .. _liber-secundus-prop-11-la:
 
-Propositio XI · Theorema X
-==========================
+Propositio XI
+=============
 
 .. rst-class:: latin-source
-
-PROP. XI. THEOR. X.
--------------------
 
 *Iisdem manentibus iungantur* :g:`AD`, :g:`CF`, *secantes sese in* :g:`H`; *dico punctum* :g:`H` *esse in linea* :g:`GEB`.
 

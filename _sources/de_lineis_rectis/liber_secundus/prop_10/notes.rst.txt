@@ -2,6 +2,7 @@
 :order: 11
 :canonical_id: liber_secundus_prop_10
 :title: Proposition X — Theorem IX · Notes
+:subtitle: Squared Segment Ratios on Three Parabola Tangents
 :breadcrumb_title: Prop. X (Notes)
 :folio: 0064
 :folios: 0064
@@ -11,8 +12,6 @@
 
 Proposition X — Theorem IX · Notes
 ==================================
-
-.. rubric:: Squared Segment Ratios on Three Parabola Tangents
 
 **Archival Notes**:
 

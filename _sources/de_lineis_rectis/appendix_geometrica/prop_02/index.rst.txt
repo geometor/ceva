@@ -1,18 +1,19 @@
 :layout: book
 :order: 2
 :canonical_id: appendix_geometrica_prop_02
-:title: Proposition II — Theorem II
+:title: Proposition II
 :breadcrumb_title: Prop. II
 :folio: 0080
 :folios: 0080, 0081
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Constructs rectilinear quadratures for circular lunes and mixed curvilinear spaces using Euclid XII.2 on the ratio of circular areas to squared radii.
+:subtitle: Theorem II
 
 .. _appendix-geometrica-prop-02:
 .. _appendix-geometrica-prop-02-en:
 
-Proposition II — Theorem II
-===========================
+Proposition II
+==============
 
 .. picture:: 0117.g69.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 69: Appendix Prop. II Case I
@@ -20,12 +21,12 @@ Proposition II — Theorem II
 .. picture:: 0117.g70.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 70: Appendix Prop. II Case II
 
-**Proposition II · Theorem II** (`Tab. 8, Figs. 69–70`)
+.. enunciation::
 
-*If from the center of a circle a perpendicular be raised to its diameter, and from that point of it which is also on the circumference lines be drawn to the ends of the same diameter, and in the opposite semicircle an arc be made whose radii are the said lines:*
- *Moreover, any other point being taken, not the center of the circle, on the same perpendicular, let a straight line be drawn from it to one end of the diameter, with which as radius toward the parts of the said opposite semicircle let a circular line be drawn,*
- *or be so cut that it has to the semicircumference of the same circle the same ratio as the square of the radius of the supposed circle to that of the straight line which we drew from the assumed point;*
- *and likewise from the same point let a line be drawn to the other extremity of the arc made: by these straight lines a certain rectilinear space will be produced, and together with those two arcs another mixed curvilinear space, which will be equal to the former.*
+   If from the center of a circle a perpendicular be raised to its diameter, and from that point of it which is also on the circumference lines be drawn to the ends of the same diameter, and in the opposite semicircle an arc be made whose radii are the said lines:
+    Moreover, any other point being taken, not the center of the circle, on the same perpendicular, let a straight line be drawn from it to one end of the diameter, with which as radius toward the parts of the said opposite semicircle let a circular line be drawn,
+    or be so cut that it has to the semicircumference of the same circle the same ratio as the square of the radius of the supposed circle to that of the straight line which we drew from the assumed point;
+    and likewise from the same point let a line be drawn to the other extremity of the arc made: by these straight lines a certain rectilinear space will be produced, and together with those two arcs another mixed curvilinear space, which will be equal to the former.
 
 Let there be circle :g:`ABC`, whose diameter is :g:`AC` and its center :g:`D`, from which let a line be erected at right angles above :g:`AC`; then from point :g:`B`, which ought to lie on the intersection of the circumference, let :g:`BA`, :g:`BC` be drawn,
 and with center :g:`B` and radius either of :g:`BA`, :g:`BC` let arc :g:`CGA` be described; and any other point :g:`E` being taken, let :g:`EA` be joined, at whose radius, with center made at :g:`E`, let us understand arc :g:`AKCH` to be described,

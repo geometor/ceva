@@ -1,18 +1,19 @@
 :layout: book
 :order: 8
 :canonical_id: liber_secundus_prop_07
-:title: Proposition VII — Theorem VII
+:title: Proposition VII
 :breadcrumb_title: Prop. VII
 :folio: 0060
 :folios: 0060, 0061
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Proves an iterated cevian concurrency theorem: lines drawn from the outer vertices of a triangle to the side midpoints of any inscribed Ceva triangle concur inside the inner triangle.
+:subtitle: Theorem VII
 
 .. _liber-secundus-prop-07:
 .. _liber-secundus-prop-07-en:
 
-Proposition VII — Theorem VII
-=============================
+Proposition VII
+===============
 
 .. picture:: 0111.g43.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 43: Prop. VII
@@ -20,10 +21,10 @@ Proposition VII — Theorem VII
 .. picture:: 0111.g45.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 45: Prop. VII Case II
 
-**Proposition VII · Theorem VII** (pp. 43–44, `Tab. 5, Figs. 43 & 45`)
+.. enunciation::
 
-*If three sides of a triangle be divided in the same manner as were the sides of the triangle of the second element, and the points of division be joined by three straight lines,* 
-*which are bisected, and to their sections from the corresponding angles we draw lines, if these be produced they will cut one another at the same point, and this point will be within the triangle standing from the former joined lines.*
+   If three sides of a triangle be divided in the same manner as were the sides of the triangle of the second element, and the points of division be joined by three straight lines, 
+   which are bisected, and to their sections from the corresponding angles we draw lines, if these be produced they will cut one another at the same point, and this point will be within the triangle standing from the former joined lines.
 
 Let there be triangle :g:`ABC`, 
 whose sides are so divided at :g:`D`, :g:`F`, :g:`E` that the ratio :g:`CF` to :g:`FA` is formed from the ratios :g:`BE` to :g:`EA`, and :g:`CD` to :g:`DB`; and let :g:`FD`, :g:`DE`, :g:`EF` be joined, which are bisected at :g:`K`, :g:`H`, :g:`G`. 

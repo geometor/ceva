@@ -1,18 +1,19 @@
 :layout: book
 :order: 22
 :canonical_id: liber_secundus_prop_21
-:title: Proposition XXI — Theorem XVIII and Scholium
+:title: Proposition XXI
 :breadcrumb_title: Prop. XXI
 :folio: 0076
 :folios: 0076, 0077
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Concludes Book II with Ceva's single-station optical rangefinder for measuring remote distances, followed by his epilogue on 51 interlocking ratios and FINIS CONSTRUCTIONIS STATICAE.
+:subtitle: Theorem XVIII and Scholium
 
 .. _liber-secundus-prop-21:
 .. _liber-secundus-prop-21-en:
 
-Proposition XXI — Theorem XVIII and Scholium
-============================================
+Proposition XXI
+===============
 
 .. picture:: 0121.g85.svg
    :alt: Calibrated interactive SVG of Ceva's Single-Station Optical Distance Rangefinder (Tab. X Fig. 85)
@@ -20,8 +21,6 @@ Proposition XXI — Theorem XVIII and Scholium
 .. picture:: 0077.g1.png
    :alt: 1678 floral basket woodcut tailpiece marking FINIS CONSTRUCTIONIS STATICAE on p. 60
    :class: archival-plate
-
-**Proposition XXI · Theorem XVIII** (p. 59, `Tab. 8, Fig. 67`)
 
 *The same things being supposed and constructed, let* :g:`NO` *to* :g:`OP` *moreover be made compounded of the ratios* :g:`BE` *to* :g:`ED`, *and* :g:`CI` *to* :g:`IB`. *I say that* :g:`DI` *to* :g:`IK` *is compounded of the ratios* :g:`DB` *to* :g:`BE`, *and* :g:`NO` *to* :g:`NP`.
 
@@ -33,8 +32,6 @@ is compounded of the ratios of weights :g:`K` to :g:`E` to :g:`D`, namely of str
 **COROLLARY.**
 
 *It is evident that given the two ratios* :g:`DB` *to* :g:`BE`, *and* :g:`CI` *to* :g:`IB`, *we shall also manifest the ratio* :g:`DI` *to* :g:`IK`.
-
-**SCHOLIUM** (`Tab. 10, Fig. 85`, margin: *A new instrument for measuring distances.*)
 
 Hence anyone may construct an instrument by whose aid he may measure intervals of visual rays, without any previously known distance or repeated stations, as is customary.
 

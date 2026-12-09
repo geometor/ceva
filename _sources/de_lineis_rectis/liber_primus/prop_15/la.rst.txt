@@ -1,21 +1,19 @@
 :layout: book
 :order: 16
 :canonical_id: liber_primus_prop_15
-:title: Propositio XV · Theorema VI
-:breadcrumb_title: Prop. XV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XV
+:breadcrumb_title: Prop. XV
+:subtitle: Theorema VI
 :folio: 0039
 :folios: 0039
 
 .. _liber-primus-prop-15-la:
 
-Propositio XV · Theorema VI
-===========================
+Propositio XV
+=============
 
 .. rst-class:: latin-source
-
-PROP. XV. THEOR. VI.
---------------------
 
 .. picture:: 0105.g17.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 17: Prop. XV

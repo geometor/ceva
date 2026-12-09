@@ -1,22 +1,23 @@
 :layout: book
 :order: 10
 :canonical_id: liber_primus_prop_09
-:title: Propositio IX · Problema VII
-:breadcrumb_title: Prop. IX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio IX
+:breadcrumb_title: Prop. IX
+:subtitle: Problema VII
 :folio: 0030
 :folios: 0030, 0031, 0032
 
 .. _liber-primus-prop-09-la:
 
-Propositio IX · Problema VII
-============================
+Propositio IX
+=============
 
 .. rst-class:: latin-source
 
-**PROP. IX. PROB. VII.**
+.. enunciation::
 
-*Exposita secundi elementi figura, intellectisque ponderibus eodem modo suspensis; datis duabus quibuscunque rationibus ex sex* :g:`ED` *ad* :g:`DA`; :g:`AB` *ad* :g:`BC`; :g:`CK` *ad* :g:`KE`; :g:`KF` *ad* :g:`FA`; :g:`DF` *ad* :g:`FC`; *&* :g:`EF` *ad* :g:`FB` *oporteat quatuor reliquas indagare.*
+   Exposita secundi elementi figura, intellectisque ponderibus eodem modo suspensis; datis duabus quibuscunque rationibus ex sex :g:`ED` ad :g:`DA`; :g:`AB` ad :g:`BC`; :g:`CK` ad :g:`KE`; :g:`KF` ad :g:`FA`; :g:`DF` ad :g:`FC`; & :g:`EF` ad :g:`FB` oporteat quatuor reliquas indagare.
 
 Huius [#f_0030_m2]_ propositi sunt quindecim casus; nàm ducto 6 in 5 fit productum 30, cuius semissis est 15, numerus videlicet binariorum ex sex deriuantium.
 

@@ -1,25 +1,26 @@
 :layout: book
 :order: 13
 :canonical_id: liber_primus_prop_12
-:title: Proposition XII — Problem IX
+:title: Proposition XII
 :breadcrumb_title: Prop. XII
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Solves all ten combinatorial inverse ratio problems for Element III using Ceva's signed negative-weight calculus across interior and exterior segment divisions.
+:subtitle: Problem IX
 
 .. _liber-primus-prop-12:
 .. _liber-primus-prop-12-en:
 
-Proposition XII — Problem IX
-============================
+Proposition XII
+===============
 
 .. picture:: 0105.g15.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 15: Prop. XII
 
-**Proposition XII · Problem IX** (`Tab. 2, Fig. 15`)
+.. enunciation::
 
-*Having set forth the figure of the Third Element, out of the five ratios of which we treated in that very element, any three being given, let it be required to make manifest the remaining two.*
+   Having set forth the figure of the Third Element, out of the five ratios of which we treated in that very element, any three being given, let it be required to make manifest the remaining two.
 
 Of this problem there are ten cases; for the number five is resolved into ten binary pairs; since multiplying 5 by 4 makes 20, half of which is 10.
 

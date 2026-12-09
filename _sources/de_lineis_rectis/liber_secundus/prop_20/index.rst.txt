@@ -1,26 +1,27 @@
 :layout: book
 :order: 21
 :canonical_id: liber_secundus_prop_20
-:title: Proposition XX — Theorem XVII
+:title: Proposition XX
 :breadcrumb_title: Prop. XX
 :folio: 0075
 :folios: 0075
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Determines the ratio of two parallel segments cut by a transversal solely from two local segment ratios, furnishing the geometric principle of Ceva's optical rangefinder.
+:subtitle: Theorem XVII
 
 .. _liber-secundus-prop-20:
 .. _liber-secundus-prop-20-en:
 
-Proposition XX — Theorem XVII
-=============================
+Proposition XX
+==============
 
 .. picture:: 0117.g67.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 67: Prop. XX
 
-**Proposition XX · Theorem XVII** (p. 58, `Tab. 8, Fig. 67`)
+.. enunciation::
 
-*If from the extremity of any straight line we draw two lines to the endpoints of another line parallel to the first, and then from the other extremity of the first parallel another line be drawn cutting the two former lines between the parallels:* 
-*the ratio of the parallels will be compounded from two ratios, of which one is formed from the portions of the cutting line, and the other from the segment and the whole straight line intercepted between the parallels upon which the cutting line itself terminates, so that all homologous terms are coterminous.*
+   If from the extremity of any straight line we draw two lines to the endpoints of another line parallel to the first, and then from the other extremity of the first parallel another line be drawn cutting the two former lines between the parallels: 
+   the ratio of the parallels will be compounded from two ratios, of which one is formed from the portions of the cutting line, and the other from the segment and the whole straight line intercepted between the parallels upon which the cutting line itself terminates, so that all homologous terms are coterminous.
 
 Let there be two parallel lines :g:`DC`, :g:`EK`, and from the same endpoint :g:`D` let us draw two lines to the endpoints of the other parallel, which are :g:`DK`, :g:`DE`; 
 moreover from the other endpoint :g:`C` let another straight line :g:`CIB` be drawn cutting :g:`DK` at :g:`I` and :g:`DE` at :g:`B`. I say that the ratio of :g:`DC` to :g:`EK` is compounded from the two ratios :g:`CI` to :g:`IB` and :g:`BD` to :g:`DE`. 

@@ -2,6 +2,7 @@
 :order: 16
 :canonical_id: appendix_geometrica_prop_16
 :title: Proposition XVI — Theorem XVI · Notes
+:subtitle: Center of Gravity of an Infinite Hyperbolic Plane
 :breadcrumb_title: Prop. XVI (Notes)
 :folio: 0097
 :folios: 0097, 0098
@@ -11,8 +12,6 @@
 
 Proposition XVI — Theorem XVI · Notes
 =====================================
-
-.. rubric:: Center of Gravity of an Infinite Hyperbolic Plane
 
 **Archival Notes**:
 

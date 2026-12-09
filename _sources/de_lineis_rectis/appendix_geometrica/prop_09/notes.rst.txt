@@ -2,6 +2,7 @@
 :order: 9
 :canonical_id: appendix_geometrica_prop_09
 :title: Proposition IX — Theorem IX · Notes
+:subtitle: General Oblique Cylindrical Portions via Prisms and Pyramid
 :breadcrumb_title: Prop. IX (Notes)
 :folio: 0088
 :folios: 0088, 0089, 0090
@@ -11,8 +12,6 @@
 
 Proposition IX — Theorem IX · Notes
 ===================================
-
-.. rubric:: General Oblique Cylindrical Portions via Prisms and Pyramid
 
 **Archival & Errata Notes**:
 

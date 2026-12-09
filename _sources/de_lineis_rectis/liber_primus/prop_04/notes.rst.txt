@@ -2,6 +2,7 @@
 :order: 5
 :canonical_id: liber_primus_prop_04
 :title: Proposition IV — Problem IV, Element IV · Notes
+:subtitle: Fourth Element — Crossed Lines & the Addition Sign ✠
 :breadcrumb_title: Prop. IV (Notes)
 :folio: 0022
 :folios: 0022
@@ -11,8 +12,6 @@
 
 Proposition IV — Problem IV, Element IV · Notes
 ===============================================
-
-.. rubric:: Fourth Element — Crossed Lines & the Addition Sign ✠
 
 **Archival & Typographical Note**:
 

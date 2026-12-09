@@ -1,26 +1,26 @@
 :layout: book
 :order: 17
 :canonical_id: liber_secundus_prop_16
-:title: Propositio XVI · Theorema XIV et Lemma VI
-:breadcrumb_title: Prop. XVI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XVI
+:breadcrumb_title: Prop. XVI
+:subtitle: Theorema XIV et Lemma VI
 :folio: 0068
 :folios: 0068, 0069
 
 .. _liber-secundus-prop-16-la:
 
-Propositio XVI · Theorema XIV et Lemma VI
-=========================================
+Propositio XVI
+==============
 
 .. rst-class:: latin-source
-
-PROP. XVI. THEOR. XIV.
-----------------------
 
 .. picture:: 0115.g57.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. XVI Angle Bisectors and Incenter (Tab. VII Fig. 57)
 
-*Si ab angulis trianguli ad opposita vsque latera tres rectae lineae bifariam angulos secantes ductae sint, in eodem puncto se mutuò diuident; figura verò ex his lineis constans erit illa secundi elementi.*
+.. enunciation::
+
+   Si ab angulis trianguli ad opposita vsque latera tres rectae lineae bifariam angulos secantes ductae sint, in eodem puncto se mutuò diuident; figura verò ex his lineis constans erit illa secundi elementi.
 
 Sit triangulum :g:`AIE` [#f_0068_m3]_, & ab angulis :g:`IAE` bifariam diuisis, ducantur lineae :g:`IC`, :g:`AG`, :g:`EN` occurrentes oppositis lateribus in :g:`CGN`: dico has lineas in eodem puncto :g:`B` secari, hoc est :g:`EC` ad :g:`CA` componi ex rationibus :g:`IN` ad :g:`NA`, & :g:`EG` ad :g:`GI`; & ideo figuram ex his lineis compositam spectare ad secundum elementum. Nam ratio :g:`EC` ad :g:`CA`, hoc est :g:`EI` ad :g:`IA` (propter angulum :g:`I` bifariam sectum) componitur ex rationibus :g:`IE` ad :g:`EA` ad :g:`AI`; vtque :g:`IF` [:g:`IE`] ad :g:`EA`, ita :g:`IN` ad :g:`NA`; & vt :g:`EA` ad :g:`AI`, ita :g:`EG` ad :g:`GI`; ergo :g:`EC` ad :g:`CA` componitur ex rationibus :g:`IN` ad :g:`NA`, & :g:`EG` ad :g:`GI`, quod &c.
 

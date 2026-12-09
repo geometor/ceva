@@ -1,18 +1,19 @@
 :layout: book
 :order: 20
 :canonical_id: liber_secundus_prop_19
-:title: Proposition XIX — Problem III
+:title: Proposition XIX
 :breadcrumb_title: Prop. XIX
 :folio: 0071
 :folios: 0071, 0072, 0073, 0074
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Exhaustively resolves fifteen inverse ratio cases for two reciprocally inscribed triangles, showcasing how Ceva's five Elements compose across multi-triangle networks.
+:subtitle: Problem III
 
 .. _liber-secundus-prop-19:
 .. _liber-secundus-prop-19-en:
 
-Proposition XIX — Problem III
-=============================
+Proposition XIX
+===============
 
 .. picture:: 0117.g63.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 63: Prop. XIX Case I
@@ -26,9 +27,9 @@ Proposition XIX — Problem III
 .. picture:: 0117.g66.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 66: Prop. XIX Case IV
 
-**Proposition XIX · Problem III** (pp. 54–57, `Tab. 8, Figs. 63–66`)
+.. enunciation::
 
-*Let two triangles be so fitted together that reciprocally the vertex of one ends on the base of the other, and thus their sides intersect: in such a figure I distinguish six ratios of lines, from which, any four being given, let it be proposed to find the remaining two.*
+   Let two triangles be so fitted together that reciprocally the vertex of one ends on the base of the other, and thus their sides intersect: in such a figure I distinguish six ratios of lines, from which, any four being given, let it be proposed to find the remaining two.
 
 There are fifteen cases of this problem; for so many are the binary combinations of six.
 

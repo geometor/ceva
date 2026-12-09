@@ -1,7 +1,7 @@
 :layout: book
 :order: 17
 :canonical_id: liber_primus_prop_16
-:title: Proposition XVI — Theorem VII
+:title: Proposition XVI
 :breadcrumb_title: Prop. XVI
 :folio: 0040
 :folios: 0040
@@ -9,14 +9,13 @@
 :excerpt: Completes the four Euclidean area-ratio theorems for Element III by expressing the base ratio through compounded triangles and pyramids.
 :card_image: de_lineis_rectis/liber_primus/prop_15/0105.g17.svg
 :media_style: vector
+:subtitle: Theorem VII
 
 .. _liber-primus-prop-16:
 .. _liber-primus-prop-16-en:
 
-Proposition XVI — Theorem VII
-=============================
-
-**Proposition XVI · Theorem VII** (p. 23, `Tab. 2, Fig. 17`)
+Proposition XVI
+===============
 
 *With the same things posited, I say that* :g:`BC` *to* :g:`CA` *is as the pyramid whose base is triangle* :g:`FEB` *and altitude* :g:`GD`, *to the pyramid whose base is triangle* :g:`EAG` *and altitude* :g:`FD`.
 

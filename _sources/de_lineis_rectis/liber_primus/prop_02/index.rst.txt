@@ -1,23 +1,22 @@
 :layout: book
 :order: 3
 :canonical_id: liber_primus_prop_02
-:title: Proposition II — Problem II, Element II
+:title: Proposition II
 :breadcrumb_title: Prop. II
 :folio: 0020
 :folios: 0020, 0021
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Second Element (Ceva's Theorem): groups three interior triangle vertex weights pairwise to prove that three concurrent cevians satisfy the fundamental unit product of segment ratios.
+:subtitle: Problem II, Element II
 
 .. _liber-primus-prop-02:
 .. _liber-primus-prop-02-en:
 
-Proposition II — Problem II, Element II
-=======================================
+Proposition II
+==============
 
 .. picture:: 0103.g5.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. II Elementum II (Tab. I Fig. 5)
-
-**Proposition II · Problem II · Element II**
 
 *Let there be a triangle* :g:`EAC <AEC>`, *and from its angles let lines* :g:`EF <EB>`, :g:`AF <AK>`, :g:`CF <CD>` *be drawn to the same point* :g:`F` *within the triangle, which being produced from* :g:`F` *meet the sides in order at the points* :g:`B`, :g:`K`, :g:`D`;
 *it is proposed to suspend heavy bodies* :g:`I`, :g:`G`, :g:`H` *from the aforesaid angles* :g:`E`, :g:`A`, :g:`C` *so that weight* :g:`G` *to* :g:`I` *is as* :math:`ED` *to* :math:`DA`; *the same* :g:`G` *to* :g:`H` *as* :math:`CB` *to* :math:`BA`; :g:`H` *to* :g:`I` *as* :math:`EK` *to* :math:`KC`;

@@ -2,6 +2,7 @@
 :order: 14
 :canonical_id: liber_primus_prop_13
 :title: Proposition XIII — Theorem IV · Notes
+:subtitle: First Pyramid Theorem of Element III
 :breadcrumb_title: Prop. XIII (Notes)
 :folio: 0038
 :folios: 0038
@@ -11,8 +12,6 @@
 
 Proposition XIII — Theorem IV · Notes
 =====================================
-
-.. rubric:: First Pyramid Theorem of Element III
 
 **Archival Notes**:
 
