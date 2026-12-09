@@ -1,9 +1,9 @@
 :layout: book
 :order: 1
 :canonical_id: statica_prolegomena_frontispiece
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :title: Titulus
 :breadcrumb_title: Titulus
-:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0010
 :folios: 0010
 

@@ -2,6 +2,7 @@
 :order: 4
 :canonical_id: appendix_geometrica
 :title: Geometric Appendix · Notes
+:subtitle: Scholarly & Symbolic Commentary
 :breadcrumb_title: Geometric Appendix (Notes)
 :folio: 0078
 :folios: 0078
@@ -12,8 +13,6 @@
 
 Geometric Appendix · Notes
 ==========================
-
-.. rubric:: Scholarly & Symbolic Commentary
 
 **Archival Provenance**: Printed pp. 61–83 (folios ``0078``–``0100``), *Imprimatur* & Monza Colophon (``0101``–``0102``), and ten folding copperplate plates (`Tabulae I–X`, ``0103``–``0122``) with trailing endpapers (``0123``–``0126``).
 

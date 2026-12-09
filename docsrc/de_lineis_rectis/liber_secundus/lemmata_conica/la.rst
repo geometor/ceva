@@ -1,9 +1,9 @@
 :layout: book
 :order: 1
 :canonical_id: liber_secundus_lemmata_conica
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :title: Lemmata I–III
 :breadcrumb_title: Lemmata I–III
-:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0052
 :folios: 0052, 0053, 0054
 

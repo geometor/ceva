@@ -1,18 +1,19 @@
 :layout: book
 :order: 15
 :canonical_id: liber_secundus_prop_14
-:title: Proposition XIV — Theorem XII
+:title: Proposition XIV
 :breadcrumb_title: Prop. XIV
 :folio: 0066
 :folios: 0066, 0067, 0068
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Establishes concurrency for a triangle formed by three tangents to an externally touching circle or ellipse, extending Book II Proposition I to exterior tangency.
+:subtitle: Theorem XII
 
 .. _liber-secundus-prop-14:
 .. _liber-secundus-prop-14-en:
 
-Proposition XIV — Theorem XII
-=============================
+Proposition XIV
+===============
 
 .. picture:: 0113.g53.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VII Fig. 53: Prop. XIV Case I
@@ -26,11 +27,11 @@ Proposition XIV — Theorem XII
 .. picture:: 0115.g56.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 56: Prop. XIV Circle Tangent
 
-**Proposition XIV · Theorem XII** (pp. 49–51, `Tab. 6, Figs. 52–54` & `Tab. 7, Figs. 55–56`)
+.. enunciation::
 
-*If two lines touching a circle or an ellipse produced meet one another, and from another point taken on the section another tangent be drawn, dividing the former two,*
-*and their points of contact and points of division be joined by two mutually intersecting lines; and then from the point of intersection a line be drawn to the meeting point of the first tangents,*
-*this line produced (when need be) will pass through the remaining point of contact, so that the resulting figure resolves into at least two figures of the First Element.*
+   If two lines touching a circle or an ellipse produced meet one another, and from another point taken on the section another tangent be drawn, dividing the former two,
+   and their points of contact and points of division be joined by two mutually intersecting lines; and then from the point of intersection a line be drawn to the meeting point of the first tangents,
+   this line produced (when need be) will pass through the remaining point of contact, so that the resulting figure resolves into at least two figures of the First Element.
 
 Let :g:`ABC` be the circumference of an ellipse or circle touched by two lines :g:`AF` and :g:`CD`, which produced meet at :g:`E`; and having drawn another tangent :g:`FBD` cutting tangent :g:`AE` at :g:`F` and :g:`CE` at :g:`D`, let the two lines :g:`AD` and :g:`CF` be joined, dividing one another at :g:`G`. Now having drawn :g:`EG` and produced it (when need be), I say it passes through the remaining contact point :g:`B`.
 

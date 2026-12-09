@@ -2,6 +2,7 @@
 :order: 10
 :canonical_id: liber_secundus_prop_09
 :title: Proposition IX — Problem I and Lemmas IV–V · Notes
+:subtitle: Inscribing an Ellipse Given Two Contact Points
 :breadcrumb_title: Prop. IX (Notes)
 :folio: 0061
 :folios: 0061, 0062, 0063
@@ -11,8 +12,6 @@
 
 Proposition IX — Problem I and Lemmas IV–V · Notes
 ==================================================
-
-.. rubric:: Inscribing an Ellipse Given Two Contact Points
 
 **Archival & Errata Notes**:
 

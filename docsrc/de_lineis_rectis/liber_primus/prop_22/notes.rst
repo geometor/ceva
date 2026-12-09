@@ -2,6 +2,7 @@
 :order: 23
 :canonical_id: liber_primus_prop_22
 :title: Proposition XXII — Theorem XI · Notes
+:subtitle: Concurrency and Coplanarity in Skew Quadrilaterals
 :breadcrumb_title: Prop. XXII (Notes)
 :folio: 0047
 :folios: 0047, 0048
@@ -11,8 +12,6 @@
 
 Proposition XXII — Theorem XI · Notes
 =====================================
-
-.. rubric:: Concurrency and Coplanarity in Skew Quadrilaterals
 
 **Archival & Errata Notes**:
 

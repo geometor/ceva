@@ -69,22 +69,24 @@ def test_ceva_compiled_tracks_purity_and_provenance() -> None:
 
 
 def test_ceva_assembler_detects_title_drift(tmp_path: Path) -> None:
-    """Verify ``assemble_edition(..., write=False)`` flags stale titles as diffs."""
+    """Verify zero-docsrc assembly from resources alone and drift detection on mutated docsrc."""
     src_ed = PROJECT_ROOT / "resources" / EDITION_SLUG
     dst_ed = tmp_path / "resources" / EDITION_SLUG
     dst_folios = dst_ed / "folios"
     dst_folios.mkdir(parents=True)
     shutil.copy2(src_ed / "structure_map.json", dst_ed / "structure_map.json")
+    for sub in ("en", "la", "summary", "notes", "apparatus"):
+        if (src_ed / sub).is_dir():
+            shutil.copytree(src_ed / sub, dst_ed / sub)
     for fpath in (src_ed / "folios").iterdir():
         if fpath.suffix in {".rst", ".json", ".svg"}:
             shutil.copy2(fpath, dst_folios / fpath.name)
         elif fpath.suffix == ".png":
-            (dst_folios / fpath.name).write_bytes(b"")
+            (dst_folios / fpath.name).symlink_to(fpath)
 
-    shutil.copytree(
-        PROJECT_ROOT / "docsrc" / EDITION_SLUG,
-        tmp_path / "docsrc" / EDITION_SLUG,
-    )
+    assert not (tmp_path / "docsrc").exists()
+    built = assemble_edition(tmp_path, write=True)
+    assert built["ok"] is True
 
     clean = assemble_edition(tmp_path, write=False)
     assert clean["ok"] is True
@@ -92,11 +94,13 @@ def test_ceva_assembler_detects_title_drift(tmp_path: Path) -> None:
 
     target = tmp_path / "docsrc" / EDITION_SLUG / "liber_primus" / "prop_02" / "index.rst"
     stale_txt = target.read_text(encoding="utf-8").replace(
-        "Proposition II — Problem II, Element II",
-        "Proposition II: Invented Modern Subtitle",
+        "Proposition II\n==============",
+        "Proposition II: Invented Modern Subtitle\n=======================================",
     )
     target.write_text(stale_txt, encoding="utf-8")
 
     dirty = assemble_edition(tmp_path, write=False)
+    assert dirty["ok"] is False
+    assert dirty["diffs"] != []
     assert dirty["ok"] is False
     assert "liber_primus/prop_02/index.rst" in dirty["diffs"]

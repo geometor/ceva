@@ -1,26 +1,27 @@
 :layout: book
 :order: 11
 :canonical_id: appendix_geometrica_prop_11
-:title: Proposition XI — Theorem XI
+:title: Proposition XI
 :breadcrumb_title: Prop. XI
 :folio: 0092
 :folios: 0092, 0093
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Computes the exact volume of a hyperbolic conoid as its asymptotic cone minus an apical cone and an inscribed cylinder, applying Apollonius Conics II.10.
+:subtitle: Theorem XI
 
 .. _appendix-geometrica-prop-11:
 .. _appendix-geometrica-prop-11-en:
 
-Proposition XI — Theorem XI
-===========================
+Proposition XI
+==============
 
 .. picture:: 0121.g78.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 78: Appendix Prop. XI
 
-**Proposition XI · Theorem XI** (pp. 75–76, `Tab. 10, Fig. 78`)
+.. enunciation::
 
-*A portion of a hyperbolic conoid is equal to the cone containing the portion of the conoid, minus two solids: of which the one is a cone whose axis equals half the transverse side of the generating hyperbola,*
- *and its base is the section of the said containing cone touching the portion and parallel to its base; while the other solid is a cylinder whose base is that of the subtracted cone, and whose axis is the same as that of the conoid.*
+   A portion of a hyperbolic conoid is equal to the cone containing the portion of the conoid, minus two solids: of which the one is a cone whose axis equals half the transverse side of the generating hyperbola,
+    and its base is the section of the said containing cone touching the portion and parallel to its base; while the other solid is a cylinder whose base is that of the subtracted cone, and whose axis is the same as that of the conoid.
 
 Let there be a hyperbolic conoid whose section through the axis :g:`FS` is the hyperbola :g:`RFQ`; and let the section of the containing cone through the same axis be triangle :g:`ABC`; therefore the lines :g:`BA`, :g:`BC` will be asymptotes, and :g:`FB` the semi-transverse side of the same hyperbola :g:`RFQ`.
 Then let there be a plane touching the conoid at :g:`F` (which will be parallel to the plane of the conoid's base), and hence the section made in cone :g:`ABC` will be a circle whose diameter is line :g:`ED` and center :g:`F`.

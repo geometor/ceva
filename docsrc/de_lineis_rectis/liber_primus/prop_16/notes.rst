@@ -2,6 +2,7 @@
 :order: 17
 :canonical_id: liber_primus_prop_16
 :title: Proposition XVI — Theorem VII · Notes
+:subtitle: Base Ratio in Element III
 :breadcrumb_title: Prop. XVI (Notes)
 :folio: 0040
 :folios: 0040
@@ -11,8 +12,6 @@
 
 Proposition XVI — Theorem VII · Notes
 =====================================
-
-.. rubric:: Base Ratio in Element III
 
 **Archival Notes**:
 

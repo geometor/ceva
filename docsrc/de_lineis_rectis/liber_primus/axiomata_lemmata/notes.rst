@@ -2,6 +2,7 @@
 :order: 1
 :canonical_id: liber_primus_axiomata_lemmata
 :title: Axioms, Postulate, and Lemmas I–II · Notes
+:subtitle: Archimedean Law of the Lever and Uniqueness of the Center of Gravity
 :breadcrumb_title: Axioms and Lemmas I–II (Notes)
 :folio: 0018
 :folios: 0018, 0019
@@ -11,8 +12,6 @@
 
 Axioms, Postulate, and Lemmas I–II · Notes
 ==========================================
-
-.. rubric:: Archimedean Law of the Lever and Uniqueness of the Center of Gravity
 
 **Archival & Mathematical Commentary**:
 

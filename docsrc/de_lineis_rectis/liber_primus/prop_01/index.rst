@@ -1,23 +1,22 @@
 :layout: book
 :order: 2
 :canonical_id: liber_primus_prop_01
-:title: Proposition I — Problem I, Element I
+:title: Proposition I
 :breadcrumb_title: Prop. I
 :folio: 0019
 :folios: 0019, 0020
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: First Element (Menelaus sector): balances three vertex weights on a triangle cut by two intersecting lines to resolve cevian segment ratios and recover Menelaus's transversal theorem.
+:subtitle: Problem I, Element I
 
 .. _liber-primus-prop-01:
 .. _liber-primus-prop-01-en:
 
-Proposition I — Problem I, Element I
-====================================
+Proposition I
+=============
 
 .. picture:: 0103.g4.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. I Elementum I (Tab. I Fig. 4)
-
-**Proposition I · Problem I · Element I**
 
 *Let two straight lines* :g:`EA <AE>`, :g:`CA <AC>` *meet at* :g:`A`, *and let two others,* :g:`CD`, :g:`EB`, *meet them at the points* :g:`D` *and* :g:`B`, *intersecting each other at* :g:`F`.
 *Let it be proposed to us from the points* :g:`E`, :g:`C`, :g:`A` *to suspend heavy bodies in such a ratio that weight* :g:`G` *has to* :g:`H` *the same ratio as* :math:`CB` *to* :math:`BA`; *and the same weight* :g:`G` *to* :g:`I`, *that which* :math:`ED` *has to* :math:`DA`;

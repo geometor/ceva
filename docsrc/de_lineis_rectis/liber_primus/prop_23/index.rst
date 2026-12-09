@@ -1,30 +1,31 @@
 :layout: book
 :order: 24
 :canonical_id: liber_primus_prop_23
-:title: Proposition XXIII — Theorem XII
+:title: Proposition XXIII
 :breadcrumb_title: Prop. XXIII
 :folio: 0048
 :folios: 0048, 0049
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Crowning 3D theorem of Book I: in any arbitrarily weighted tetrahedron, the four vertex-to-face cevians and three opposite-edge bimedians (seven lines in all) concur at one spatial center of gravity.
+:subtitle: Theorem XII
 
 .. _liber-primus-prop-23:
 .. _liber-primus-prop-23-en:
 
-Proposition XXIII — Theorem XII
-===============================
+Proposition XXIII
+=================
 
 .. picture:: 0107.g28.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. XXIII 3D Tetrahedron 7-Line Concurrency (Tab. III Fig. 28)
-
-**Proposition XXIII · Theorem XII**
 
 *Let there be a pyramid whose vertex is* :g:`G`, *and whose base is triangle* :g:`AEC`; *and with the figure of the Second Element described in triangle* :g:`EGC`, *such as is* :g:`EIGLCDK`, *let us join the two lines* :g:`AI`, :g:`AL`; 
 *and any point* :g:`N` *being taken on* :g:`AG`, *let us draw* :g:`NE` *cutting* :g:`AI` *at* :g:`H`, *and* :g:`NC` *cutting* :g:`AL` *at* :g:`M`; *and with lines* :g:`GHF`, :g:`GMB` *drawn moreover, let us understand* :g:`CF`, :g:`AD`, :g:`EB` *to be joined.* 
 *I say first that these lines cut one another at the same point* :g:`P`; *moreover, that the lines conceived within the pyramid,* :g:`AK`, :g:`EM`, :g:`CH`, :g:`GP`, :g:`FL`, :g:`IB`, :g:`ND`, *also meet one another simultaneously at the same point* :g:`O`.
 
-*Now that these things may clearly appear, let us as usual suspend from the angles of the same pyramid, in the reciprocal ratio of the lengths, the heavy bodies* :g:`R`, :g:`S`, :g:`Q`, :g:`T`; *this being posited, any three to the remaining one,* 
-*or any two to the remaining two, or any two to one, or finally one to one, will be reciprocally among themselves with* :term:`a certain wonderful harmony <concordia-septem-linearum>` *as the lengths from which they hang.*
+.. enunciation::
+
+   Now that these things may clearly appear, let us as usual suspend from the angles of the same pyramid, in the reciprocal ratio of the lengths, the heavy bodies :g:`R`, :g:`S`, :g:`Q`, :g:`T`; this being posited, any three to the remaining one, 
+   or any two to the remaining two, or any two to one, or finally one to one, will be reciprocally among themselves with :term:`a certain wonderful harmony <concordia-septem-linearum>` as the lengths from which they hang.
 
 (`Tab. 3, Fig. 28`) Let it be made as :g:`GI` to :g:`IE`, so weight :g:`S` to :g:`Q`; as :g:`CL` to :g:`LG`, so weight :g:`Q` to :g:`T`; and as :g:`AN` to :g:`NG`, so weight :g:`Q` to :g:`R`; 
 and let :g:`R` be at :g:`A`, :g:`S` at :g:`E`, :g:`T` at :g:`C`, and :g:`Q` at :g:`G`; because in the Second Element whose heavy bodies are :g:`S`, :g:`Q`, :g:`T` and center :g:`K`, :g:`GI` is to :g:`IE` as weight :g:`S` to :g:`Q`, 

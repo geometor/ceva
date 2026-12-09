@@ -1,25 +1,26 @@
 :layout: book
 :order: 18
 :canonical_id: liber_secundus_prop_17
-:title: Proposition XVII — Theorem XV
+:title: Proposition XVII
 :breadcrumb_title: Prop. XVII
 :folio: 0070
 :folios: 0070
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Applies Lemma VI and Proposition XVI to three circles inscribed and pairwise tangent within a triangle, proving concurrency of their contact transversals.
+:subtitle: Theorem XV
 
 .. _liber-secundus-prop-17:
 .. _liber-secundus-prop-17-en:
 
-Proposition XVII — Theorem XV
-=============================
+Proposition XVII
+================
 
 .. picture:: 0117.g62.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 62: Prop. XVII Three Circles
 
-**Proposition XVII · Theorem XV** (p. 53, `Tab. 8, Fig. 62`)
+.. enunciation::
 
-*If a triangle enclose three circles, each of whose sides touches two of the supposed circles, and from each angle lines be drawn to the center of the circle nearest to it: these, if produced further, will meet one another at the same point.*
+   If a triangle enclose three circles, each of whose sides touches two of the supposed circles, and from each angle lines be drawn to the center of the circle nearest to it: these, if produced further, will meet one another at the same point.
 
 Let there be three circles whose centers are :g:`C`, :g:`A`, :g:`B`, and let the triangle enclosing them be :g:`LEH`, touching them at points :g:`M`, :g:`D`, :g:`F`, :g:`G`, :g:`I`, :g:`K`; 
 I say that if the three lines :g:`HA`, :g:`EC`, :g:`LB` be joined and produced, they meet one another at the same point. Let the lines :g:`DF`, :g:`MK`, :g:`GI` be joined, cutting the lines :g:`EC`, :g:`LB`, :g:`HO` at the points :g:`P`, :g:`Q`, :g:`N`. 

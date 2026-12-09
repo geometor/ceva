@@ -1,18 +1,19 @@
 :layout: book
 :order: 7
 :canonical_id: liber_primus_prop_06
-:title: Lemma III and Proposition VI — Problem VI
+:title: Lemma III and Proposition VI
 :breadcrumb_title: Prop. VI
 :folio: 0024
 :folios: 0024, 0025, 0026, 0027
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Lemma III and Proposition VI solve all six combinatorial inverse ratio cases of Element I, preserving Pietro Paolo Caravaggio Jr.'s purely Euclidean parallel-line proof of Case I.
+:subtitle: Problem VI
 
 .. _liber-primus-prop-06:
 .. _liber-primus-prop-06-en:
 
-Lemma III and Proposition VI — Problem VI
-=========================================
+Lemma III and Proposition VI
+============================
 
 .. picture:: 0103.g10.svg
    :alt: Calibrated interactive SVG of Caravaggio Jr. pure geometric parallel-line proof (Tab. I Fig. 10)
@@ -20,16 +21,14 @@ Lemma III and Proposition VI — Problem VI
 .. picture:: 0103.g9.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 9: Prop. VI Collinear Balance
 
-**Lemma III.**
-
 (`Tab. 1, Fig. 9`) Let :math:`B` be the center of gravity of weights :math:`A, C`. I say that weight :math:`B`—namely the aggregate of the heavy bodies :math:`A, C` weighing at :math:`B`—is to weight :math:`C` as :math:`AC` to :math:`BA`.
 Since :math:`B` is the center of gravity of weights :math:`A, C`, :math:`A` will be to :math:`C` as :math:`CB` to :math:`BA`; therefore by compounding, weight :math:`B` will be to :math:`C` as :math:`CA` to :math:`BA`, which &c.
 
-**Proposition VI · Problem VI**
+.. enunciation::
 
-*Having set forth the figure* :g:`A` :g:`E` :g:`C` :g:`F` *of the First Element,*
-*let weights* :g:`A`, :g:`E`, :g:`C` *be understood as disposed at* :g:`A`, :g:`E`, :g:`C` *in that manner in which the weights* :math:`G, I, H` *were set forth there, so that* :g:`D` *is the center of gravity of weights* :g:`A`, :g:`E`, :g:`B` *of weights* :g:`A`, :g:`C`, *and* :g:`F` *of all;*
-*therefore there will be four ratios,* :math:`AB` *to* :math:`BC`, :math:`AD` *to* :math:`DE`, :math:`EF` *to* :math:`FB`, *and* :math:`CF` *to* :math:`FD`, *of which if any two be given in numbers, we shall investigate the remaining two.*
+   Having set forth the figure :g:`A` :g:`E` :g:`C` :g:`F` of the First Element,
+   let weights :g:`A`, :g:`E`, :g:`C` be understood as disposed at :g:`A`, :g:`E`, :g:`C` in that manner in which the weights :math:`G, I, H` were set forth there, so that :g:`D` is the center of gravity of weights :g:`A`, :g:`E`, :g:`B` of weights :g:`A`, :g:`C`, and :g:`F` of all;
+   therefore there will be four ratios, :math:`AB` to :math:`BC`, :math:`AD` to :math:`DE`, :math:`EF` to :math:`FB`, and :math:`CF` to :math:`FD`, of which if any two be given in numbers, we shall investigate the remaining two.
 
 Of this problem there are six cases; for (as from the combinatorial art)
 multiplying four (that is, how many ratios are given) by three, namely the number deficient by unity, there arises :math:`12`, half of which, :math:`6`, furnishes us the number of pairs into which the aforesaid number :math:`4` can be distributed.

@@ -1,26 +1,26 @@
 :layout: book
 :order: 15
 :canonical_id: appendix_geometrica_prop_15
-:title: Propositio XV · Theorema XV
-:breadcrumb_title: Prop. XV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XV
+:breadcrumb_title: Prop. XV
+:subtitle: Theorema XV
 :folio: 0096
 :folios: 0096, 0097
 
 .. _appendix-geometrica-prop-15-la:
 
-Propositio XV · Theorema XV
-===========================
+Propositio XV
+=============
 
 .. rst-class:: latin-source
-
-PROP. XV. THEOR. XV.
---------------------
 
 .. picture:: 0121.g82.svg
    :alt: Calibrated interactive SVG of Ceva's Infinite Hyperbolic Solid of Finite Volume (Tab. X Fig. 82)
 
-*Solidum rotundum hyperbolicum infinitè latum aequale est cylindro, cuius oppositae bases sunt communes, vnà cum alio cylindro recto, cuius altitudo est semiaxis solidi, semidiameter verò basis est linea aequalis mediae proportionali inter totum axem, eiusque dimidium oppositarum sectionum, quae coniugatae appellantur, eaeque sunt, quae in eodem plano per solidi axem immisso cernuntur.*
+.. enunciation::
+
+   Solidum rotundum hyperbolicum infinitè latum aequale est cylindro, cuius oppositae bases sunt communes, vnà cum alio cylindro recto, cuius altitudo est semiaxis solidi, semidiameter verò basis est linea aequalis mediae proportionali inter totum axem, eiusque dimidium oppositarum sectionum, quae coniugatae appellantur, eaeque sunt, quae in eodem plano per solidi axem immisso cernuntur.
 
 Sit hyperbola :g:`EB`, & asymptoti eius :g:`ED`, :g:`DC` contineant angulum rectum :g:`EDC` (in marg. *tab. 10. fig. 82.*), sumptoque in hyperbola :g:`EB` quolibet puncto :g:`B` ab ipso ducatur :g:`BC` aequidistans :g:`DE`; figurae verò :g:`EBCDE` infinitae longitudinis versùs :g:`E` intelligatur è regione sita :g:`EDFGE` praedictae similiter aequalis,
 adeout linea :g:`FDC` vnica recta sit, & figura ex ambabus illis composita sit :g:`EBCFGE` sine fine longa; tùm circa axem :g:`FC` conuertatur composita haec figura, vt fiat solidum rotundum infinitè latum, eiusque per axem sectio sit figura :g:`EBIKLGE`.

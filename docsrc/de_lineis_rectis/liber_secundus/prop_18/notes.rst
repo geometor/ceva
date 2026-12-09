@@ -2,6 +2,7 @@
 :order: 19
 :canonical_id: liber_secundus_prop_18
 :title: Proposition XVIII — Theorem XVI · Notes
+:subtitle: Equal Rectangles on Two Circles Tangent to Two Lines
 :breadcrumb_title: Prop. XVIII (Notes)
 :folio: 0070
 :folios: 0070
@@ -11,8 +12,6 @@
 
 Proposition XVIII — Theorem XVI · Notes
 =======================================
-
-.. rubric:: Equal Rectangles on Two Circles Tangent to Two Lines
 
 **Archival Notes**:
 

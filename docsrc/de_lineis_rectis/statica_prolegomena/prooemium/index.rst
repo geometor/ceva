@@ -18,8 +18,6 @@ Preface
    :alt: 1678 arabesque floral headpiece opening Ceva's Prooemium
    :class: archival-plate
 
-**PREFACE.**
-
 As I reflected quite often amid these vicissitudes of things and fortunes how welcome a solace for calamities it would be to philosophize, and how happy and fortunate those men must at last be accounted whom no cares call away or sever from the leisure of the sciences,
 the thought entered my mind to uplift, so far as was lawful, by letters and by native wit my youth terrified by misfortunes. Entering therefore into geometry, which seemed to surpass the rest both in variety of matter and in its very kind,
 when the distinguished and wonderful discoveries of :person:`Apollonius <apollonius>`, :person:`Archimedes <archimedes>`, :person:`Pappus <pappus>`, and others struck and carried away my mind (as youth is headlong without counsel), it pleased me to spread sails to the winds,

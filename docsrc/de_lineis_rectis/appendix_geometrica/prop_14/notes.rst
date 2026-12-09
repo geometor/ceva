@@ -2,6 +2,7 @@
 :order: 14
 :canonical_id: appendix_geometrica_prop_14
 :title: Proposition XIV — Theorem XIV · Notes
+:subtitle: Center of Gravity of a Parabolic Conoid (2:1)
 :breadcrumb_title: Prop. XIV (Notes)
 :folio: 0095
 :folios: 0095, 0096
@@ -11,8 +12,6 @@
 
 Proposition XIV — Theorem XIV · Notes
 =====================================
-
-.. rubric:: Center of Gravity of a Parabolic Conoid (2:1)
 
 **Archival & Symbolic Notes**:
 

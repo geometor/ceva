@@ -17,9 +17,9 @@ Scholium and Errata
 .. picture:: 0121.g84.svg
    :alt: Calibrated interactive SVG of Ceva's Sphere Surface Indivisibles Counterexample (Tab. X Fig. 84)
 
-**SCHOLIUM.**
+.. enunciation::
 
-*These theorems, several of which I had deduced from geometric principles, I have demonstrated more expeditiously by Cavalieri's method, although Luca Valerio, the subtlest Archimedes of our age, long ago explored geometrically the centers of gravity of a hemisphere and a parabolic conoid. I confess that the method of indivisibles is a great shortcut in geometry, especially in measuring solids, however irregular—a work full of windings if we wish to use geometric reasonings. Yet one must proceed cautiously, for it happens not rarely that Cavalieri's reasoning fails altogether, especially regarding surfaces of round solids: behold an example.*
+   These theorems, several of which I had deduced from geometric principles, I have demonstrated more expeditiously by Cavalieri's method, although Luca Valerio, the subtlest Archimedes of our age, long ago explored geometrically the centers of gravity of a hemisphere and a parabolic conoid. I confess that the method of indivisibles is a great shortcut in geometry, especially in measuring solids, however irregular—a work full of windings if we wish to use geometric reasonings. Yet one must proceed cautiously, for it happens not rarely that Cavalieri's reasoning fails altogether, especially regarding surfaces of round solids: behold an example.
 
 Let there be a sphere whose axis is :g:`AB`, cut by any planes perpendicular to the axis :g:`CD`, :g:`EF`, :g:`GH`, etc. (margin: *Tab. 10, Fig. 84*);
 I shall say that the whole surface of the sphere has to its portion :g:`EBF` the same ratio which the circle has to its segment :g:`EBF`. For it is evident that all sections :g:`CD`, :g:`EF`, :g:`GH`, etc. are circles about diameters :g:`CD`, :g:`EF`, :g:`GH`, etc. parallel to one another;

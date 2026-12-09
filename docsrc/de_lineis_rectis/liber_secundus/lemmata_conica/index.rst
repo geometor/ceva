@@ -34,8 +34,10 @@ Lemmas I–III
 
 **Book II · Lemma I** (`Tab. 4, Figs. 32–34`)
 
-*If any rectilinear figure be circumscribed about a circle or an ellipse so that each of its sides touches the aforesaid circle or ellipse, then the sides themselves are so divided by the points of contact*
- *that the ratio of the parts of one side is compounded of the ratios of the similarly taken parts of the remaining sides in succession.*
+.. enunciation::
+
+   If any rectilinear figure be circumscribed about a circle or an ellipse so that each of its sides touches the aforesaid circle or ellipse, then the sides themselves are so divided by the points of contact
+    that the ratio of the parts of one side is compounded of the ratios of the similarly taken parts of the remaining sides in succession.
 
 Let triangle :g:`ECA`, or quadrilateral :g:`ACEG`, or any other polygon be circumscribed about the circle or ellipse :g:`BDF`, and let the points of contact be
  :g:`B`, :g:`D`, :g:`F`, :g:`✠`. We must show that :g:`CD` to :g:`DE` is compounded in the triangle of the ratios :g:`AF` to :g:`FE` and :g:`CB` to :g:`BA`; and in the quadrilateral of the three ratios :g:`GF` to :g:`FE`, :g:`A✠` to :g:`✠G`, and :g:`CB` to :g:`BA`.

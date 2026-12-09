@@ -2,6 +2,7 @@
 :order: 17
 :canonical_id: liber_secundus_prop_16
 :title: Proposition XVI — Theorem XIV and Lemma VI · Notes
+:subtitle: Concurrency of Angle Bisectors (Incenter) & Common Circle Tangents
 :breadcrumb_title: Prop. XVI (Notes)
 :folio: 0068
 :folios: 0068, 0069
@@ -11,8 +12,6 @@
 
 Proposition XVI — Theorem XIV and Lemma VI · Notes
 ==================================================
-
-.. rubric:: Concurrency of Angle Bisectors (Incenter) & Common Circle Tangents
 
 **Archival & Errata Verification**:
 

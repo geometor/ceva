@@ -1,26 +1,27 @@
 :layout: book
 :order: 8
 :canonical_id: appendix_geometrica_prop_08
-:title: Proposition VIII — Theorem VIII
+:title: Proposition VIII
 :breadcrumb_title: Prop. VIII
 :folio: 0087
 :folios: 0087, 0088
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Applies Proposition VII to three coaxial oblique planes slicing a semicylinder, proving that the resulting cylindrical hoof volumes scale linearly with their vertex spacing.
+:subtitle: Theorem VIII
 
 .. _appendix-geometrica-prop-08:
 .. _appendix-geometrica-prop-08-en:
 
-Proposition VIII — Theorem VIII
-===============================
+Proposition VIII
+================
 
 .. picture:: 0119.g75.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 75: Appendix Prop. VIII Cylindrical Ungula
 
-**Proposition VIII · Theorem VIII** (pp. 70–71, `Tab. 9, Fig. 75`)
+.. enunciation::
 
-*If through the same straight line lying in the plane of the parallelogram which is the base of a semicylinder three planes cutting the same semicylinder be extended, so that the sections become semi-ellipses or semicircles:* 
-*the same proportion that the lines joining the vertices of the said semi-ellipses or semicircles enclosing the cylindrical portions have, the portions themselves will obtain between one another: and the said joining lines will lie on the same side of the cylinder.*
+   If through the same straight line lying in the plane of the parallelogram which is the base of a semicylinder three planes cutting the same semicylinder be extended, so that the sections become semi-ellipses or semicircles: 
+   the same proportion that the lines joining the vertices of the said semi-ellipses or semicircles enclosing the cylindrical portions have, the portions themselves will obtain between one another: and the said joining lines will lie on the same side of the cylinder.
 
 Let there be a semicylinder whose bases are semicircles :g:`ABC`, :g:`IGH` (margin: *Tab. 9, Fig. 75*); and through straight line :g:`ED` lying in parallelogram :g:`AH` let three planes be drawn, whose sections are semi-ellipses or circles :g:`EBD`, :g:`EMD`, :g:`EGD`; 
 then (since the centers of the bases are :g:`K`, :g:`L`) let :g:`KL` be joined, which will be the axis of the cylinder; next from point :g:`L` having drawn perpendicular :g:`LB`, namely the conjugate semidiameter of :g:`AC`, let a plane pass through this and axis :g:`LK` 

@@ -1,26 +1,26 @@
 :layout: book
 :order: 13
 :canonical_id: appendix_geometrica_prop_13
-:title: Propositio XIII · Theorema XIII
-:breadcrumb_title: Prop. XIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XIII
+:breadcrumb_title: Prop. XIII
+:subtitle: Theorema XIII
 :folio: 0094
 :folios: 0094, 0095
 
 .. _appendix-geometrica-prop-13-la:
 
-Propositio XIII · Theorema XIII
-===============================
+Propositio XIII
+===============
 
 .. rst-class:: latin-source
-
-PROP. XIII. THEOR. XIII.
-------------------------
 
 .. picture:: 0121.g80.svg
    :alt: Calibrated interactive SVG of Hemisphere 5:3 Center of Gravity (Tab. X Fig. 80)
 
-*Hemisphaerij centrum grauitatis est punctum illud, in quo axis sic diuiditur, vt pars, quae est ad verticem sit ad reliquam, vt 5 ad 3.*
+.. enunciation::
+
+   Hemisphaerij centrum grauitatis est punctum illud, in quo axis sic diuiditur, vt pars, quae est ad verticem sit ad reliquam, vt 5 ad 3.
 
 Sit hemisphaerium :g:`ABC`, & axis eius :g:`FB` sectus sit in :g:`O`, ita vt :g:`BO` ad :g:`OF` habeat eam rationem, quam 5 ad 3.
 Dico punctum :g:`O` esse centrum grauitatis dicti hemisphaerij. Intelligatur in eadem basi :g:`AC`, & circa eundem axem :g:`BF` cylindrus :g:`AD`, item & conus :g:`EFD`, cuius basis :g:`ED`; secentur verò haec solida eodem plano :g:`HIKMNG` parallelo basi :g:`AC`, vel :g:`ED`. (in marg. *tab. 10. fig. 80.*)
@@ -34,7 +34,5 @@ sumpta modò :g:`BP` dimidia ipsius :g:`BL`, quarta videlicet parte ipsius :g:`B
 
 Quoniam verò :g:`BO` ad :g:`OF` est vt 5 ad 3, erit :g:`BF` ad :g:`FO`, vt 8 ad 3, sed ad :g:`LO`, vt 8 ad 1; quare :g:`BL` ad :g:`LO` erit vt 4 ad 1, & :g:`PL` ad :g:`LO`, vt 2 ad 1;
 conus autem :g:`DFE` ad hemisphaerium :g:`CBA` est vt 1 ad 2; ergo cum sit reciprocè vt :g:`DFE` conus ad hemisphaerium :g:`CBA`, ita longitudo :g:`OL` ad :g:`LP` perspicuum est punctum :g:`O` esse centrum grauitatis hemisphaerij :g:`CBA`, quod &c.
-
-**SCHOLIVM.**
 
 *Eodem prorsus ratiocinio, quo supra vsi sumus, conoidis hyperbolici centrum grauitatis inuenitur, attenta videlicet vndecima propositione huius, vel etiam duodecima.*

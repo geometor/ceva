@@ -2,6 +2,7 @@
 :order: 12
 :canonical_id: appendix_geometrica_prop_12
 :title: Proposition XII — Theorem XII · Notes
+:subtitle: Hyperbolic Conoid Inscribed in a Conical Frustum
 :breadcrumb_title: Prop. XII (Notes)
 :folio: 0093
 :folios: 0093, 0094
@@ -11,8 +12,6 @@
 
 Proposition XII — Theorem XII · Notes
 =====================================
-
-.. rubric:: Hyperbolic Conoid Inscribed in a Conical Frustum
 
 **Archival Notes**:
 

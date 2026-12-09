@@ -2,6 +2,7 @@
 :order: 21
 :canonical_id: liber_primus_prop_20
 :title: Proposition XX — Problem XI · Notes
+:subtitle: Twenty Combinatorial Cases of Element V
 :breadcrumb_title: Prop. XX (Notes)
 :folio: 0044
 :folios: 0044, 0045, 0046
@@ -11,8 +12,6 @@
 
 Proposition XX — Problem XI · Notes
 ===================================
-
-.. rubric:: Twenty Combinatorial Cases of Element V
 
 **Archival & Errata Notes**:
 

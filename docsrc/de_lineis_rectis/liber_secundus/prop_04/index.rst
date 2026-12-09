@@ -1,25 +1,26 @@
 :layout: book
 :order: 5
 :canonical_id: liber_secundus_prop_04
-:title: Proposition IV — Theorem IV
+:title: Proposition IV
 :breadcrumb_title: Prop. IV
 :folio: 0057
 :folios: 0057
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Generalizes the proportional-division concurrency criterion of Proposition III to four-sided figures whose opposite sides are divided in matching ratios, forming Element V.
+:subtitle: Theorem IV
 
 .. _liber-secundus-prop-04:
 .. _liber-secundus-prop-04-en:
 
-Proposition IV — Theorem IV
-===========================
+Proposition IV
+==============
 
 .. picture:: 0111.g40.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 40: Prop. IV
 
-**Proposition IV · Theorem IV** (p. 40, `Tab. 5, Fig. 40`)
+.. enunciation::
 
-*If in a quadrilateral two lines cutting one another be drawn, each of which divides two opposite sides in the same ratio, the resulting figure will be the fifth element.*
+   If in a quadrilateral two lines cutting one another be drawn, each of which divides two opposite sides in the same ratio, the resulting figure will be the fifth element.
 
 Let there be quadrilateral :g:`ACEG`, and let :g:`CB` be to :g:`BA` as :g:`EF` to :g:`FG`, 
 and likewise :g:`ED` to :g:`DC` as :g:`GH` to :g:`HA`, and let lines :g:`BF`, :g:`HD` be joined, cutting one another at :g:`I`. I say that this figure is that which we considered in the fifth element. 

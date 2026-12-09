@@ -2,6 +2,7 @@
 :order: 27
 :canonical_id: liber_primus_prop_26
 :title: Proposition XXVI — Theorem XV · Notes
+:subtitle: Concurrent Lines in a Double Pyramid
 :breadcrumb_title: Prop. XXVI (Notes)
 :folio: 0051
 :folios: 0051
@@ -11,8 +12,6 @@
 
 Proposition XXVI — Theorem XV · Notes
 =====================================
-
-.. rubric:: Concurrent Lines in a Double Pyramid
 
 **Archival Notes**:
 

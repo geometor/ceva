@@ -2,6 +2,7 @@
 :order: 5
 :canonical_id: appendix_geometrica_prop_05
 :title: Proposition V — Theorem V · Notes
+:subtitle: Generalized Double Lune of Hippocrates
 :breadcrumb_title: Prop. V (Notes)
 :folio: 0083
 :folios: 0083
@@ -11,8 +12,6 @@
 
 Proposition V — Theorem V · Notes
 =================================
-
-.. rubric:: Generalized Double Lune of Hippocrates
 
 **Archival Notes**:
 

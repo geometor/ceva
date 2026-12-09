@@ -2,6 +2,7 @@
 :order: 4
 :canonical_id: liber_primus_prop_03
 :title: Proposition III — Problem III, Element III · Notes
+:subtitle: Third Element — Exterior Concurrency & Signed Negative Weights
 :breadcrumb_title: Prop. III (Notes)
 :folio: 0021
 :folios: 0021, 0022
@@ -11,8 +12,6 @@
 
 Proposition III — Problem III, Element III · Notes
 ==================================================
-
-.. rubric:: Third Element — Exterior Concurrency & Signed Negative Weights
 
 **Archival & Mathematical Commentary**:
 

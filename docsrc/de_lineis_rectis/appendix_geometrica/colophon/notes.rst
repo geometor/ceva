@@ -2,6 +2,7 @@
 :order: 18
 :canonical_id: appendix_geometrica_colophon
 :title: Imprimatur and Colophon · Notes
+:subtitle: Milanese Imprimatur Approvals and Ludovico Monza's Printer's Device
 :breadcrumb_title: Imprimatur and Colophon (Notes)
 :folio: 0101
 :folios: 0101, 0102
@@ -11,8 +12,6 @@
 
 Imprimatur and Colophon · Notes
 ===============================
-
-.. rubric:: Milanese Imprimatur Approvals and Ludovico Monza's Printer's Device
 
 **Archival Notes**:
 

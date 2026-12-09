@@ -1,26 +1,26 @@
 :layout: book
 :order: 10
 :canonical_id: liber_secundus_prop_09
-:title: Propositio IX · Problema I et Lemmata IV–V
-:breadcrumb_title: Prop. IX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio IX
+:breadcrumb_title: Prop. IX
+:subtitle: Problema I et Lemmata IV–V
 :folio: 0061
 :folios: 0061, 0062, 0063
 
 .. _liber-secundus-prop-09-la:
 
-Propositio IX · Problema I et Lemmata IV–V
-==========================================
+Propositio IX
+=============
 
 .. rst-class:: latin-source
-
-PROP. IX. PROB. I.
-------------------
 
 .. picture:: 0111.g44.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. IX Inscribing an Ellipse in a Triangle (Tab. V Fig. 44)
 
-*Proposito triangulo, ellipsim, vel quando possibile est, circulum eidem inscribere, ita vt ex tribus contactuum punctis duo qualibet sint data.*
+.. enunciation::
+
+   Proposito triangulo, ellipsim, vel quando possibile est, circulum eidem inscribere, ita vt ex tribus contactuum punctis duo qualibet sint data.
 
 Sit triangulum :g:`ABC`, & in eo data puncta :g:`FE`\ :margin:`tab. 5. fig. 44.`, per quae ducenda ellipsis debeat contingere lineas :g:`AB`, :g:`CB`. Ponatur problema, vt factum, sitque ellipsis inscripta :g:`FED`, contingens reliquum latus :g:`AC` in :g:`D`. Cum igitur :g:`CD` ad :g:`DA` componatur ex rationibus geometricè datis\ :margin:`ex lem. 1.` :g:`FB` ad :g:`FA`, & :g:`CE` ad :g:`EB`, erit punctum :g:`D` datum, quare si iungantur lineae :g:`DF`, :g:`FE`, :g:`ED`, & ipsae datae erunt. Similiterque si bifariam diuidantur in punctis :g:`HIK`, haec item data erunt; atque adeò etiam iunctae :g:`AH`, :g:`BI`, :g:`CK`, quae diametri erunt eiusdem ellipsis\ :margin:`29. l. 2. conic.`. Cumque in vnaquaque ipsarum, centrum dictae ellipsis existat, atque sibi ipsis in vno, eodemque puncto :g:`G` occurrant, erit hic occursus datus, atque adeò datum erit praedictum centrum :g:`G`. Lineae igitur :g:`AG`, :g:`BG`, :g:`CG`, erunt illae, quae ex centro sectionis dicuntur; quare si vna ipsarum protrahatur, nempe :g:`FG` à puncto :g:`G`, atque in productione notetur :g:`GL` aequalis :g:`FG`, erit punctum :g:`L` datum, vnà cum :g:`FL` diametro; Et quia punctum datum :g:`E` in sectione ponitur, estque contingens :g:`BF` positione habita; quae igitur ab ipso puncto ducitur aequidistans ipsi :g:`BF`, occurrens diametro :g:`FL` in :g:`M`, erit positione, & longitudine determinata, eritque ad eandem diametrum :g:`FL` ordinatim applicata. Fiat iam vt :g:`FM` data ad :g:`ME`, ita :g:`ME` ad aliam lineam :g:`Y`, cui secetur aequalis :g:`MN` perpendiculariter excitata à puncto dato :g:`M`, ad :g:`FL` positione habitam; ductaque, indeterminatè, ab :g:`F` puncto dato, linea :g:`FO` ipsi :g:`MN` aequidistante, iungatur :g:`LN`, & producatur donec occurrat :g:`FO` in :g:`O`. Hoc posito datum erit punctum :g:`O`; rectangulum verò :g:`FMN` erit aequale quadrato applicatae :g:`ME`, quod rectangulum adiacet lineae :g:`FO`, latitudinemque habet ipsam :g:`FM` inter applicatam :g:`EM`, & tactum :g:`F` interiectam, & deficit figura simili, & similiter posita ei, quae diametro :g:`FL`, & linea :g:`FO` continetur; quamobrem diameter :g:`FL` erit transuersum figurae latus, & :g:`FO` rectum. Si igitur datis duabus rectis lineis terminatis :g:`FO`, :g:`FL`, ad rectos inter se angulos, inueniamus ellipsim\ :margin:`Prop. 54. lib. 1. Conic.` circa diametrum :g:`FL`, ita vt vertex sit punctum :g:`F` ad rectum angulum, & ordinatim applicatae in angulo :g:`BFL` possint, vt :g:`ME`, rectangula adiacentia ipsi :g:`FO`, quae latitudinem habeant lineam inter verticem :g:`F` sectionis, & applicatas ipsas interiectam, deficiantque figura simili, & similiter posita ei, quae lineis :g:`FO`, :g:`FL`, continetur; ellipsis haec continget lineam :g:`BA` in :g:`F`, & transibit per punctum :g:`E`. Dico insuper quod huiusmodi ellipsis ita transibit per :g:`E`, vt non secet, sed tangat :g:`BC`, & :g:`AC`, atque adeò problemati satisfactum esse.
 

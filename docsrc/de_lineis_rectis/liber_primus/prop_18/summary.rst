@@ -2,6 +2,7 @@
 :order: 19
 :canonical_id: liber_primus_prop_18
 :title: Proposition XVIII — Theorem VIII · Summary
+:subtitle: First Pyramid Ratio of Element IV
 :breadcrumb_title: Prop. XVIII (Summary)
 :folio: 0043
 :folios: 0043
@@ -11,7 +12,5 @@
 
 Proposition XVIII — Theorem VIII · Summary
 ==========================================
-
-.. rubric:: First Pyramid Ratio of Element IV
 
 *Proposition XVIII* (p. 26, `Tab. 2, Fig. 20`) gives the Euclidean area/solid theorem for the central transversal ratio :math:`BD : DG` in Element IV.

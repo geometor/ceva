@@ -1,12 +1,11 @@
 """Auditable folio-to-codex assembly pipeline for GEOMETOR Ceva.
 
-Compiles the 102 visually verified 1678 Latin folio transcriptions under
-``resources/de_lineis_rectis/folios/`` into the 71 Book Codex leaves and
-section containers under ``docsrc/de_lineis_rectis/``, enforces primary-source
-1678 title parity from ``resources/de_lineis_rectis/structure_map.json``,
-synchronizes archival copperplate crops and calibrated ``.euclid-graphic``
-SVGs, and injects zero-table archival provenance colophons into every leaf's
-``notes.rst``.
+Compiles 100% of ``docsrc/de_lineis_rectis/`` strictly from visually verified 1678
+Latin folio transcriptions (``resources/de_lineis_rectis/folios/``), resource tracks
+(``en/``, ``la/``, ``summary/``, ``notes/``, ``apparatus/``), and
+``resources/de_lineis_rectis/structure_map.json`` metadata, synchronizing archival
+copperplate crops and calibrated ``.euclid-graphic`` SVGs, and injecting zero-table
+archival provenance colophons into every leaf's ``notes.rst``.
 
 Usage::
 
@@ -62,6 +61,18 @@ _ANCHOR_RE = re.compile(r"^\.\.\s+_([^:]+):\s*$")
 _H1_UNDERLINE_RE = re.compile(r"^={3,}\s*$")
 _REF_BULLET_RE = re.compile(r"^(\*\s+:ref:`)[^<]+(<([^>]+)>`.*)$")
 
+_CEVA_REDUNDANT_LEAD_RE = re.compile(
+    r"^\*\*(?:APPENDIX GEOMETRICA\.?|Appendix Geometrica\s*·[^*\n]+|"
+    r"(?:Preface|Prooemium|Praefatio|Scholium)\.?\s*|"
+    r"(?:PROP(?:OSITIO|OSITION)?|THEOR(?:EMA|EM)?|PROB(?:LEMA|LEM)?|LEMMA|SCHOLIVM|COROLLARIVM)(?:[^*\n]+)?)\*\*"
+    r"(?:\s*\([^)\n]+\))?\s*$",
+    re.IGNORECASE,
+)
+_CEVA_REDUNDANT_H2_RE = re.compile(
+    r"^(?:PROP(?:OSITIO)?|THEOR(?:EMA)?|PROB(?:LEMA)?)\s*[IVXLCDM0-9]+\.[^-\n]*\n-{3,}$",
+    re.M,
+)
+
 
 def default_repo_root() -> Path:
     """Return the root directory of the ``geometor/ceva`` repository."""
@@ -72,6 +83,54 @@ def _rst_h1(title: str) -> str:
     """Return an RST level-1 heading with a matching ``=`` underline."""
     clean = " ".join(title.splitlines()).strip()
     return f"{clean}\n{'=' * max(3, len(clean))}"
+
+
+def _split_ceva_title(raw_title: str, *, lang: str) -> tuple[str, str]:
+    """Split jammed ``Proposition X — Theorem Y`` or ``Propositio X · Theorema Y`` titles."""
+    clean = " ".join((raw_title or "").splitlines()).strip()
+    sep = " — " if lang == "en" else " · "
+    if sep in clean:
+        head, sub = clean.split(sep, 1)
+        return head.strip(), sub.strip()
+    return clean, ""
+
+
+def _clean_ceva_body_leads_and_enun(body: str) -> str:
+    """Strip duplicate inline header labels beneath H1 and wrap proposition statements in ``.. enunciation::``."""
+    blocks = [b for b in re.split(r"\n{2,}", body.strip()) if b.strip()]
+    out: list[str] = []
+    converted_enun = False
+    seen_prose = False
+    for idx, blk in enumerate(blocks):
+        s = blk.strip()
+        if s.startswith(".. enunciation::"):
+            converted_enun = True
+            out.append(re.sub(r"(?<!\\)(?<!\*)\*(?!\*)", "", blk))
+            continue
+        if idx > 0 and blocks[idx - 1].strip() == ".. enunciation::":
+            converted_enun = True
+            out.append(re.sub(r"(?<!\\)(?<!\*)\*(?!\*)", "", blk))
+            continue
+        if idx < 10:
+            if _CEVA_REDUNDANT_LEAD_RE.match(s) or _CEVA_REDUNDANT_H2_RE.fullmatch(s):
+                continue
+            if (
+                not converted_enun
+                and not seen_prose
+                and s.startswith("*")
+                and not s.startswith("**")
+                and s.endswith("*")
+                and len(s) > 25
+            ):
+                stmt = re.sub(r"(?<!\\)(?<!\*)\*(?!\*)", "", s[1:-1]).strip()
+                indented = "\n".join(f"   {ln}" if ln.strip() else "" for ln in stmt.splitlines())
+                out.append(f".. enunciation::\n\n{indented}")
+                converted_enun = True
+                continue
+            if not s.startswith(("..", "**")):
+                seen_prose = True
+        out.append(blk)
+    return "\n\n".join(out)
 
 
 def _write_if_changed(
@@ -179,25 +238,10 @@ def collect_edition_folios(repo_root: Path) -> dict[str, list[FolioRecord]]:
 
 
 def discover_atomic_leaves(repo_root: Path) -> list[str]:
-    """Return ordered list of all 71 atomic leaf unit IDs under ``docsrc/de_lineis_rectis/``."""
-    doc_ed = repo_root / "docsrc" / EDITION_SLUG
-    sections = ("statica_prolegomena", "liber_primus", "liber_secundus", "appendix_geometrica")
-    leaves: list[str] = []
-    for sec in sections:
-        sec_dir = doc_ed / sec
-        if not sec_dir.is_dir():
-            continue
-        leaf_entries: list[tuple[int, str]] = []
-        for sub in sorted(p for p in sec_dir.iterdir() if p.is_dir()):
-            idx_path = sub / "index.rst"
-            if not idx_path.is_file():
-                continue
-            m_ord = re.search(r"(?m)^:order:\s*(\d+)", idx_path.read_text(encoding="utf-8"))
-            order_num = int(m_ord.group(1)) if m_ord else 999
-            leaf_entries.append((order_num, f"{EDITION_SLUG}/{sec}/{sub.name}"))
-        for _ord, uid in sorted(leaf_entries):
-            leaves.append(uid)
-    return leaves
+    """Return ordered list of all 71 atomic leaf unit IDs strictly from ``structure_map.json``."""
+    smap = load_structure_map(repo_root / "resources" / EDITION_SLUG)
+    units_meta = smap.get("units", {}) if isinstance(smap, dict) else {}
+    return list(units_meta.keys())
 
 
 def _split_rst_document(text: str) -> tuple[list[tuple[str, str]], list[str], str, str]:
@@ -270,6 +314,8 @@ def _upsert_meta_fields(
             if k not in existing_map:
                 if k == "title" and "breadcrumb_title" in order:
                     order.insert(order.index("breadcrumb_title"), k)
+                elif k == "subtitle" and "title" in order:
+                    order.insert(order.index("title") + 1, k)
                 elif k == "breadcrumb_title" and "title" in order:
                     order.insert(order.index("title") + 1, k)
                 else:
@@ -311,19 +357,12 @@ def _render_rst_document(
     return "\n\n".join(parts) + "\n"
 
 
-def _upsert_leading_rubric(body: str, rubric_text: str) -> str:
-    """Insert or refresh a leading ``.. rubric::`` directive directly under the H1."""
-    if not rubric_text.strip():
-        return body.strip()
-    rubric_line = f".. rubric:: {rubric_text.strip()}"
-    stripped = body.lstrip()
-    if stripped.startswith(".. rubric::"):
-        lines = stripped.splitlines()
-        lines[0] = rubric_line
-        return "\n".join(lines).strip()
-    if not stripped:
-        return rubric_line
-    return f"{rubric_line}\n\n{stripped}"
+def _strip_redundant_topic_rubric(body: str, topic: str) -> str:
+    """Remove leading ``.. rubric::`` matching ``:subtitle:`` so subtitles render once via metadata."""
+    lines = body.lstrip().splitlines()
+    if lines and topic and lines[0].strip() == f".. rubric:: {topic.strip()}":
+        return "\n".join(lines[1:]).lstrip()
+    return body.strip()
 
 
 def inject_provenance_into_notes(
@@ -345,10 +384,7 @@ def inject_provenance_into_notes(
         unit_rel_docsrc=unit_rel_docsrc,
     ).strip()
     block = f"{PROVENANCE_BEGIN}\n\n{colophon_rst}\n\n{PROVENANCE_END}\n"
-    if base_text is not None:
-        existing = base_text
-    else:
-        existing = notes_path.read_text(encoding="utf-8") if notes_path.is_file() else ""
+    existing = base_text if base_text is not None else ""
 
     if PROVENANCE_BEGIN in existing and PROVENANCE_END in existing:
         pattern = re.compile(
@@ -404,23 +440,31 @@ def _ensure_archival_plate_class(rst_text: str, inverted_files: set[str]) -> str
     return "\n".join(out) + ("\n" if rst_text.endswith("\n") else "")
 
 
-def _sync_book_root_companions(
+def _compile_apparatus_from_resources(
+    edition_dir: Path,
     book_dir: Path,
     smap: dict[str, Any],
+    la_anchor_to_title: dict[str, str],
+    en_anchor_to_title: dict[str, str],
     *,
     write: bool,
     diffs: list[str],
     written: list[str],
 ) -> None:
-    """Synchronize book-root ``title-la.rst`` and ``summary.rst`` with ``structure_map.json``."""
-    book_root = smap.get("book_root")
-    sections = smap.get("sections") or {}
-    if not isinstance(book_root, dict):
+    """Compile all book-root and section-container apparatus pages strictly from ``resources/.../apparatus/``."""
+    app_dir = edition_dir / "apparatus"
+    if not app_dir.is_dir():
         return
 
-    title_la_path = book_dir / "title-la.rst"
-    if title_la_path.is_file():
-        meta, anchors, _h1, body = _split_rst_document(title_la_path.read_text(encoding="utf-8"))
+    book_root = smap.get("book_root") or {}
+    sections = smap.get("sections") or {}
+    handled: set[str] = set()
+
+    # 1. Book-root title-la.rst and summary.rst
+    title_la_res = app_dir / "title-la.rst"
+    if title_la_res.is_file() and isinstance(book_root, dict) and book_root:
+        handled.add("title-la.rst")
+        meta, anchors, _h1, body = _split_rst_document(title_la_res.read_text(encoding="utf-8"))
         meta = _upsert_meta_fields(
             meta,
             {
@@ -428,7 +472,6 @@ def _sync_book_root_companions(
                 "breadcrumb_title": str(book_root["breadcrumb_la"]),
             },
         )
-        # Update Conspectus Totius Operis section headings to authentic Latin titles
         sec_order = (
             "statica_prolegomena",
             "liber_primus",
@@ -460,39 +503,30 @@ def _sync_book_root_companions(
             new_lines.append(lines[i])
             i += 1
         rendered_tla = _render_rst_document(meta, anchors, str(book_root["title_la"]), "\n".join(new_lines))
-        _write_if_changed(title_la_path, rendered_tla, write=write, book_dir=book_dir, diffs=diffs, written=written)
+        _write_if_changed(book_dir / "title-la.rst", rendered_tla, write=write, book_dir=book_dir, diffs=diffs, written=written)
 
-    root_sum_path = book_dir / "summary.rst"
-    if root_sum_path.is_file():
-        meta, anchors, _h1, body = _split_rst_document(root_sum_path.read_text(encoding="utf-8"))
+    root_sum_res = app_dir / "summary.rst"
+    if root_sum_res.is_file() and isinstance(book_root, dict) and book_root:
+        handled.add("summary.rst")
+        meta, anchors, _h1, body = _split_rst_document(root_sum_res.read_text(encoding="utf-8"))
         sum_title = str(book_root["summary_title"])
-        meta = _upsert_meta_fields(meta, {"title": sum_title})
-        body = _upsert_leading_rubric(body, str(book_root.get("summary_rubric") or ""))
+        sum_sub = str(book_root.get("summary_rubric") or "")
+        meta = _upsert_meta_fields(meta, {"title": sum_title, "subtitle": sum_sub})
+        body = _strip_redundant_topic_rubric(body, sum_sub)
         rendered_sum = _render_rst_document(meta, anchors, sum_title, body)
-        _write_if_changed(root_sum_path, rendered_sum, write=write, book_dir=book_dir, diffs=diffs, written=written)
+        _write_if_changed(book_dir / "summary.rst", rendered_sum, write=write, book_dir=book_dir, diffs=diffs, written=written)
 
-
-def _sync_section_companions(
-    book_dir: Path,
-    smap: dict[str, Any],
-    la_anchor_to_title: dict[str, str],
-    en_anchor_to_title: dict[str, str],
-    *,
-    write: bool,
-    diffs: list[str],
-    written: list[str],
-) -> None:
-    """Synchronize ``la.rst``, ``summary.rst``, and ``notes.rst`` on all four section containers."""
-    sections = smap.get("sections") or {}
+    # 2. Section container companions (la.rst, summary.rst, notes.rst)
     for sec_slug, sec_meta in sections.items():
-        sec_dir = book_dir / sec_slug
-        if not sec_dir.is_dir():
+        sec_res_dir = app_dir / sec_slug
+        sec_doc_dir = book_dir / sec_slug
+        if not sec_res_dir.is_dir():
             continue
 
-        # Section la.rst
-        la_path = sec_dir / "la.rst"
-        if la_path.is_file():
-            meta, anchors, _h1, body = _split_rst_document(la_path.read_text(encoding="utf-8"))
+        la_res = sec_res_dir / "la.rst"
+        if la_res.is_file():
+            handled.add(f"{sec_slug}/la.rst")
+            meta, anchors, _h1, body = _split_rst_document(la_res.read_text(encoding="utf-8"))
             meta = _upsert_meta_fields(
                 meta,
                 {
@@ -510,21 +544,23 @@ def _sync_section_companions(
                 else:
                     rebuilt_lines.append(ln)
             rendered = _render_rst_document(meta, anchors, str(sec_meta["title_la"]), "\n".join(rebuilt_lines))
-            _write_if_changed(la_path, rendered, write=write, book_dir=book_dir, diffs=diffs, written=written)
+            _write_if_changed(sec_doc_dir / "la.rst", rendered, write=write, book_dir=book_dir, diffs=diffs, written=written)
 
-        # Section summary.rst
-        sum_path = sec_dir / "summary.rst"
-        if sum_path.is_file():
-            meta, anchors, _h1, body = _split_rst_document(sum_path.read_text(encoding="utf-8"))
+        sum_res = sec_res_dir / "summary.rst"
+        if sum_res.is_file():
+            handled.add(f"{sec_slug}/summary.rst")
+            meta, anchors, _h1, body = _split_rst_document(sum_res.read_text(encoding="utf-8"))
             sum_title = f"{sec_meta['title_en']} · Summary"
+            topic = str(sec_meta.get("topic") or "")
             meta = _upsert_meta_fields(
                 meta,
                 {
                     "title": sum_title,
+                    "subtitle": topic,
                     "breadcrumb_title": f"{sec_meta['breadcrumb_en']} (Summary)",
                 },
             )
-            # Update explicit :ref:`Old Title <anchor>` links in statica_prolegomena/summary.rst
+
             def _replace_en_ref(match: re.Match[str]) -> str:
                 anc = match.group(2)
                 if anc in en_anchor_to_title:
@@ -532,28 +568,37 @@ def _sync_section_companions(
                 return match.group(0)
 
             body = re.sub(r":ref:`([^<`]+?)\s*<([^>]+)>`", _replace_en_ref, body)
-            body = _upsert_leading_rubric(body, str(sec_meta.get("topic") or ""))
+            body = _strip_redundant_topic_rubric(body, topic)
             rendered = _render_rst_document(meta, anchors, sum_title, body)
-            _write_if_changed(sum_path, rendered, write=write, book_dir=book_dir, diffs=diffs, written=written)
+            _write_if_changed(sec_doc_dir / "summary.rst", rendered, write=write, book_dir=book_dir, diffs=diffs, written=written)
 
-        # Section notes.rst
-        notes_path = sec_dir / "notes.rst"
-        if notes_path.is_file():
-            meta, anchors, _h1, body = _split_rst_document(notes_path.read_text(encoding="utf-8"))
+        notes_res = sec_res_dir / "notes.rst"
+        if notes_res.is_file():
+            handled.add(f"{sec_slug}/notes.rst")
+            meta, anchors, _h1, body = _split_rst_document(notes_res.read_text(encoding="utf-8"))
             notes_title = f"{sec_meta['title_en']} · Notes"
+            ntopic = str(sec_meta.get("notes_topic") or sec_meta.get("topic") or "")
             meta = _upsert_meta_fields(
                 meta,
                 {
                     "title": notes_title,
+                    "subtitle": ntopic,
                     "breadcrumb_title": f"{sec_meta['breadcrumb_en']} (Notes)",
                 },
             )
-            body = _upsert_leading_rubric(
-                body,
-                str(sec_meta.get("notes_topic") or sec_meta.get("topic") or ""),
-            )
+            body = _strip_redundant_topic_rubric(body, ntopic)
             rendered = _render_rst_document(meta, anchors, notes_title, body)
-            _write_if_changed(notes_path, rendered, write=write, book_dir=book_dir, diffs=diffs, written=written)
+            _write_if_changed(sec_doc_dir / "notes.rst", rendered, write=write, book_dir=book_dir, diffs=diffs, written=written)
+
+    # 3. Emit remaining static/container apparatus files (index.rst, glossary.rst, concordance.rst, people/*.rst)
+    for app_src in sorted(app_dir.rglob("*.rst")):
+        rel_str = app_src.relative_to(app_dir).as_posix()
+        if rel_str in handled:
+            continue
+        txt = app_src.read_text(encoding="utf-8")
+        if ".. folio::" in txt:
+            txt = migrate_inline_folios_to_frontmatter(txt)
+        _write_if_changed(book_dir / rel_str, txt, write=write, book_dir=book_dir, diffs=diffs, written=written)
 
 
 def assemble_edition(
@@ -562,17 +607,16 @@ def assemble_edition(
     write: bool = True,
     write_la: bool = True,
 ) -> dict[str, Any]:
-    """Audit and compile all 71 atomic leaves and containers of *De lineis rectis* (1678)."""
+    """Audit and compile all 71 atomic leaves and containers strictly from ``resources/de_lineis_rectis/``."""
     root = (repo_root or default_repo_root()).resolve()
     edition_dir = root / "resources" / EDITION_SLUG
     book_dir = root / "docsrc" / EDITION_SLUG
     smap = load_structure_map(edition_dir)
-    units_meta: dict[str, dict[str, str]] = smap.get("units", {}) if isinstance(smap, dict) else {}
+    units_meta: dict[str, Any] = smap.get("units", {}) if isinstance(smap, dict) else {}
     audit = audit_edition_structure(edition_dir)
     grouped = collect_edition_folios(root)
     leaves = discover_atomic_leaves(root)
 
-    # Collect all plate-sheet diagram graphics and all curated inverted artworks
     all_plate_records: list[FolioRecord] = grouped.get(
         f"{EDITION_SLUG}/appendix_geometrica/tabulae", []
     )
@@ -588,28 +632,20 @@ def assemble_edition(
     la_anchor_to_title: dict[str, str] = {}
     en_anchor_to_title: dict[str, str] = {}
 
-    # Sync declarative .. collection:: containers (book root + 4 sections)
-    collections_spec = smap.get("collections") or []
-    collections_report = (
-        sync_collection_containers(book_dir, collections_spec, write=write)
-        if isinstance(collections_spec, list) and collections_spec
-        else []
-    )
-    for item in collections_report:
-        if item.get("changed"):
-            rel_p = str(item.get("path") or "")
-            if write:
-                written.append(rel_p)
-            else:
-                diffs.append(rel_p)
+    en_res_dir = edition_dir / "en"
+    la_res_dir = edition_dir / "la"
+    sum_res_dir = edition_dir / "summary"
+    notes_res_dir = edition_dir / "notes"
 
     units_report: list[dict[str, Any]] = []
     for unit_id in leaves:
-        unit_dir = root / "docsrc" / unit_id
+        unit_dir = book_dir / Path(unit_id).relative_to(EDITION_SLUG)
+        rel_key = "__".join(Path(unit_id).relative_to(EDITION_SLUG).parts)
         la_path = unit_dir / "la.rst"
         en_path = unit_dir / "index.rst"
         sum_path = unit_dir / "summary.rst"
         notes_path = unit_dir / "notes.rst"
+
         folios = grouped.get(unit_id, [])
         if not folios:
             raise ValueError(f"No transcribed folios found for unit {unit_id}")
@@ -619,68 +655,70 @@ def assemble_edition(
         is_frontispiece = unit_id == f"{EDITION_SLUG}/statica_prolegomena/frontispiece"
         folio_ids = [r.folio_id for r in folios]
 
-        # Record anchors -> authoritative titles for section companion sync
-        if la_path.is_file():
-            _m_la, anc_la, cur_la_h1, _b_la = _split_rst_document(la_path.read_text(encoding="utf-8"))
-            title_la = umeta.get("title_la") or cur_la_h1
-            for a in anc_la:
-                la_anchor_to_title[a] = title_la
-        else:
-            title_la = umeta.get("title_la") or unit_dir.name
+        title_la = str(umeta.get("title_la") or unit_dir.name)
+        title_en = str(umeta.get("title_en") or unit_dir.name)
+        bc_en = str(umeta.get("breadcrumb_en") or title_en)
+        bc_la = str(umeta.get("breadcrumb_la") or title_la)
+        topic = str(umeta.get("topic") or "")
+        excerpt = str(umeta.get("excerpt") or "")
 
-        if en_path.is_file():
-            _m_en, anc_en, cur_en_h1, _b_en = _split_rst_document(en_path.read_text(encoding="utf-8"))
-            title_en = umeta.get("title_en") or cur_en_h1
-            for a in anc_en:
-                en_anchor_to_title[a] = title_en
-        else:
-            title_en = umeta.get("title_en") or unit_dir.name
+        head_la, sub_la = _split_ceva_title(title_la, lang="la")
+        head_en, sub_en = _split_ceva_title(title_en, lang="en")
+        for anc in umeta.get("la_anchors") or []:
+            la_anchor_to_title[str(anc)] = head_la
 
-        bc_en = umeta.get("breadcrumb_en") or title_en
-        bc_la = umeta.get("breadcrumb_la") or title_la
-        topic = umeta.get("topic") or ""
-        excerpt = umeta.get("excerpt") or ""
-
-        # 1. Compile / sync Latin primary track (la.rst)
-        if write_la and la_path.is_file():
-            la_existing = la_path.read_text(encoding="utf-8")
-            la_meta, la_anchors, _cur_h1, la_body = _split_rst_document(la_existing)
-            la_meta = _upsert_meta_fields(
-                la_meta,
-                {"title": title_la, "breadcrumb_title": bc_la},
-                folio_ids=folio_ids,
-                preserve_extra_folios=is_tabulae,
-            )
-            if is_tabulae:
+        # 1. Compile Latin primary track (la.rst) purely from folios/ + la/ + structure_map.json
+        if write_la:
+            la_res_file = la_res_dir / f"{rel_key}.rst"
+            if is_tabulae and la_res_file.is_file():
+                la_meta, la_anchors, _cur_h1, la_body = _split_rst_document(
+                    la_res_file.read_text(encoding="utf-8")
+                )
+                la_meta = _upsert_meta_fields(
+                    la_meta,
+                    {"title": head_la, "subtitle": sub_la, "breadcrumb_title": bc_la},
+                    folio_ids=folio_ids,
+                    preserve_extra_folios=True,
+                )
                 tab_body = _ensure_archival_plate_class(la_body, inverted_art_files)
                 tab_body = migrate_inline_folios_to_frontmatter(tab_body)
                 tab_body = tab_body.replace(
                     "**TABVLAE DECEM AENEAE (TAB. I–X, FIGG. 1–85)**",
                     "**TABVLAE I–X**",
                 )
-                final_la = _render_rst_document(la_meta, la_anchors, title_la, tab_body)
+                final_la = _render_rst_document(la_meta, la_anchors, head_la, tab_body)
             else:
+                raw_la_meta = [(str(k), str(v)) for k, v in (umeta.get("la_meta") or [])]
+                la_anchors = [str(a) for a in (umeta.get("la_anchors") or [])]
+                la_meta = _upsert_meta_fields(
+                    raw_la_meta,
+                    {"title": head_la, "subtitle": sub_la, "breadcrumb_title": bc_la},
+                    folio_ids=folio_ids,
+                    preserve_extra_folios=is_tabulae,
+                )
                 compiled = assemble_unit_folios(
                     folios,
                     edition_slug="",
-                    heading=title_la,
+                    heading=head_la,
+                    subtitle=sub_la,
                     canonical_id="",
                     order=None,
                     track_type="la",
                     rst_class="latin-source",
                     anchor="",
-                    skip_leading_headings=False,
+                    skip_leading_headings=True,
                 )
                 compiled = strip_superseded_png_pictures(compiled, [*folios, *all_plate_records])
                 compiled = _ensure_archival_plate_class(compiled, inverted_art_files)
-                h1_block = _rst_h1(title_la)
+                h1_block = _rst_h1(head_la)
                 body_start = compiled.find(h1_block)
                 compiled_body = (
                     compiled[body_start + len(h1_block) :].strip()
                     if body_start != -1
                     else compiled.strip()
                 )
-                final_la = _render_rst_document(la_meta, la_anchors, title_la, compiled_body)
+                compiled_body = _clean_ceva_body_leads_and_enun(compiled_body)
+                final_la = _render_rst_document(la_meta, la_anchors, head_la, compiled_body)
             _write_if_changed(la_path, final_la, write=write, book_dir=book_dir, diffs=diffs, written=written)
 
         # 2. Sync unit graphics (when writing)
@@ -726,11 +764,15 @@ def assemble_edition(
                     if png_path.name not in inverted_art_files and png_path.with_suffix(".svg").is_file():
                         png_path.unlink()
 
-        # 3. Sync English primary track (index.rst)
-        if write_la and en_path.is_file():
-            en_existing = en_path.read_text(encoding="utf-8")
-            en_meta, en_anchors, _cur_h1, en_body = _split_rst_document(en_existing)
-            en_updates = {"title": title_en, "breadcrumb_title": bc_en}
+        # 3. Compile English primary track (index.rst) strictly from resources/.../en/
+        en_res_file = en_res_dir / f"{rel_key}.rst"
+        if write_la and en_res_file.is_file():
+            en_meta, en_anchors, _cur_h1, en_body = _split_rst_document(
+                en_res_file.read_text(encoding="utf-8")
+            )
+            for a in en_anchors:
+                en_anchor_to_title[a] = head_en
+            en_updates = {"title": head_en, "subtitle": sub_en, "breadcrumb_title": bc_en}
             if excerpt:
                 en_updates["excerpt"] = excerpt
             en_meta = _upsert_meta_fields(
@@ -743,38 +785,51 @@ def assemble_edition(
                 en_body = strip_superseded_png_pictures(en_body, [*folios, *all_plate_records])
             en_body = _ensure_archival_plate_class(en_body, inverted_art_files)
             en_body = migrate_inline_folios_to_frontmatter(en_body)
-            final_en = _render_rst_document(en_meta, en_anchors, title_en, en_body)
+            en_body = _clean_ceva_body_leads_and_enun(en_body)
+            final_en = _render_rst_document(en_meta, en_anchors, head_en, en_body)
             _write_if_changed(en_path, final_en, write=write, book_dir=book_dir, diffs=diffs, written=written)
 
-        # 4. Sync summary.rst (clean heading + topic rubric + synced folios)
-        if write_la and sum_path.is_file():
-            sum_existing = sum_path.read_text(encoding="utf-8")
-            sum_meta, sum_anchors, _cur_h1, sum_body = _split_rst_document(sum_existing)
+        # 4. Compile summary.rst strictly from resources/.../summary/ (topic in :subtitle:)
+        sum_res_file = sum_res_dir / f"{rel_key}.rst"
+        if write_la and sum_res_file.is_file():
+            sum_meta, sum_anchors, _cur_h1, sum_body = _split_rst_document(
+                sum_res_file.read_text(encoding="utf-8")
+            )
             sum_title = f"{title_en} · Summary"
             sum_meta = _upsert_meta_fields(
                 sum_meta,
-                {"title": sum_title, "breadcrumb_title": f"{bc_en} (Summary)"},
+                {
+                    "title": sum_title,
+                    "subtitle": topic,
+                    "breadcrumb_title": f"{bc_en} (Summary)",
+                },
                 folio_ids=folio_ids,
                 preserve_extra_folios=is_tabulae,
             )
             sum_body = migrate_inline_folios_to_frontmatter(sum_body)
-            sum_body = _upsert_leading_rubric(sum_body, topic)
+            sum_body = _strip_redundant_topic_rubric(sum_body, topic)
             final_sum = _render_rst_document(sum_meta, sum_anchors, sum_title, sum_body)
             _write_if_changed(sum_path, final_sum, write=write, book_dir=book_dir, diffs=diffs, written=written)
 
-        # 5. Sync notes.rst (clean heading + topic rubric + zero-table provenance colophon)
-        if notes_path.is_file():
-            notes_existing = notes_path.read_text(encoding="utf-8")
-            notes_meta, notes_anchors, _cur_h1, notes_body = _split_rst_document(notes_existing)
+        # 5. Compile notes.rst strictly from resources/.../notes/ + fresh provenance colophon
+        notes_res_file = notes_res_dir / f"{rel_key}.rst"
+        if notes_res_file.is_file():
+            notes_meta, notes_anchors, _cur_h1, notes_body = _split_rst_document(
+                notes_res_file.read_text(encoding="utf-8")
+            )
             notes_title = f"{title_en} · Notes"
             notes_meta = _upsert_meta_fields(
                 notes_meta,
-                {"title": notes_title, "breadcrumb_title": f"{bc_en} (Notes)"},
+                {
+                    "title": notes_title,
+                    "subtitle": topic,
+                    "breadcrumb_title": f"{bc_en} (Notes)",
+                },
                 folio_ids=folio_ids,
                 preserve_extra_folios=(is_tabulae or is_frontispiece),
             )
             notes_body = migrate_inline_folios_to_frontmatter(notes_body)
-            notes_body = _upsert_leading_rubric(notes_body, topic)
+            notes_body = _strip_redundant_topic_rubric(notes_body, topic)
             rendered_notes = _render_rst_document(notes_meta, notes_anchors, notes_title, notes_body)
             final_notes = inject_provenance_into_notes(
                 notes_path,
@@ -793,10 +848,10 @@ def assemble_edition(
             }
         )
 
-    # Sync book root companions and section container companions
+    # 6. Compile all book-root, section-container, and apparatus files strictly from resources/.../apparatus/
     if write_la:
-        _sync_book_root_companions(book_dir, smap, write=write, diffs=diffs, written=written)
-        _sync_section_companions(
+        _compile_apparatus_from_resources(
+            edition_dir,
             book_dir,
             smap,
             la_anchor_to_title,
@@ -806,12 +861,20 @@ def assemble_edition(
             written=written,
         )
 
-    if write:
-        for extra_rst in sorted(book_dir.rglob("*.rst")):
-            txt = extra_rst.read_text(encoding="utf-8")
-            if ".. folio::" in txt:
-                migrated = migrate_inline_folios_to_frontmatter(txt)
-                extra_rst.write_text(migrated, encoding="utf-8")
+    # 7. Sync declarative .. collection:: containers (book root + 4 sections)
+    collections_spec = smap.get("collections") or []
+    collections_report = (
+        sync_collection_containers(book_dir, collections_spec, write=write)
+        if isinstance(collections_spec, list) and collections_spec
+        else []
+    )
+    for item in collections_report:
+        if item.get("changed"):
+            rel_p = str(item.get("path") or "")
+            if write:
+                written.append(rel_p)
+            else:
+                diffs.append(rel_p)
 
     return {
         "edition": EDITION_SLUG,

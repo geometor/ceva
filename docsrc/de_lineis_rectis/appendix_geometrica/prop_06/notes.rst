@@ -2,6 +2,7 @@
 :order: 6
 :canonical_id: appendix_geometrica_prop_06
 :title: Proposition VI — Theorem VI · Notes
+:subtitle: Semihexagon Quadrature with Lune and Circular Segment
 :breadcrumb_title: Prop. VI (Notes)
 :folio: 0083
 :folios: 0083, 0084
@@ -11,8 +12,6 @@
 
 Proposition VI — Theorem VI · Notes
 ===================================
-
-.. rubric:: Semihexagon Quadrature with Lune and Circular Segment
 
 **Archival Notes**:
 

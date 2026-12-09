@@ -1,26 +1,26 @@
 :layout: book
 :order: 24
 :canonical_id: liber_primus_prop_23
-:title: Propositio XXIII · Theorema XII
-:breadcrumb_title: Prop. XXIII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XXIII
+:breadcrumb_title: Prop. XXIII
+:subtitle: Theorema XII
 :folio: 0048
 :folios: 0048, 0049
 
 .. _liber-primus-prop-23-la:
 
-Propositio XXIII · Theorema XII
-===============================
+Propositio XXIII
+================
 
 .. rst-class:: latin-source
-
-PROP. XXIII. THEOR. XII.
-------------------------
 
 .. picture:: 0107.g28.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. XXIII 3D Tetrahedron 7-Line Concurrency (Tab. III Fig. 28)
 
-*Sit pyramis, cuius vertex* :g:`G`, *basis autem triangulum* :g:`AEC`; *& descripta in triangulo* :g:`EGC` *secundi elementi figura, qualis est* :g:`EIGLCDK`, *iungamus duas lineas* :g:`AI`, :g:`AL`; *sumpto autem in* :g:`AG` *quolibet puncto* :g:`N`, *ducamus* :g:`NE` *secantem* :g:`AI` *in* :g:`H`, *&* :g:`NC` *secantem* :g:`AL` *in* :g:`M`; *actisque insuper lineis* :g:`GHF`, :g:`GMB`, *intelligamus iunctas esse* :g:`CF`, :g:`AD`, :g:`EB`. *Dico prius has lineas in eodem puncto* :g:`P` *se inuicem secare; praeterea conceptis intra pyramidem lineis* :g:`AK`, :g:`EM`, :g:`CH`, :g:`GP`, :g:`FL`, :g:`IB`, :g:`ND`, *has quoque sibi ipsis in eodem simul puncto* :g:`O` *occurrere.*
+.. enunciation::
+
+   Sit pyramis, cuius vertex :g:`G`, basis autem triangulum :g:`AEC`; & descripta in triangulo :g:`EGC` secundi elementi figura, qualis est :g:`EIGLCDK`, iungamus duas lineas :g:`AI`, :g:`AL`; sumpto autem in :g:`AG` quolibet puncto :g:`N`, ducamus :g:`NE` secantem :g:`AI` in :g:`H`, & :g:`NC` secantem :g:`AL` in :g:`M`; actisque insuper lineis :g:`GHF`, :g:`GMB`, intelligamus iunctas esse :g:`CF`, :g:`AD`, :g:`EB`. Dico prius has lineas in eodem puncto :g:`P` se inuicem secare; praeterea conceptis intra pyramidem lineis :g:`AK`, :g:`EM`, :g:`CH`, :g:`GP`, :g:`FL`, :g:`IB`, :g:`ND`, has quoque sibi ipsis in eodem simul puncto :g:`O` occurrere.
 
 *Vt autem haec liquidò constent suspendemus de more ex angulis eiusdem pyramidis in ratione reciproca longitudinum grauia* :g:`R` :g:`S` :g:`Q` :g:`T`; *quo posito tria quaelibet ad reliquum, vel duo quaeuis ad reliqua, siue duo quaelibet ad vnum, aut tandem vnum ad vnum erunt inter se reciprocè mira quadam concordia, vt longitudines ex quibus pendent.*
 

@@ -1,27 +1,28 @@
 :layout: book
 :order: 6
 :canonical_id: liber_secundus_prop_05
-:title: Proposition V — Theorem V
+:title: Proposition V
 :breadcrumb_title: Prop. V
 :folio: 0057
 :folios: 0057, 0058
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Demonstrates that iterated nested Ceva triangles preserve concurrency along a shared cevian axis through repeated static weight composition.
+:subtitle: Theorem V
 
 .. _liber-secundus-prop-05:
 .. _liber-secundus-prop-05-en:
 
-Proposition V — Theorem V
-=========================
+Proposition V
+=============
 
 .. picture:: 0111.g41.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. V Nested Ceva Triangles (Tab. V Fig. 41)
 
-**Proposition V · Theorem V** (pp. 40–41, `Tab. 5, Fig. 41`)
+.. enunciation::
 
-*If three sides of a triangle be so divided that the ratio of the parts of one is formed from the ratios of the parts of the remaining sides; then, the points of division being joined* 
-*by three straight lines, so that from them there stands a triangle inscribed in the former, whose sides we likewise partition in the same manner; and finally, from the angles of the triangle to the found second points of division* 
-*we draw three other lines, these, if produced, will meet at the same point.*
+   If three sides of a triangle be so divided that the ratio of the parts of one is formed from the ratios of the parts of the remaining sides; then, the points of division being joined 
+   by three straight lines, so that from them there stands a triangle inscribed in the former, whose sides we likewise partition in the same manner; and finally, from the angles of the triangle to the found second points of division 
+   we draw three other lines, these, if produced, will meet at the same point.
 
 Let there be triangle :g:`ADG`, whose three sides :g:`GA`, :g:`AD`, :g:`DG` are so divided at :g:`H`, :g:`C`, :g:`E` that :g:`GH` to :g:`HA` is compounded of the ratios :g:`DC` to :g:`CA`, :g:`GE` to :g:`ED`. 
 Let lines :g:`HC`, :g:`CE`, :g:`EH` be joined, and let them be so cut at points :g:`N`, :g:`L`, :g:`K` that likewise :g:`EL` to :g:`LC` is compounded of the ratios :g:`HN` to :g:`NC`, and :g:`EK` to :g:`KH`. Lastly let us join lines :g:`DL`, :g:`GK`, :g:`AN`. I say that these, when produced, cut one another at the same point. Let them therefore be produced, and let line :g:`GK` meet side :g:`DA` at :g:`B`; let :g:`DL` itself meet side :g:`AG` at :g:`I`, and lastly let straight line :g:`AN` cut :g:`DG` at :g:`F`. 

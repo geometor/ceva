@@ -2,6 +2,7 @@
 :order: 10
 :canonical_id: appendix_geometrica_prop_10
 :title: Proposition X — Theorem X · Notes
+:subtitle: Hyperbolic Annulus as Two-Thirds of Asymptotic Cylinder
 :breadcrumb_title: Prop. X (Notes)
 :folio: 0091
 :folios: 0091, 0092
@@ -11,8 +12,6 @@
 
 Proposition X — Theorem X · Notes
 =================================
-
-.. rubric:: Hyperbolic Annulus as Two-Thirds of Asymptotic Cylinder
 
 **Archival & Errata Notes**:
 

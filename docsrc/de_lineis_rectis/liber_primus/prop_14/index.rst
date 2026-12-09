@@ -1,7 +1,7 @@
 :layout: book
 :order: 15
 :canonical_id: liber_primus_prop_14
-:title: Proposition XIV — Theorem V
+:title: Proposition XIV
 :breadcrumb_title: Prop. XIV
 :folio: 0039
 :folios: 0039
@@ -9,14 +9,13 @@
 :excerpt: Dual pyramid theorem of Element III: establishes the complementary Euclidean solid and area proportion governing the interior cevian segment ratio.
 :card_image: de_lineis_rectis/liber_primus/prop_13/0105.g16.svg
 :media_style: vector
+:subtitle: Theorem V
 
 .. _liber-primus-prop-14:
 .. _liber-primus-prop-14-en:
 
-Proposition XIV — Theorem V
-===========================
-
-**Proposition XIV · Theorem V** (`Tab. 2, Fig. 16`)
+Proposition XIV
+===============
 
 *With the same things remaining, I say that* :g:`CB` *to* :g:`BA` *is as the pyramid whose base is triangle* :g:`FEC` *and altitude* :g:`GD`, *to the pyramid whose base is triangle* :g:`AED` *and altitude* :g:`GF`.
 

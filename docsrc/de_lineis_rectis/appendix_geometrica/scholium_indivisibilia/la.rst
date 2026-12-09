@@ -1,9 +1,9 @@
 :layout: book
 :order: 17
 :canonical_id: appendix_geometrica_scholium_indivisibilia
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :title: Scholium et Errata
 :breadcrumb_title: Scholium et Errata
-:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :folio: 0098
 :folios: 0098, 0099, 0100
 
@@ -14,13 +14,12 @@ Scholium et Errata
 
 .. rst-class:: latin-source
 
-SCHOLIVM.
----------
-
 .. picture:: 0121.g84.svg
    :alt: Calibrated interactive SVG of Ceva's Sphere Surface Indivisibles Counterexample (Tab. X Fig. 84)
 
-*Haec ego Theoremata, quorum nonnulla ex principijs geometricis deduxeram, Caualleriana methodo expeditius demonstraui, quamquam hemisphaerij, & conoidis parabolici centra grauitatis rimatus iampridem fuerit geometricè subtilissimus nostri aeui Archimedes Lucas Valerius. Fateor methodum indiuisibilium magnum esse in geometria compendium, praesertim in dimensionibus solidorum, quantumuis irregularium, opus plenum ambagibus si geometricis rationibus velimus vti. Incedendum tamen est cautè, contingit enim non rarò, vt ratiocinatio illa Cauallerij minimè succedat, praesertim vbi de superficiebus solidorum rotundorum agitur: en exemplum.*
+.. enunciation::
+
+   Haec ego Theoremata, quorum nonnulla ex principijs geometricis deduxeram, Caualleriana methodo expeditius demonstraui, quamquam hemisphaerij, & conoidis parabolici centra grauitatis rimatus iampridem fuerit geometricè subtilissimus nostri aeui Archimedes Lucas Valerius. Fateor methodum indiuisibilium magnum esse in geometria compendium, praesertim in dimensionibus solidorum, quantumuis irregularium, opus plenum ambagibus si geometricis rationibus velimus vti. Incedendum tamen est cautè, contingit enim non rarò, vt ratiocinatio illa Cauallerij minimè succedat, praesertim vbi de superficiebus solidorum rotundorum agitur: en exemplum.
 
 Esto sphaera, cuius axis :g:`AB`, quae secetur quibuslibet planis ad axem erectis :g:`CD`, :g:`EF`, :g:`GH`, &c. (in marg. *tab. 10. fig. 84.*), dicam totam sphaerae superficiem ad sui portionem :g:`EBF` habere eandem rationem, quam habet circulus ad sui segmentum :g:`EBF`. Patet enim sectiones omnes :g:`CD`, :g:`EF`, :g:`GH`, &c.
 esse circulos circa diametros :g:`CD`, :g:`EF`, :g:`GH`, &c. inter se parallelos; quare etiam eorundem circulorum peripheriae inter se aequidistabunt; itemque diametri inter se parallelae erunt. Et quia peripheria circa diametrum :g:`CD` ad illam circa diametrum :g:`EF` est vt diameter :g:`CD` ad :g:`EF`, pariterque peripheria circa diametrum :g:`EF` ad peripheriam circa diametrum :g:`GH` est vt diameter :g:`EF` ad diametrum :g:`GH`; erunt coniunctim omnes peripheriae circa :g:`CD`, :g:`EF`, :g:`HG`, ad omnes peripherias circa :g:`EF`, :g:`GH` &c.,

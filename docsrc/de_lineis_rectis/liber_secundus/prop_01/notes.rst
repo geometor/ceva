@@ -2,6 +2,7 @@
 :order: 2
 :canonical_id: liber_secundus_prop_01
 :title: Proposition I — Theorem I · Notes
+:subtitle: Inscribed Conic Concurrency & Converse of Ceva's Theorem
 :breadcrumb_title: Prop. I (Notes)
 :folio: 0055
 :folios: 0055
@@ -11,8 +12,6 @@
 
 Proposition I — Theorem I · Notes
 =================================
-
-.. rubric:: Inscribed Conic Concurrency & Converse of Ceva's Theorem
 
 **Archival & Mathematical Notes**:
 

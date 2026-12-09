@@ -1,23 +1,22 @@
 :layout: book
 :order: 14
 :canonical_id: liber_primus_prop_13
-:title: Proposition XIII — Theorem IV
+:title: Proposition XIII
 :breadcrumb_title: Prop. XIII
 :folio: 0038
 :folios: 0038
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: First pyramid theorem of Element III: translates the static transversal ratio into a Euclidean ratio of triangular pyramids with an immediate planar area corollary.
+:subtitle: Theorem IV
 
 .. _liber-primus-prop-13:
 .. _liber-primus-prop-13-en:
 
-Proposition XIII — Theorem IV
-=============================
+Proposition XIII
+================
 
 .. picture:: 0105.g16.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 16: Prop. XIII
-
-**Proposition XIII · Theorem IV** (`Tab. 2, Fig. 16`)
 
 *Having set forth the figure of the same Third Element, let two lines* :g:`AD`, :g:`FC` *be joined moreover. I say that* :g:`GD` *to* :g:`GF` *is as the pyramid whose base is triangle* :g:`EAD` *and altitude* :g:`BC` 
 *to the pyramid whose base is triangle* :g:`CEF` *and altitude* :g:`AB`.

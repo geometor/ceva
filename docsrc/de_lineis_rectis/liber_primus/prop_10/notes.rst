@@ -2,6 +2,7 @@
 :order: 11
 :canonical_id: liber_primus_prop_10
 :title: Proposition X — Problem VIII and Lemma V · Notes
+:subtitle: Third Perimeter Ratio & Caravaggio's Second Euclidean Proof
 :breadcrumb_title: Prop. X (Notes)
 :folio: 0032
 :folios: 0032, 0033, 0034
@@ -11,8 +12,6 @@
 
 Proposition X — Problem VIII and Lemma V · Notes
 ================================================
-
-.. rubric:: Third Perimeter Ratio & Caravaggio's Second Euclidean Proof
 
 **Archival & Errata Notes**:
 

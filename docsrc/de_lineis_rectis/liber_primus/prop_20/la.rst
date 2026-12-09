@@ -1,21 +1,19 @@
 :layout: book
 :order: 21
 :canonical_id: liber_primus_prop_20
-:title: Propositio XX · Problema XI
-:breadcrumb_title: Prop. XX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XX
+:breadcrumb_title: Prop. XX
+:subtitle: Problema XI
 :folio: 0044
 :folios: 0044, 0045, 0046
 
 .. _liber-primus-prop-20-la:
 
-Propositio XX · Problema XI
-===========================
+Propositio XX
+=============
 
 .. rst-class:: latin-source
-
-PROP. XX. PROB. XI.
--------------------
 
 .. picture:: 0105.g22.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 22: Prop. XX
@@ -23,7 +21,9 @@ PROP. XX. PROB. XI.
 .. picture:: 0105.g23.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 23: Prop. XX Weighted Quadrants
 
-*Exposita quinti elementi figura, & ex sex rationibus, de quibus in eodem elemento egimus, datis tribus quibuscunque reliquas duas inuenire.*
+.. enunciation::
+
+   Exposita quinti elementi figura, & ex sex rationibus, de quibus in eodem elemento egimus, datis tribus quibuscunque reliquas duas inuenire.
 
 Problema hoc habet viginti casus; nam multiplicato 6 in 5 fit 30, ex cuius dimidio 15 ducto in 4 fit 60; huius tertia pars est 20, numerus scilicet omnium ternariorum prouenientium ex numero 6.
 

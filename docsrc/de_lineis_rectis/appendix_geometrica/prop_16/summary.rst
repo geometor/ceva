@@ -2,6 +2,7 @@
 :order: 16
 :canonical_id: appendix_geometrica_prop_16
 :title: Proposition XVI — Theorem XVI · Summary
+:subtitle: Center of Gravity of an Infinite Hyperbolic Plane
 :breadcrumb_title: Prop. XVI (Summary)
 :folio: 0097
 :folios: 0097, 0098
@@ -11,7 +12,5 @@
 
 Proposition XVI — Theorem XVI · Summary
 =======================================
-
-.. rubric:: Center of Gravity of an Infinite Hyperbolic Plane
 
 *Appendix Prop. XVI* (pp. 80–81, `Tab. 10, Fig. 83`) combines Prop. XV with :person:`Torricelli's <torricelli>` Pappus-Guldin moment lemma (*pulcro lem. 31*) to pinpoint the finite center of gravity :math:`D` of an infinitely long hyperbolic plane region.

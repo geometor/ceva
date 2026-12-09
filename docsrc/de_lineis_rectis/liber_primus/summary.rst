@@ -2,6 +2,7 @@
 :order: 2
 :canonical_id: liber_primus
 :title: Book I · Summary
+:subtitle: Static Elements, Ceva's Theorem, and 3D Equilibrium
 :breadcrumb_title: Book I (Summary)
 :folio: 0018
 :folios: 0018
@@ -12,8 +13,6 @@
 
 Book I · Summary
 ================
-
-.. rubric:: Static Elements, Ceva's Theorem, and 3D Equilibrium
 
 *Liber Primus* (pp. 1–34, folios ``0018``–``0051``) develops the full static calculus of intersecting lines across 27 atomic sections:
 

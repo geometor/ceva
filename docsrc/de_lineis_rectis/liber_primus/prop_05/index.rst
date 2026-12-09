@@ -1,23 +1,22 @@
 :layout: book
 :order: 6
 :canonical_id: liber_primus_prop_05
-:title: Proposition V — Problem V, Element V
+:title: Proposition V
 :breadcrumb_title: Prop. V
 :folio: 0023
 :folios: 0023, 0024
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Fifth Element (planar and skew quadrilaterals): proves four-vertex static balance on opposite-side joins and deduces that the four edge fulcrums of a 3D skew quadrilateral are strictly coplanar.
+:subtitle: Problem V, Element V
 
 .. _liber-primus-prop-05:
 .. _liber-primus-prop-05-en:
 
-Proposition V — Problem V, Element V
-====================================
+Proposition V
+=============
 
 .. picture:: 0103.g8.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. V Elementum V (Tab. I Fig. 8)
-
-**Proposition V · Problem V · Element V**
 
 *Let there be a quadrilateral* :g:`AHIC <ACIH>`, *and in it two lines* :g:`BFG <BG>`, :g:`EFD <ED>` *meeting opposite sides at the points* :g:`B`, :g:`G`, :g:`E`, :g:`D` *and intersecting each other at* :g:`F`; *and let the ratio of line* :math:`IG` *to* :math:`GH` *be compounded of the ratios of the parts of the remaining sides,*
 *namely of the straight lines* :math:`AE` *to* :math:`EH`, :math:`CB` *to* :math:`BA`, *and* :math:`ID` *to* :math:`DC`. *It is proposed to suspend weights* :g:`N`, :g:`M`, :g:`L`, :g:`K` *from the angles* :g:`H`, :g:`A`, :g:`C`, :g:`I` *so that weight* :g:`K` *to* :g:`L` *is as* :math:`CD` *to* :math:`DI`; :g:`L` *to* :g:`M` *as* :math:`AB` *to* :math:`BC`;
@@ -39,8 +38,6 @@ and thus as the two weights :g:`M`, :g:`L` together to :g:`N`, :g:`K`, so will :
 
 *It is elicited from this proposition that although the aforesaid quadrilateral, thus cut,* *may not lie in the same plane, yet always the joins* :g:`ED`, :g:`BG` *are in a single plane; and further all those things happen which we showed above. For since it has been demonstrated that on both balance-beams* :g:`ED`, :g:`GB <BG>` *there exists the center of gravity*
 *of all the heavy bodies* :g:`N`, :g:`M`, :g:`L`, :g:`K`, *it is necessary that they have some common point in which they intersect each other, and since this is so, they will exist in the same plane.*
-
-**Scholium.**
 
 *Weights* :g:`M`, :g:`L`, :g:`K`, :g:`N` *we shall express in order by the letters* :g:`A`, :g:`C`, :g:`I`, :g:`H`; *the two* :g:`M`, :g:`L` *we shall indicate by the letter* :g:`B`; *the two* :g:`L`, :g:`K` *by the letter* :g:`D`; *the two* :g:`K`, :g:`N` *by the letter* :g:`G`; *the two* :g:`N`, :g:`M` *by the letter* :g:`E`;
 *just as we shall also express the four* :g:`N`, :g:`M`, :g:`L`, :g:`K` *by the letter* :g:`F`.

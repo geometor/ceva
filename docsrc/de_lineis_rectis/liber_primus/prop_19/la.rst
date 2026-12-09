@@ -1,21 +1,19 @@
 :layout: book
 :order: 20
 :canonical_id: liber_primus_prop_19
-:title: Propositio XIX · Theorema IX
-:breadcrumb_title: Prop. XIX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XIX
+:breadcrumb_title: Prop. XIX
+:subtitle: Theorema IX
 :folio: 0043
 :folios: 0043
 
 .. _liber-primus-prop-19-la:
 
-Propositio XIX · Theorema IX
-============================
+Propositio XIX
+==============
 
 .. rst-class:: latin-source
-
-PROP. XIX. THEOR. IX.
-----------------------
 
 .. picture:: 0105.g21.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 21: Prop. XIX

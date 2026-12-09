@@ -6,7 +6,11 @@ import json
 import re
 from pathlib import Path
 
-from geometor.ceva.assemble import EDITION_SLUG, discover_atomic_leaves
+from geometor.ceva.assemble import (
+    EDITION_SLUG,
+    _split_ceva_title,
+    discover_atomic_leaves,
+)
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DOC_BOOK = REPO_ROOT / "docsrc" / EDITION_SLUG
@@ -195,32 +199,36 @@ def test_all_71_atomic_leaves_1678_title_parity_and_rubrics() -> None:
         assert topic and len(topic) >= 8
         assert excerpt and len(excerpt) >= 30
 
-        # Primary EN track (index.rst)
+        # Primary EN track (index.rst) — H1 + :subtitle: parity
+        head_en, sub_en = _split_ceva_title(title_en, lang="en")
         en_text = (unit_dir / "index.rst").read_text(encoding="utf-8")
         en_meta = _parse_frontmatter(en_text)
         en_h1s = [h for h in _extract_headings(en_text, f"{unit_id}/index.rst") if h[1] == "="]
         assert len(en_h1s) == 1, f"{unit_id}/index.rst: expected 1 H1, got {en_h1s}"
-        assert en_h1s[0][0] == title_en
-        assert en_meta.get("title") == title_en
+        assert en_h1s[0][0] == head_en
+        assert en_meta.get("title") == head_en
+        assert en_meta.get("subtitle", "") == sub_en
         assert en_meta.get("breadcrumb_title") == bc_en
         assert en_meta.get("excerpt") == excerpt
         for pat in _FORBIDDEN_EN_TITLE_PATTERNS:
             assert not pat.search(title_en), f"Invented subtitle in {unit_id}/index.rst: {title_en!r}"
             assert not pat.search(bc_en), f"Invented gloss in {unit_id}/index.rst bc: {bc_en!r}"
 
-        # Primary LA track (la.rst)
+        # Primary LA track (la.rst) — H1 + :subtitle: parity
+        head_la, sub_la = _split_ceva_title(title_la, lang="la")
         la_text = (unit_dir / "la.rst").read_text(encoding="utf-8")
         la_meta = _parse_frontmatter(la_text)
         la_h1s = [h for h in _extract_headings(la_text, f"{unit_id}/la.rst") if h[1] == "="]
         assert len(la_h1s) == 1, f"{unit_id}/la.rst: expected 1 H1, got {la_h1s}"
-        assert la_h1s[0][0] == title_la
-        assert la_meta.get("title") == title_la
+        assert la_h1s[0][0] == head_la
+        assert la_meta.get("title") == head_la
+        assert la_meta.get("subtitle", "") == sub_la
         assert la_meta.get("breadcrumb_title") == bc_la
         for pat in _FORBIDDEN_LA_TITLE_PATTERNS:
             assert not pat.search(title_la), f"Non-Latin / gloss in {unit_id}/la.rst: {title_la!r}"
             assert not pat.search(bc_la), f"Non-Latin / gloss in {unit_id}/la.rst bc: {bc_la!r}"
 
-        # Summary and Notes tracks preserve rich proposition topics via .. rubric::
+        # Summary and Notes tracks store proposition topics in :subtitle: (never duplicate prose rubric)
         for fname, suffix in (("summary.rst", "Summary"), ("notes.rst", "Notes")):
             aux_text = (unit_dir / fname).read_text(encoding="utf-8")
             aux_meta = _parse_frontmatter(aux_text)
@@ -230,9 +238,10 @@ def test_all_71_atomic_leaves_1678_title_parity_and_rubrics() -> None:
             assert len(aux_h1s) == 1, f"{unit_id}/{fname}: expected 1 H1, got {aux_h1s}"
             assert aux_h1s[0][0] == exp_aux_title
             assert aux_meta.get("title") == exp_aux_title
+            assert aux_meta.get("subtitle") == topic
             assert aux_meta.get("breadcrumb_title") == exp_aux_bc
-            assert f".. rubric:: {topic}\n" in aux_text, (
-                f"Missing topic rubric in {unit_id}/{fname}: expected {topic!r}"
+            assert f".. rubric:: {topic}\n" not in aux_text, (
+                f"Redundant topic rubric still present in {unit_id}/{fname}"
             )
             for pat in _FORBIDDEN_AUX_PREFIX_PATTERNS:
                 assert not pat.search(exp_aux_title), f"Legacy prefix in {unit_id}/{fname}: {exp_aux_title!r}"

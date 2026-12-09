@@ -1,33 +1,28 @@
 :layout: book
 :order: 22
 :canonical_id: liber_secundus_prop_21
-:title: Propositio XXI · Theorema XVIII et Scholium
-:breadcrumb_title: Prop. XXI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XXI
+:breadcrumb_title: Prop. XXI
+:subtitle: Theorema XVIII et Scholium
 :folio: 0076
 :folios: 0076, 0077
 
 .. _liber-secundus-prop-21-la:
 
-Propositio XXI · Theorema XVIII et Scholium
-===========================================
+Propositio XXI
+==============
 
 .. rst-class:: latin-source
 
 .. picture:: 0121.g85.svg
    :alt: Calibrated interactive SVG of Ceva's Single-Station Optical Distance Rangefinder (Tab. X Fig. 85)
 
-**PROP. XXI. THEOR. XVIII.**
-
 *Iisdem suppositis, ac constructis; fiat insuper* :g:`NO` *ad* :g:`OP` *composita ex rationibus* :g:`BE` *ad* :g:`ED`, *&* :g:`CI` *ad* :g:`IB`. *Dico* :g:`DI` *ad* :g:`IK` *componi ex rationibus* :g:`DB` *ad* :g:`BE`, *&* :g:`NO` *ad* :g:`NP`.
 
 Componitur :g:`AE` ad :g:`EK` ex rationibus :g:`AE` ad :g:`DC` ad :g:`EK`; vtque :g:`AE` ad :g:`DC`, ita :g:`EB` ad :g:`BD`; & :g:`DC` ad :g:`EK` componitur (ex antecedenti) ex rationibus :g:`BD` ad :g:`DE`; & :g:`CI` ad :g:`IB` [#f_0076_m1]_; ergo :g:`AE` ad :g:`EK` componitur ex rationibus :g:`EB` ad :g:`BD` ad :g:`DE`; & :g:`CI` ad :g:`IB`; imò ex rationibus :g:`EB` ad :g:`DE`; & :g:`CI` ad :g:`IB`; hoc est :g:`AE` ad :g:`EK` est vt :g:`NO` ad :g:`OP`; componendo autem, deinde per conuersionem rationis, & conuertendo, erit :g:`EA` ad :g:`AK`, vt :g:`ON` ad :g:`NP`; At in elemento primo, cuius grauia :g:`AKD`, & centrum :g:`B`, recta :g:`DI` ad :g:`IK`, hoc est pondus :g:`K` ad :g:`D` componitur ex rationibus grauium :g:`K` ad :g:`E` ad :g:`D`, rectarum videlicet :g:`EA` ad :g:`AK`, & :g:`DB` ad :g:`BE`; vel ex :g:`NO` ad :g:`NP`; & :g:`DB` ad :g:`BE`; ergo constat propositum.
 
-**COROLLARIVM.**
-
 *Patet quod datis duabus rationibus* :g:`DB` *ad* :g:`BE`, *&* :g:`CI` *ad* :g:`IB` *manifestabimus quoque rationem* :g:`DI` *ad* :g:`IK`.
-
-**SCHOLIVM.**
 
 Hinc cuique fas erit instrumentum elaborare, cuius beneficio, radiorum visualium interualla metiatur, nulla praecognita distantia, aut iteratis stationibus, vt consuetum est [#f_0076_m2]_.
 

@@ -1,0 +1,60 @@
+:type: book_title
+:layout: book
+:title: De lineis rectis se invicem secantibus statica constructio
+:breadcrumb_title: De lineis rectis
+:book_title: De lineis rectis se invicem secantibus statica constructio
+:book_subtitle: Ioannes Ceva (Mediolani, MDCLXXVIII)
+:author: Ioannes Ceva
+:toc_label: Conspectus
+:persons_label: Index Nominum
+:bibliography_label: Bibliographia
+:glossary_label: Glossarium
+:folio: 0010
+:folios: 0010
+:tracks: English: index | Latin: title-la
+
+.. _de-lineis-rectis-title-la:
+
+De lineis rectis se invicem secantibus statica constructio
+==========================================================
+
+.. rubric:: *Ioannes Ceva* — Mediolani, Ex Typographia Ludovici Montiae, MDCLXXVIII
+
+.. container:: title-page
+
+   | **Auctor:** :person:`Ioannes Ceva <ceva>` (1647–1734)
+   | **Editio Princeps (Mediolani, 1678):** *De Lineis Rectis Se Invicem Secantibus Statica Constructio*
+
+----
+
+Conspectus Totius Operis
+------------------------
+
+Prolegomena
+~~~~~~~~~~~
+
+:ref:`Latin <unit-1-statica-foundations-la>` · :ref:`English <unit-1-statica-foundations-en>`
+
+Liber Primus
+~~~~~~~~~~~~
+
+:ref:`Latin <unit-2-liber-primus-ceva-menelaus-la>` · :ref:`English <unit-2-liber-primus-ceva-menelaus-en>`
+
+Liber Secundus
+~~~~~~~~~~~~~~
+
+:ref:`Latin <unit-3-liber-secundus-polygons-solids-la>` · :ref:`English <unit-3-liber-secundus-polygons-solids-en>`
+
+Appendix Geometrica
+~~~~~~~~~~~~~~~~~~~
+
+:ref:`Latin <unit-4-appendix-geometrica-la>` · :ref:`English <unit-4-appendix-geometrica-en>`
+
+----
+
+Apparatus Criticus
+------------------
+
+* :ref:`Bibliographia <bibliography>`
+* :ref:`Index Nominum <persons>`
+* :ref:`Glossarium <glossary>`

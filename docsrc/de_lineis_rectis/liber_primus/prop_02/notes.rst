@@ -2,6 +2,7 @@
 :order: 3
 :canonical_id: liber_primus_prop_02
 :title: Proposition II — Problem II, Element II · Notes
+:subtitle: Second Element — Ceva's Interior Concurrency Theorem
 :breadcrumb_title: Prop. II (Notes)
 :folio: 0020
 :folios: 0020, 0021
@@ -11,8 +12,6 @@
 
 Proposition II — Problem II, Element II · Notes
 ===============================================
-
-.. rubric:: Second Element — Ceva's Interior Concurrency Theorem
 
 **Archival & Mathematical Commentary**:
 

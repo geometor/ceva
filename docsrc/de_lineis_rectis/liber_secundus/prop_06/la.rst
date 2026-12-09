@@ -1,26 +1,26 @@
 :layout: book
 :order: 7
 :canonical_id: liber_secundus_prop_06
-:title: Propositio VI · Theorema VI
-:breadcrumb_title: Prop. VI
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio VI
+:breadcrumb_title: Prop. VI
+:subtitle: Theorema VI
 :folio: 0058
 :folios: 0058, 0059, 0060
 
 .. _liber-secundus-prop-06-la:
 
-Propositio VI · Theorema VI
-===========================
+Propositio VI
+=============
 
 .. rst-class:: latin-source
-
-PROP. VI. THEOR. VI.
---------------------
 
 .. picture:: 0111.g42.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 42: Prop. VI
 
-*Si latera, & basis trianguli bifariam secta sint, atque à sectione basis duae rectae indefinitae per diuisiones laterum ducantur; inde per verticem trianguli, extra ipsum, alia quaedam recta perducta secet eas lineas, quas egimus à dicto basis puncto; tandem à duobus illarum diuisionum punctis ad angulos basi* *adiacentes, & ad easdem partes ducantur duae aliae, erunt istae inter se parallelae.*
+.. enunciation::
+
+   Si latera, & basis trianguli bifariam secta sint, atque à sectione basis duae rectae indefinitae per diuisiones laterum ducantur; inde per verticem trianguli, extra ipsum, alia quaedam recta perducta secet eas lineas, quas egimus à dicto basis puncto; tandem à duobus illarum diuisionum punctis ad angulos basi adiacentes, & ad easdem partes ducantur duae aliae, erunt istae inter se parallelae.
 
 Sit triangulum :g:`DAG` [#f_0059_m1]_, cuius & latera :g:`DA`, :g:`AG`, & basis :g:`DG` bifariam secentur in punctis :g:`E`, :g:`K`, :g:`F`; iunctisque :g:`FE`, :g:`FK` protrahantur indefinitè; ducta verò vtrinque per verticem :g:`A`, recta :g:`BAH` quomodocunque secante praedictas lineas indefinitas in punctis :g:`B`, :g:`H`, ita tamen vt tota sit extra triangulum :g:`AGD`, iungantur :g:`BD`, :g:`HG`; dico istas parallelas inter se esse. Vel enim :g:`BH`, :g:`DG` sunt inter se aequidistantes; vel non; Si fuerint aequidistantes, iungatur :g:`EK`, quae erit parallela ipsi :g:`DG`, & propterea etiam rectae :g:`BHA`. Quare cum :g:`DG` ad :g:`EK` sit vt :g:`DA` ad :g:`AE`, siue vt :g:`AD` ad :g:`DE`, vel :g:`BF` ad :g:`FE` propter suppositas parallelas; vt verò :g:`BF` ad :g:`FE`, ita :g:`BH` ad :g:`EK`; eandem proportionem habebit :g:`DG` ad :g:`EK`, quam :g:`BH` ad eandem :g:`EK`; & ideo :g:`DG`, :g:`BH` aequales erunt, suntque etiam aequidistantes; ergo :g:`BHGD` spatium parallelogrammum erit, & adeò :g:`HG`, :g:`BD` erunt etiam ipsae aequidistantes: Quod si :g:`BH`, :g:`DG` parallelae non sint, protrahantur donec sibi occurrant in puncto :g:`I`. Et quia :g:`BI` ad :g:`IH` componitur ex rationibus :g:`BI` ad :g:`IA` ad :g:`IH`, recta verò :g:`BI` ad :g:`IA`, hoc est pondus :g:`A` ad :g:`B` in elemento primo, cuius grauia :g:`B`, :g:`I`, :g:`D`, & centrum :g:`E`, componitur ex rationibus grauium :g:`A` ad :g:`E` ad :g:`B`, rectarum videlicet :g:`ED` ad :g:`DA`, & :g:`FB` ad :g:`FE`; vt verò :g:`FB` ad :g:`FE`, hoc est :g:`BH` ad :g:`HA`, vt :g:`FH` ad :g:`HK` ob parallelogrammum :g:`AKFB` [:g:`AKFE`], est :g:`BI` ad :g:`IA` composita ex rationibus :g:`ED` ad :g:`DA`, & :g:`FH` ad :g:`HK`. Item, quia in elemento primo, cuius grauia :g:`AIF`, & centrum :g:`K`, componitur :g:`IA` ad :g:`IH`, pondus videlicet :g:`H` ad :g:`A`, ex rationibus ponderum :g:`H` ad :g:`K` ad :g:`A`, rectarum scilicet :g:`KF` ad :g:`FH`, & :g:`AG` ad :g:`GK`; vt autem :g:`AG` ad :g:`GK`, ita :g:`DA` ad :g:`DE`, componitur igitur :g:`IA` ad :g:`IH` ex rationibus :g:`KF` ad :g:`FH`, & :g:`DA` ad :g:`DE`; idcirco prior ratio :g:`BI` ad :g:`IH` fiet ex rationibus :g:`ED` ad :g:`DA`, :g:`FH` ad :g:`HK`, :g:`KF` ad :g:`FH`, & :g:`DA` ad :g:`DE`; vel ex ijsdem perturbatè sumptis, hoc est ex rationibus :g:`ED` ad :g:`DA` ad :g:`DE`, :g:`KF` ad :g:`FH` ad :g:`HK`; itaque vt :g:`BI` ad :g:`IH`, ita :g:`KF` ad :g:`HK`.
 

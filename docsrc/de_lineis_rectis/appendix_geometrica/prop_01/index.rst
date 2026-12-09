@@ -1,25 +1,26 @@
 :layout: book
 :order: 1
 :canonical_id: appendix_geometrica_prop_01
-:title: Proposition I — Theorem I
+:title: Proposition I
 :breadcrumb_title: Prop. I
 :folio: 0078
 :folios: 0078, 0079
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Opens the Appendix Geometrica by proving an inequality relating squared legs and opposite acute angles in a right triangle, citing Ptolemy's Almagest.
+:subtitle: Theorem I
 
 .. _appendix-geometrica-prop-01:
 .. _appendix-geometrica-prop-01-en:
 
-Proposition I — Theorem I
-=========================
+Proposition I
+=============
 
 .. picture:: 0117.g68.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 68: Appendix Prop. I
 
-**Appendix Geometrica · Proposition I · Theorem I** (`Tab. 8, Fig. 68`)
+.. enunciation::
 
-*In any right-angled scalene triangle, the square of the hypotenuse has to the square of the greater side a lesser ratio, whereas the squares of these lines taken separately have to the square of the lesser side a greater ratio, than the opposite angle to the opposite angle.*
+   In any right-angled scalene triangle, the square of the hypotenuse has to the square of the greater side a lesser ratio, whereas the squares of these lines taken separately have to the square of the lesser side a greater ratio, than the opposite angle to the opposite angle.
 
 Let triangle :g:`ABC` be right-angled at :g:`B`, whose hypotenuse is :g:`AC` and greater side :g:`BA`. I say first that :g:`AC` to :g:`AB` in square has a lesser ratio than the right angle :g:`ABC` has to angle :g:`BCA`.
 Let :g:`AC` be bisected at :g:`E`, and with center :g:`E` and radius :g:`EA` or :g:`EC` let semicircle :g:`ABC` be described, whose circumference will also pass through point :g:`B` (for the angle at :g:`B` is right); next, because side :g:`AB` is greater than side :g:`BC`, arc :g:`AB` will also be greater than arc :g:`BC`;

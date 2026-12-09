@@ -1,0 +1,77 @@
+:layout: book
+:order: 19
+:canonical_id: appendix_geometrica_tabulae
+:title: Plates I–X
+:breadcrumb_title: Plates I–X
+:folio: 0103
+:folios: 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124, 0125, 0126
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:excerpt: Archival gallery and proposition concordance of all ten folding copperplate plates (Tabulae I–X, Figs. 1–85) bound at the close of the 1678 Milan editio princeps.
+
+.. _appendix-geometrica-tabulae:
+.. _appendix-geometrica-tabulae-en:
+
+Plates I–X
+==========
+
+.. picture:: 0103.g0.png
+   :alt: 1678 folding copperplate Tabula I (Figs. 1–12): Liber Primus Axioms, Elements I–V & Caravaggio
+   :class: archival-plate
+
+.. picture:: 0105.g0.png
+   :alt: 1678 folding copperplate Tabula II (Figs. 13–24): Liber Primus Props. X–XXI & Cossic Fig. 23
+   :class: archival-plate
+
+.. picture:: 0107.g0.png
+   :alt: 1678 folding copperplate Tabula III (Figs. 25–31): Liber Primus 3D Skew Quadrilaterals & Pyramids
+   :class: archival-plate
+
+.. picture:: 0109.g0.png
+   :alt: 1678 folding copperplate Tabula IIII (Figs. 32–38): Liber Secundus Cylindrical Projection & Prop. I
+   :class: archival-plate
+
+.. picture:: 0111.g0.png
+   :alt: 1678 folding copperplate Tabula V (Figs. 39–46): Liber Secundus Props. III–IX
+   :class: archival-plate
+
+.. picture:: 0113.g0.png
+   :alt: 1678 folding copperplate Tabula VI (Figs. 47–54): Liber Secundus Parabola & Conic Tangents
+   :class: archival-plate
+
+.. picture:: 0115.g0.png
+   :alt: 1678 folding copperplate Tabula VII (Figs. 55–61): Liber Secundus Incenter (Fig. 57) & Common Tangents
+   :class: archival-plate
+
+.. picture:: 0117.g0.png
+   :alt: 1678 folding copperplate Tabula VIII (Figs. 62–73): Liber Secundus Props. XVII–XX & Appendix Lunes
+   :class: archival-plate
+
+.. picture:: 0119.g0.png
+   :alt: 1678 folding copperplate Tabula IX (Figs. 74–77): Appendix Cylindrical Hooves & Hyperbolic Annulus
+   :class: archival-plate
+
+.. picture:: 0121.g0.png
+   :alt: 1678 folding copperplate Tabula X (Figs. 78–85): Appendix Conoids, Centroids, Paradox & Optical Rangefinder
+   :class: archival-plate
+
+**Ten Folding Copperplate Plates (Tab. I–X, Figs. 1–85)**
+
+Ten folding copperplate plates bound at the end of the volume contain all eighty-five geometric figures of the entire work (`Tab. I`: 1–12; `Tab. II`: 13–24; `Tab. III`: 25–31; `Tab. IIII`: 32–38; `Tab. V`: 39–46; `Tab. VI`: 47–54; `Tab. VII`: 55–61; `Tab. VIII`: 62–73; `Tab. IX`: 74–77; `Tab. X`: 78–85), followed by blank leaves and the back cover:
+
+* **Tabula I** (`Figs. 1–12`): Book I :ref:`Axioms & Lemmas I–II <liber-primus-axiomata-lemmata>` through :ref:`Prop. VIII <liber-primus-prop-08>`.
+* **Tabula II** (`Figs. 13–24`): Book I :ref:`Prop. X <liber-primus-prop-10>` through :ref:`Prop. XXI <liber-primus-prop-21>`.
+* **Tabula III** (`Figs. 25–31`): Book I 3D spatial theorems (:ref:`Prop. XXII <liber-primus-prop-22>` through :ref:`Prop. XXVI <liber-primus-prop-26>`).
+* **Tabula IIII** (`Figs. 32–38`): Book II :ref:`Conic Lemmas I–III <liber-secundus-lemmata-conica>` and :ref:`Prop. I–II <liber-secundus-prop-01>`.
+* **Tabula V** (`Figs. 39–46`): Book II :ref:`Prop. III <liber-secundus-prop-03>` through :ref:`Prop. IX <liber-secundus-prop-09>`.
+* **Tabula VI** (`Figs. 47–54`): Book II :ref:`Lemmas IV–V <liber-secundus-prop-09>` and :ref:`Props. X–XIV <liber-secundus-prop-10>`.
+* **Tabula VII** (`Figs. 55–61`): Book II :ref:`Prop. XIV <liber-secundus-prop-14>` through :ref:`Prop. XVIII <liber-secundus-prop-18>` (including the Incenter `Fig. 57`).
+* **Tabula VIII** (`Figs. 62–73`): Book II :ref:`Props. XVII, XIX–XX <liber-secundus-prop-17>` and Appendix :ref:`Props. I–VI <appendix-geometrica-prop-01>`.
+* **Tabula IX** (`Figs. 74–77`): Appendix :ref:`Props. VII–X <appendix-geometrica-prop-07>` (cylindrical hooves & hyperbolic annulus).
+* **Tabula X** (`Figs. 78–85`): Appendix :ref:`Props. XI–XVI <appendix-geometrica-prop-11>`, :ref:`Indivisibles Scholium <appendix-geometrica-scholium-indivisibilia>`, and Book II :ref:`Prop. XXI Optical Rangefinder <liber-secundus-prop-21>` (`Fig. 85`).
+
+.. toctree::
+   :hidden:
+
+   la
+   summary
+   notes

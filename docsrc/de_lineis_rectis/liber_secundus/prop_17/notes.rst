@@ -2,6 +2,7 @@
 :order: 18
 :canonical_id: liber_secundus_prop_17
 :title: Proposition XVII — Theorem XV · Notes
+:subtitle: Concurrency from Three Inscribed Pairwise Tangent Circles
 :breadcrumb_title: Prop. XVII (Notes)
 :folio: 0070
 :folios: 0070
@@ -11,8 +12,6 @@
 
 Proposition XVII — Theorem XV · Notes
 =====================================
-
-.. rubric:: Concurrency from Three Inscribed Pairwise Tangent Circles
 
 **Archival Notes**:
 

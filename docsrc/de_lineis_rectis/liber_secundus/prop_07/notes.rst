@@ -2,6 +2,7 @@
 :order: 8
 :canonical_id: liber_secundus_prop_07
 :title: Proposition VII — Theorem VII · Notes
+:subtitle: Concurrency of Outer Vertices with Inscribed Midpoints
 :breadcrumb_title: Prop. VII (Notes)
 :folio: 0060
 :folios: 0060, 0061
@@ -11,8 +12,6 @@
 
 Proposition VII — Theorem VII · Notes
 =====================================
-
-.. rubric:: Concurrency of Outer Vertices with Inscribed Midpoints
 
 **Archival & Errata Notes**:
 

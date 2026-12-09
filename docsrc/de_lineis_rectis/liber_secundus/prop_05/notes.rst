@@ -2,6 +2,7 @@
 :order: 6
 :canonical_id: liber_secundus_prop_05
 :title: Proposition V — Theorem V · Notes
+:subtitle: Iterated Nested Ceva Triangles
 :breadcrumb_title: Prop. V (Notes)
 :folio: 0057
 :folios: 0057, 0058
@@ -11,8 +12,6 @@
 
 Proposition V — Theorem V · Notes
 =================================
-
-.. rubric:: Iterated Nested Ceva Triangles
 
 **Archival & Errata Notes**:
 

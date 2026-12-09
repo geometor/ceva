@@ -1,25 +1,26 @@
 :layout: book
 :order: 7
 :canonical_id: appendix_geometrica_prop_07
-:title: Proposition VII — Theorem VII
+:title: Proposition VII
 :breadcrumb_title: Prop. VII
 :folio: 0084
 :folios: 0084, 0085, 0086
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Proves via Cavalieri's indivisibles and Apollonius Conics I.21 that a cylindrical hoof (ungula) equals exactly two-thirds of its circumscribed triangular prism.
+:subtitle: Theorem VII
 
 .. _appendix-geometrica-prop-07:
 .. _appendix-geometrica-prop-07-en:
 
-Proposition VII — Theorem VII
-=============================
+Proposition VII
+===============
 
 .. picture:: 0119.g74.svg
    :alt: Calibrated interactive SVG of Ceva Appendix Prop. VII Cylindrical Hoof / Ungula (Tab. IX Fig. 74)
 
-**Proposition VII · Theorem VII** (pp. 67–69, `Tab. 9, Fig. 74`)
+.. enunciation::
 
-*A portion of a cylinder contained by two semi-ellipses or semicircles, whose common section is the second diameter, together with the convex surface of the cylinder intercepted between the same conic semi-sections, is two-thirds of a certain triangular prism circumscribed about it.*
+   A portion of a cylinder contained by two semi-ellipses or semicircles, whose common section is the second diameter, together with the convex surface of the cylinder intercepted between the same conic semi-sections, is two-thirds of a certain triangular prism circumscribed about it.
 
 Let a parallelepiped be conceived circumscribed about a certain semicylinder whose opposite bases are semicircles (margin: *Tab. 9, Fig. 74*); and let this together with the semicylinder inscribed in it be cut transversely by some plane, so that section :g:`BKQA` is made in the parallelepiped, 
 and :g:`BCA` in the semicylinder, and let line :g:`BA` be the common section of the cutting plane and the axial parallelogram on which the semicylinder stands; then let another plane pass through :g:`BA`, cutting off both solids, and let it make section :g:`BLPA` in 

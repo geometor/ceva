@@ -2,6 +2,7 @@
 :order: 24
 :canonical_id: liber_primus_prop_23
 :title: Proposition XXIII — Theorem XII · Notes
+:subtitle: Seven Concurrent Lines in a Tetrahedron
 :breadcrumb_title: Prop. XXIII (Notes)
 :folio: 0048
 :folios: 0048, 0049
@@ -11,8 +12,6 @@
 
 Proposition XXIII — Theorem XII · Notes
 =======================================
-
-.. rubric:: Seven Concurrent Lines in a Tetrahedron
 
 **Archival, Errata & Symbolic Notes**:
 

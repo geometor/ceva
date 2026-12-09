@@ -2,6 +2,7 @@
 :order: 15
 :canonical_id: liber_secundus_prop_14
 :title: Proposition XIV — Theorem XII · Notes
+:subtitle: Concurrency on Three Tangents to a Circle or Ellipse
 :breadcrumb_title: Prop. XIV (Notes)
 :folio: 0066
 :folios: 0066, 0067, 0068
@@ -11,8 +12,6 @@
 
 Proposition XIV — Theorem XII · Notes
 =====================================
-
-.. rubric:: Concurrency on Three Tangents to a Circle or Ellipse
 
 **Archival Notes**:
 

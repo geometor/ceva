@@ -1,21 +1,19 @@
 :layout: book
 :order: 20
 :canonical_id: liber_secundus_prop_19
-:title: Propositio XIX · Problema III
-:breadcrumb_title: Prop. XIX
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XIX
+:breadcrumb_title: Prop. XIX
+:subtitle: Problema III
 :folio: 0071
 :folios: 0071, 0072, 0073, 0074
 
 .. _liber-secundus-prop-19-la:
 
-Propositio XIX · Problema III
-=============================
+Propositio XIX
+==============
 
 .. rst-class:: latin-source
-
-PROP. XIX. PROB. III.
----------------------
 
 .. picture:: 0117.g63.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 63: Prop. XIX Case I
@@ -29,7 +27,9 @@ PROP. XIX. PROB. III.
 .. picture:: 0117.g66.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 66: Prop. XIX Case IV
 
-*Sint inter se duo sic aptata triangula, vt reciprocè vertex vnius desinat in alterius basim, atque adeò eorum latera se inuicem secent: distinguemus in huiusmodi figura sex rectarum rationes, ex quibus, datis quatuor quibuslibet, sit nobis propositum duas reliquas inuestigare.*
+.. enunciation::
+
+   Sint inter se duo sic aptata triangula, vt reciprocè vertex vnius desinat in alterius basim, atque adeò eorum latera se inuicem secent: distinguemus in huiusmodi figura sex rectarum rationes, ex quibus, datis quatuor quibuslibet, sit nobis propositum duas reliquas inuestigare.
 
 Huius problematis sunt quindecim casus [#f_0071_m1]_; totidem sunt enim numeri binarij combinabiles in senario.
 

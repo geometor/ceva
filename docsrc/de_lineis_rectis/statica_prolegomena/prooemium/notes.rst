@@ -2,6 +2,7 @@
 :order: 3
 :canonical_id: statica_prolegomena_prooemium
 :title: Preface · Notes
+:subtitle: Ceva's Preface Introducing Static Construction
 :breadcrumb_title: Preface (Notes)
 :folio: 0015
 :folios: 0015, 0016, 0017
@@ -11,8 +12,6 @@
 
 Preface · Notes
 ===============
-
-.. rubric:: Ceva's Preface Introducing Static Construction
 
 **Intellectual Context & Sources**:
 

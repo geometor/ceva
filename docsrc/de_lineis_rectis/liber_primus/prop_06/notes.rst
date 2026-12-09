@@ -2,6 +2,7 @@
 :order: 7
 :canonical_id: liber_primus_prop_06
 :title: Lemma III and Proposition VI — Problem VI · Notes
+:subtitle: Six Combinatorial Cases of Element I & Caravaggio's Euclidean Proof
 :breadcrumb_title: Prop. VI (Notes)
 :folio: 0024
 :folios: 0024, 0025, 0026, 0027
@@ -11,8 +12,6 @@
 
 Lemma III and Proposition VI — Problem VI · Notes
 =================================================
-
-.. rubric:: Six Combinatorial Cases of Element I & Caravaggio's Euclidean Proof
 
 **Archival & Errata Notes**:
 

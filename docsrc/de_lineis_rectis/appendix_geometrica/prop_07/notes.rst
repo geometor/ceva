@@ -2,6 +2,7 @@
 :order: 7
 :canonical_id: appendix_geometrica_prop_07
 :title: Proposition VII — Theorem VII · Notes
+:subtitle: Cylindrical Hoof as Two-Thirds of Circumscribed Prism
 :breadcrumb_title: Prop. VII (Notes)
 :folio: 0084
 :folios: 0084, 0085, 0086
@@ -11,8 +12,6 @@
 
 Proposition VII — Theorem VII · Notes
 =====================================
-
-.. rubric:: Cylindrical Hoof as Two-Thirds of Circumscribed Prism
 
 **Archival & Symbolic Notes**:
 

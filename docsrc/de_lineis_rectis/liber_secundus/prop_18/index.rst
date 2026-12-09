@@ -1,23 +1,22 @@
 :layout: book
 :order: 19
 :canonical_id: liber_secundus_prop_18
-:title: Proposition XVIII — Theorem XVI
+:title: Proposition XVIII
 :breadcrumb_title: Prop. XVIII
 :folio: 0070
 :folios: 0070
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Proves an equal-rectangle relation for two circles simultaneously tangent to the same pair of intersecting straight lines.
+:subtitle: Theorem XVI
 
 .. _liber-secundus-prop-18:
 .. _liber-secundus-prop-18-en:
 
-Proposition XVIII — Theorem XVI
-===============================
+Proposition XVIII
+=================
 
 .. picture:: 0115.g59.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula VIII Fig. 59: Prop. XVIII
-
-**Proposition XVIII · Theorem XVI** (p. 53, `Tab. 7, Fig. 59`)
 
 *Let two straight lines* :g:`AC` *and* :g:`FD` *touch two circles* :g:`AF` *and* :g:`DC`, *of which* :g:`FD` *meets the former at* :g:`B`; *and when lines* :g:`AF` *and* :g:`DC` *are joined, let* :g:`DC` *be produced so as to meet* :g:`AF` *at* :g:`E`: *I say that the rectangle* :g:`DEA` *is equal to the rectangle* :g:`CEF`.
 

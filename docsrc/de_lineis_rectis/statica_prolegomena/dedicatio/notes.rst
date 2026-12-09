@@ -2,6 +2,7 @@
 :order: 2
 :canonical_id: statica_prolegomena_dedicatio
 :title: Dedication · Notes
+:subtitle: Dedicatory Epistle to Duke Ferdinando Carlo Gonzaga
 :breadcrumb_title: Dedication (Notes)
 :folio: 0012
 :folios: 0012, 0013, 0014
@@ -11,8 +12,6 @@
 
 Dedication · Notes
 ==================
-
-.. rubric:: Dedicatory Epistle to Duke Ferdinando Carlo Gonzaga
 
 **Typographical & Historical Notes**:
 

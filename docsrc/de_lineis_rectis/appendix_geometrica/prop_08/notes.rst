@@ -2,6 +2,7 @@
 :order: 8
 :canonical_id: appendix_geometrica_prop_08
 :title: Proposition VIII — Theorem VIII · Notes
+:subtitle: Ratio of Oblique Cylindrical Hooves
 :breadcrumb_title: Prop. VIII (Notes)
 :folio: 0087
 :folios: 0087, 0088
@@ -11,8 +12,6 @@
 
 Proposition VIII — Theorem VIII · Notes
 =======================================
-
-.. rubric:: Ratio of Oblique Cylindrical Hooves
 
 **Archival Notes**:
 

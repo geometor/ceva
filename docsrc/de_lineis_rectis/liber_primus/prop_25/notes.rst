@@ -2,6 +2,7 @@
 :order: 26
 :canonical_id: liber_primus_prop_25
 :title: Proposition XXV — Theorem XIV · Notes
+:subtitle: Concurrent Lines in a Pyramidal Frustum
 :breadcrumb_title: Prop. XXV (Notes)
 :folio: 0050
 :folios: 0050, 0051
@@ -11,8 +12,6 @@
 
 Proposition XXV — Theorem XIV · Notes
 =====================================
-
-.. rubric:: Concurrent Lines in a Pyramidal Frustum
 
 **Archival & Errata Notes**:
 

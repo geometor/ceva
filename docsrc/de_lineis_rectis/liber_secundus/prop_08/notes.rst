@@ -2,6 +2,7 @@
 :order: 9
 :canonical_id: liber_secundus_prop_08
 :title: Proposition VIII — Theorem VIII · Notes
+:subtitle: Segment Ratio on a Cevian Intersecting a Chord
 :breadcrumb_title: Prop. VIII (Notes)
 :folio: 0061
 :folios: 0061
@@ -11,8 +12,6 @@
 
 Proposition VIII — Theorem VIII · Notes
 =======================================
-
-.. rubric:: Segment Ratio on a Cevian Intersecting a Chord
 
 **Archival Notes**:
 

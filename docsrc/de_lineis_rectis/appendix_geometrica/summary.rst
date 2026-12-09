@@ -2,6 +2,7 @@
 :order: 4
 :canonical_id: appendix_geometrica
 :title: Geometric Appendix · Summary
+:subtitle: Lunes, Solids, Centroids, Indivisibles, and Folding Plates
 :breadcrumb_title: Geometric Appendix (Summary)
 :folio: 0078
 :folios: 0078
@@ -12,8 +13,6 @@
 
 Geometric Appendix · Summary
 ============================
-
-.. rubric:: Lunes, Solids, Centroids, Indivisibles, and Folding Plates
 
 The *Appendix Geometrica* and backmatter (folios ``0078``–``0126``) comprise 19 atomic leaves:
 

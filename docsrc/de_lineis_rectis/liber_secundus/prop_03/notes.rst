@@ -2,6 +2,7 @@
 :order: 4
 :canonical_id: liber_secundus_prop_03
 :title: Proposition III — Theorem III · Notes
+:subtitle: Proportional Side Divisions and Bisected Base
 :breadcrumb_title: Prop. III (Notes)
 :folio: 0056
 :folios: 0056
@@ -11,8 +12,6 @@
 
 Proposition III — Theorem III · Notes
 =====================================
-
-.. rubric:: Proportional Side Divisions and Bisected Base
 
 **Archival Notes**:
 

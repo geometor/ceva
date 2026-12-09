@@ -1,21 +1,19 @@
 :layout: book
 :order: 18
 :canonical_id: liber_primus_prop_17
-:title: Propositio XVII · Problema X
-:breadcrumb_title: Prop. XVII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XVII
+:breadcrumb_title: Prop. XVII
+:subtitle: Problema X
 :folio: 0040
 :folios: 0040, 0041, 0042
 
 .. _liber-primus-prop-17-la:
 
-Propositio XVII · Problema X
-============================
+Propositio XVII
+===============
 
 .. rst-class:: latin-source
-
-PROP. XVII. PROB. X.
---------------------
 
 .. picture:: 0105.g18.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 18: Prop. XVII
@@ -23,7 +21,9 @@ PROP. XVII. PROB. X.
 .. picture:: 0105.g19.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 19: Prop. XVII Bowtie
 
-*Exposita quarti elementi figura, ex quinque verò rationibus de quibus in eodem elemento egimus, habitis tribus quibuscunque institutum est reliquas duas inuestigare.*
+.. enunciation::
+
+   Exposita quarti elementi figura, ex quinque verò rationibus de quibus in eodem elemento egimus, habitis tribus quibuscunque institutum est reliquas duas inuestigare.
 
 Habet hoc problema decem casus, veluti antecedens.
 

@@ -2,6 +2,7 @@
 :order: 13
 :canonical_id: appendix_geometrica_prop_13
 :title: Proposition XIII — Theorem XIII · Notes
+:subtitle: Center of Gravity of a Hemisphere (5:3)
 :breadcrumb_title: Prop. XIII (Notes)
 :folio: 0094
 :folios: 0094, 0095
@@ -11,8 +12,6 @@
 
 Proposition XIII — Theorem XIII · Notes
 =======================================
-
-.. rubric:: Center of Gravity of a Hemisphere (5:3)
 
 **Archival & Symbolic Notes**:
 

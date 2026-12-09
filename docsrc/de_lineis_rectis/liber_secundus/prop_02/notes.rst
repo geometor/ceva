@@ -2,6 +2,7 @@
 :order: 3
 :canonical_id: liber_secundus_prop_02
 :title: Proposition II — Theorem II · Notes
+:subtitle: Quadrilateral Circumscribed About a Circle or Ellipse
 :breadcrumb_title: Prop. II (Notes)
 :folio: 0056
 :folios: 0056
@@ -11,8 +12,6 @@
 
 Proposition II — Theorem II · Notes
 ===================================
-
-.. rubric:: Quadrilateral Circumscribed About a Circle or Ellipse
 
 **Archival Notes**:
 

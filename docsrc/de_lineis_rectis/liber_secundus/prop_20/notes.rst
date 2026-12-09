@@ -2,6 +2,7 @@
 :order: 21
 :canonical_id: liber_secundus_prop_20
 :title: Proposition XX — Theorem XVII · Notes
+:subtitle: Parallel Segments Cut by a Transversal
 :breadcrumb_title: Prop. XX (Notes)
 :folio: 0075
 :folios: 0075
@@ -11,8 +12,6 @@
 
 Proposition XX — Theorem XVII · Notes
 =====================================
-
-.. rubric:: Parallel Segments Cut by a Transversal
 
 **Archival Notes**:
 

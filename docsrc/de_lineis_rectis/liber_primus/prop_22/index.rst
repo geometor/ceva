@@ -1,18 +1,19 @@
 :layout: book
 :order: 23
 :canonical_id: liber_primus_prop_22
-:title: Proposition XXII — Theorem XI
+:title: Proposition XXII
 :breadcrumb_title: Prop. XXII
 :folio: 0047
 :folios: 0047, 0048
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Bridges planar statics and solid geometry by proving spatial concurrency and coplanarity criteria for skew quadrilaterals whose sides are divided proportionally.
+:subtitle: Theorem XI
 
 .. _liber-primus-prop-22:
 .. _liber-primus-prop-22-en:
 
-Proposition XXII — Theorem XI
-=============================
+Proposition XXII
+================
 
 .. picture:: 0107.g25.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 25: Prop. XXII
@@ -23,12 +24,12 @@ Proposition XXII — Theorem XI
 .. picture:: 0107.g27.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 27: Prop. XXII Case III
 
-**Proposition XXII · Theorem XI**
+.. enunciation::
 
-*Let two lines* :g:`AB`, :g:`BC` *containing the angle* :g:`B` *cut two other lines* :g:`AD`, :g:`DC` *containing the angle* :g:`D` *— cut them, I say, at the points* :g:`A`, :g:`C` *— and let the lines* :g:`CB`, :g:`BA`, :g:`AD`, :g:`DC` *be so divided at the points* :g:`F`, :g:`G`, :g:`H`, :g:`E` 
-*that the ratio* :g:`DE` *to* :g:`EC` *is compounded of the ratios* :g:`BF` *to* :g:`FC`, :g:`AG` *to* :g:`GB`, *and* :g:`DH` *to* :g:`HA`. *I say that the joined lines* :g:`HF`, :g:`GE` *intersect each other, say at* :g:`I`, *and therefore exist in one plane:* 
-*for this to be established, it will be necessary to suspend from the points* :g:`A`, :g:`B`, :g:`C`, :g:`D` *the heavy bodies* :g:`L`, :g:`M`, :g:`N`, :g:`K`, 
-*so that* :g:`GI` *to* :g:`IE` *be as the two heavy bodies* :g:`KN` *to the two* :g:`LM`; *and* :g:`HI` *to* :g:`IF` *as the two* :g:`MN` *to the two* :g:`LK`, *which we shall perform thus.*
+   Let two lines :g:`AB`, :g:`BC` containing the angle :g:`B` cut two other lines :g:`AD`, :g:`DC` containing the angle :g:`D` — cut them, I say, at the points :g:`A`, :g:`C` — and let the lines :g:`CB`, :g:`BA`, :g:`AD`, :g:`DC` be so divided at the points :g:`F`, :g:`G`, :g:`H`, :g:`E` 
+   that the ratio :g:`DE` to :g:`EC` is compounded of the ratios :g:`BF` to :g:`FC`, :g:`AG` to :g:`GB`, and :g:`DH` to :g:`HA`. I say that the joined lines :g:`HF`, :g:`GE` intersect each other, say at :g:`I`, and therefore exist in one plane: 
+   for this to be established, it will be necessary to suspend from the points :g:`A`, :g:`B`, :g:`C`, :g:`D` the heavy bodies :g:`L`, :g:`M`, :g:`N`, :g:`K`, 
+   so that :g:`GI` to :g:`IE` be as the two heavy bodies :g:`KN` to the two :g:`LM`; and :g:`HI` to :g:`IF` as the two :g:`MN` to the two :g:`LK`, which we shall perform thus.
 
 (`Tab. 3, Figs. 25–27`) Let it be made as :g:`BF` to :g:`FC`, so heavy body :g:`N` to :g:`M`; 
 as :g:`AG` to :g:`GB`, so :g:`M` to :g:`L`; and as :g:`DH` to :g:`HA`, so :g:`L` to :g:`K`. Weight :g:`N` to :g:`K` is compounded of the ratios of the heavy bodies :g:`N` to :g:`M` to :g:`L` to :g:`K`, 

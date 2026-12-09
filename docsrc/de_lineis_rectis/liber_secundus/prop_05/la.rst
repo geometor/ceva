@@ -1,26 +1,26 @@
 :layout: book
 :order: 6
 :canonical_id: liber_secundus_prop_05
-:title: Propositio V · Theorema V
-:breadcrumb_title: Prop. V
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio V
+:breadcrumb_title: Prop. V
+:subtitle: Theorema V
 :folio: 0057
 :folios: 0057, 0058
 
 .. _liber-secundus-prop-05-la:
 
-Propositio V · Theorema V
-=========================
+Propositio V
+============
 
 .. rst-class:: latin-source
-
-PROP. V. THEOR. V.
-------------------
 
 .. picture:: 0111.g41.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. V Nested Ceva Triangles (Tab. V Fig. 41)
 
-*Si tria trianguli latera ita diuisa sint, vt ratio partium vnius fiat ex rationibus partium reliquorum laterum: inde iunctis diuisionum punctis, tribus rectis lineis, adeout ex ipsis constet triangulum inscriptum priori, cuius etiam latera eodem modo partiamur; demum verò ab angulis trianguli ad reperta puncta secundae diuisionis, tres alias lineas ducamus, istae si producantur in idem punctum conuenient.*
+.. enunciation::
+
+   Si tria trianguli latera ita diuisa sint, vt ratio partium vnius fiat ex rationibus partium reliquorum laterum: inde iunctis diuisionum punctis, tribus rectis lineis, adeout ex ipsis constet triangulum inscriptum priori, cuius etiam latera eodem modo partiamur; demum verò ab angulis trianguli ad reperta puncta secundae diuisionis, tres alias lineas ducamus, istae si producantur in idem punctum conuenient.
 
 Sit triangulum :g:`ADG`, cuius tria latera :g:`GA`, :g:`AD`, :g:`DG` [#f_0057_m2]_, ita diuisa sint in :g:`HCE`, vt :g:`GH` ad :g:`HA` componatur ex rationibus :g:`DC` ad :g:`CA`, :g:`GE` ad :g:`ED`. Iungantur lineae :g:`HC`, :g:`CE`, :g:`EH`, quae ita secentur in punctis :g:`NLK`, vt similiter :g:`EL` ad :g:`LC` componatur ex rationibus :g:`HN` ad :g:`NC`, & :g:`FK` [:g:`EK`] ad :g:`KH`. Iungamus demum lineas :g:`DL`, :g:`GK`, :g:`AN`. Dico, has productas, in eodem puncto se inuicem secare. Producantur ergo, & linea :g:`GK` occurrat lateri :g:`DA` in :g:`B`; ipsa verò :g:`DL` lateri :g:`AG` in :g:`I`, & recta demum :g:`AN` secet :g:`DG` in :g:`F`.
 

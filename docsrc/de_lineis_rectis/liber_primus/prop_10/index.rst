@@ -1,18 +1,19 @@
 :layout: book
 :order: 11
 :canonical_id: liber_primus_prop_10
-:title: Proposition X — Problem VIII and Lemma V
+:title: Proposition X
 :breadcrumb_title: Prop. X
 :folio: 0032
 :folios: 0032, 0033, 0034
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Resolves mixed-segment data in Element II, pairing static compounding with a second purely Euclidean proof by Caravaggio Jr. and Ceva's own parallel-line Lemma V.
+:subtitle: Problem VIII and Lemma V
 
 .. _liber-primus-prop-10:
 .. _liber-primus-prop-10-en:
 
-Proposition X — Problem VIII and Lemma V
-========================================
+Proposition X
+=============
 
 .. picture:: 0105.g13.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 13: Prop. X
@@ -20,9 +21,9 @@ Proposition X — Problem VIII and Lemma V
 .. picture:: 0105.g14.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 14: Prop. X Variant
 
-**Proposition X · Problem VIII** (`Tab. 1, Fig. 5`)
+.. enunciation::
 
-*The same figure of the Second Element being set out, and the ratios* :g:`DA` *to* :g:`AB`, *and* :g:`DE` *to* :g:`BC` *being given, it is required to make known the ratio* :g:`CK` *to* :g:`KE`.*
+   The same figure of the Second Element being set out, and the ratios :g:`DA` to :g:`AB`, and :g:`DE` to :g:`BC` being given, it is required to make known the ratio :g:`CK` to :g:`KE`.
 
 Let the ratio :g:`DA` to :g:`AB` be as 2 to 3, and :g:`DE` to :g:`BC` as 5 to 4; 
 because the proportion :g:`CK` to :g:`KE` is compounded of the ratios of weights :g:`E` to :g:`A` to :g:`C`, namely of the straight lines :g:`AD` to :g:`DE`, and :g:`CB` to :g:`BA`; from these ratios is also compounded the rectangle of :g:`AD` into :g:`CB` to the rectangle of :g:`DE` into :g:`BA`; 
@@ -40,8 +41,6 @@ therefore triangle :g:`AFC` to triangle :g:`AFE` has the ratio compounded of :g:
 so is :g:`CK` to :g:`KE`, which was to be shown.
 
 *I myself accomplished the same geometrically when Caravaggio's solution had not yet been imparted to me, having premised the following lemma.*
-
-**Lemma V** (`Tab. 2, Fig. 13`)
 
 *Let there be a triangle* :g:`ABD`, *in which lines* :g:`DGI`, :g:`BGH`, :g:`AGC` *intersect one another at* :g:`G`; *and from point* :g:`A` *let* :g:`FE` *be drawn parallel to* :g:`BD` *meeting the lines* :g:`CIF` *and* :g:`CHE` *at points* :g:`F` *and* :g:`E`; *I say that the straight line* :g:`FA` *is equal to* :g:`AE`.*
 

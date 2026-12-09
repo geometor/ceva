@@ -1,23 +1,22 @@
 :layout: book
 :order: 16
 :canonical_id: liber_primus_prop_15
-:title: Proposition XV — Theorem VI
+:title: Proposition XV
 :breadcrumb_title: Prop. XV
 :folio: 0039
 :folios: 0039
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Isolates the part-to-whole secant ratio along the exterior transversal of Element III by compounding Euclidean area and solid proportions.
+:subtitle: Theorem VI
 
 .. _liber-primus-prop-15:
 .. _liber-primus-prop-15-en:
 
-Proposition XV — Theorem VI
-===========================
+Proposition XV
+==============
 
 .. picture:: 0105.g17.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 17: Prop. XV
-
-**Proposition XV · Theorem VI** (p. 22, `Tab. 2, Fig. 17`)
 
 *With the figure of the Third Element set forth, let two lines* :g:`AG`, :g:`BF` *be drawn moreover; it is to be shown that* :g:`GD` *to* :g:`DF` *is as the pyramid whose base is triangle* :g:`AEG` *and altitude* :g:`BC` *to the pyramid whose base is triangle* :g:`FEB` *and altitude* :g:`AC`.
 

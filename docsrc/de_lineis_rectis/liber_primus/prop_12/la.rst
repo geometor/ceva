@@ -1,26 +1,26 @@
 :layout: book
 :order: 13
 :canonical_id: liber_primus_prop_12
-:title: Propositio XII · Problema IX
-:breadcrumb_title: Prop. XII
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XII
+:breadcrumb_title: Prop. XII
+:subtitle: Problema IX
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038
 
 .. _liber-primus-prop-12-la:
 
-Propositio XII · Problema IX
-============================
+Propositio XII
+==============
 
 .. rst-class:: latin-source
-
-PROP. XII. PROB. IX.
---------------------
 
 .. picture:: 0105.g15.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 15: Prop. XII
 
-*Exposita tertij elementi figura, ex quinque verò rationibus, de quibus in ipso elemento egimus, datis tribus quibuscunque oporteat reliquas duas manifestare.*
+.. enunciation::
+
+   Exposita tertij elementi figura, ex quinque verò rationibus, de quibus in ipso elemento egimus, datis tribus quibuscunque oporteat reliquas duas manifestare.
 
 Huius problematis sunt decem casus; nàm numerus quinque resoluitur in decem numeros binarios; ducto siquidem 5 in 4 fit 20, cuius medietas est 10.
 

@@ -2,6 +2,7 @@
 :order: 3
 :canonical_id: liber_secundus
 :title: Book II · Notes
+:subtitle: Scholarly & Symbolic Commentary
 :breadcrumb_title: Book II (Notes)
 :folio: 0052
 :folios: 0052
@@ -12,8 +13,6 @@
 
 Book II · Notes
 ===============
-
-.. rubric:: Scholarly & Symbolic Commentary
 
 **Archival Provenance**: Printed pp. 35–60 (folios ``0052``–``0077``), illustrated across `Tabulae IV–VIII` (`0109`–`0117`, Figs. 32–67) and `Tabula X` (`0121`, Fig. 85 for the Prop. XXI Scholium rangefinder).
 

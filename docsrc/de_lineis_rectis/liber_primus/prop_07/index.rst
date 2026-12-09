@@ -1,26 +1,25 @@
 :layout: book
 :order: 8
 :canonical_id: liber_primus_prop_07
-:title: Proposition VII — Theorem I and Lemma IV
+:title: Proposition VII
 :breadcrumb_title: Prop. VII
 :folio: 0027
 :folios: 0027, 0028, 0029
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Proposition VII converts Element I weight ratios into pyramid and area ratios via Commandino on Euclid VI.23, while Lemma IV proves permutation invariance for compound ratios citing Clavius.
+:subtitle: Theorem I and Lemma IV
 
 .. _liber-primus-prop-07:
 .. _liber-primus-prop-07-en:
 
-Proposition VII — Theorem I and Lemma IV
-========================================
+Proposition VII
+===============
 
 .. picture:: 0103.g11.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 11: Prop. VII
 
 .. picture:: 0103.g12.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 12: Prop. VII Chord DB
-
-**Proposition VII · Theorem I.**
 
 *Let straight line* :g:`DB` *cut triangle* :g:`EAC` *in any way so that triangle* :g:`DAB` *is formed, and let* :g:`BE`, :g:`DC` *be joined cutting one another at* :g:`F`; 
 *I say that* :g:`DF` *has to* :g:`FC` *the ratio which the pyramid whose base is triangle* :g:`ABD` *and altitude* :g:`EF` *has to the pyramid whose base is triangle* :g:`AEC` *and altitude* :g:`FB`.
@@ -37,8 +36,6 @@ whose base is triangle :g:`AEC` and altitude :g:`FB`, which was to be proved (:p
 
 *Hence it is clear that if* :g:`EF` *be equal to* :g:`FB`, *triangle* :g:`DAB` *is to triangle* :g:`AEC` *as straight line* :g:`DF` *is to* :g:`FC`. 
 For since straight lines :g:`EF`, :g:`FB` are equal altitudes of the aforesaid pyramids, they will therefore be to one another as their bases.
-
-**Lemma IV.**
 
 *If any proportion be compounded of several ratios in sequence, then by permuting the order of the antecedents, or of the consequents, or even of both,* 
 *so that just as many other ratios are formed, those ratios will compound the same former ratio.*

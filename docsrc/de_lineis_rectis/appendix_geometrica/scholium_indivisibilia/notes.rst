@@ -2,6 +2,7 @@
 :order: 17
 :canonical_id: appendix_geometrica_scholium_indivisibilia
 :title: Scholium and Errata · Notes
+:subtitle: Critique of Cavalieri's Indivisibles, Errata & Printer's Note on ✠
 :breadcrumb_title: Scholium and Errata (Notes)
 :folio: 0098
 :folios: 0098, 0099, 0100
@@ -11,8 +12,6 @@
 
 Scholium and Errata · Notes
 ===========================
-
-.. rubric:: Critique of Cavalieri's Indivisibles, Errata & Printer's Note on ✠
 
 **Archival & Methodological Milestone**:
 

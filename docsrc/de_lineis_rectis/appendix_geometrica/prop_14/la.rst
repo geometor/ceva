@@ -1,26 +1,26 @@
 :layout: book
 :order: 14
 :canonical_id: appendix_geometrica_prop_14
-:title: Propositio XIV · Theorema XIV
-:breadcrumb_title: Prop. XIV
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
+:title: Propositio XIV
+:breadcrumb_title: Prop. XIV
+:subtitle: Theorema XIV
 :folio: 0095
 :folios: 0095, 0096
 
 .. _appendix-geometrica-prop-14-la:
 
-Propositio XIV · Theorema XIV
-=============================
+Propositio XIV
+==============
 
 .. rst-class:: latin-source
-
-PROP. XIV. THEOR. XIV.
-----------------------
 
 .. picture:: 0121.g81.svg
    :alt: Calibrated interactive SVG of Parabolic Conoid 2:1 Center of Gravity (Tab. X Fig. 81)
 
-*Omnis portionis conoidis parabolici centrum grauitatis est punctum illud, in quo axis sic diuiditur, vt pars quae est ad verticem reliqua sit dupla.*
+.. enunciation::
+
+   Omnis portionis conoidis parabolici centrum grauitatis est punctum illud, in quo axis sic diuiditur, vt pars quae est ad verticem reliqua sit dupla.
 
 Sit portio conoidis parabolici :g:`ABC`, cuius axis :g:`BD` secetur in :g:`E`, ita vt :g:`BE` dupla sit :g:`ED`. Dico punctum :g:`E` esse centrum grauitatis eiusdem portionis.
 Intelligatur enim triangulum, cuius vertex :g:`B`, basis verò diameter :g:`AC`, quod triangulum vnà cum portione conoidis eodem plano :g:`FK` parallelo basi :g:`AC` abscindatur, sitque trianguli sectio linea :g:`IG`, portionis autem esto circulus, cuius diameter :g:`KF`. (in marg. *tab. 10. fig. 81.*)
