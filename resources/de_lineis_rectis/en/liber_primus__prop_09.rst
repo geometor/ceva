@@ -22,7 +22,7 @@ Proposition IX
    The figure of the Second Element being set out, and the weights understood as suspended in the same way, given any two of the six ratios :g:`ED` to :g:`DA`, :g:`AB` to :g:`BC`, :g:`CK` to :g:`KE`, :g:`KF` to :g:`FA`, 
    :g:`DF` to :g:`FC`, and :g:`EF` to :g:`FB`, it is required to investigate the remaining four.
 
-There are fifteen cases of this problem; for multiplying 6 by 5 makes the product 30, whose half is 15, namely the number of pairs derived from six.
+\ :margin:`Tab. 1, Fig. 5` There are fifteen cases of this problem; for multiplying 6 by 5 makes the product 30, whose half is 15, namely the number of pairs derived from six.
 
 **I.** First, let two ratios be given: :g:`ED` to :g:`DA` as 6 to 7, and :g:`AB` to :g:`BC` as 8 to 9; and let those we must exhibit be :g:`EF` to :g:`FB`, :g:`DF` to :g:`FC`, :g:`KF` to :g:`FA`, and :g:`EK` to :g:`KC`.
 

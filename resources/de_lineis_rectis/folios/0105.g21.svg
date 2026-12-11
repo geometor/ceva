@@ -1,48 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340" class="euclid-graphic" role="img" aria-label="Ceva 1678 Tabula II Fig. 21: Prop. XIX">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 300" width="310" height="300" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0105.g21" data-folio="0105" data-graphic="g21" role="img" aria-label="Ceva 1678 Tabula II Fig. 21: Prop. XIX">
   <defs>
-    <marker id="geom-tick-1" viewBox="-2 -6 4 12" refX="0" refY="0" markerWidth="4" markerHeight="12" orient="auto">
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
     </marker>
-    <marker id="geom-tick-2" viewBox="-4 -6 8 12" refX="0" refY="0" markerWidth="8" markerHeight="12" orient="auto">
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
       <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
     </marker>
-    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto">
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="-3.4" y1="-4.5" x2="-3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
       <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
       <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
     </marker>
   </defs>
-  <g id="elements">
-    <path d="M 75.00 48.00 L 190.00 48.00 L 305.00 48.00" data-ref="AC" class="geom-line" fill="none" stroke="var(--geom-primary, currentColor)" stroke-width="2.20" stroke-linecap="round"/>
-    <path d="M 75.00 295.00 L 190.00 295.00 L 305.00 295.00" data-ref="EF" class="geom-line" fill="none" stroke="var(--geom-primary, currentColor)" stroke-width="2.20" stroke-linecap="round"/>
-    <path d="M 75.00 48.00 L 190.00 171.50 L 305.00 295.00" data-ref="AF" class="geom-line" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="2.00" stroke-linecap="round"/>
-    <path d="M 305.00 48.00 L 190.00 171.50 L 75.00 295.00" data-ref="CE" class="geom-line" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="2.00" stroke-linecap="round"/>
-    <path d="M 190.00 48.00 L 190.00 171.50 L 190.00 295.00" data-ref="BG" class="geom-line" fill="none" stroke="var(--geom-secondary, #0284c7)" stroke-width="1.90" stroke-linecap="round"/>
-    <path d="M 190.00 48.00 L 132.50 171.50 L 75.00 295.00" data-ref="BE" class="geom-line" fill="none" stroke="var(--geom-primary, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
-    <path d="M 305.00 48.00 L 247.50 171.50 L 190.00 295.00" data-ref="CG" class="geom-line" fill="none" stroke="var(--geom-primary, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
+  <g data-layer="graphics" id="graphics">
   </g>
-  <g id="graphics">
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <circle cx="171.50" cy="142.30" r="7.50" data-ref="D" fill="none" stroke="var(--geom-accent, #d97706)" stroke-width="1.2" opacity="0.55"/>
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <circle cx="190.00" cy="171.50" r="8.50" data-ref="D" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="1.2" opacity="0.55"/>
+  <g data-layer="elements" id="elements">
+    <path d="M 62.86 33.82 L 172.24 33.82 L 281.62 33.82" data-ref="/ A C /" class="geom-line" fill="none" stroke="var(--geom-fg, currentColor)" stroke-width="2.20" stroke-linecap="round"/>
+    <path d="M 61.38 250.78 L 170.76 250.78 L 280.14 250.78" data-ref="/ E F /" class="geom-line" fill="none" stroke="var(--geom-fg, currentColor)" stroke-width="2.20" stroke-linecap="round"/>
+    <path d="M 62.86 33.82 L 171.50 142.30 L 280.14 250.78" data-ref="/ A F /" class="geom-line" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="2.00" stroke-linecap="round"/>
+    <path d="M 281.62 33.82 L 171.50 142.30 L 61.38 250.78" data-ref="/ C E /" class="geom-line" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="2.00" stroke-linecap="round"/>
+    <path d="M 172.24 33.82 L 171.50 142.30 L 170.76 250.78" data-ref="/ B G /" class="geom-line" fill="none" stroke="var(--geom-secondary, #0284c7)" stroke-width="1.90" stroke-linecap="round"/>
+    <path d="M 172.24 33.82 L 116.81 142.30 L 61.38 250.78" data-ref="/ B E /" class="geom-line" fill="none" stroke="var(--geom-fg, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
+    <path d="M 281.62 33.82 L 226.19 142.30 L 170.76 250.78" data-ref="/ C G /" class="geom-line" fill="none" stroke="var(--geom-fg, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
   </g>
-  <g id="points">
-    <circle cx="75.00" cy="48.00" r="3.50" data-ref="A" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-    <circle cx="190.00" cy="48.00" r="3.50" data-ref="B" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-    <circle cx="305.00" cy="48.00" r="3.50" data-ref="C" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-    <circle cx="75.00" cy="295.00" r="3.50" data-ref="E" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-    <circle cx="190.00" cy="295.00" r="3.50" data-ref="G" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-    <circle cx="305.00" cy="295.00" r="3.50" data-ref="F" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-    <circle cx="190.00" cy="171.50" r="4.00" data-ref="D" class="geom-point" fill="var(--geom-highlight, #d97706)" stroke="var(--geom-highlight, #d97706)" stroke-width="1.8"/>
+  <g data-layer="points" id="points">
+    <circle cx="62.86" cy="33.82" r="3.50" data-ref="A" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+    <circle cx="172.24" cy="33.82" r="3.50" data-ref="B" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+    <circle cx="281.62" cy="33.82" r="3.50" data-ref="C" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+    <circle cx="61.38" cy="250.78" r="3.50" data-ref="E" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+    <circle cx="170.76" cy="250.78" r="3.50" data-ref="G" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+    <circle cx="280.14" cy="250.78" r="3.50" data-ref="F" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+    <circle cx="171.50" cy="142.30" r="3.50" data-ref="D" class="geom-point" fill="var(--geom-accent, #d97706)" stroke="var(--geom-accent, #d97706)" stroke-width="1.6"/>
   </g>
-  <g id="labels">
-    <text x="75.00" y="34.00" data-ref="A" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">A</text>
-    <text x="190.00" y="34.00" data-ref="B" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">B</text>
-    <text x="305.00" y="34.00" data-ref="C" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">C</text>
-    <text x="75.00" y="315.00" data-ref="E" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">E</text>
-    <text x="190.00" y="315.00" data-ref="G" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">G</text>
-    <text x="305.00" y="315.00" data-ref="F" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">F</text>
-    <text x="206.00" y="171.50" data-ref="D" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-highlight, #d97706)">D</text>
+  <g data-layer="labels" id="labels">
+    <text x="62.86" y="21.53" data-ref="A" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="14" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">A</text>
+    <text x="172.24" y="21.53" data-ref="B" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="14" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">B</text>
+    <text x="281.62" y="21.53" data-ref="C" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="14" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">C</text>
+    <text x="61.38" y="268.34" data-ref="E" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="14" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">E</text>
+    <text x="170.76" y="268.34" data-ref="G" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="14" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">G</text>
+    <text x="280.14" y="268.34" data-ref="F" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="14" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">F</text>
+    <text x="186.72" y="142.30" data-ref="D" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="14" font-style="normal" font-weight="700" fill="var(--geom-accent, #d97706)">D</text>
   </g>
 </svg>

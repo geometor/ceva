@@ -25,7 +25,7 @@ Proposition XXVI
    I say that these intersect one another at the same point :g:`P`, and moreover, if :g:`GH` being joined be produced, it meets the opposite triangle at the aforesaid point :g:`P`. Now that this may be made manifest, let us suspend from the angles of the two triangles :g:`NLI`, :g:`AEC` in the reciprocal ratio of the lengths,
    the weights :g:`Q`, :g:`S`, :g:`R`, :g:`X`, :g:`V`, :g:`T`, which will so most beautifully correspond to one another that one to one, or two to one, or two to two, or three to three, are among themselves reciprocally as the lengths from which they hang.
 
-(`Tab. 3, Fig. 31`) Let it be made as :g:`ED` to :g:`DC`, so weight :g:`R` to :g:`S`; as :g:`AF` to :g:`FE`, so :g:`S` to :g:`Q`; as :g:`NH` to :g:`HC`, so :g:`R` to :g:`X`; as :g:`LH` to :g:`HE`, so :g:`S` to :g:`V`; and as :g:`IH` to :g:`HA`, so :g:`Q` to :g:`T`;
+\ :margin:`Tab. 3, Fig. 31` Let it be made as :g:`ED` to :g:`DC`, so weight :g:`R` to :g:`S`; as :g:`AF` to :g:`FE`, so :g:`S` to :g:`Q`; as :g:`NH` to :g:`HC`, so :g:`R` to :g:`X`; as :g:`LH` to :g:`HE`, so :g:`S` to :g:`V`; and as :g:`IH` to :g:`HA`, so :g:`Q` to :g:`T`;
 and let :g:`R` be at :g:`C`, :g:`S` at :g:`E`, :g:`Q` at :g:`A`, :g:`T` at :g:`I`, :g:`V` at :g:`L`, and :g:`X` at :g:`N`;
 since therefore :g:`ED` to :g:`DC` is as :g:`R` to :g:`S`, and :g:`AF` to :g:`FE` as :g:`S` to :g:`Q`, :g:`G` will be the center of heavy bodies :g:`Q`, :g:`S`, :g:`R`, and :g:`B` the center of :g:`Q`, :g:`R`.
 And because :g:`IH` to :g:`HA` is as :g:`Q` to :g:`T`, :g:`AB` to :g:`BC` as :g:`R` to :g:`Q` (since :g:`B` is the center of heavy bodies :g:`Q`, :g:`R`), and :g:`NH` to :g:`HC` as :g:`R` to :g:`X`,

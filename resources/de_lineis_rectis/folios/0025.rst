@@ -8,7 +8,7 @@
 :kind: body
 :status: ok
 
-Dentur [#f_0025_m1]_ igitur primò duae rationes EF ad FB, & CF ad FD, prior sit vt 2 ad 1, altera autem vt 3 ad 2; debemus modo manifestare reliquas duas rationes CB ad BA, & ED ad DA.
+Dentur\ :margin:`tab. 1. fig. 4.` igitur primò duae rationes EF ad FB, & CF ad FD, prior sit vt 2 ad 1, altera autem vt 3 ad 2; debemus modo manifestare reliquas duas rationes CB ad BA, & ED ad DA.
 
 Quoniam pondus :g:`B` (aggregatum videlicet ex :g:`A` :g:`C`) ad :g:`C` est (ex praemisso tertio lemmate) vt recta AC ad AB: componitur verò ratio ponderis :g:`B` ad :g:`C` ex rationibus ponderum :g:`B` ad :g:`F`, & :g:`F` ad :g:`C`: vt verò :g:`B` ad :g:`F`, ita EF ad EB, & vt :g:`F` ad :g:`C`, ita DC ad DF; erit ratio AC ad AB composita ex rationibus EF ad EB, & DC ad DF: quoniam verò EF ad FB est vt 2 ad 1, componendo autem, indè per conuersionem rationis, & conuertendo, EF ad EB est vt 2 ad 3, fuitque etiam CF ad FD, vt 3 ad 2, & componendo CD ad FD, vt 5 ad 2; erit recta AC ad AB composita ex rationibus 2 ad 3, & 5 ad 2, seu ex his, 2 ad 3, & 3 ad :math:`1\tfrac{1}{5}`; hoc est eadem AC ad AB, vt 2 ad :math:`1\tfrac{1}{5}`, seu vt 10 ad 6; quare diuidendo erit CB ad BA, vt 4 ad 6, seu vt 2 ad 3. Eadem ratione, quia pondus :g:`D` ad :g:`E`, componitur ex rationibus ponderum :g:`D` ad :g:`F`, & :g:`F` ad :g:`E`, rectarum vid. CF ad CD, atque EB ad BF; idem pondus :g:`D` ad :g:`E`, hoc est AE ad DA componetur ex rationibus 3 ad 5, & 3 ad 1: ex his verò rationibus componitur illa 3 ad :math:`1\tfrac{2}{3}`, hoc est 9 ad 5; ergo AE ad DA est vt 9 ad 5, sed diuidendo ED ad DA erit vt 4 ad 5, est ergo CB ad BA, vt 2 ad 3, & ED ad DA, vt 4 ad 5, quod erat faciendum.
 
@@ -19,5 +19,3 @@ Ratio rectae AC ad CB, ponderis videlicet :g:`B` ad :g:`A` componitur ex rationi
 Similiter, quia CD ad CF, hoc est pondus :g:`F` ad :g:`D` componitur ex rationibus ponderum :g:`F` ad :g:`E`, & :g:`E` ad :g:`D`, rectarum videlicet EB ad BF, & DA ad AE, ex rationibus nempè 9 ad 5, & 9 ad 16; haec autem ratio eadem est, ac illa, quam habet 9 ad :math:`8\tfrac{8}{9}`, seu vt 81 ad 80, erit diuidendo DF ad FC, vt 1 ad 80.
 
 III. quòd si datis duabus rationibus CF ad FD, vt 4 ad 5, & CB ad BA, vt 7 ad 9; dabimus etiam eo pacto, quo supra AD
-
-.. [#f_0025_m1] *Marginalis (1678, p. 8)*: tab. 1. fig. 4.

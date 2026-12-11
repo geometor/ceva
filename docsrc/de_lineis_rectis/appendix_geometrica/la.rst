@@ -17,9 +17,6 @@ Appendix Geometrica
 
 *Appendix Geometrica* editionis Mediolanensis anni MDCLXXVIII (pp. 61–83), vnà cum *Imprimatur*, Colophone Ludouici Montiae, & decem Tabulis aeneis.
 
-.. picture:: /_static/figures/fig08_appendix_ungula_indivisibles.svg
-   :alt: Ceva Appendix Geometrica Hippocrates Lune Cylindrical Ungula and Hemisphere Paraboloid Centroids
-
 * :ref:`Propositio I <appendix-geometrica-prop-01-la>`
 * :ref:`Propositio II <appendix-geometrica-prop-02-la>`
 * :ref:`Propositio III <appendix-geometrica-prop-03-la>`

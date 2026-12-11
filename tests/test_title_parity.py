@@ -199,7 +199,7 @@ def test_all_71_atomic_leaves_1678_title_parity_and_rubrics() -> None:
         assert topic and len(topic) >= 8
         assert excerpt and len(excerpt) >= 30
 
-        # Primary EN track (index.rst) — H1 + :subtitle: parity
+        # Primary EN track (index.rst) — H1, substantive :subtitle: (topic), 1678 rubric, and Ceva-voice :excerpt:
         head_en, sub_en = _split_ceva_title(title_en, lang="en")
         en_text = (unit_dir / "index.rst").read_text(encoding="utf-8")
         en_meta = _parse_frontmatter(en_text)
@@ -207,9 +207,14 @@ def test_all_71_atomic_leaves_1678_title_parity_and_rubrics() -> None:
         assert len(en_h1s) == 1, f"{unit_id}/index.rst: expected 1 H1, got {en_h1s}"
         assert en_h1s[0][0] == head_en
         assert en_meta.get("title") == head_en
-        assert en_meta.get("subtitle", "") == sub_en
+        assert en_meta.get("subtitle", "") == topic
+        if sub_en:
+            assert f".. rubric:: {sub_en}" in en_text, (
+                f"Missing 1678 classification rubric in {unit_id}/index.rst"
+            )
         assert en_meta.get("breadcrumb_title") == bc_en
         assert en_meta.get("excerpt") == excerpt
+        assert "/_static/figures/" not in en_text
         for pat in _FORBIDDEN_EN_TITLE_PATTERNS:
             assert not pat.search(title_en), f"Invented subtitle in {unit_id}/index.rst: {title_en!r}"
             assert not pat.search(bc_en), f"Invented gloss in {unit_id}/index.rst bc: {bc_en!r}"

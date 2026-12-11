@@ -1,0 +1,98 @@
+topic: CEVA_STATIC_CONSTRUCTIO
+title: Ceva 1678 — De Lineis Rectis Statica Constructio
+folio: Milan 1678 (Liber Primus & Secundus · First English Codex)
+enunciation: Hang weights at the vertices of a triangle or tetrahedron: the side fulcrums determine lines that concur at the common center of gravity, unifying Ceva, Menelaus, and inscribed conics in one law of equilibrium.
+
+=== intro ===
+[bell:proposition]
+[style:brisk]
+
+[screen: INTRO | svg: ../../resources/de_lineis_rectis/folios/0103.g5.svg | weight: auto]
+active: < A E C >, A, E, C, G, I, H
+head: De Lineis Rectis (Milan, 1678) | Weights Determine Lines
+row: Triangle | < A E C > = (13, 14, 15) | Area = 84:gold
+row: Vertex Weights | G at A | I at E | H at C:teal
+row: Lever Principle | G * / A D / = I * / E D /:orchid
+say: [sfx:reveal] In 1678, Giovanni Ceva asked a startling question: why search purely through Euclid's similar triangles for intersecting lines, when Archimedes' balance forces them to meet at once? Hang three weights—G, I, and H—at the corners of triangle A E C, and geometry turns into equilibrium.
+
+=== elementum_i_menelaus ===
+[bell:construction]
+
+[screen: CONSTRUCT | svg: ../../resources/de_lineis_rectis/folios/0103.g4.svg]
+active: < A E C >, / E B /, / C D /, B, D, F
+head: Elementum I — Menelaus's Transversal | Balanced Lever at F
+row: Fulcrums | D on / A E / | B on / A C / | F on / E C /:gold
+row: Product | (/ A D / / / D E /) * (/ E F / / / F C /) * (/ C B / / / B A /) = 1:teal
+just: CONSTRUCT | Lib. I, Elem. I | Transversal Equilibrium (Menelaus)
+say: [sfx:line] Suspend a balance along the sides of triangle A E C. Two weights balancing on side A E at D, and on A C at B, shift the whole system's fulcrum onto the base E C at F—yielding the classic six-segment proportion of Menelaus in three lines of statics.
+
+=== elementum_ii_ceva ===
+[bell:theorem]
+
+[screen: PROVE | svg: ../../resources/de_lineis_rectis/folios/0103.g5.svg | punchline: true]
+active: / E B /, / C D /, / A K /, F, G, I, H
+coincide: F
+head: Elementum II — Ceva's Theorem | Concurrent Cevians at Center F
+row: Fulcrums | D balances G,I | B balances G,H | K balances I,H:gold
+row: Equilibrium | F = (G*A + I*E + H*C) / (G + I + H):green
+row: Ceva Ratio | (/ A D / / / D E /) * (/ E K / / / K C /) * (/ C B / / / B A /) = 1:gold
+just: THEOREM | Lib. I, Elem. II | Three Cevians Meet at Center of Gravity F
+say: [sfx:match] Now hang weights G, I, and H simultaneously at vertices A, E, and C. Each pair of corners settles at a side fulcrum—D, K, and B. Connecting each fulcrum to the opposite vertex draws three lines through the triangle's unique center of gravity F. Because F can be computed three ways, all three lines must concur!
+
+=== signed_and_crossed ===
+[bell:construction]
+
+[screen: CONSTRUCT | svg: ../../resources/de_lineis_rectis/folios/0103.g6.svg]
+active: / E A /, / E B /, / E C /, / F D /, B, D, G, L, K, H, I
+head: Elementum III — Signed Weights | Exterior Concurrency (F - A)
+row: Negative Weight | A bears (F - A) | Subtractive Lever:orchid
+row: Directed Ratio | Exterior fulcrum lies on side produced:teal
+just: CONSTRUCT | Lib. I, Elem. III | Signed Equilibrium & Exterior Cevians
+say: [sfx:line] What if the weights do not all pull downward together? In Elementum Three, Ceva anticipates signed barycentric coordinates: reversing one weight moves the center of gravity outside the triangle, while the directed product law holds without exception.
+
+[screen: CONSTRUCT | svg: ../../resources/de_lineis_rectis/folios/0103.g7.svg]
+active: < A C D >, < E F D >, / A F /, / E C /, / B G /, D, B, G
+head: Elementum IV — Crossed Dual Triangles | Harmonic & Ratio Transfer
+row: Dual Triangles | < A C D > and < E F D > hinged at D:gold
+row: Ratio Chain | Statics transfers compound proportions across the crossing:blue
+just: CONSTRUCT | Lib. I, Elem. IV | Crossed Balance Theorem
+say: [sfx:line] Hinged at common vertex D, two opposite triangles balance across their crossing like a double beam, preparing every compound ratio law in Book One.
+
+=== space_tetrahedron ===
+[bell:theorem]
+
+[screen: PROVE | svg: ../../resources/de_lineis_rectis/folios/0107.g28.svg | punchline: true]
+active: / A E /, / E C /, / A C /, / A G /, / E G /, / C G /, / G F /, O
+coincide: O
+head: Liber I, Prop. XXIII — The Tetrahedron | Mira Quadam Concordia
+row: Spatial Cevians | 4 vertex-to-face-centroid lines meet at O:gold
+row: Bimedians | 3 skew-edge fulcrum joins also meet at O:green
+row: Total Concordance | All 7 spatial lines concur at one equilibrium point:orchid
+just: THEOREM | Lib. I, Prop. XXIII | 7-Line Tetrahedron Concurrency
+say: [sfx:reveal] Lift the balance into three dimensions. Hang four arbitrary weights at the four corners of a tetrahedron. Connect each vertex to the opposite face's center of gravity, and connect the fulcrums of opposite skew edges. By a wonderful harmony—mira quadam concordia—all seven lines pass through one single point O.
+
+=== book_ii_conics ===
+[bell:theorem]
+
+[screen: PROVE | svg: ../../resources/de_lineis_rectis/folios/0109.g38.svg | punchline: true]
+active: ( B F I ), / G B /, / A D /, / C F /, F, D, B, E
+coincide: E
+head: Liber II, Prop. I — Converse & Conics | Inscribed Ellipse Tangency
+row: Inscribed Conic | Ellipse ( B F I ) tangent at F, I, B:blue
+row: Gergonne Point | Cevians / G B /, / A D /, / C F / concur at E = X(7):gold
+row: Converse | Ratio product = 1 forces concurrency:green
+just: PROVE | Lib. II, Prop. I | Converse of Ceva & Inscribed Conics
+say: [sfx:circle] In Book Two, Ceva turns the static engine back into pure geometry. By the Converse of Ceva's Theorem, the three segments joining vertices to the points where any inscribed ellipse or circle touches the sides must concur—producing the Gergonne point X7 and unifying classical conics with static centers.
+
+=== review ===
+[review: auto | pace: 0.85]
+
+=== outro ===
+[bell:qed]
+
+[screen: OUTRO | svg: ../../resources/de_lineis_rectis/folios/0103.g5.svg]
+active: < A E C >, F
+head: GEOMETOR Ceva (1678 → Exact SymPy Codex) | Q.E.D.
+row: First English Edition | Static Barycentrics & Exact Model Proofs:gold
+just: Q.E.D. | GEOMETOR Press | Exact Rational Statics & Projective Geometry
+say: [sfx:qed] Three hundred and forty-eight years after Milan, Ceva's static method stands verified over exact rational numbers—bridging Archimedes' lever and modern projective geometry.

@@ -44,11 +44,14 @@ __all__ = [
     "RATIONAL_TETRAHEDRON",
     "SkewQuadrilateralResult",
     "TetrahedronStaticResult",
+    "construct_parabola_three_tangent_triad",
     "construct_pentagon_ceva",
     "prove_circumscribed_polygon_lemma",
     "solve_tetrahedron_static_equilibrium",
     "verify_appendix_invariants",
+    "verify_double_lune_quadrature",
     "verify_odd_polygon_ceva",
+    "verify_parabola_three_tangent_triad",
     "verify_skew_quadrilateral_ceva",
 ]
 
@@ -577,4 +580,189 @@ def verify_appendix_invariants() -> dict[str, sp.Expr]:
         "ungula_to_prism_ratio": ungula_to_prism_ratio,
         "hemisphere_vertex_to_base_ratio": hemi_axis_ratio,
         "paraboloid_vertex_to_base_ratio": parab_axis_ratio,
+    }
+
+
+def verify_parabola_three_tangent_triad() -> dict[str, sp.Expr]:
+    r"""Verify Ceva's parabolic triad (*Liber Secundus, Props. X, XI & XII*) universally.
+
+    Over arbitrary strictly ordered symbolic tangency parameters :math:`t_1 < t_2 < t_3` on
+    the parabola :math:`y = x^2` with contact points :math:`A=(t_1, t_1^2)`, :math:`E=(t_2, t_2^2)`,
+    and :math:`C=(t_3, t_3^2)`, defines the circumscribed tangent triangle
+    :math:`G = \left(\frac{t_1+t_3}{2}, t_1 t_3\right)`,
+    :math:`F = \left(\frac{t_1+t_2}{2}, t_1 t_2\right)`,
+    :math:`D = \left(\frac{t_2+t_3}{2}, t_2 t_3\right)`, secant intersection
+    :math:`B = GE \cap AC`, and Brianchon concurrence :math:`H = AD \cap FC`. Verifies:
+
+    1. **Prop. X (Squared Segment Ratio)**: :math:`\frac{\overline{AB}}{\overline{BC}} - \left(\frac{\overline{FE}}{\overline{ED}}\right)^2 = 0`.
+    2. **Prop. XI (Brianchon Concurrency)**: :math:`H \in GEB` identically (zero signed areas).
+    3. **Prop. XII (Cubic Triangle Area Law)**: :math:`\frac{[\triangle FHA]}{[\triangle DHC]} - \left(\frac{\overline{FE}}{\overline{ED}}\right)^3 = 0`.
+
+    Returns:
+        Dictionary of simplified symbolic residuals (every value identically ``0``).
+    """
+    t1, t2, t3 = sp.symbols("t_1 t_2 t_3", real=True)
+    a_pt = spg.Point2D(t1, t1**2, evaluate=False)
+    e_pt = spg.Point2D(t2, t2**2, evaluate=False)
+    c_pt = spg.Point2D(t3, t3**2, evaluate=False)
+
+    g_pt = spg.Point2D((t1 + t3) / 2, t1 * t3, evaluate=False)
+    f_pt = spg.Point2D((t1 + t2) / 2, t1 * t2, evaluate=False)
+    d_pt = spg.Point2D((t2 + t3) / 2, t2 * t3, evaluate=False)
+
+    # Line GE: points G, E; intersection B = GE ∩ AC
+    # Parametric check: along GE, lambda = (t2 - t1)/(t3 - t1), or solve 2x2 line intersection directly
+    line_ge = spg.Line(g_pt, e_pt)
+    line_ac = spg.Line(a_pt, c_pt)
+    b_pt = line_ge.intersection(line_ac)[0]
+
+    # Brianchon lines AD and FC intersecting at H
+    line_ad = spg.Line(a_pt, d_pt)
+    line_fc = spg.Line(f_pt, c_pt)
+    h_pt = line_ad.intersection(line_fc)[0]
+
+    # Prop. X: AB / BC == (FE / ED)^2 (collinear ratios along x-projection since non-vertical)
+    r_ab_bc = sp.simplify((b_pt.x - a_pt.x) / (c_pt.x - b_pt.x))
+    r_fe_ed = sp.simplify((e_pt.x - f_pt.x) / (d_pt.x - e_pt.x))
+    prop_x_residual = sp.simplify(r_ab_bc - r_fe_ed**2)
+
+    # Prop. XI: H lies on GEB (collinear with G, E and with G, B)
+    prop_xi_ge_h = sp.simplify(signed_area2(g_pt, e_pt, h_pt))
+    prop_xi_gb_h = sp.simplify(signed_area2(g_pt, b_pt, h_pt))
+
+    # Prop. XII: [FHA] / [CHD] == (FE / ED)^3 (matching positive orientations around H)
+    area_fha = signed_area2(f_pt, h_pt, a_pt) / 2
+    area_chd = signed_area2(c_pt, h_pt, d_pt) / 2
+    prop_xii_residual = sp.simplify(area_fha / area_chd - r_fe_ed**3)
+
+    return {
+        "prop_x_squared_ratio_residual": prop_x_residual,
+        "prop_xi_collinear_GEH": prop_xi_ge_h,
+        "prop_xi_collinear_GBH": prop_xi_gb_h,
+        "prop_xii_cubic_area_residual": prop_xii_residual,
+    }
+
+
+@proposition(
+    "Ceva.LibII.PropXI",
+    kind="theorem",
+    title="Parabolic Tangent-Triad Concurrency & Cubic Area Law (Liber II, Props. X–XII)",
+)
+def construct_parabola_three_tangent_triad(
+    t1: int | sp.Rational = 0,
+    t2: int | sp.Rational = 1,
+    t3: int | sp.Rational = 3,
+) -> Model:
+    r"""Construct Ceva's *Liber II, Props. X–XII* parabolic tangent triad in :class:`~geometor.model.Model`.
+
+    Evaluates three rational tangents to :math:`y = x^2` at distinct parameters
+    ``t1 < t2 < t3`` (default ``0, 1, 3``), constructs the tangent triangle ``G, F, D`` and
+    contact points ``A, E, C``, intersects ``B = GE ∩ AC`` and ``H = AD ∩ FC``, and
+    deductively demonstrates:
+
+    1. **Prop. X**: :math:`\overline{AB} : \overline{BC} = (\overline{FE} : \overline{ED})^2`.
+    2. **Prop. XI**: Brianchon concurrency ``H ∈ GE`` (`G, E, H, B` collinear).
+    3. **Prop. XII**: Cubic area theorem :math:`[\triangle FHA] : [\triangle DHC] = (\overline{FE} : \overline{ED})^3`.
+
+    Args:
+        t1: First rational parameter on :math:`y = x^2`.
+        t2: Second rational parameter on :math:`y = x^2`.
+        t3: Third rational parameter on :math:`y = x^2`.
+
+    Returns:
+        Verified :class:`~geometor.model.Model` with ``auto_intersect=False`` and zero floats.
+    """
+    p1, p2, p3 = (clean_expr(sp.sympify(t)) for t in (t1, t2, t3))
+    for p_val in (p1, p2, p3):
+        if p_val.has(sp.Float):
+            raise ValueError(f"Float parameter forbidden in parabolic triad: {p_val!r}")
+    if len({p1, p2, p3}) != 3:
+        raise ValueError("Parameters t1, t2, t3 must be distinct.")
+
+    model = Model("ceva_parabola_triad", auto_intersect=False)
+    a_pt = model.set_point(p1, p1**2, classes=["given"], ID="A")
+    e_pt = model.set_point(p2, p2**2, classes=["given"], ID="E")
+    c_pt = model.set_point(p3, p3**2, classes=["given"], ID="C")
+
+    g_pt = model.set_point((p1 + p3) / 2, p1 * p3, classes=["tangent_vertex"], ID="G")
+    f_pt = model.set_point((p1 + p2) / 2, p1 * p2, classes=["tangent_vertex"], ID="F")
+    d_pt = model.set_point((p2 + p3) / 2, p2 * p3, classes=["tangent_vertex"], ID="D")
+
+    tan_afg = model.construct_line(a_pt, g_pt, classes=["tangent"], ID="AG")
+    tan_fed = model.construct_line(f_pt, d_pt, classes=["tangent"], ID="FD")
+    tan_gdc = model.construct_line(g_pt, c_pt, classes=["tangent"], ID="GC")
+    sec_ac = model.construct_line(a_pt, c_pt, classes=["secant"], guide=True, ID="AC")
+
+    cev_ge = model.construct_line(g_pt, e_pt, classes=["cevian"], ID="GE")
+    cev_ad = model.construct_line(a_pt, d_pt, classes=["cevian"], ID="AD")
+    cev_fc = model.construct_line(f_pt, c_pt, classes=["cevian"], ID="FC")
+
+    b_pt = model.intersect(cev_ge, sec_ac, ID="B", classes=["secant_foot"], by="Ceva Lib.II.Prop.X")
+    h_pt = model.intersect(cev_ad, cev_fc, ID="H", classes=["center"], by="Ceva Lib.II.Prop.XI")
+
+    model.assert_incident(f_pt, tan_afg)
+    model.assert_incident(e_pt, tan_fed)
+    model.assert_incident(d_pt, tan_gdc)
+    model.assert_incident(h_pt, cev_ge, by="Ceva Lib.II.Prop.XI (Brianchon)")
+    model.assert_collinear(g_pt, b_pt, e_pt, h_pt, by="Ceva Lib.II.Prop.XI")
+
+    r_ab_bc = directed_ratio_collinear(a_pt, b_pt, c_pt)
+    r_fe_ed = directed_ratio_collinear(f_pt, e_pt, d_pt)
+    if not zero_test(r_ab_bc - r_fe_ed**2):
+        raise AssertionError(f"Prop. X squared ratio mismatch: {r_ab_bc} vs {r_fe_ed**2}")
+
+    area_fha = signed_area2(f_pt, h_pt, a_pt) / 2
+    area_chd = signed_area2(c_pt, h_pt, d_pt) / 2
+    if not zero_test(area_fha / area_chd - r_fe_ed**3):
+        raise AssertionError(f"Prop. XII cubic area mismatch: {area_fha/area_chd} vs {r_fe_ed**3}")
+
+    model.conclude(h_pt, b_pt, cev_ge, cev_ad, cev_fc, kind="qed", by="Ceva Lib.II.Props.X-XII")
+    return model
+
+
+def verify_double_lune_quadrature(
+    leg_a: SymScalar | None = None,
+    leg_b: SymScalar | None = None,
+) -> dict[str, sp.Expr]:
+    r"""Verify Ceva's generalized Double Lune of Hippocrates (*Appendix Geometrica, Prop. V*).
+
+    For any right triangle with perpendicular legs :math:`a, b > 0` and hypotenuse
+    :math:`c = \sqrt{a^2 + b^2}` (`Euclid I.47`), constructs outward semicircles upon
+    :math:`a` and :math:`b` and subtracts the circular segments cut off by the circumscribing
+    semicircle upon hypotenuse :math:`c`. Proves that every :math:`\pi` term cancels identically:
+
+    .. math::
+
+       \operatorname{Area}(\text{Lune}_a) + \operatorname{Area}(\text{Lune}_b)
+       = \frac{1}{2} a b = [\triangle ABC].
+
+    Args:
+        leg_a: Optional exact positive rational leg ``a`` (defaults to symbolic positive ``a``).
+        leg_b: Optional exact positive rational leg ``b`` (defaults to symbolic positive ``b``).
+
+    Returns:
+        Dictionary containing ``area_sum_lunes``, ``area_triangle``, and zero ``quadrature_residual``.
+    """
+    if leg_a is None or leg_b is None:
+        a_s, b_s = sp.symbols("a b", positive=True)
+    else:
+        a_s = clean_expr(sp.sympify(leg_a))
+        b_s = clean_expr(sp.sympify(leg_b))
+        if a_s.has(sp.Float) or b_s.has(sp.Float):
+            raise ValueError("Floating-point triangle legs forbidden in verify_double_lune_quadrature.")
+
+    c_sq = sp.simplify(a_s**2 + b_s**2)
+    area_tri = sp.simplify(sp.Rational(1, 2) * a_s * b_s)
+    semi_a = sp.Rational(1, 8) * sp.pi * a_s**2
+    semi_b = sp.Rational(1, 8) * sp.pi * b_s**2
+    semi_c = sp.Rational(1, 8) * sp.pi * c_sq
+    # Sum of segments between legs and hypotenuse semicircle = semi_c - area_tri
+    segments_sum = sp.simplify(semi_c - area_tri)
+    area_sum_lunes = sp.simplify((semi_a + semi_b) - segments_sum)
+    residual = sp.simplify(area_sum_lunes - area_tri)
+
+    return {
+        "area_sum_lunes": area_sum_lunes,
+        "area_triangle": area_tri,
+        "quadrature_residual": residual,
     }

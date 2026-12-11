@@ -26,7 +26,7 @@ Proposition XXIV
    from the angles of the same pyramid five weights ✠, V, X, Z, ℞, of which any two to the remaining three, or two to two, or two to one, 
    or one to one, or one to four, will be reciprocally among themselves as the lengths of those balance-beams from which they hang.
 
-(`Tab. 3, Fig. 29`) Let it be made as :g:`DG` to :g:`GE`, so weight ℞ to ✠; as :g:`CK` to :g:`KE`, so ℞ to :g:`Z`; 
+\ :margin:`Tab. 3, Fig. 29` Let it be made as :g:`DG` to :g:`GE`, so weight ℞ to ✠; as :g:`CK` to :g:`KE`, so ℞ to :g:`Z`; 
 and as :g:`AF` to :g:`FE`, so ℞ to :g:`V`. Now since in each of the four figures of the Second Element which on the surface of the pyramid, the base excepted, we have constructed, we have adapted three weights according to the laws of the Second Element, :g:`BR` will be to :g:`RA` as weight :g:`V` to ✠; :g:`CP` to :g:`PB` as ✠ to :g:`Z`; and :g:`DM` to :g:`MC` as :g:`Z` to :g:`X`.
 Wherefore since :g:`DI` to :g:`IA`, that is, weight :g:`V` to :g:`X`, is compounded of the ratios of weights :g:`V` to ✠, ✠ to :g:`Z`, and :g:`Z` to :g:`X`, namely of straight lines :g:`BR` to :g:`RA`, :g:`CP` to :g:`PB`, and :g:`DM` to :g:`MC`,
 :g:`ARBPCMDIAS` will be a figure of the Fifth Element, whose heavy bodies are :g:`V`, ✠, :g:`Z`, :g:`X`; thus since their center is at :g:`S`, and heavy body ℞ is at :g:`E`, on line :g:`ES` will be the center of gravity of all the heavy bodies :g:`V`, ✠, :g:`Z`, :g:`X`, ℞.

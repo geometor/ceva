@@ -23,8 +23,13 @@ Proposition V
    If in any semicircle any right-angled triangle be inscribed, and two semicircles be described whose diameters are the sides about the right angle of the inscribed triangle, so that their circumferences fall outside the circle,
    the space lying between the convex and concave circumferences will be equal to the inscribed triangle.
 
-Let there be semicircle :g:`ABC`, and let the inscribed right-angled triangle be :g:`ABC`; let semicircles :g:`BCD`, :g:`ABE` be described; I say that triangle :g:`ABC` is equal to the two lunes :g:`E`, :g:`D` taken together.
-For semicircle :g:`ABC` described upon hypotenuse :g:`AC` is equal to the two other semicircles; therefore, the common space being taken away, the remaining triangle :g:`ABC` will be equal to the composite of the two remaining lunes :g:`E`, :g:`D`, Q.E.D.
+\ :margin:`Tab. 8, Fig. 72` Let there be semicircle :g:`ABC`, and let the inscribed right-angled triangle be :g:`ABC`; let semicircles :g:`BCD`, :g:`ABE` be described; I say that triangle :g:`ABC` is equal to the two lunes :g:`E`, :g:`D` taken together.
+For semicircle :g:`ABC` described upon hypotenuse :g:`AC` is equal to the two other semicircles; therefore, the common space being taken away, :eq:`the remaining triangle ABC equals the two lunes E, D <0117.g72:luneE = luneD>`, Q.E.D.
+
+.. assertion:: Appendix Prop. V · Generalized Double Lune of Hippocrates
+   :equal: 0117.g72:luneE = luneD
+
+   By :ref:`Euclid I.47 <euclid:i.47>` (:just:`I.47`) and :ref:`XII.2 <euclid:xii.2>`, the hypotenuse semicircle equals the sum of the two leg semicircles, making the two lunes together equal right triangle :g:`ABC`.
 
 .. toctree::
    :hidden:

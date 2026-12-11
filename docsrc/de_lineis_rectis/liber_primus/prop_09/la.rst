@@ -19,7 +19,7 @@ Propositio IX
 
    Exposita secundi elementi figura, intellectisque ponderibus eodem modo suspensis; datis duabus quibuscunque rationibus ex sex :g:`ED` ad :g:`DA`; :g:`AB` ad :g:`BC`; :g:`CK` ad :g:`KE`; :g:`KF` ad :g:`FA`; :g:`DF` ad :g:`FC`; & :g:`EF` ad :g:`FB` oporteat quatuor reliquas indagare.
 
-Huius [#f_0030_m2]_ propositi sunt quindecim casus; nàm ducto 6 in 5 fit productum 30, cuius semissis est 15, numerus videlicet binariorum ex sex deriuantium.
+Huius\ :margin:`tab. 1. fig. 5.` propositi sunt quindecim casus; nàm ducto 6 in 5 fit productum 30, cuius semissis est 15, numerus videlicet binariorum ex sex deriuantium.
 
 Sint igitur primum datae duae rationes :g:`ED` ad :g:`DA`, vt 6 ad 7; & :g:`AB` ad :g:`BC`, vt 8 ad 9; quas verò debemus manifestare sint :g:`EF` ad :g:`FB`; :g:`DF` ad :g:`FC`; :g:`KF` ad :g:`FA`; :g:`EK` ad :g:`KC`.
 
@@ -46,7 +46,3 @@ X. Sint datae duae rationes :g:`ED` ad :g:`DA`, vt 39 ad 105; :g:`BF` ad :g:`FE`
 dabuntur item residuae rationes :g:`AF` ad :g:`FK`, vt 135 ad 39, & :g:`EK` ad :g:`KC`, vt 30 ad 105.
 
 Reliqui verò quinque casus similes omninò sunt huic supradicto decimo, licet diuersa videatur positio, atque adeo eodem modo soluuntur, quod erat &c.
-
-----
-
-.. [#f_0030_m2] *Marginalis (1678, p. 13)*: tab. 1. fig. 5.

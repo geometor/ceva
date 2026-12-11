@@ -6,16 +6,18 @@
 :folio: 0081
 :folios: 0081, 0082
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Identifies exact 3:4 and 1:4 squared-segment ratios isolating twelfth-semicircle (15-degree) arcs to prepare the classical quadratures of Hippocrates' lunes.
+:excerpt: We isolate exact 3:4 and 1:4 squared-segment ratios cutting off twelfth-semicircle arcs to prepare our demonstrations of circular lunes.
 :card_image: de_lineis_rectis/appendix_geometrica/prop_02/0117.g69.svg
 :media_style: vector
-:subtitle: Theorem III
+:subtitle: Twelfth-Semicircle Arcs from Squared Side Ratios
 
 .. _appendix-geometrica-prop-03:
 .. _appendix-geometrica-prop-03-en:
 
 Proposition III
 ===============
+
+.. rubric:: Theorem III
 
 .. enunciation::
 

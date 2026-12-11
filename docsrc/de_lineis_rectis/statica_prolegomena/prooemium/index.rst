@@ -2,11 +2,12 @@
 :order: 3
 :canonical_id: statica_prolegomena_prooemium
 :title: Preface
+:subtitle: Ceva's Preface Introducing Static Construction
 :breadcrumb_title: Preface
 :folio: 0015
 :folios: 0015, 0016, 0017
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Ceva's preface narrating how youthful attempts at circle quadrature led him to substitute Archimedean weights for straight lines, acknowledging Cavalieri, Rossetti, Caravaggio Sr., and Borelli.
+:excerpt: When my youthful searches after circle quadrature faltered, I turned to Archimedes's weights; substituting heavy bodies for straight lines opened the entire science of static construction.
 
 .. _statica-prolegomena-prooemium:
 .. _statica-prolegomena-prooemium-en:

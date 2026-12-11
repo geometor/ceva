@@ -6,7 +6,7 @@
 :breadcrumb_title: On Straight Lines
 :title: On Straight Lines Mutually Intersecting
 :book_title: On Straight Lines Mutually Intersecting
-:book_subtitle: De lineis rectis se invicem secantibus statica constructio — Giovanni Ceva (Milan, 1678)
+:book_subtitle: De lineis rectis se invicem secantibus statica constructio
 :author: Giovanni Ceva
 :year: 1678
 :tracks: English: index | Latin: title-la

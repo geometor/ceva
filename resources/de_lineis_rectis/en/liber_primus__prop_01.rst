@@ -18,19 +18,26 @@ Proposition I
 .. picture:: 0103.g4.svg
    :alt: Calibrated interactive SVG of Ceva Book I Prop. I Elementum I (Tab. I Fig. 4)
 
-*Let two straight lines* :g:`EA <AE>`, :g:`CA <AC>` *meet at* :g:`A`, *and let two others,* :g:`CD`, :g:`EB`, *meet them at the points* :g:`D` *and* :g:`B`, *intersecting each other at* :g:`F`.
-*Let it be proposed to us from the points* :g:`E`, :g:`C`, :g:`A` *to suspend heavy bodies in such a ratio that weight* :g:`G` *has to* :g:`H` *the same ratio as* :math:`CB` *to* :math:`BA`; *and the same weight* :g:`G` *to* :g:`I`, *that which* :math:`ED` *has to* :math:`DA`;
-*and weight* :g:`I` *to the two* :g:`H`, :g:`G` *that which* :math:`BF` *has to* :math:`FE`; *and let the heavy body* :g:`H` *to the two heavy bodies* :g:`I`, :g:`G` *be as* :math:`DF` *to* :math:`FC`.
+.. enunciation::
 
-(`Tab. 1, Fig. 4`; *Postulate*) Let a weight :g:`H` be found to which any proposed weight :g:`G` has that ratio which the straight line :math:`CB` has to :math:`BA`; and let the same weight :g:`G` have to another :g:`I` that ratio which the straight line :math:`ED` has to :math:`DA`;
-I say that the straight line :math:`BF` is to :math:`FE` as weight :g:`I` to the two heavy bodies :g:`G`, :g:`H`; and the straight line :math:`DF` to :math:`FC` itself as weight :g:`H` to the two weights :g:`I`, :g:`G`.
+   Let two straight lines :g:`EA <AE>`, :g:`CA <AC>` meet at :g:`A`, and let two others, :g:`CD`, :g:`EB`, meet them at the points :g:`D` and :g:`B`, intersecting each other at :g:`F`.
+   Let it be proposed to us from the points :g:`E`, :g:`C`, :g:`A` to suspend heavy bodies in such a ratio that weight :g:`G` has to :g:`H` the same ratio as :g:`CB` to :g:`BA`; and the same weight :g:`G` to :g:`I`, that which :g:`ED` has to :g:`DA`;
+   and weight :g:`I` to the two :g:`H`, :g:`G` that which :g:`BF` has to :g:`FE`; and let the heavy body :g:`H` to the two heavy bodies :g:`I`, :g:`G` be as :g:`DF` to :g:`FC`.
 
-(*Axiom I*) Since :g:`DC <CD>` is a certain balance-beam, at whose extremity :g:`D` is the center of gravity—and therefore the whole weight of the heavy bodies :g:`G`, :g:`I`, as if they were one weight suspended from :g:`D`—while at the other extremity :g:`C` is the other weight :g:`H`,
+\ :margin:`Tab. 1, Fig. 4; Postulate` Let a weight :g:`H` be found to which any proposed weight :g:`G` has that ratio which the straight line :g:`CB` has to :g:`BA`; and let the same weight :g:`G` have to another :g:`I` that ratio which the straight line :g:`ED` has to :g:`DA`;
+I say that the straight line :g:`BF` is to :g:`FE` as weight :g:`I` to the two heavy bodies :g:`G`, :g:`H`; and the straight line :g:`DF` to :g:`FC` itself as weight :g:`H` to the two weights :g:`I`, :g:`G`.
+
+\ :margin:`Axiom I` Since :g:`DC <CD>` is a certain balance-beam, at whose extremity :g:`D` is the center of gravity—and therefore the whole weight of the heavy bodies :g:`G`, :g:`I`, as if they were one weight suspended from :g:`D`—while at the other extremity :g:`C` is the other weight :g:`H`,
 the center of gravity of the aforesaid weights :g:`G`, :g:`I`, and :g:`H` will lie on the same balance-beam :g:`DC <CD>`. Similarly, because :g:`EB` is another balance-beam, at whose extremity :g:`B` is the center of gravity—and therefore the whole weight of the heavy bodies :g:`G`, :g:`H`—
 while at the other extremity :g:`E` is the other weight :g:`I`, the center of gravity of the aforesaid weights :g:`G`, :g:`H`, and :g:`I` existing in that former position will lie on the same balance-beam :g:`EB`.
 
-(*from the first lemma*) Since therefore the weights :g:`G`, :g:`I`, :g:`H` considered in the same situation have a unique center of gravity, and this has been shown to lie both on the balance-beam :g:`DC <CD>` and on the balance-beam :g:`EB`, it will necessarily exist at the intersection :g:`F`.
-Therefore (*from the second lemma*) as weight :g:`I` to the two :g:`G`, :g:`H` together, so :math:`BF` to :math:`FE`; similarly as weight :g:`H` to the other two :g:`G`, :g:`I` together, so will :math:`DF` be to :math:`FC`, which was to be done.
+\ :margin:`from the first lemma` Since therefore the weights :g:`G`, :g:`I`, :g:`H` considered in the same situation have a unique center of gravity, and this has been shown to lie both on the balance-beam :g:`DC <CD>` and on the balance-beam :g:`EB`, it will necessarily exist at the intersection :g:`F`.
+Therefore\ :margin:`from the second lemma` as weight :g:`I` to the two :g:`G`, :g:`H` together, so :g:`BF` to :g:`FE`; similarly as weight :g:`H` to the other two :g:`G`, :g:`I` together, so will :g:`DF` be to :g:`FC`, which was to be done.
+
+.. assertion:: Elementum I · Menelaus Three-Weight Balance
+   :equal: 0103.g4:/ E B / = / C D /
+
+   Balance-beams :g:`DC <CD>` and :g:`EB` uniquely constrain the common center of gravity of weights :g:`G`, :g:`I`, :g:`H` to intersection :g:`F`.
 
 **Corollary.** *It is deduced that point* :g:`F` *is the center of gravity of all the heavy bodies* :g:`I`, :g:`G`, :g:`H` *in that position.*
 

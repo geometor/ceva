@@ -22,10 +22,12 @@ PROP. XIII. THEOR. XIII.
 .. picture:: 0121.g80.png
    :alt: 1678 copperplate Tabula X Fig. 80: Hemisphere center of gravity dividing axis in ratio 5:3
 
-*Hemisphaerij centrum grauitatis est punctum illud, in quo axis sic diuiditur, vt pars, quae est ad verticem sit ad reliquam, vt 5 ad 3.*
+.. enunciation::
+
+   Hemisphaerij centrum grauitatis est punctum illud, in quo axis sic diuiditur, vt pars, quae est ad verticem sit ad reliquam, vt 5 ad 3.
 
 Sit hemisphaerium :g:`ABC`, & axis eius :g:`FB` sectus sit in :g:`O`, ita vt :g:`BO` ad :g:`OF` habeat eam rationem, quam 5 ad 3.
-Dico punctum :g:`O` esse centrum grauitatis dicti hemisphaerij. Intelligatur in eadem basi :g:`AC`, & circa eundem axem :g:`BF` cylindrus :g:`AD`, item & conus :g:`EFD`, cuius basis :g:`ED`; secentur verò haec solida eodem plano :g:`HIKMNG` parallelo basi :g:`AC`, vel :g:`ED`. (in marg. *tab. 10. fig. 80.*)
+Dico punctum :g:`O` esse centrum grauitatis dicti hemisphaerij. Intelligatur in eadem basi :g:`AC`, & circa eundem axem :g:`BF` cylindrus :g:`AD`, item & conus :g:`EFD`, cuius basis :g:`ED`; secentur verò haec solida eodem plano :g:`HIKMNG` parallelo basi :g:`AC`, vel :g:`ED`.\ :margin:`tab. 10. fig. 80.`
 Iam patet axem :g:`BF` transire per centrum circulorum omnium :g:`AC`, :g:`HG`, :g:`ED`, cylindri :g:`AD`; pariterque eundem axem transire per centra omnium circulorum coni :g:`DFE`, & hemisphaerij :g:`CBA`; & quia circulus :g:`ED` sibi ipsi aequalis est ac concentricus;
 itidem circulus :g:`HG` aequalis est duobus sibi concentricis circulis :g:`NI`, :g:`MK` (nam rectangulum :g:`HNG`, hoc est quadratum :g:`GC`, siue :g:`FQ`, vel :g:`QM`, vnà cum quadrato :g:`QN` aequale est quadrato :g:`QG`) & demùm circulus :g:`AC` aequatur sibi ipsi;
 erit in axe :g:`BF` tanquam libra, in puncto :g:`B` idem pondus, siue ibi suspensus sit circulus :g:`ED` cylindri :g:`DA`, siue in eodem puncto grauitet coni :g:`DFE` circulus :g:`DE`;

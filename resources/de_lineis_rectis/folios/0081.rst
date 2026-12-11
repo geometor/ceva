@@ -16,6 +16,8 @@ Quoniam recta :g:`BA` dupla est potestate ipsius :g:`DA` erit quadrans :g:`BCGA`
 
 **PROP. III. THEOR. III.**
 
-*Ijsdem positis si in primo casu DA ad AE fuerit potentia in subsesquitertia, & in secundo subquadrupla proportione, erit arcus CH duodecima pars semiperipheriae ipsius circuli.*
+.. enunciation::
+
+   Ijsdem positis si in primo casu DA ad AE fuerit potentia in subsesquitertia, & in secundo subquadrupla proportione, erit arcus CH duodecima pars semiperipheriae ipsius circuli.
 
 Quia primùm in primo casu ponitur quadratum ex :g:`DA` ad quadratum :g:`EA`, vt 3 ad 4; erit arcus :g:`HKA` ad semiperipheriam circuli eiusdem arcus, vt 3 ad 4, hoc est vt 9 ad 12. Rursus quia :g:`DA` quadratum subsesquitertium est ipsius :g:`EA`; & triangulum :g:`DEA` in semicirculo existit (quod angulus ad :g:`B` rectus sit) erit :g:`DA` latus inscripti trianguli aequilateri, & propterea angulus :g:`DEA` sexta pars erit quatuor rectorum; ipsius verò duplum, tertia pars erit quatuor rectorum; sed duorum rectorum :math:`\frac{2}{3}`

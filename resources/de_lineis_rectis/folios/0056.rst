@@ -11,9 +11,11 @@
 PROP. II. THEOR. II.
 --------------------
 
-*Si circulo, vel ellipsi circumscriptum fuerit quoddam quadrilaterum, & iungantur opposita puncta contactuum, ita vt iungentes lineae se inuicem intra circulum, vel ellipsim secent, erit huiusmodi figura, ablata coni sectione, illa eadem, quam in quinto elemento considerauimus.*
+.. enunciation::
 
-Nam accepta figura lemmatis primi si concipiantur ductae duae lineae :g:`BF`, :g:`D✠` [#f_0056_m1]_, manifestum est propositum, quia ibi ostendimus :g:`CD` ad :g:`DE` componi ex rationibus :g:`GF` ad :g:`FE`, :g:`A✠` ad :g:`✠G`, & :g:`CB` ad :g:`BA`.
+   Si circulo, vel ellipsi circumscriptum fuerit quoddam quadrilaterum, & iungantur opposita puncta contactuum, ita vt iungentes lineae se inuicem intra circulum, vel ellipsim secent, erit huiusmodi figura, ablata coni sectione, illa eadem, quam in quinto elemento considerauimus.
+
+Nam accepta figura lemmatis primi si concipiantur ductae duae lineae :g:`BF`, :g:`D✠`\ :margin:`tab. 4. fig. 32. 33. 34.`, manifestum est propositum, quia ibi ostendimus :g:`CD` ad :g:`DE` componi ex rationibus :g:`GF` ad :g:`FE`, :g:`A✠` ad :g:`✠G`, & :g:`CB` ad :g:`BA`.
 
 .. unit-break:: de_lineis_rectis/liber_secundus/prop_03
 
@@ -26,9 +28,8 @@ PROP. III. THEOR. III.
 .. picture:: 0111.g39.png
    :alt: 1678 copperplate Tabula V Fig. 39: Triangle with proportionally divided sides and bisected base
 
-*Si in triangulo duo latera angulum comprehendentia similiter secentur, basi verò bifariam secta, ab angulis ad opposita sectionum puncta lineae ducantur, istae se inuicem in eodem puncto secabunt; ita vt figura ex ijsdem lineis composita sit illa secundi elementi.*
+.. enunciation::
 
-Sit triangulum :g:`ACE`, vtque :g:`AB` ab [ad] :g:`BC`, ita ponatur :g:`ED` ad :g:`DC` [#f_0056_m2]_; basis verò :g:`AE` sit in :g:`G` bifariam secta, & iunctis :g:`AD`, :g:`EB` secantibus se se in :g:`F`, connectamus lineam :g:`CF`: Dico, hanc productam transire per punctum :g:`G`; quod si verum non sit, incidat si fieri potest in :g:`H`; & quia, propter elementum secundum, :g:`EH` ad :g:`HA`, graue nimirum :g:`A` ad :g:`E` componitur ex rationibus grauium :g:`A` ad :g:`C` ad :g:`E`, rectarum videlicet :g:`CB` ad :g:`BA`, & :g:`ED` ad :g:`DC`; imò rectarum :g:`CB` ad :g:`BA` ad :g:`BC`; erit :g:`EH` ad :g:`HA`, vt :g:`BC` ad :g:`BC`; & ideo :g:`EH` aequalis erit ipsi :g:`HA`: Sed etiam :g:`EG` est aequalis :g:`GA`; ergo vt :g:`EH` ad :g:`HA`, ita :g:`EG` ad :g:`GA`; & componendo, vt :g:`EA` ad :g:`AH`, ita eadem :g:`EA` ad :g:`AG`, quare :g:`AG` erit aequalis ipsi :g:`AH`, totum videlicet parti, quod est absurdum; non igitur in :g:`H`, sed in :g:`G` cadet linea :g:`CF`, quod &c.
+   Si in triangulo duo latera angulum comprehendentia similiter secentur, basi verò bifariam secta, ab angulis ad opposita sectionum puncta lineae ducantur, istae se inuicem in eodem puncto secabunt; ita vt figura ex ijsdem lineis composita sit illa secundi elementi.
 
-.. [#f_0056_m1] *Marginalis (1678, p. 39)*: tab. 4. fig. 32. 33. 34.
-.. [#f_0056_m2] *Marginalis (1678, p. 39)*: tab. 5. fig. 39.
+Sit triangulum :g:`ACE`, vtque :g:`AB` ab [ad] :g:`BC`, ita ponatur :g:`ED` ad :g:`DC`\ :margin:`tab. 5. fig. 39.`; basis verò :g:`AE` sit in :g:`G` bifariam secta, & iunctis :g:`AD`, :g:`EB` secantibus se se in :g:`F`, connectamus lineam :g:`CF`: Dico, hanc productam transire per punctum :g:`G`; quod si verum non sit, incidat si fieri potest in :g:`H`; & quia, propter elementum secundum, :g:`EH` ad :g:`HA`, graue nimirum :g:`A` ad :g:`E` componitur ex rationibus grauium :g:`A` ad :g:`C` ad :g:`E`, rectarum videlicet :g:`CB` ad :g:`BA`, & :g:`ED` ad :g:`DC`; imò rectarum :g:`CB` ad :g:`BA` ad :g:`BC`; erit :g:`EH` ad :g:`HA`, vt :g:`BC` ad :g:`BC`; & ideo :g:`EH` aequalis erit ipsi :g:`HA`: Sed etiam :g:`EG` est aequalis :g:`GA`; ergo vt :g:`EH` ad :g:`HA`, ita :g:`EG` ad :g:`GA`; & componendo, vt :g:`EA` ad :g:`AH`, ita eadem :g:`EA` ad :g:`AG`, quare :g:`AG` erit aequalis ipsi :g:`AH`, totum videlicet parti, quod est absurdum; non igitur in :g:`H`, sed in :g:`G` cadet linea :g:`CF`, quod &c.

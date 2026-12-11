@@ -36,14 +36,14 @@ Point2F = tuple[float, float]
 Point3F = tuple[float, float, float]
 
 DEFS_BLOCK = """  <defs>
-    <marker id="geom-tick-1" viewBox="-2 -6 4 12" refX="0" refY="0" markerWidth="4" markerHeight="12" orient="auto">
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
     </marker>
-    <marker id="geom-tick-2" viewBox="-4 -6 8 12" refX="0" refY="0" markerWidth="8" markerHeight="12" orient="auto">
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
       <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
     </marker>
-    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto">
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="-3.4" y1="-4.5" x2="-3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
       <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
       <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
@@ -339,12 +339,13 @@ class EuclidSVGBuilder:
             anchor: SVG ``text-anchor`` alignment.
         """
         lx, ly = pt[0] + dx, pt[1] + dy
-        style_italic = "font-style: italic; " if italic else ""
         esc_txt = html.escape(text)
         self.labels.append(
             f'    <text class="geom-label" x="{lx:.2f}" y="{ly:.2f}" '
             f'text-anchor="{anchor}" dominant-baseline="central" '
-            f'style="{style_italic}font-size: {size}px;" '
+            f'font-family="\'Fira Sans Condensed\', \'Fira Sans\', sans-serif" '
+            f'font-style="normal" font-weight="700" '
+            f'style="font-style: normal; font-weight: 700; font-size: {size}px;" '
             f'data-ref="{html.escape(ref, quote=True)}">{esc_txt}</text>'
         )
 
@@ -360,7 +361,9 @@ class EuclidSVGBuilder:
         esc_txt = html.escape(text)
         self.labels.append(
             f'    <text class="geom-label" x="{x:.2f}" y="{y:.2f}" '
-            f'text-anchor="middle" style="font-size: {size}px; opacity: 0.86;">{esc_txt}</text>'
+            f'text-anchor="middle" font-family="\'Fira Sans Condensed\', \'Fira Sans\', sans-serif" '
+            f'font-style="normal" font-weight="600" '
+            f'style="font-style: normal; font-size: {size}px; opacity: 0.86;">{esc_txt}</text>'
         )
 
     def render(self) -> str:
@@ -370,22 +373,23 @@ class EuclidSVGBuilder:
             Formatted XML string ending with a trailing newline.
         """
         parts = [
-            f'<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" '
-            f'viewBox="0 0 {self.width} {self.height}" role="img" aria-label="{self.aria_label}">',
+            f'<svg xmlns="http://www.w3.org/2000/svg" class="geometor-svg euclid-graphic" '
+            f'data-coord-space="math" viewBox="0 0 {self.width} {self.height}" '
+            f'width="{self.width}" height="{self.height}" role="img" aria-label="{self.aria_label}">',
             DEFS_BLOCK,
-            '  <g id="elements">',
-            *self.elements,
-            "  </g>",
-            '  <g id="graphics">',
+            '  <g data-layer="graphics" id="graphics">',
             *self.graphics,
             "  </g>",
-            '  <g id="highlights">',
+            '  <g data-layer="highlights" id="highlights" style="pointer-events: none;">',
             *self.highlights,
             "  </g>",
-            '  <g id="points">',
+            '  <g data-layer="elements" id="elements">',
+            *self.elements,
+            "  </g>",
+            '  <g data-layer="points" id="points">',
             *self.points,
             "  </g>",
-            '  <g id="labels">',
+            '  <g data-layer="labels" id="labels">',
             *self.labels,
             "  </g>",
             "</svg>",

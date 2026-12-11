@@ -6,14 +6,16 @@
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Solves all ten combinatorial inverse ratio problems for Element III using Ceva's signed negative-weight calculus across interior and exterior segment divisions.
-:subtitle: Problem IX
+:excerpt: Using subtractive counterweights across interior and exterior divisions, we exhaustively solve all ten combinatorial ratio cases of our Third Element.
+:subtitle: Ten Combinatorial Cases of Element III
 
 .. _liber-primus-prop-12:
 .. _liber-primus-prop-12-en:
 
 Proposition XII
 ===============
+
+.. rubric:: Problem IX
 
 .. picture:: 0105.g15.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 15: Prop. XII
@@ -22,7 +24,7 @@ Proposition XII
 
    Having set forth the figure of the Third Element, out of the five ratios of which we treated in that very element, any three being given, let it be required to make manifest the remaining two.
 
-Of this problem there are ten cases; for the number five is resolved into ten binary pairs; since multiplying 5 by 4 makes 20, half of which is 10.
+\ :margin:`Tab. 2, Fig. 15` Of this problem there are ten cases; for the number five is resolved into ten binary pairs; since multiplying 5 by 4 makes 20, half of which is 10.
 
 Let first be given the three ratios :g:`AF` to :g:`FE` as 3 to 4, :g:`BG` to :g:`GE` of equality, 
 and :g:`CD` to :g:`DE` as 5 to 4; we must investigate the remaining two, that is, :g:`FG` to :g:`GD` and :g:`AB` to :g:`BC`; and because in this case only :g:`AC` must not be parallel to :g:`FD`, let us draw from point :g:`A` the parallel :g:`AHI`.
@@ -46,7 +48,7 @@ that is, of the ratios 16 to 11 to 4 to 6; thus :g:`EB` to :g:`EG` is as 16 to 6
 
 III. But if the three given ratios be :g:`AF` to :g:`FE` as 7 to 4, :g:`AB` to :g:`BC` as 2 to 4, and :g:`FG` to :g:`GD` as 5 to 11, in the very same way we shall show :g:`CD` to :g:`DE` as 3 to 2, and :g:`BG` to :g:`GE` as 5 to 3.
 
-IV. Let there be given three ratios :g:`BG` to :g:`GE` as 8 to 15; :g:`CD` to :g:`DE` as 5 to 7; and :g:`FG` to :g:`GD` as 12 to 11; we must lay open the remaining two, that is, :g:`AF` to :g:`FE` and :g:`AB` to :g:`BC` (`Tab. 1, Fig. 6`).
+IV. Let there be given three ratios :g:`BG` to :g:`GE` as 8 to 15; :g:`CD` to :g:`DE` as 5 to 7; and :g:`FG` to :g:`GD` as 12 to 11; we must lay open the remaining two, that is, :g:`AF` to :g:`FE` and :g:`AB` to :g:`BC`\ :margin:`Tab. 1, Fig. 6`.
 
 Straight line :g:`AC` to :g:`AB`, namely weight :g:`B` to :g:`C`, is compounded of the ratios of weights :g:`B` to :g:`G`, :g:`G` to :g:`F`, and :g:`F` to :g:`C`, namely of straight lines :g:`EG` to :g:`EB`, :g:`FD` to :g:`FG`, and :g:`CE` to :g:`ED`; 
 that is, of the ratios 15 to 23 to 12 to 7; therefore :g:`AC` to :g:`AB` is as 15 to 7, and by dividing, :g:`CB` to :g:`BA` is as 8 to 7. 

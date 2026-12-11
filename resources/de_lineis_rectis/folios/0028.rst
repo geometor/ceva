@@ -9,7 +9,7 @@
 :kind: body
 :status: ok
 
-factum ex rectangulo :g:`AB` in :g:`EF`, altitudine :g:`DA`, ad parallelepipedum ex :g:`AC` in :g:`FB` rectangulo, & altitudine :g:`AE`, seu vt parallelepipedum contentum rectangulo :g:`DAB`, altitudine :g:`EF`, ad parallelepipedum contentum rectangulo :g:`CAE`, & altitudine :g:`FB`: componitur autem ratio horum duorum parallelepipedorum ex ratione, quam habet rectangulum :g:`DAB` basis vnius, ad rectangulum :g:`CAE` basim alterius, & altitudo :g:`EF` ad altitudinem :g:`FB`; rectangulum verò :g:`DAB` ad rectangulum :g:`CAE` componitur ex rationibus rectarum :g:`AB` ad :g:`AC`, & :g:`DA` ad :g:`AE`, ex quibus componitur etiam triangulum :g:`DAB` ad triangulum :g:`AEC`, cum angulus :g:`A` ad verticem communis sit; ergo :g:`DF` ad :g:`FC` componitur ex rationibus trianguli :g:`DAB` ad triangulum :g:`EAC`, & rectae :g:`EF` ad :g:`FB`; hoc est :g:`DF` ad :g:`FC` est in ea ratione in qua est pyramis, cuius basis triangulum :g:`DAB`, & altitudo :g:`EF`, ad pyramidem, cuius basis triangulum :g:`AEC`, & altitudo :g:`FB`, quod &c. [#f_0028_m1]_
+factum ex rectangulo :g:`AB` in :g:`EF`, altitudine :g:`DA`, ad parallelepipedum ex :g:`AC` in :g:`FB` rectangulo, & altitudine :g:`AE`, seu vt parallelepipedum contentum rectangulo :g:`DAB`, altitudine :g:`EF`, ad parallelepipedum contentum rectangulo :g:`CAE`, & altitudine :g:`FB`: componitur autem ratio horum duorum parallelepipedorum ex ratione, quam habet rectangulum :g:`DAB` basis vnius, ad rectangulum :g:`CAE` basim alterius, & altitudo :g:`EF` ad altitudinem :g:`FB`; rectangulum verò :g:`DAB` ad rectangulum :g:`CAE` componitur ex rationibus rectarum :g:`AB` ad :g:`AC`, & :g:`DA` ad :g:`AE`, ex quibus componitur etiam triangulum :g:`DAB` ad triangulum :g:`AEC`, cum angulus :g:`A` ad verticem communis sit; ergo :g:`DF` ad :g:`FC` componitur ex rationibus trianguli :g:`DAB` ad triangulum :g:`EAC`, & rectae :g:`EF` ad :g:`FB`; hoc est :g:`DF` ad :g:`FC` est in ea ratione in qua est pyramis, cuius basis triangulum :g:`DAB`, & altitudo :g:`EF`, ad pyramidem, cuius basis triangulum :g:`AEC`, & altitudo :g:`FB`, quod &c.\ :margin:`Ex Federico Command. in 23. 6.`
 
 **COROLLARIVM.**
 
@@ -17,7 +17,9 @@ factum ex rectangulo :g:`AB` in :g:`EF`, altitudine :g:`DA`, ad parallelepipedum
 
 **LEMMA IV.**
 
-*Si aliqua proportio fuerit composita ex pluribus deinceps rationibus, inde perturbato antecedentium, vel consequentium ordine, siue etiam vtroque, vt fiant totidem aliae rationes, component istae eandem priorem rationem.*
+.. enunciation::
+
+   Si aliqua proportio fuerit composita ex pluribus deinceps rationibus, inde perturbato antecedentium, vel consequentium ordine, siue etiam vtroque, vt fiant totidem aliae rationes, component istae eandem priorem rationem.
 
 .. code-block:: text
 
@@ -28,5 +30,3 @@ factum ex rectangulo :g:`AB` in :g:`EF`, altitudine :g:`DA`, ad parallelepipedum
    N D H L F I B   ::   R
 
 Sint quotlibet rationes, puta septem expositae :g:`A` ad :g:`B`, :g:`C` ad :g:`D`, :g:`E` ad :g:`F`, :g:`G` ad :g:`H`, ``†`` ad :g:`I`, :g:`K` ad :g:`L`, & :g:`M` ad :g:`N`: ratio verò ex ipsis composita sit :g:`O` ad :g:`P`. Perturbato iam ordine antecedentium
-
-.. [#f_0028_m1] *Marginalis (1678, p. 11)*: Ex Federico Command. in :ref:`23. 6. <euclid:vi.23>`

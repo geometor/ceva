@@ -30,10 +30,15 @@ and finally circle :g:`AC` equals itself; there will be on axis :g:`BF`, as on a
 and by the same reasoning there will be at point :g:`Q` the same gravity, whether circle :g:`HG` of cylinder :g:`EC` be suspended from that point, or the magnitude composed of the two circles :g:`KM`, :g:`NI` of the cone and the hemisphere.
 Finally, because circle :g:`AC` of the cylinder weighs equally at :g:`F` as circle :g:`AC` itself of the hemisphere, it is clearly evident that all circles :g:`ED`, :g:`HG`, :g:`AC`, etc. of cylinder :g:`EC` obtain the same center of gravity
 as the composite of all circles :g:`ED`, :g:`KM`, etc. of the cone and all :g:`IN`, :g:`AC`, etc. of the hemisphere; that is, it is evident that cylinder :g:`EC` is concentric with the composite magnitude made of cone :g:`DFE` and hemisphere :g:`CBA` remaining in that described position. Therefore, at point :g:`L`, the midpoint of axis :g:`BF`, will be the center of gravity of the said composite magnitude;
-and once :g:`BP` is taken as half of :g:`BL`, namely the fourth part of :g:`BF` (margin: *Luca Valerio, De centro gravitatis* I.39), it is evident that point :g:`P` is the center of gravity of cone :g:`DFE`.
+and once :g:`BP` is taken as half of :g:`BL`, namely the fourth part of :g:`BF`\ :margin:`*Luca Valerio, De centro gravitatis* I.39`, it is evident that point :g:`P` is the center of gravity of cone :g:`DFE`.
 
 Since however :g:`BO` is to :g:`OF` as 5 to 3, :g:`BF` will be to :g:`FO` as 8 to 3, and to :g:`LO` as 8 to 1; wherefore :g:`BL` to :g:`LO` will be as 4 to 1, and :g:`PL` to :g:`LO` as 2 to 1;
 and cone :g:`DFE` is to hemisphere :g:`CBA` as 1 to 2; therefore, since inversely as cone :g:`DFE` is to hemisphere :g:`CBA`, so is length :g:`OL` to :g:`LP`, it is clear that point :g:`O` is the center of gravity of hemisphere :g:`CBA`, which was to be demonstrated.
+
+.. assertion:: Appendix Prop. XIII · Center of Gravity of a Hemisphere (5 : 3)
+   :equal: 0121.g80:O = / B F /
+
+   Balancing concentric circular slices along diameter :g:`BF` places hemisphere center of gravity :g:`O` at ``BO : OF = 5 : 3``.
 
 *By altogether the same reasoning which we used above, the center of gravity of a hyperbolic conoid is found, namely with attention to the eleventh proposition of this appendix, or even the twelfth.*
 

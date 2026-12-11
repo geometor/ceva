@@ -9,7 +9,12 @@
 :kind: body
 :status: ok
 
-libra :g:`EB` ostensum fuerit, in sectione :g:`F` necessariò existet. Ergo [#f_0020_m1]_ vt pondus :g:`I` ad duo simul :g:`G` :g:`H`, ita BF ad FE; Similiter vt pondus :g:`H` ad alia duo simul :g:`G` :g:`I`, ita erit DF ad FC, quod erat faciendum.
+libra :g:`EB` ostensum fuerit, in sectione :g:`F` necessariò existet. Ergo\ :margin:`ex 2. lem.` vt pondus :g:`I` ad duo simul :g:`G` :g:`H`, ita BF ad FE; Similiter vt pondus :g:`H` ad alia duo simul :g:`G` :g:`I`, ita erit DF ad FC, quod erat faciendum.
+
+.. assertion:: Elementum I
+   :equal: 0103.g4:/ E B / = / C D /
+
+   Centrum grauitatis omnium grauium :g:`G`, :g:`I`, :g:`H` in sectione :g:`F` librarum :g:`CD`, :g:`EB` necessariò existit.
 
 **COROLLARIVM.**
 
@@ -31,14 +36,12 @@ libra :g:`EB` ostensum fuerit, in sectione :g:`F` necessariò existet. Ergo [#f_
 
 **PROP. II. PROB. II. ELEM. II.**
 
-*Sit triangulum* :g:`EAC <AEC>`, *& ab angulis ipsius ducantur ad idem punctum* :g:`F` *intra triangulum lineae EF, AF, CF, quae ex* :g:`F` *productae occurrant lateribus in punctis deinceps* :g:`B` :g:`K` :g:`D`; *Institutum est, ex praedictis angulis* :g:`E` :g:`A` :g:`C` *suspendere grauia* :g:`I` :g:`G` :g:`H`, *itaut pondus* :g:`G` *ad* :g:`I` *sit vt ED ad DA; idem* :g:`G` *ad* :g:`H`, *vt CB ad BA;* :g:`H` *ad* :g:`I`, *vt EK ad KC;* *pondus* :g:`I` *ad duo* :g:`G` :g:`H`, *vt BF ad FE; pondus verò* :g:`H` *ad duo* :g:`I` :g:`G`, *vt DF ad FC, & demum, vt vnicum* :g:`G` *ad duo* :g:`I` :g:`H`, *ita KF ad FA.*
+.. enunciation::
 
-Fiat [#f_0020_m2]_ vt CB ad BA, ita pondus :g:`G` ad :g:`H`, & vt ED ad DA, ita idem pondus :g:`G` ad :g:`I`.
+   Sit triangulum :g:`EAC <AEC>`, & ab angulis ipsius ducantur ad idem punctum :g:`F` intra triangulum lineae EF, AF, CF, quae ex :g:`F` productae occurrant lateribus in punctis deinceps :g:`B` :g:`K` :g:`D`; Institutum est, ex praedictis angulis :g:`E` :g:`A` :g:`C` suspendere grauia :g:`I` :g:`G` :g:`H`, itaut pondus :g:`G` ad :g:`I` sit vt ED ad DA; idem :g:`G` ad :g:`H`, vt CB ad BA; :g:`H` ad :g:`I`, vt EK ad KC; pondus :g:`I` ad duo :g:`G` :g:`H`, vt BF ad FE; pondus verò :g:`H` ad duo :g:`I` :g:`G`, vt DF ad FC, & demum, vt vnicum :g:`G` ad duo :g:`I` :g:`H`, ita KF ad FA.
+
+Fiat\ :margin:`tab. 1. fig. 5.` vt CB ad BA, ita pondus :g:`G` ad :g:`H`, & vt ED ad DA, ita idem pondus :g:`G` ad :g:`I`.
 
 Quoniam igitur figura EDBACF est illa primi elementi, estque CB ad BA, vt :g:`G` ad :g:`H`, recta verò ED ad DA, vt :g:`G` ad :g:`I`; etiam DF ad FC, erit vt pondus :g:`H` ad duo pondera :g:`I` :g:`G`; itemque BF ad FE, vt pondus :g:`I` ad duo :g:`G` :g:`H`.
 
-Insuper quia :g:`F` est centrum grauitatis, in quo est pondus grauium :g:`I` :g:`G` :g:`H` [#f_0020_m3]_, producta :g:`AF <AK>` transibit per :g:`K` centrum reliqui ponderis :g:`I` :g:`H`,
-
-.. [#f_0020_m1] *Marginalis (1678, p. 3)*: ex 2. lem.
-.. [#f_0020_m2] *Marginalis (1678, p. 3)*: tab. 1. fig. 5.
-.. [#f_0020_m3] *Marginalis (1678, p. 3)*: corol. p. 1. lem. 1.
+Insuper quia :g:`F` est centrum grauitatis, in quo est pondus grauium :g:`I` :g:`G` :g:`H`\ :margin:`corol. p. 1. lem. 1.`, producta :g:`AF <AK>` transibit per :g:`K` centrum reliqui ponderis :g:`I` :g:`H`,

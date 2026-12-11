@@ -590,7 +590,18 @@ def _compile_apparatus_from_resources(
             rendered = _render_rst_document(meta, anchors, notes_title, body)
             _write_if_changed(sec_doc_dir / "notes.rst", rendered, write=write, book_dir=book_dir, diffs=diffs, written=written)
 
-    # 3. Emit remaining static/container apparatus files (index.rst, glossary.rst, concordance.rst, people/*.rst)
+    # 3. Emit remaining static/container apparatus files (glossary.rst, concordance.rst, people/*.rst)
+    # Collection containers in structure_map.json["collections"] are owned deterministically by sync_collection_containers.
+    for spec in smap.get("collections") or []:
+        if isinstance(spec, dict):
+            rel_dir = str(spec.get("path") or "").strip().strip("/")
+            if rel_dir in ("", ".", "index"):
+                handled.add("index.rst")
+            elif rel_dir.endswith(".rst"):
+                handled.add(rel_dir)
+            else:
+                handled.add(f"{rel_dir}/index.rst")
+
     for app_src in sorted(app_dir.rglob("*.rst")):
         rel_str = app_src.relative_to(app_dir).as_posix()
         if rel_str in handled:
@@ -763,6 +774,28 @@ def assemble_edition(
                 for png_path in sorted(unit_dir.glob("*.g*.png")):
                     if png_path.name not in inverted_art_files and png_path.with_suffix(".svg").is_file():
                         png_path.unlink()
+        if not is_tabulae:
+            svg_refs: set[str] = {p.name for p in unit_dir.glob("*.g*.svg")} if unit_dir.is_dir() else set()
+            en_res_candidate = en_res_dir / f"{rel_key}.rst"
+            if en_res_candidate.is_file():
+                svg_refs.update(
+                    re.findall(
+                        r"^\.\.\s+(?:picture|image)::\s+(\d{4}\.g\d+\.svg)\s*$",
+                        en_res_candidate.read_text(encoding="utf-8"),
+                        re.MULTILINE,
+                    )
+                )
+            for svg_name in sorted(svg_refs):
+                src_svg = edition_dir / "folios" / svg_name
+                if src_svg.is_file():
+                    _write_if_changed(
+                        unit_dir / svg_name,
+                        src_svg.read_text(encoding="utf-8"),
+                        write=write,
+                        book_dir=book_dir,
+                        diffs=diffs,
+                        written=written,
+                    )
 
         # 3. Compile English primary track (index.rst) strictly from resources/.../en/
         en_res_file = en_res_dir / f"{rel_key}.rst"
@@ -772,7 +805,11 @@ def assemble_edition(
             )
             for a in en_anchors:
                 en_anchor_to_title[a] = head_en
-            en_updates = {"title": head_en, "subtitle": sub_en, "breadcrumb_title": bc_en}
+            en_updates = {
+                "title": head_en,
+                "subtitle": topic,
+                "breadcrumb_title": bc_en,
+            }
             if excerpt:
                 en_updates["excerpt"] = excerpt
             en_meta = _upsert_meta_fields(
@@ -786,6 +823,11 @@ def assemble_edition(
             en_body = _ensure_archival_plate_class(en_body, inverted_art_files)
             en_body = migrate_inline_folios_to_frontmatter(en_body)
             en_body = _clean_ceva_body_leads_and_enun(en_body)
+            en_body = _strip_redundant_topic_rubric(en_body, topic)
+            if sub_en:
+                rubric_line = f".. rubric:: {sub_en}"
+                if not en_body.lstrip().startswith(rubric_line):
+                    en_body = f"{rubric_line}\n\n{en_body.lstrip()}"
             final_en = _render_rst_document(en_meta, en_anchors, head_en, en_body)
             _write_if_changed(en_path, final_en, write=write, book_dir=book_dir, diffs=diffs, written=written)
 

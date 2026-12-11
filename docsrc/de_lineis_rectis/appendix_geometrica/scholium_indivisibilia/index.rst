@@ -2,11 +2,12 @@
 :order: 17
 :canonical_id: appendix_geometrica_scholium_indivisibilia
 :title: Scholium and Errata
+:subtitle: Critique of Cavalieri's Indivisibles, Errata & Printer's Note on ✠
 :breadcrumb_title: Scholium and Errata
 :folio: 0098
 :folios: 0098, 0099, 0100
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Closes the treatise with Ceva's spherical-surface counterexample exposing the limits of Cavalieri's indivisibles, followed by the 20-line Errata table and Monza's Printer's Note on the plus cross.
+:excerpt: We close with a sphere-surface paradox warning against naive misuse of Cavalieri's indivisibles, followed by our 20-line Errata and Monza's note on the plus cross ✠.
 
 .. _appendix-geometrica-scholium-indivisibilia:
 .. _appendix-geometrica-scholium-indivisibilia-en:
@@ -21,7 +22,7 @@ Scholium and Errata
 
    These theorems, several of which I had deduced from geometric principles, I have demonstrated more expeditiously by Cavalieri's method, although Luca Valerio, the subtlest Archimedes of our age, long ago explored geometrically the centers of gravity of a hemisphere and a parabolic conoid. I confess that the method of indivisibles is a great shortcut in geometry, especially in measuring solids, however irregular—a work full of windings if we wish to use geometric reasonings. Yet one must proceed cautiously, for it happens not rarely that Cavalieri's reasoning fails altogether, especially regarding surfaces of round solids: behold an example.
 
-Let there be a sphere whose axis is :g:`AB`, cut by any planes perpendicular to the axis :g:`CD`, :g:`EF`, :g:`GH`, etc. (margin: *Tab. 10, Fig. 84*);
+Let there be a sphere whose axis is :g:`AB`, cut by any planes perpendicular to the axis :g:`CD`, :g:`EF`, :g:`GH`, etc.\ :margin:`*Tab. 10, Fig. 84*`;
 I shall say that the whole surface of the sphere has to its portion :g:`EBF` the same ratio which the circle has to its segment :g:`EBF`. For it is evident that all sections :g:`CD`, :g:`EF`, :g:`GH`, etc. are circles about diameters :g:`CD`, :g:`EF`, :g:`GH`, etc. parallel to one another;
 wherefore the circumferences of the same circles will also be equidistant from one another, and likewise the diameters will be parallel to one another. And because the circumference about diameter :g:`CD` is to that about diameter :g:`EF` as diameter :g:`CD` is to :g:`EF`, and likewise the circumference about diameter :g:`EF` is to the circumference about diameter :g:`GH` as diameter :g:`EF` is to diameter :g:`GH`, jointly all circumferences about :g:`CD`, :g:`EF`, :g:`HG` will be to all circumferences about :g:`EF`, :g:`GH`, etc.
 as all diameters :g:`CD`, :g:`FE`, :g:`HG`, etc. are to all diameters :g:`EF`, :g:`GH`, etc.: that is, the whole surface of the sphere :g:`AEBF` will have to its part :g:`EBF` the same ratio which the circle has to its segment :g:`EBF`, which however is false;

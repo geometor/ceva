@@ -11,7 +11,9 @@
 PROP. XIV. THEOR. V.
 --------------------
 
-*Iisdem manentibus dico* :g:`CB` *ad* :g:`BA` *esse, vt est pyramis, cuius basis triangulum* :g:`FEC`, *& altitudo* :g:`GD` *ad pyramidem, cuius basis triangulum* :g:`AED`, *altitudo verò* :g:`GF`.
+.. enunciation::
+
+   Iisdem manentibus dico :g:`CB` ad :g:`BA` esse, vt est pyramis, cuius basis triangulum :g:`FEC`, & altitudo :g:`GD` ad pyramidem, cuius basis triangulum :g:`AED`, altitudo verò :g:`GF`.
 
 Recta :g:`CB` ad :g:`BA`, pondus videlicet :g:`A` ad :g:`C`, componitur ex rationibus ponderum :g:`A` ad :g:`F` ad :g:`D` ad :g:`C`, rectarum videlicet :g:`EF` ad :g:`EA`, :g:`GD` ad :g:`GF`, & :g:`EC` ad :g:`ED`, seu ex ijsdem perturbatè sumptis, hoc est ex rationibus :g:`EF` ad :g:`EA`, :g:`EC` ad :g:`ED`, & :g:`GD` ad :g:`GF`; sed ex prioribus duabus componitur ratio trianguli :g:`FEC` ad triangulum :g:`DEA`, vt diximus in antecedenti theoremate; ergo :g:`CB` ad :g:`BA` componitur ex rationibus trianguli :g:`FEC` ad triangulum :g:`DEA`, & rectae :g:`GD` ad :g:`GF`; hoc est :g:`CB` ad :g:`BA` est vt pyramis, cuius basis triangulum :g:`FEC`, & altitudo :g:`GD` ad pyramidem, cuius basis triangulum :g:`DEA`, & altitudo :g:`GF`.
 
@@ -30,8 +32,8 @@ PROP. XV. THEOR. VI.
 .. picture:: 0105.g17.png
    :alt: 1678 copperplate Tabula II Fig. 17: Secant ratio in Element III
 
-*Exposita figura tertij elementi ducantur insuper duae lineae* :g:`AG`, :g:`BF`, *ostendendum est* :g:`GD` *ad* :g:`DF` *esse, vt est pyramis, cuius basis triangulum* :g:`AEG`, *& altitudo* :g:`BC` *ad pyramidem, cuius est basis triangulum* :g:`FEB`, *& altitudo* :g:`AC`.
+.. enunciation::
 
-Quoniam :g:`DG` ad :g:`FD`, pondus nimirum :g:`F` ad :g:`G` componitur ex [#f_0039_m1]_ rationibus grauium :g:`F` ad :g:`A` ad :g:`B` ad :g:`G`, rectarum videlicet :g:`AE` ad :g:`EF`, :g:`CB` ad :g:`CA`, & :g:`EG` ad :g:`EB`; ex his verò rationibus perturbatè sumptis, videlicet :g:`AE` ad :g:`EF`, :g:`EG` ad :g:`EB`, & :g:`CB` ad :g:`CA`, componitur quoque ratio pyramidis, cuius basis triangulum :g:`AEG`, & altitudo :g:`CB` ad pyramidem, cuius basis triangulum :g:`FEB`, & altitudo :g:`CA`; erit :g:`DG` ad :g:`FD`, vt dicta pyramis altitudinis :g:`CB` ad aliam pyramidem altitudinis :g:`CA`, quod erat &c.
+   Exposita figura tertij elementi ducantur insuper duae lineae :g:`AG`, :g:`BF`, ostendendum est :g:`GD` ad :g:`DF` esse, vt est pyramis, cuius basis triangulum :g:`AEG`, & altitudo :g:`BC` ad pyramidem, cuius est basis triangulum :g:`FEB`, & altitudo :g:`AC`.
 
-.. [#f_0039_m1] *Marginalis (1678, p. 22)*: tab. 2. fig. 17.
+Quoniam :g:`DG` ad :g:`FD`, pondus nimirum :g:`F` ad :g:`G` componitur ex\ :margin:`tab. 2. fig. 17.` rationibus grauium :g:`F` ad :g:`A` ad :g:`B` ad :g:`G`, rectarum videlicet :g:`AE` ad :g:`EF`, :g:`CB` ad :g:`CA`, & :g:`EG` ad :g:`EB`; ex his verò rationibus perturbatè sumptis, videlicet :g:`AE` ad :g:`EF`, :g:`EG` ad :g:`EB`, & :g:`CB` ad :g:`CA`, componitur quoque ratio pyramidis, cuius basis triangulum :g:`AEG`, & altitudo :g:`CB` ad pyramidem, cuius basis triangulum :g:`FEB`, & altitudo :g:`CA`; erit :g:`DG` ad :g:`FD`, vt dicta pyramis altitudinis :g:`CB` ad aliam pyramidem altitudinis :g:`CA`, quod erat &c.

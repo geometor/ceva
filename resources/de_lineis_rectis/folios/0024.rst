@@ -8,7 +8,9 @@
 :kind: body
 :status: ok
 
-*quadrilaterum non in eodem plano iaceat, semper tamen iunctae* :g:`ED`, :g:`BG` *in vnico plano sunt; & vlterius ea omnia contingunt, quae supra ostendimus. Cum enim demonstratum sit in vtraque libra* :g:`ED`, :g:`GB <BG>` *existere centrum grauitatis omnium grauium* :g:`N` :g:`M` :g:`L` :g:`K`, *necesse est vt habeant aliquod punctum commune, in quo se inuicem secent, quod cum ita sit, in eodem plano existent.*
+.. enunciation::
+
+   quadrilaterum non in eodem plano iaceat, semper tamen iunctae :g:`ED`, :g:`BG` in vnico plano sunt; & vlterius ea omnia contingunt, quae supra ostendimus. Cum enim demonstratum sit in vtraque libra :g:`ED`, :g:`GB <BG>` existere centrum grauitatis omnium grauium :g:`N` :g:`M` :g:`L` :g:`K`, necesse est vt habeant aliquod punctum commune, in quo se inuicem secent, quod cum ita sit, in eodem plano existent.
 
 **SCHOLIVM.**
 
@@ -32,12 +34,12 @@
 
 **LEMMA III.**
 
-Sit [#f_0024_m1]_ B centrum grauitatis ponderum A C. Dico pondus B, aggregatum videlicet grauium A C ponderantium in B esse ad pondus C, vt AC ad BA. Quoniam B est centrum grauitatis ponderum A C, erit A ad C, vt CB ad BA, ergo componendo erit pondus B ad C, vt CA ad BA, quod &c.
+Sit\ :margin:`tab. 1. fig. 9.` B centrum grauitatis ponderum A C. Dico pondus B, aggregatum videlicet grauium A C ponderantium in B esse ad pondus C, vt AC ad BA. Quoniam B est centrum grauitatis ponderum A C, erit A ad C, vt CB ad BA, ergo componendo erit pondus B ad C, vt CA ad BA, quod &c.
 
 **PROP. VI. PROB. VI.**
 
-*Exposita primi elementi figura* :g:`A` :g:`E` :g:`C` :g:`F`, *intelligantur in* :g:`A` :g:`E` :g:`C` *pondera disposita* :g:`A` :g:`E` :g:`C` *eo modo, quo ibi exposita fuere pondera G I H, ita vt* :g:`D` *sit centrum grauitatis ponderum* :g:`A` :g:`E`; :g:`B` *ponderum* :g:`A` :g:`C`, :g:`F` *omnium; erunt itaque quatuor rationes AB ad BC, AD ad DE, EF ad FB, & CF ad FD, quarum duae quaelibet si secundùm numeros dentur, reliquas duas inuestigabimus.*
+.. enunciation::
+
+   Exposita primi elementi figura :g:`A` :g:`E` :g:`C` :g:`F`, intelligantur in :g:`A` :g:`E` :g:`C` pondera disposita :g:`A` :g:`E` :g:`C` eo modo, quo ibi exposita fuere pondera G I H, ita vt :g:`D` sit centrum grauitatis ponderum :g:`A` :g:`E`; :g:`B` ponderum :g:`A` :g:`C`, :g:`F` omnium; erunt itaque quatuor rationes AB ad BC, AD ad DE, EF ad FB, & CF ad FD, quarum duae quaelibet si secundùm numeros dentur, reliquas duas inuestigabimus.
 
 Huius problematis sunt sex casus; etenim (vt ex arte combinatoria) ductis quatuor (quot videlicet rationes sunt datae) in tria, numerum scilicet vnitate deficientem exurgit 12, cuius medietas 6 praebet nobis numerum binariorum in quos distribui potest praedictus numerus 4.
-
-.. [#f_0024_m1] *Marginalis (1678, p. 7)*: tab. 1. fig. 9.

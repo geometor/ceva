@@ -6,14 +6,16 @@
 :folio: 0087
 :folios: 0087, 0088
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Applies Proposition VII to three coaxial oblique planes slicing a semicylinder, proving that the resulting cylindrical hoof volumes scale linearly with their vertex spacing.
-:subtitle: Theorem VIII
+:excerpt: Slicing a semicylinder with three coaxial oblique planes, we deduce from Proposition VII that the resulting cylindrical hoof volumes scale simply with their vertex spacing.
+:subtitle: Ratio of Oblique Cylindrical Hooves
 
 .. _appendix-geometrica-prop-08:
 .. _appendix-geometrica-prop-08-en:
 
 Proposition VIII
 ================
+
+.. rubric:: Theorem VIII
 
 .. picture:: 0119.g75.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 75: Appendix Prop. VIII Cylindrical Ungula
@@ -23,7 +25,7 @@ Proposition VIII
    If through the same straight line lying in the plane of the parallelogram which is the base of a semicylinder three planes cutting the same semicylinder be extended, so that the sections become semi-ellipses or semicircles: 
    the same proportion that the lines joining the vertices of the said semi-ellipses or semicircles enclosing the cylindrical portions have, the portions themselves will obtain between one another: and the said joining lines will lie on the same side of the cylinder.
 
-Let there be a semicylinder whose bases are semicircles :g:`ABC`, :g:`IGH` (margin: *Tab. 9, Fig. 75*); and through straight line :g:`ED` lying in parallelogram :g:`AH` let three planes be drawn, whose sections are semi-ellipses or circles :g:`EBD`, :g:`EMD`, :g:`EGD`; 
+Let there be a semicylinder whose bases are semicircles :g:`ABC`, :g:`IGH`\ :margin:`*Tab. 9, Fig. 75*`; and through straight line :g:`ED` lying in parallelogram :g:`AH` let three planes be drawn, whose sections are semi-ellipses or circles :g:`EBD`, :g:`EMD`, :g:`EGD`; 
 then (since the centers of the bases are :g:`K`, :g:`L`) let :g:`KL` be joined, which will be the axis of the cylinder; next from point :g:`L` having drawn perpendicular :g:`LB`, namely the conjugate semidiameter of :g:`AC`, let a plane pass through this and axis :g:`LK` 
 cutting the semicylinder, so that it makes section :g:`LBGK` a parallelogram, and cuts the planes of the semi-ellipses or semicircles so that the common sections are :g:`FB`, :g:`FM`, :g:`FG`; points :g:`B`, :g:`M`, :g:`G` will be (as I shall show) the vertices of the said conic semi-sections. 
 I say that the portion of the cylinder enclosed by the two semi-sections :g:`EBD`, :g:`EGD` is to the portion contained by the two :g:`EBD`, :g:`EMD` as line :g:`BG` is to :g:`BM`. Let us conceive a plane drawn parallel to axial parallelogram :g:`AH`, so that it cuts the cylinder, 

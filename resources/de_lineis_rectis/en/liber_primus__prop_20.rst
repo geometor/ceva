@@ -27,7 +27,7 @@ Proposition XX
 
 This problem has twenty cases; for multiplying 6 by 5 makes 30, from half of which, 15, multiplied by 4 makes 60; the third part of this is 20, namely the number of all triples arising from the number 6.
 
-I. (`Tab. 2, Fig. 22`) Let the three ratios be given: :g:`CD` to :g:`DE` as 12 to 8, :g:`EF` to :g:`FG` as 4 to 12, and :g:`GH` to :g:`HA` as 8 to 4; we must investigate the remaining three. 
+I.\ :margin:`Tab. 2, Fig. 22` Let the three ratios be given: :g:`CD` to :g:`DE` as 12 to 8, :g:`EF` to :g:`FG` as 4 to 12, and :g:`GH` to :g:`HA` as 8 to 4; we must investigate the remaining three. 
 As was done in the Fifth Element, let us suspend from the angles :g:`C`, :g:`E`, :g:`G`, :g:`A` the heavy bodies :g:`C`, :g:`E`, :g:`G`, :g:`A`, so that the weights are reciprocally among themselves as the lengths from which they hang; 
 thus if :g:`C` weighs as 4, :g:`E` will weigh as 6, because :g:`ED` to :g:`DC` is as 8 to 12, or 4 to 6. By the same ratio, :g:`E` being as 6, :g:`G` will be as 2; for :g:`GF` to :g:`FE` is as 12 to 4, or 6 to 2; 
 and finally if :g:`G` be 2, :g:`A` will be 4; for :g:`AH` to :g:`HG` is as 4 to 8, nay as 2 to 4; wherefore :g:`C` will be 4, :g:`E` 6, :g:`G` 2, and :g:`A` 4; but (inasmuch as it is the figure of the Fifth Element) 
@@ -69,7 +69,7 @@ and finally :g:`HI` to :g:`ID` will be as :g:`D` 24 to :g:`H` 22.
 
 XII. XIII. XIV. XV. XVI. XVII. XVIII. Seven other cases similar to the aforesaid are solved in the same manner.
 
-XIX. (`Tab. 2, Fig. 23`) Let the ratios be given: :g:`GF` to :g:`FE` as 8 to 9, :g:`HI` to :g:`ID` as 15 to 19, and :g:`AB` to :g:`BC` as 7 to 10.
+XIX.\ :margin:`Tab. 2, Fig. 23` Let the ratios be given: :g:`GF` to :g:`FE` as 8 to 9, :g:`HI` to :g:`ID` as 15 to 19, and :g:`AB` to :g:`BC` as 7 to 10.
 Care must be taken, however, if the three :g:`GE`, :g:`HD`, :g:`AC` be parallel, 
 that the other three :g:`GA`, :g:`FB`, :g:`EC` be not equidistant.
 

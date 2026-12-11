@@ -44,13 +44,13 @@ def build_liber_primus(count: int = 0) -> int:
     write_svg("liber_primus/axiomata_lemmata/0103.g2.svg", s)
     count += 1
 
-    # g3: Tab. I Fig. 3 (Axioma / Lemma II: Lever Segments)
-    s = CalibratedSVG(380, 160, "Ceva 1678 Tabula I Fig. 3: Lever Segments A-F-K-B")
-    A, B = (65.0, 95.0), (315.0, 95.0)
-    F = lerp(A, B, 0.44)
-    K = lerp(A, B, 0.72)
+    # g3: Tab. I Fig. 3 (Axioma / Lemma II: Lever Segments, 300x235 exact copperplate)
+    s = CalibratedSVG(300, 235, "Ceva 1678 Tabula I Fig. 3: Lever Segments A-F-K-B")
+    A, B = (52.0, 173.0), (252.0, 173.0)
+    F = lerp(A, B, 0.45)
+    K = lerp(A, B, 0.71)
     s.seg(A, B, "AB", width=2.4)
-    _pts(s, [(A, "A", "A", -14, 5), (B, "B", "B", 14, 5), (K, "K", "K", 0, -14)])
+    _pts(s, [(A, "A", "A", -14, 4), (B, "B", "B", 14, 4), (K, "K", "k", 0, -14)])
     s.pt(F, "F", "F", dx=0, dy=-14, highlight=True)
     write_svg("liber_primus/axiomata_lemmata/0103.g3.svg", s)
     count += 1
@@ -341,12 +341,12 @@ def build_liber_primus(count: int = 0) -> int:
     _pts(
         s,
         [
-            (A, "A", "A (1)", -14, -12),
+            (A, "A", "A", -14, -12),
             (B, "B", "B", 0, -14),
-            (C, "C", "C (5)", 14, -12),
-            (E, "E", "E (4)", -18, 6),
+            (C, "C", "C", 14, -12),
+            (E, "E", "E", -16, 6),
             (G, "G", "G", 0, 20),
-            (F, "F", "F (3)", 18, 6),
+            (F, "F", "F", 16, 6),
             (H, "H", "H", 12, -4),
             (I_pt, "I", "I", 12, -4),
         ],
@@ -593,13 +593,13 @@ def build_liber_primus(count: int = 0) -> int:
     write_svg("liber_primus/prop_22/0107.g27.svg", s)
     count += 1
 
-    # g29: Tab. III Fig. 29 (Prop. XXIV: Quadrilateral Sub-Centers & Equilibrium)
-    s = CalibratedSVG(420, 420, "Ceva 1678 Tabula III Fig. 29: Prop. XXIV")
-    B, C, D, A = (95.0, 82.0), (345.0, 78.0), (355.0, 338.0), (70.0, 365.0)
-    E = (195.0, 195.0)
-    P = intersect_lines(B, C, E, (215.0, 80.0))
+    # g29: Tab. III Fig. 29 (Prop. XXIV: Quadrilateral Sub-Centers & Equilibrium, 465x465 exact copperplate)
+    s = CalibratedSVG(465, 465, "Ceva 1678 Tabula III Fig. 29: Prop. XXIV")
+    B, C, D, A = (84.0, 88.0), (394.0, 80.0), (420.0, 402.0), (38.0, 434.0)
+    E = (202.0, 234.0)
+    P = intersect_lines(B, C, E, (244.0, 84.0))
     I_pt = intersect_lines(A, D, P, E)
-    R = intersect_lines(A, B, E, (82.0, 245.0))
+    R = intersect_lines(A, B, E, (50.0, 290.0))
     M = intersect_lines(C, D, R, E)
     F = lerp(A, E, 0.38)
     G = lerp(D, E, 0.45)
@@ -653,16 +653,16 @@ def build_liber_primus(count: int = 0) -> int:
     write_svg("liber_primus/prop_24/0107.g29.svg", s)
     count += 1
 
-    # g30: Tab. III Fig. 30 (Prop. XXV: Pyramid/Triangle Weight Concurrency)
-    s = CalibratedSVG(380, 380, "Ceva 1678 Tabula III Fig. 30: Prop. XXV")
-    E, A, C = (205.0, 42.0), (60.0, 335.0), (345.0, 295.0)
+    # g30: Tab. III Fig. 30 (Prop. XXV: Pyramid/Triangle Weight Concurrency, 470x460 exact copperplate)
+    s = CalibratedSVG(470, 460, "Ceva 1678 Tabula III Fig. 30: Prop. XXV")
+    E, A, C = (253.0, 31.0), (52.0, 405.0), (438.0, 349.0)
     B = lerp(A, C, 0.65)
-    F = lerp(E, A, 0.28)
-    D = lerp(E, C, 0.24)
+    F = lerp(E, A, 0.34)
+    D = lerp(E, C, 0.29)
     M = intersect_lines(E, B, F, C)
-    H = lerp(A, M, 0.45)
+    H = lerp(A, M, 0.46)
     K = lerp(C, M, 0.48)
-    P_top = lerp(E, M, 0.40)
+    P_top = lerp(E, M, 0.42)
     G = intersect_lines(H, P_top, F, M)
     L = intersect_lines(K, P_top, D, M)
     I_pt = intersect_lines(H, K, M, B)
@@ -766,16 +766,16 @@ def build_liber_secundus(count: int = 0) -> int:
     write_svg("liber_secundus/lemmata_conica/0109.g32.svg", s)
     count += 1
 
-    # g33: Tab. IV Fig. 33 (Conic Lemma II: Inscribed Ellipse in Quadrilateral)
-    s = CalibratedSVG(360, 340, "Ceva 1678 Tabula IV Fig. 33: Inscribed Ellipse in Quadrilateral")
-    C, E, G, A = (56.0, 82.0), (320.0, 44.0), (300.0, 305.0), (58.0, 295.0)
+    # g33: Tab. IV Fig. 33 (Conic Lemma II: Inscribed Ellipse in Quadrilateral, 335x350 exact copperplate)
+    s = CalibratedSVG(335, 350, "Ceva 1678 Tabula IV Fig. 33: Inscribed Ellipse in Quadrilateral")
+    C, E, G, A = (30.0, 82.0), (318.0, 40.0), (312.0, 330.0), (38.0, 314.0)
     s.poly([C, E, G, A], "CEGA", fill="var(--geom-accent-fill, rgba(180,120,40,0.05))")
     for p1, p2, nm in [(C, E, "CE"), (E, G, "EG"), (G, A, "GA"), (A, C, "AC")]:
         s.seg(p1, p2, nm, width=2.2)
-    s.ellipse((184.0, 178.0), 152.0, 96.0, "conic_BDF", rot=-42.0, stroke="var(--geom-secondary, #0284c7)", width=2.1)
-    B, D, F, plus = (57.0, 222.0), (218.0, 59.0), (311.0, 146.0), (116.0, 298.0)
-    _pts(s, [(C, "C", "C", -16, -4), (E, "E", "E", -14, 14), (G, "G", "G", -14, -8),
-             (A, "A", "A", 0, 18), (B, "B", "B", 16, 4), (D, "D", "D", -12, -12),
+    s.ellipse((174.0, 188.0), 165.0, 104.0, "conic_BDF", rot=-45.0, stroke="var(--geom-secondary, #0284c7)", width=2.1)
+    B, D, F, plus = (34.0, 224.0), (216.0, 55.0), (315.0, 134.0), (96.0, 317.0)
+    _pts(s, [(C, "C", "C", -14, -6), (E, "E", "E", -14, 14), (G, "G", "G", -14, -8),
+             (A, "A", "A", 0, 18), (B, "B", "B", 14, 4), (D, "D", "D", -12, -12),
              (F, "F", "F", -14, 4), (plus, "+", "+", 0, 18)])
     write_svg("liber_secundus/lemmata_conica/0109.g33.svg", s)
     count += 1
@@ -1185,19 +1185,21 @@ def build_liber_secundus(count: int = 0) -> int:
     write_svg("liber_secundus/prop_14/0113.g54.svg", s)
     count += 1
 
-    # g55: Tab. VIII Fig. 55 (Prop. XIV: Third Tangent to Ellipse)
-    s = CalibratedSVG(360, 360, "Ceva 1678 Tabula VIII Fig. 55: Prop. XIV Third Tangent")
-    E = (320.0, 48.0)
-    A, C = (145.0, 138.0), (288.0, 215.0)
-    F = lerp(E, A, 0.56)
-    D = lerp(E, C, 0.56)
-    B = lerp(F, D, 0.50)
-    s.ellipse((175.0, 232.0), 118.0, 92.0, "conic_ABC", rot=-38.0, stroke="var(--geom-secondary, #0284c7)", width=2.1)
+    # g55: Tab. VIII Fig. 55 (Prop. XIV: Third Tangent to Ellipse, 325x360 exact copperplate)
+    s = CalibratedSVG(325, 360, "Ceva 1678 Tabula VIII Fig. 55: Prop. XIV Third Tangent")
+    cx55, cy55, rx55, ry55, rot55 = 158.0, 220.0, 128.0, 89.0, -42.0
+    E = (296.0, 33.0)
+    A = (127.4, 132.6)
+    B = (229.0, 117.7)
+    C = (268.9, 198.7)
+    F = (183.7, 99.3)
+    D = (278.8, 137.8)
+    s.ellipse((cx55, cy55), rx55, ry55, "conic_ABC", rot=rot55, stroke="var(--geom-secondary, #0284c7)", width=2.1)
     s.seg(E, A, "EA", width=2.1)
     s.seg(E, C, "EC", width=2.1)
     s.seg(F, D, "FD", stroke="var(--geom-highlight, #d97706)", width=2.0)
-    _pts(s, [(E, "E", "E", 14, 0), (A, "A", "A", -16, -6), (C, "C", "C", 16, 4),
-             (F, "F", "F", -8, -14), (D, "D", "D", 16, 4)])
+    _pts(s, [(E, "E", "E", 10, 6), (A, "A", "A", -14, -8), (C, "C", "C", 14, 4),
+             (F, "F", "F", -4, -14), (D, "D", "D", 14, 6)])
     s.pt(B, "B", "B", dx=10, dy=-12, highlight=True)
     write_svg("liber_secundus/prop_14/0115.g55.svg", s)
     count += 1
@@ -1238,26 +1240,26 @@ def build_liber_secundus(count: int = 0) -> int:
     write_svg("liber_secundus/prop_16/0115.g58.svg", s)
     count += 1
 
-    # g59: Tab. VIII Fig. 59 (Prop. XVIII: Two Circles Secant & Tangent)
-    s = CalibratedSVG(340, 420, "Ceva 1678 Tabula VIII Fig. 59: Prop. XVIII")
-    c_bot = (172.0, 295.0)
-    r_bot = 112.0
-    c_top = (225.0, 120.0)
-    r_top = 74.0
+    # g59: Tab. VIII Fig. 59 (Prop. XVIII: Two Circles Secant & Tangent, 330x565 exact copperplate)
+    s = CalibratedSVG(330, 565, "Ceva 1678 Tabula VIII Fig. 59: Prop. XVIII")
+    c_bot = (150.0, 426.0)
+    r_bot = 122.0
+    c_top = (200.0, 166.0)
+    r_top = 88.0
     s.circle(c_bot, r_bot, "circle_AF", stroke="var(--geom-secondary, #0284c7)", width=2.1)
     s.circle(c_top, r_top, "circle_CD", stroke="var(--geom-secondary, #0284c7)", width=2.1)
-    A = (c_bot[0] - r_bot * 0.94, c_bot[1] - r_bot * 0.34)
-    F = (c_bot[0] + r_bot * 0.94, c_bot[1] - r_bot * 0.34)
+    A = (40.0, 377.0)
+    F = (250.0, 353.0)
     E = lerp(A, F, 0.56)
-    C = (152.0, 114.0)
-    B = lerp(C, A, 0.16)
+    C = (114.0, 146.0)
+    B = lerp(C, A, 0.14)
     D = intersect_lines(C, E, B, F)
     s.seg(A, F, "AF", width=2.0)
     s.seg(C, A, "CA", width=2.0)
     s.seg(C, E, "CE", stroke="var(--geom-highlight, #d97706)", width=1.9)
     s.seg(B, F, "BF", stroke="var(--geom-highlight, #d97706)", width=1.9)
-    _pts(s, [(A, "A", "A", -16, 4), (F, "F", "F", 16, 4), (E, "E", "E", 0, 18),
-             (C, "C", "C", -16, -2), (B, "B", "B", -16, 0)])
+    _pts(s, [(A, "A", "A", -14, 4), (F, "F", "F", 14, 4), (E, "E", "E", 0, 16),
+             (C, "C", "C", -14, -4), (B, "B", "B", -14, 0)])
     s.pt(D, "D", "D", dx=12, dy=-4, highlight=True)
     write_svg("liber_secundus/prop_18/0115.g59.svg", s)
     count += 1
@@ -1300,43 +1302,45 @@ def build_liber_secundus(count: int = 0) -> int:
     write_svg("liber_secundus/prop_16/0115.g61.svg", s)
     count += 1
 
-    # g62: Tab. IX Fig. 62 (Prop. XVII: Malfatti/Inscribed Three-Circle Problem)
-    s = CalibratedSVG(380, 360, "Ceva 1678 Tabula IX Fig. 62: Prop. XVII Three Circles")
-    E, L, H = (158.0, 36.0), (54.0, 326.0), (336.0, 322.0)
+    # g62: Tab. VIII Fig. 62 (Prop. XVII: Inscribed Three-Circle Problem — 330x345 exact copperplate)
+    s = CalibratedSVG(330, 345, "Ceva 1678 Tabula VIII Fig. 62: Prop. XVII Three Circles")
+    E, L, H = (135.0, 46.0), (42.0, 337.0), (311.0, 333.0)
     s.poly([E, L, H], "ELH", fill="var(--geom-accent-fill, rgba(180,120,40,0.04))")
     s.seg(E, L, "EL", width=2.2)
     s.seg(E, H, "EH", width=2.2)
     s.seg(L, H, "LH", width=2.2)
-    c_top = (172.0, 134.0)
-    c_br = (224.0, 250.0)
-    c_bl = (106.0, 282.0)
-    s.circle(c_top, 50.0, "circle_top", stroke="var(--geom-secondary, #0284c7)", width=2.0)
-    s.circle(c_br, 72.0, "circle_O", stroke="var(--geom-secondary, #0284c7)", width=2.0)
-    s.circle(c_bl, 42.0, "circle_B", stroke="var(--geom-secondary, #0284c7)", width=2.0)
+    c_top = (149.0, 152.0)
+    c_br = (200.0, 267.0)
+    c_bl = (92.0, 298.0)
+    s.circle(c_top, 48.0, "circle_top", stroke="var(--geom-secondary, #0284c7)", width=2.0)
+    s.circle(c_br, 67.0, "circle_O", stroke="var(--geom-secondary, #0284c7)", width=2.0)
+    s.circle(c_bl, 37.0, "circle_B", stroke="var(--geom-secondary, #0284c7)", width=2.0)
     s.seg(E, c_br, "EO", stroke="var(--geom-highlight, #d97706)", width=1.8)
     s.seg(L, c_br, "LO", stroke="var(--geom-highlight, #d97706)", width=1.8)
     s.seg(H, c_br, "HO", stroke="var(--geom-highlight, #d97706)", width=1.8)
-    D, F = (128.0, 118.0), (218.0, 112.0)
+    D, F = (103.0, 141.0), (190.0, 134.0)
     P_pt = intersect_lines(E, c_br, D, F)
     s.seg(D, F, "DF", width=1.7)
-    G, I_pt = (284.0, 212.0), (224.0, 322.0)
+    G, I_pt = (255.0, 232.0), (199.0, 334.0)
+    N_pt = intersect_lines(H, c_br, G, I_pt)
     s.seg(G, I_pt, "GI", width=1.7)
-    M, K = (74.0, 268.0), (110.0, 324.0)
+    M, K = (60.0, 281.0), (92.0, 336.0)
     s.seg(M, K, "MK", width=1.7)
     Q = intersect_lines(L, c_br, M, K)
     _pts(s, [(E, "E", "E", -14, 0), (L, "L", "L", -14, 14), (H, "H", "H", 14, 14),
-             (D, "D", "D", -14, 0), (F, "F", "F", 14, -4), (P_pt, "P", "P", 12, -8),
-             (G, "G", "G", 14, -4), (I_pt, "I", "I", 0, 18), (M, "M", "M", -14, -4),
-             (K, "K", "K", 0, 18), (Q, "Q", "Q", -12, 10), (c_bl, "B", "B", 10, 10)])
-    s.pt(c_br, "O", "O", dx=0, dy=18, highlight=True)
+             (D, "D", "D", -12, 0), (F, "F", "F", 12, -4), (P_pt, "P", "P", 10, -8),
+             (G, "G", "G", 14, -4), (I_pt, "I", "I", 0, 16), (N_pt, "N", "N", 4, 14),
+             (M, "M", "M", -14, -4), (K, "K", "K", 0, 16), (Q, "Q", "Q", -10, 10),
+             (c_bl, "B", "B", 10, 10)])
+    s.pt(c_br, "O", "O", dx=-8, dy=14, highlight=True)
     write_svg("liber_secundus/prop_17/0117.g62.svg", s)
     count += 1
 
-    # g63: Tab. IX Fig. 63 (Prop. XIX: Hourglass Triangles & Median Transversal)
-    s = CalibratedSVG(360, 340, "Ceva 1678 Tabula IX Fig. 63: Prop. XIX Case I")
-    A, C = (48.0, 56.0), (318.0, 56.0)
+    # g63: Tab. IX Fig. 63 (Prop. XIX: Hourglass Triangles & Median Transversal, 330x355 exact copperplate)
+    s = CalibratedSVG(330, 355, "Ceva 1678 Tabula IX Fig. 63: Prop. XIX Case I")
+    A, C = (34.0, 83.0), (308.0, 82.0)
     B = lerp(A, C, 0.52)
-    G, F = (72.0, 305.0), (318.0, 285.0)
+    G, F = (58.0, 336.0), (302.0, 310.0)
     E = lerp(G, F, 0.44)
     H = intersect_lines(A, E, B, G)
     D = intersect_lines(B, F, C, E)
@@ -1547,12 +1551,12 @@ def build_appendix_geometrica(count: int = 0) -> int:
     write_svg("appendix_geometrica/prop_02/0117.g70.svg", s)
     count += 1
 
-    # g72: Tab. IX Fig. 72 (Appendix Prop. V: Hippocrates' Lunes)
-    s = CalibratedSVG(400, 300, "Ceva 1678 Tabula IX Fig. 72: Appendix Prop. V Hippocrates Lunes")
-    O_pt = (200.0, 232.0)
-    R = 148.0
+    # g72: Tab. VIII Fig. 72 (Appendix Prop. V: Hippocrates' Lunes — 345x255 exact copperplate)
+    s = CalibratedSVG(345, 255, "Ceva 1678 Tabula VIII Fig. 72: Appendix Prop. V Hippocrates Lunes")
+    O_pt = (155.0, 205.0)
+    R = 134.0
     A, C = (O_pt[0] - R, O_pt[1]), (O_pt[0] + R, O_pt[1])
-    ang = math.radians(52.0)
+    ang = math.radians(66.0)
     B = (O_pt[0] + R * math.cos(ang), O_pt[1] - R * math.sin(ang))
     r_ab = math.hypot(B[0] - A[0], B[1] - A[1]) / 2.0
     r_bc = math.hypot(C[0] - B[0], C[1] - B[1]) / 2.0
@@ -1566,22 +1570,20 @@ def build_appendix_geometrica(count: int = 0) -> int:
     s.seg(A, B, "AB", width=2.1)
     s.seg(B, C, "BC", width=2.1)
     s.seg(A, C, "AC", width=2.2)
-    _pts(s, [(A, "A", "A", 0, 18), (B, "B", "B", 6, -14), (C, "C", "C", 0, 18)])
-    s.text((108, 102), "E", "E", size=18)
-    s.text((312, 138), "D", "D", size=18)
+    _pts(s, [(A, "A", "A", 0, 16), (B, "B", "B", 6, -12), (C, "C", "C", 0, 16)])
+    s.text((92, 92), "E", "E", size=17)
+    s.text((284, 126), "D", "D", size=17)
     write_svg("appendix_geometrica/prop_05/0117.g72.svg", s)
     count += 1
 
-    # g73: Tab. IX Fig. 73 (Appendix Prop. VI: Inscribed Trapezoid & Lune)
-    s = CalibratedSVG(360, 360, "Ceva 1678 Tabula IX Fig. 73: Appendix Prop. VI")
-    ctr = (180.0, 188.0)
-    R = 136.0
-    A, C = (ctr[0] - R, ctr[1] + 18.0), (ctr[0] + R, ctr[1] + 18.0)
-    # Adjust A, C to lie on circle
-    dy_ac = 18.0
+    # g73: Tab. IX Fig. 73 (Appendix Prop. VI: Inscribed Trapezoid & Lune, 300x330 exact copperplate)
+    s = CalibratedSVG(300, 330, "Ceva 1678 Tabula IX Fig. 73: Appendix Prop. VI")
+    ctr = (150.0, 170.0)
+    R = 132.0
+    dy_ac = 12.0
     dx_ac = math.sqrt(R * R - dy_ac * dy_ac)
     A, C = (ctr[0] - dx_ac, ctr[1] + dy_ac), (ctr[0] + dx_ac, ctr[1] + dy_ac)
-    dy_be = -92.0
+    dy_be = -95.0
     dx_be = math.sqrt(R * R - dy_be * dy_be)
     B, E_top = (ctr[0] - dx_be, ctr[1] + dy_be), (ctr[0] + dx_be, ctr[1] + dy_be)
     s.circle(ctr, R, "circle_ABEC", stroke="var(--geom-secondary, #0284c7)", width=2.1)
@@ -1590,14 +1592,14 @@ def build_appendix_geometrica(count: int = 0) -> int:
     s.seg(B, E_top, "BE", width=2.1)
     s.seg(E_top, C, "EC", width=2.1)
     s.seg(A, C, "AC", width=2.1)
-    s.path(f"M {A[0]:.2f} {A[1]:.2f} Q {ctr[0]:.2f} {ctr[1] + 78:.2f} {C[0]:.2f} {C[1]:.2f}", "arc_AFC",
+    s.path(f"M {A[0]:.2f} {A[1]:.2f} Q {ctr[0]:.2f} {ctr[1] + 68:.2f} {C[0]:.2f} {C[1]:.2f}", "arc_AFC",
            stroke="var(--geom-highlight, #d97706)", width=2.0)
     _pts(s, [(A, "A", "A", 14, -8), (B, "B", "B", 6, 16), (E_top, "E_top", "E", -6, 16),
              (C, "C", "C", 14, 0)])
-    s.text((180, 145), "D", "D", size=18)
-    s.text((310, 132), "G", "G")
-    s.text((180, 246), "F", "F")
-    s.text((180, 286), "E", "E", size=18)
+    s.text((150, 130), "D", "D", size=18)
+    s.text((264, 118), "G", "G")
+    s.text((150, 214), "F", "F")
+    s.text((150, 260), "E", "E", size=18)
     write_svg("appendix_geometrica/prop_06/0117.g73.svg", s)
     count += 1
 

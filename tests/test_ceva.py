@@ -17,17 +17,24 @@ from geometor.ceva import (
     RATIONAL_TETRAHEDRON,
     __version__,
     construct_ceva_concurrency,
+    construct_cevian_chord_division,
     construct_cevian_menelaus_harmonic,
+    construct_converse_of_ceva_inscribed_conic,
+    construct_incenter_static_weights,
     construct_isotomic_conjugate,
+    construct_parabola_three_tangent_triad,
     construct_pentagon_ceva,
     directed_ratio_collinear,
     evaluate_canonical_centers,
     prove_ceva_barycentric_identity,
+    prove_ceva_converse_identity,
     prove_circumscribed_polygon_lemma,
     solve_static_barycentrics,
     solve_tetrahedron_static_equilibrium,
     verify_appendix_invariants,
+    verify_double_lune_quadrature,
     verify_odd_polygon_ceva,
+    verify_parabola_three_tangent_triad,
     verify_skew_quadrilateral_ceva,
     verify_spread_ceva,
 )
@@ -66,7 +73,7 @@ def _assert_no_floats_in_model(model: Model) -> None:
 
 def test_version_and_cli(capsys: pytest.CaptureFixture[str]) -> None:
     """Verify package version and Rich CLI summary output."""
-    assert __version__ == "0.2.5"
+    assert __version__ == "0.3.0"
     cli_main()
     captured = capsys.readouterr().out
     assert "GEOMETOR" in captured
@@ -215,7 +222,9 @@ def test_euclid_graphic_svgs_valid_xml() -> None:
         assert root.tag == f"{svg_ns}svg"
         assert "euclid-graphic" in root.attrib.get("class", "")
         layer_ids = [el.attrib.get("id") for el in root.findall(f"{svg_ns}g")]
-        assert layer_ids == ["elements", "graphics", "highlights", "points", "labels"]
+        assert layer_ids == ["graphics", "highlights", "elements", "points", "labels"]
+        data_layers = [el.attrib.get("data-layer") for el in root.findall(f"{svg_ns}g")]
+        assert data_layers == ["graphics", "highlights", "elements", "points", "labels"]
         refs = [el.attrib["data-ref"] for el in root.iter() if "data-ref" in el.attrib]
         assert len(refs) >= 5, f"Expected data-ref wiring in {fname}"
 
@@ -341,9 +350,109 @@ def test_atomic_leaves_complete_folio_coverage_and_paired_plates() -> None:
         assert root.tag == f"{svg_ns}svg"
         assert "euclid-graphic" in root.attrib.get("class", "")
         layer_ids = [el.attrib.get("id") for el in root.findall(f"{svg_ns}g")]
-        assert layer_ids == ["elements", "graphics", "highlights", "points", "labels"], (
+        assert layer_ids == ["graphics", "highlights", "elements", "points", "labels"]
+        data_layers = [el.attrib.get("data-layer") for el in root.findall(f"{svg_ns}g")]
+        assert data_layers == ["graphics", "highlights", "elements", "points", "labels"], (
             f"Bad SVG layers in {svg_path}: {layer_ids}"
         )
         refs = [el.attrib["data-ref"] for el in root.iter() if "data-ref" in el.attrib]
         assert len(refs) >= 5, f"Insufficient data-ref wiring in {svg_path}"
+
+
+def test_lib1_prop21_cevian_chord_division_model() -> None:
+    """Verify Liber I Prop. XXI exact cevian-chord division Model with zero floats."""
+    for weights in ((24, 28, 21), (3, 5, 7), (14, 15, 13)):
+        model = construct_cevian_chord_division(*weights)
+        assert isinstance(model, Model)
+        _assert_no_floats_in_model(model)
+        u, v, w = (sp.Rational(val) for val in weights)
+        e_pt = model.get_element_by_ID("E")
+        l_pt = model.get_element_by_ID("L")
+        f_pt = model.get_element_by_ID("F")
+        a_pt = model.get_element_by_ID("A")
+        d_pt = model.get_element_by_ID("D")
+        el_lf = directed_ratio_collinear(e_pt, l_pt, f_pt)
+        al_ld = directed_ratio_collinear(a_pt, l_pt, d_pt)
+        assert zero_test(el_lf - (u + v) / (u + w))
+        assert zero_test(al_ld - (v + w) / (2 * u))
+
+
+def test_lib2_prop16_incenter_static_weights_model() -> None:
+    """Verify Liber II Prop. XVI angle-bisector concurrency and integer Incenter (6, 4)."""
+    model = construct_incenter_static_weights()
+    assert isinstance(model, Model)
+    _assert_no_floats_in_model(model)
+    i_pt = model.get_element_by_ID("I")
+    assert zero_test(i_pt.x - 6)
+    assert zero_test(i_pt.y - 4)
+    for pt_id in ("Ta", "Tb", "Tc"):
+        pt = model.get_element_by_ID(pt_id)
+        assert zero_test((pt.x - 6) ** 2 + (pt.y - 4) ** 2 - 16)
+
+
+def test_lib2_prop1_converse_and_inscribed_ellipse_model() -> None:
+    """Verify symbolic Ceva Converse and sheared inscribed ellipse tangency concurrency."""
+    residuals = prove_ceva_converse_identity()
+    for name, expr in residuals.items():
+        assert sp.simplify(expr) == 0, f"{name} != 0: {expr}"
+
+    model = construct_converse_of_ceva_inscribed_conic()
+    assert isinstance(model, Model)
+    _assert_no_floats_in_model(model)
+
+
+def test_lib2_props10_to_12_parabola_tangent_triad() -> None:
+    """Verify universal Props. X–XII parabola residuals and exact rational Models."""
+    residuals = verify_parabola_three_tangent_triad()
+    for name, expr in residuals.items():
+        assert sp.simplify(expr) == 0, f"{name} != 0: {expr}"
+
+    for params in ((0, 1, 3), (-2, 1, 4)):
+        model = construct_parabola_three_tangent_triad(*params)
+        assert isinstance(model, Model)
+        _assert_no_floats_in_model(model)
+
+
+def test_appendix_prop5_double_lune_quadrature() -> None:
+    """Verify generalized Double Lune of Hippocrates symbolically and on Pythagorean triples."""
+    sym_res = verify_double_lune_quadrature()
+    assert sym_res["quadrature_residual"] == 0
+
+    for a_leg, b_leg, expected_area in ((3, 4, 6), (5, 12, 30)):
+        res = verify_double_lune_quadrature(a_leg, b_leg)
+        assert res["quadrature_residual"] == 0
+        assert res["area_sum_lunes"] == sp.Rational(expected_area)
+        assert res["area_triangle"] == sp.Rational(expected_area)
+
+
+def test_studio_storyboard_script_and_svg_refs() -> None:
+    """Verify Ceva's studio storyboard script.scr references existing calibrated SVGs and data-refs."""
+    import re
+
+    studio_dir = REPO_ROOT / "videos"
+    assert (studio_dir / "STUDIO.md").is_file()
+    scr_path = studio_dir / "de_lineis_rectis" / "script.scr"
+    assert scr_path.is_file()
+
+    text = scr_path.read_text(encoding="utf-8")
+    cur_svg: Path | None = None
+    cur_refs: set[str] = set()
+    svg_count = 0
+
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        m_scr = re.match(r"^\[screen:\s*.+\|.*\bsvg:\s*([^|\]]+)", line, flags=re.IGNORECASE)
+        if m_scr:
+            rel_svg = m_scr.group(1).strip()
+            cur_svg = (scr_path.parent / rel_svg).resolve()
+            assert cur_svg.is_file(), f"Storyboard references missing SVG: {rel_svg}"
+            root = ET.parse(cur_svg).getroot()
+            cur_refs = {el.attrib["data-ref"] for el in root.iter() if "data-ref" in el.attrib}
+            svg_count += 1
+        elif line.startswith(("active:", "coincide:")) and cur_svg is not None:
+            tokens = [tok.strip() for tok in line.split(":", 1)[1].split(",") if tok.strip()]
+            for tok in tokens:
+                assert tok in cur_refs, f"Token {tok!r} missing from {cur_svg.name}"
+
+    assert svg_count >= 7
 

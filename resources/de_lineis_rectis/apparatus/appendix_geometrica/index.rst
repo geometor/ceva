@@ -25,8 +25,5 @@ The *Appendix Geometrica* (printed pp. 61–83) collects **16 standalone theorem
 3. **Centers of Gravity & Infinite Solids (`Props. XIII–XVI`, pp. 77–81)**: Hemisphere centroid (:math:`5:3`, citing :person:`Luca Valerio <valerio>`), paraboloid centroid (:math:`2:1`, citing :person:`Torricelli <torricelli>`), finite volume of an infinitely extended hyperbolic solid (*Torricelli's Trumpet* analog), and centroid of an infinite hyperbolic plane.
 4. **Indivisibles Paradox, Errata, Colophon & Plates (`pp. 81–83`)**: Ceva's sphere-surface counterexample exposing the limits of naive indivisibles, the 20-line *Errata* table with Monza's authentic **Printer's Note on ``✠``**, Ludovico Monza's colophon, and the complete gallery of all 10 folding copperplates (`Tabulae I–X`).
 
-.. picture:: /_static/figures/fig08_appendix_ungula_indivisibles.svg
-   :alt: Ceva Appendix Geometrica Hippocrates Lune Cylindrical Ungula and Hemisphere Paraboloid Centroids
-
 .. collection::
    :sort: order

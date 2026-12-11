@@ -41,12 +41,12 @@
 
 **LEMMA I.**
 
-*Pluribus datis ponderibus in qualibet positione, si ex centro grauitatis vnius, vel plurium eorum ducatur libra, quae transeat per centrum grauitatis omnium, ea producta transibit per centrum grauitatis reliqui ponderis.*
+.. enunciation::
 
-Sint pondera ABCD [#f_0018_m1]_, quorum omnium grauitatis centrum sit E, illud autem ponderum AD sit F, ducaturque FE; dico quod si producatur ad partes reliquorum ponderum BC, in ipsorum centrum cadet; si enim hoc non est, sit G centrum grauitatis ponderum BC, itaut iuncta FG sit extra lineam FE. Quoniam igitur FG iungit centra grauitatis ponderum BC, AD, si fiat vt BC ad AD, ita longitudo FM ad MG, erit in eadem libra FG centrum grauitatis eorundem quatuor ponderum BCDA in priori positione manentium, quod cum vnicum sit, non erit E, vt ponebatur.
+   Pluribus datis ponderibus in qualibet positione, si ex centro grauitatis vnius, vel plurium eorum ducatur libra, quae transeat per centrum grauitatis omnium, ea producta transibit per centrum grauitatis reliqui ponderis.
+
+Sint pondera ABCD\ :margin:`tab. 1. fig. 1.`, quorum omnium grauitatis centrum sit E, illud autem ponderum AD sit F, ducaturque FE; dico quod si producatur ad partes reliquorum ponderum BC, in ipsorum centrum cadet; si enim hoc non est, sit G centrum grauitatis ponderum BC, itaut iuncta FG sit extra lineam FE. Quoniam igitur FG iungit centra grauitatis ponderum BC, AD, si fiat vt BC ad AD, ita longitudo FM ad MG, erit in eadem libra FG centrum grauitatis eorundem quatuor ponderum BCDA in priori positione manentium, quod cum vnicum sit, non erit E, vt ponebatur.
 
 **COROLLARIVM.**
 
 *Hinc manifestum est, quod si duo grauia BC iungantur libra aliqua BC, eorum centrum grauitatis erit in communi*
-
-.. [#f_0018_m1] *Marginalis (1678, p. 1)*: tab. 1. fig. 1.

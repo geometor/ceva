@@ -8,15 +8,17 @@
 :kind: body
 :status: ok
 
-triangulum :g:`EAC` ad ipsum :g:`DAB` componitur ex rationibus rectarum :g:`CF` ad :g:`FD`, & :g:`FE` ad :g:`BF`; sed ex eisdem circa aequales angulos ad verticem :g:`F` componitur [#f_0030_m1]_ etiam triangulum :g:`EFC` ad ipsum :g:`DFB`; ergo vt triangulum :g:`EAC` ad ipsum :g:`DAB`, ita triangulum :g:`EFC` ad ipsum :g:`DFB`.
+triangulum :g:`EAC` ad ipsum :g:`DAB` componitur ex rationibus rectarum :g:`CF` ad :g:`FD`, & :g:`FE` ad :g:`BF`; sed ex eisdem circa aequales angulos ad verticem :g:`F` componitur\ :margin:`23. 6. <euclid:vi.23>` etiam triangulum :g:`EFC` ad ipsum :g:`DFB`; ergo vt triangulum :g:`EAC` ad ipsum :g:`DAB`, ita triangulum :g:`EFC` ad ipsum :g:`DFB`.
 
 .. unit-break:: de_lineis_rectis/liber_primus/prop_09
 
 **PROP. IX. PROB. VII.**
 
-*Exposita secundi elementi figura, intellectisque ponderibus eodem modo suspensis; datis duabus quibuscunque rationibus ex sex* :g:`ED` *ad* :g:`DA`; :g:`AB` *ad* :g:`BC`; :g:`CK` *ad* :g:`KE`; :g:`KF` *ad* :g:`FA`; :g:`DF` *ad* :g:`FC`; *&* :g:`EF` *ad* :g:`FB` *oporteat quatuor reliquas indagare.*
+.. enunciation::
 
-Huius [#f_0030_m2]_ propositi sunt quindecim casus; nàm ducto 6 in 5 fit productum 30, cuius semissis est 15, numerus videlicet binariorum ex sex deriuantium.
+   Exposita secundi elementi figura, intellectisque ponderibus eodem modo suspensis; datis duabus quibuscunque rationibus ex sex :g:`ED` ad :g:`DA`; :g:`AB` ad :g:`BC`; :g:`CK` ad :g:`KE`; :g:`KF` ad :g:`FA`; :g:`DF` ad :g:`FC`; & :g:`EF` ad :g:`FB` oporteat quatuor reliquas indagare.
+
+Huius\ :margin:`tab. 1. fig. 5.` propositi sunt quindecim casus; nàm ducto 6 in 5 fit productum 30, cuius semissis est 15, numerus videlicet binariorum ex sex deriuantium.
 
 Sint igitur primum datae duae rationes :g:`ED` ad :g:`DA`, vt 6 ad 7; & :g:`AB` ad :g:`BC`, vt 8 ad 9; quas verò debemus manifestare sint :g:`EF` ad :g:`FB`; :g:`DF` ad :g:`FC`; :g:`KF` ad :g:`FA`; :g:`EK` ad :g:`KC`.
 
@@ -27,6 +29,3 @@ II. Quod si datae rationes fuissent :g:`AB` ad :g:`BC`, vt 6 ad 7, & :g:`CK` ad 
 III. Si verò essent duae datae rationes :g:`CK` ad :g:`KE`, vt 6 ad 7, & :g:`ED` ad :g:`DA`, vt 8 ad 9, eodem modo notas reddemus quatuor rationes :g:`KF` ad :g:`FA`, vt 16 ad 39; :g:`CF` ad :g:`FD`, vt 34 ad 21; :g:`EF` ad :g:`FB`, vt 37 ad 18; & :g:`CB` ad :g:`BA`, vt 16 ad 21.
 
 IV. Sint datae duae rationes :g:`AF` ad :g:`FK`, vt 21 ad 13; & :g:`EK` ad :g:`KC`, vt 10 ad 11, debemus quatuor reliquas inuenire, nempè :g:`ED` ad :g:`DA`; :g:`AB` ad :g:`BC`; :g:`EF` ad :g:`FB`, & :g:`CF` ad :g:`FD`. Quoniam in primo elemento, cuius vertex :g:`C` centrum :g:`F` sunt datae duae rationes :g:`AF` ad :g:`FK`, vt 21 ad 13; :g:`EK` ad :g:`KC`, vt 10 ad 11; dabuntur duae reli-
-
-.. [#f_0030_m1] *Marginalis (1678, p. 13)*: :ref:`23. 6. <euclid:vi.23>`
-.. [#f_0030_m2] *Marginalis (1678, p. 13)*: tab. 1. fig. 5.

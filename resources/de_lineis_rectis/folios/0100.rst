@@ -8,9 +8,11 @@
 :kind: body
 :status: ok
 
-*pars est eiusdem per axem trianguli.*
+.. enunciation::
 
-*Hinc vides, in solidorum rotundorum superficiebus dimetiendis, quam incerta sit methodus caeteroquin ingeniosissima indiuisibilium.*
+   pars est eiusdem per axem trianguli.
+
+   Hinc vides, in solidorum rotundorum superficiebus dimetiendis, quam incerta sit methodus caeteroquin ingeniosissima indiuisibilium.
 
 **F I N I S.**
 

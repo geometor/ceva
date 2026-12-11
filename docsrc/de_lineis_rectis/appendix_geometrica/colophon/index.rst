@@ -2,11 +2,12 @@
 :order: 18
 :canonical_id: appendix_geometrica_colophon
 :title: Imprimatur and Colophon
+:subtitle: Milanese Imprimatur Approvals and Ludovico Monza's Printer's Device
 :breadcrumb_title: Imprimatur and Colophon
 :folio: 0101
 :folios: 0101, 0102
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Records the Milanese ecclesiastical and senatorial Imprimatur approvals alongside printer Ludovico Monza's Baroque eagle-and-putto woodcut colophon (HINC MICAT INDE FERIT).
+:excerpt: Milanese ecclesiastical and senatorial Imprimatur approvals accompanied by Ludovico Monza's Baroque eagle-and-putto woodcut colophon (HINC MICAT INDE FERIT).
 
 .. _appendix-geometrica-colophon:
 .. _appendix-geometrica-colophon-en:

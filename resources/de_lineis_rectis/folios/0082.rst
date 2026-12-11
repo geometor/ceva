@@ -22,8 +22,8 @@ Et in secundo casu, quia ponitur quadratum ex :g:`DA` ad ipsum ex :g:`AE` esse v
 
 **PROP. IV. THEOR. IV.**
 
-*Si in vno oppositorum semicirculorum eiusdem circuli duo inscripti quadrati latera applicentur, fiatque in reliquo semicirculo arcus, cuius dicta latera sint radij; triangulum rectangulum isosceles, quod ab istis applicatis & diametro constituitur, spatio inter conuexam, & concauam peripheriam interiecto aequale erit.*
+.. enunciation::
 
-Sit circulus :g:`ABCD <circle_AC>`, atque :g:`AB`, :g:`BC` sint latera inscripti quadrati semicirculo :g:`ABC` applicata, itaut ex his, & diametro :g:`AC` constet triangulum :g:`ABC` rectangulum isosceles [#f_0082_m1]_; tùm verò centro :g:`B`, interuallo :g:`BA`, vel ipsi aequali :g:`BC` arcus :g:`ADC <arc_ADC>` describatur intra alium semicirculum :g:`ADC <arc_ADC>`. Dico triangulum :g:`ABC` aequale esse menisco :g:`D`, ei nimirum spatio, quod inter concauam peripheriam suppositi circuli, & conuexam descripti arcus
+   Si in vno oppositorum semicirculorum eiusdem circuli duo inscripti quadrati latera applicentur, fiatque in reliquo semicirculo arcus, cuius dicta latera sint radij; triangulum rectangulum isosceles, quod ab istis applicatis & diametro constituitur, spatio inter conuexam, & concauam peripheriam interiecto aequale erit.
 
-.. [#f_0082_m1] *Marginalis*: tab. 8. fig. 71.
+Sit circulus :g:`ABCD <circle_AC>`, atque :g:`AB`, :g:`BC` sint latera inscripti quadrati semicirculo :g:`ABC` applicata, itaut ex his, & diametro :g:`AC` constet triangulum :g:`ABC` rectangulum isosceles\ :margin:`tab. 8. fig. 71.`; tùm verò centro :g:`B`, interuallo :g:`BA`, vel ipsi aequali :g:`BC` arcus :g:`ADC <arc_ADC>` describatur intra alium semicirculum :g:`ADC <arc_ADC>`. Dico triangulum :g:`ABC` aequale esse menisco :g:`D`, ei nimirum spatio, quod inter concauam peripheriam suppositi circuli, & conuexam descripti arcus

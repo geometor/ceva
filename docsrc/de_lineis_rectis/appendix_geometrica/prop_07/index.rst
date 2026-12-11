@@ -6,14 +6,16 @@
 :folio: 0084
 :folios: 0084, 0085, 0086
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Proves via Cavalieri's indivisibles and Apollonius Conics I.21 that a cylindrical hoof (ungula) equals exactly two-thirds of its circumscribed triangular prism.
-:subtitle: Theorem VII
+:excerpt: By Cavalieri's indivisibles and Apollonius Conics I.21, we prove that a cylindrical hoof (ungula) equals exactly two-thirds of its circumscribed triangular prism.
+:subtitle: Cylindrical Hoof as Two-Thirds of Circumscribed Prism
 
 .. _appendix-geometrica-prop-07:
 .. _appendix-geometrica-prop-07-en:
 
 Proposition VII
 ===============
+
+.. rubric:: Theorem VII
 
 .. picture:: 0119.g74.svg
    :alt: Calibrated interactive SVG of Ceva Appendix Prop. VII Cylindrical Hoof / Ungula (Tab. IX Fig. 74)
@@ -22,7 +24,7 @@ Proposition VII
 
    A portion of a cylinder contained by two semi-ellipses or semicircles, whose common section is the second diameter, together with the convex surface of the cylinder intercepted between the same conic semi-sections, is two-thirds of a certain triangular prism circumscribed about it.
 
-Let a parallelepiped be conceived circumscribed about a certain semicylinder whose opposite bases are semicircles (margin: *Tab. 9, Fig. 74*); and let this together with the semicylinder inscribed in it be cut transversely by some plane, so that section :g:`BKQA` is made in the parallelepiped, 
+Let a parallelepiped be conceived circumscribed about a certain semicylinder whose opposite bases are semicircles\ :margin:`*Tab. 9, Fig. 74*`; and let this together with the semicylinder inscribed in it be cut transversely by some plane, so that section :g:`BKQA` is made in the parallelepiped, 
 and :g:`BCA` in the semicylinder, and let line :g:`BA` be the common section of the cutting plane and the axial parallelogram on which the semicylinder stands; then let another plane pass through :g:`BA`, cutting off both solids, and let it make section :g:`BLPA` in 
 the parallelepiped, and :g:`BDA` in the semicylinder. I say that the portion of the cylinder contained by the two semicylinder sections or semi-ellipses :g:`BCA`, :g:`BDA`, and by the curved surface of the cylinder intercepted between those same conic semi-sections, is two-thirds of the 
 solid circumscribed about it (namely a triangular prism, as I shall show) touching the inscribed portion at points :g:`B`, :g:`A`, and along line :g:`CD`; and its opposite bases are triangles :g:`AQP`, :g:`KBL`. Let :g:`BA` be bisected at :g:`E`, and let :g:`CE`, :g:`ED` be joined. 
@@ -34,10 +36,10 @@ And equally using the same reasoning I shall show that lines :g:`BL`, :g:`AP` to
 Moreover let us extend through line :g:`KL` and point :g:`E` a plane cutting off the prism and the cylinder portion inscribed in it, and let the section of the prism be triangle :g:`KEL`; then finally through any taken point :g:`F` on line :g:`BA` let us draw another 
 plane parallel to :g:`CDE` cutting pyramid :g:`KBLE` and again both said solids, and let the sections of the drawn planes be :g:`GNF`, :g:`IMF`, :g:`HFO`; and since the same plane :g:`KA` cuts the mutually parallel planes of triangles :g:`QPA`, :g:`CDE`, :g:`IMF`, :g:`KLB`, all the common 
 sections :g:`QA`, :g:`CE`, :g:`IF`, :g:`KB` will be mutually parallel, and likewise all :g:`AP`, :g:`ED`, :g:`FM`, :g:`BL`, and equally :g:`QP`, :g:`CD`, :g:`IM`, :g:`KL`; wherefore, as :g:`BE` is to :g:`EF`, so :g:`KE` is to :g:`EG`, and :g:`LE` to :g:`EN`. Since these last two ratios are similar, it is necessary 
-that line :g:`GN` be parallel to :g:`KL`. Moreover, because (margin: *Conics* I.21) the square on :g:`CE` is to the square on :g:`HF` as rectangle :g:`AEB` is to rectangle :g:`AFB`; and in the same ratio is also the square on :g:`ED` to the square on :g:`FO`; 
+that line :g:`GN` be parallel to :g:`KL`. Moreover, because\ :margin:`*Conics* I.21` the square on :g:`CE` is to the square on :g:`HF` as rectangle :g:`AEB` is to rectangle :g:`AFB`; and in the same ratio is also the square on :g:`ED` to the square on :g:`FO`; 
 line :g:`CE` will be to :g:`HF` as :g:`ED` is to :g:`FO`; and angle :g:`HFO` is equal to angle :g:`CED` (because :g:`CE` is parallel to :g:`HF` and :g:`ED` to :g:`FO`), therefore triangles :g:`CED`, :g:`HFO` will be similar, and hence side :g:`HO` will also be parallel to :g:`CD`, 
 which is a side of the cylinder, from which it follows that the same :g:`HO` is a straight line, inasmuch as it is a side of the cylinder; therefore since :g:`HO` is parallel to line :g:`CD`, it will likewise be parallel to lines :g:`IM`, 
-:g:`KL`, and :g:`GN`; and in this way triangles :g:`CED`, :g:`IFM`, :g:`KBL`, :g:`GNF`, and :g:`HOF` are similar. These things having been shown, since square :g:`CE`, that is :g:`IF` itself, is to square :g:`FH` as rectangle :g:`AEB` is to rectangle :g:`AFB` (margin: *ibid.*), by conversion of ratio rectangle :g:`AEB`, that is square :g:`EB`, will be to square :g:`EF` as square :g:`IF` is to its own excess over square :g:`HF`; 
+:g:`KL`, and :g:`GN`; and in this way triangles :g:`CED`, :g:`IFM`, :g:`KBL`, :g:`GNF`, and :g:`HOF` are similar. These things having been shown, since square :g:`CE`, that is :g:`IF` itself, is to square :g:`FH` as rectangle :g:`AEB` is to rectangle :g:`AFB`\ :margin:`*ibid.*`, by conversion of ratio rectangle :g:`AEB`, that is square :g:`EB`, will be to square :g:`EF` as square :g:`IF` is to its own excess over square :g:`HF`; 
 but as square :g:`BE` is to square :g:`EF`, so square :g:`KB`, or :g:`IF`, is to square :g:`GF`; wherefore as square :g:`IF` is to the said excess, so the same square :g:`IF` is to :g:`GF` itself; and therefore square :g:`GF` will be equal to the excess of square :g:`IF` over 
 square :g:`HF`; that is, square :g:`HF` together with square :g:`GF` will be equal to square :g:`IF`; indeed triangle :g:`IFM` of prism :g:`CLE` will be equal to triangle :g:`GFN` of pyramid :g:`KBLE` together with triangle :g:`HFO` of the semicylindrical portion; and equally triangle :g:`CED` of the same prism 
 will be equal to the triangle of the said semiportion :g:`CEDB`, namely to itself; and since triangle :g:`KBL` of the prism is also equal to the triangle of the pyramid, that is to itself, all the triangles of half-prism :g:`CLE` will be equal to all the triangles of the said 

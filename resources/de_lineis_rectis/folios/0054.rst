@@ -8,7 +8,7 @@
 :kind: body
 :status: ok
 
-ad :g:`OC`, perque lineas :g:`ON`, :g:`GEO` [#f_0054_m1]_, ducto plano, fiat in cylindro sectio :g:`GIEH`, quae cum ellipsis sit, ostendemus etiam esse similem, & aequalem propositae :g:`F✠BD`. Diuidamus enim rectam :g:`EG` bifariam in :g:`P`, per quod vtpote centrum ellipsis transeat vsque ad cylindri superficiem [#f_0054_m2]_ ex vtraque parte producta recta :g:`IPH` parallela :g:`NO`, erit haec propterea ordinatim applicata, & ad rectos angulos ad axem :g:`EG`, & ideo linea :g:`IPH` dicetur secunda diameter, quae quidem aequalis erit ipsi :g:`AC`, seu :g:`FB`. Iam si concipiamus ellipsim :g:`EIGH` superpositam ellipsi :g:`DF✠B`, ita vt congruat linea :g:`✠D` lineae :g:`GE`, congruet etiam linea :g:`FB` ipsi :g:`IH`, atque adeò (quod etiam ostendemus) ellipsis ellipsi coaptabitur, quod &c.
+ad :g:`OC`, perque lineas :g:`ON`, :g:`GEO`\ :margin:`ex Sereno de sectione cylindri.`, ducto plano, fiat in cylindro sectio :g:`GIEH`, quae cum ellipsis sit, ostendemus etiam esse similem, & aequalem propositae :g:`F✠BD`. Diuidamus enim rectam :g:`EG` bifariam in :g:`P`, per quod vtpote centrum ellipsis transeat vsque ad cylindri superficiem\ :margin:`ex eodem Sereno.` ex vtraque parte producta recta :g:`IPH` parallela :g:`NO`, erit haec propterea ordinatim applicata, & ad rectos angulos ad axem :g:`EG`, & ideo linea :g:`IPH` dicetur secunda diameter, quae quidem aequalis erit ipsi :g:`AC`, seu :g:`FB`. Iam si concipiamus ellipsim :g:`EIGH` superpositam ellipsi :g:`DF✠B`, ita vt congruat linea :g:`✠D` lineae :g:`GE`, congruet etiam linea :g:`FB` ipsi :g:`IH`, atque adeò (quod etiam ostendemus) ellipsis ellipsi coaptabitur, quod &c.
 
 LEMMA III.
 ----------
@@ -19,12 +19,8 @@ LEMMA III.
 .. picture:: 0109.g37.png
    :alt: 1678 copperplate Tabula IV Fig. 37: Congruence of ellipses via conjugate diameters
 
-*Si, concepta ellipsi super ellipsim, duae coniugatae diametri vnius, duabus alterius congruerint; erunt ellipses praedictae inter se similes, & aequales.* [#f_0054_m3]_
+.. enunciation::
 
-Sit ellipsis :g:`FABCE` superposita ellipsi :g:`BACED` [#f_0054_m4]_, quarum coniugatae diametri :g:`AE`, :g:`BC` communes sint. Dico sectiones istas sibi inuicem congruere; Nam si fieri potest assignetur aliquod punctum veluti :g:`F`, quod sit in vna tantùm ellipsi. Ordinatim applicetur ad diametrum :g:`EA` linea :g:`FDG` secans alteram ellipsim in :g:`D`, dictamque diametrum in :g:`G`: indè à puncto :g:`E` constituamus ad rectos angulos ipsi :g:`AE` rectam :g:`EH` tertiam proportionalem duarum :g:`EA`, :g:`BC`; Erit igitur :g:`EH` latus rectum, & :g:`EA` transuersum [#f_0054_m5]_; verùm quia tàm applicata :g:`FG`, quàm :g:`DG` potest idem rectangulum :g:`GEH` deficiens figura simili, & similiter posita ei quae lineis :g:`AE`, :g:`EH` continetur, erunt dictae duae applicatae, propter ellipticas sectiones, longitudine etiam inter se aequales, totum scilicet parti, quod est absurdum; quare non potest assignari punctum, quod in vtraque ellipsi non existat, atque adeò praedictae ellipses similes, & aequales inter se erunt, quod &c.
+   Si, concepta ellipsi super ellipsim, duae coniugatae diametri vnius, duabus alterius congruerint; erunt ellipses praedictae inter se similes, & aequales.\ :margin:`Def. 1. conicor.`
 
-.. [#f_0054_m1] *Marginalis (1678, p. 37)*: ex Sereno de sectione cylindri.
-.. [#f_0054_m2] *Marginalis (1678, p. 37)*: ex eodem Sereno.
-.. [#f_0054_m3] *Marginalis (1678, p. 37)*: Def. 1. conicor.
-.. [#f_0054_m4] *Marginalis (1678, p. 37)*: tab. 4. fig. 37.
-.. [#f_0054_m5] *Marginalis (1678, p. 37)*: 15. l. 1. conic.
+Sit ellipsis :g:`FABCE` superposita ellipsi :g:`BACED`\ :margin:`tab. 4. fig. 37.`, quarum coniugatae diametri :g:`AE`, :g:`BC` communes sint. Dico sectiones istas sibi inuicem congruere; Nam si fieri potest assignetur aliquod punctum veluti :g:`F`, quod sit in vna tantùm ellipsi. Ordinatim applicetur ad diametrum :g:`EA` linea :g:`FDG` secans alteram ellipsim in :g:`D`, dictamque diametrum in :g:`G`: indè à puncto :g:`E` constituamus ad rectos angulos ipsi :g:`AE` rectam :g:`EH` tertiam proportionalem duarum :g:`EA`, :g:`BC`; Erit igitur :g:`EH` latus rectum, & :g:`EA` transuersum\ :margin:`15. l. 1. conic.`; verùm quia tàm applicata :g:`FG`, quàm :g:`DG` potest idem rectangulum :g:`GEH` deficiens figura simili, & similiter posita ei quae lineis :g:`AE`, :g:`EH` continetur, erunt dictae duae applicatae, propter ellipticas sectiones, longitudine etiam inter se aequales, totum scilicet parti, quod est absurdum; quare non potest assignari punctum, quod in vtraque ellipsi non existat, atque adeò praedictae ellipses similes, & aequales inter se erunt, quod &c.

@@ -26,7 +26,7 @@ Proposition VII
    If three sides of a triangle be divided in the same manner as were the sides of the triangle of the second element, and the points of division be joined by three straight lines, 
    which are bisected, and to their sections from the corresponding angles we draw lines, if these be produced they will cut one another at the same point, and this point will be within the triangle standing from the former joined lines.
 
-Let there be triangle :g:`ABC`, 
+\ :margin:`Tab. 5, Fig. 43` Let there be triangle :g:`ABC`, 
 whose sides are so divided at :g:`D`, :g:`F`, :g:`E` that the ratio :g:`CF` to :g:`FA` is formed from the ratios :g:`BE` to :g:`EA`, and :g:`CD` to :g:`DB`; and let :g:`FD`, :g:`DE`, :g:`EF` be joined, which are bisected at :g:`K`, :g:`H`, :g:`G`. 
 I say now that if we also join lines :g:`AG`, :g:`CH`, :g:`BK`, all meet one another at the same point, and indeed within triangle :g:`DEF`.
 
