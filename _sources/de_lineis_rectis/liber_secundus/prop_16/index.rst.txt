@@ -6,14 +6,16 @@
 :folio: 0068
 :folios: 0068, 0069
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Gives a concise static proof that the three angle bisectors of any triangle concur at the Incenter, followed by Lemma VI on external and internal common tangents to two circles.
-:subtitle: Theorem XIV and Lemma VI
+:excerpt: By static equilibrium we prove concisely that the three angle bisectors of any triangle concur at one point, and append Lemma VI on common tangents to two circles.
+:subtitle: Concurrency of Angle Bisectors (Incenter) & Common Circle Tangents
 
 .. _liber-secundus-prop-16:
 .. _liber-secundus-prop-16-en:
 
 Proposition XVI
 ===============
+
+.. rubric:: Theorem XIV and Lemma VI
 
 .. picture:: 0115.g57.svg
    :alt: Calibrated interactive SVG of Ceva Liber II Prop. XVI Angle Bisectors and Incenter (Tab. VII Fig. 57)
@@ -31,9 +33,14 @@ Proposition XVI
 
    If from the angles of a triangle three straight lines bisecting the angles be drawn to the opposite sides, they will divide one another at the same point; and the figure consisting of these lines will be that of the Second Element.
 
-Let :g:`AIE` be a triangle, and from the bisected angles :g:`I`, :g:`A`, :g:`E` let the lines :g:`IC`, :g:`AG`, :g:`EN` be drawn meeting the opposite sides at :g:`C`, :g:`G`, :g:`N`: I say that these lines are cut at the same point :g:`B`, 
+\ :margin:`Tab. 1, Fig. 5` Let :g:`AIE` be a triangle, and from the bisected angles :g:`I`, :g:`A`, :g:`E` let the lines :g:`IC`, :g:`AG`, :g:`EN` be drawn meeting the opposite sides at :g:`C`, :g:`G`, :g:`N`: I say that these lines are cut at the same point :g:`B`, 
 that is, :g:`EC` to :g:`CA` is compounded from the ratios :g:`IN` to :g:`NA` and :g:`EG` to :g:`GI`; and therefore the figure composed of these lines belongs to the Second Element. 
 For the ratio :g:`EC` to :g:`CA`, that is :g:`EI` to :g:`IA` (since angle :g:`I` is bisected), is compounded from the ratios :g:`IE` to :g:`EA` to :g:`AI`; and as :g:`IF` [:g:`IE`] is to :g:`EA`, so :g:`IN` is to :g:`NA`; and as :g:`EA` is to :g:`AI`, so :g:`EG` is to :g:`GI`; therefore :g:`EC` to :g:`CA` is compounded from the ratios :g:`IN` to :g:`NA` and :g:`EG` to :g:`GI`, Q.E.D.
+
+.. assertion:: Book II, Prop. XVI · Concurrency of Angle Bisectors at Incenter
+   :equal: 0115.g57:/ I C / = / A G / = / E N /
+
+   Assigning triangle side lengths as weights (by :ref:`Euclid VI.3 <euclid:vi.3>`, :just:`VI.3`) forces the three angle bisectors :g:`IC`, :g:`AG`, and :g:`EN` to concur at incenter :g:`F`.
 
 *Given two circles, to draw a line touching both.*
 

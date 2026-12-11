@@ -6,8 +6,8 @@
 :folio: 0088
 :folios: 0088, 0089, 0090
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Generalizes cylindrical hoof cubature to off-center oblique sections, equating the sum of two curved cylindrical portions to an explicit combination of prisms and a pyramid.
-:subtitle: Theorem IX
+:excerpt: Extending cylindrical hoof measurement to off-center oblique planes, we express two curved cylindrical portions exactly through rectilinear prisms and a pyramid.
+:subtitle: General Oblique Cylindrical Portions via Prisms and Pyramid
 
 .. _appendix-geometrica-prop-09:
 .. _appendix-geometrica-prop-09-en:
@@ -15,13 +15,17 @@
 Proposition IX
 ==============
 
+.. rubric:: Theorem IX
+
 .. picture:: 0119.g76.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula X Fig. 76: Appendix Prop. IX
 
-*It is to be shown in this following figure that the prism whose opposite bases are triangles* :g:`AI3`, :g:`DF6`, *together with that prism whose opposite bases are triangles* :g:`LYI`, :g:`EFZ`, *minus* 
-*four times the pyramid whose base is* :g:`KXM` *and vertex* :g:`V`, *with that prism likewise removed whose base is triangle* :g:`AL9` *and one side is straight line* :g:`AD`, *is equal to the two portions of the cylinder* :g:`L98ESG` *and* :g:`L7ESG`.
+.. enunciation::
 
-Let a cylinder be divided by two planes so that sections :g:`A98D`, :g:`AGD` are segments of ellipses or circles (margin: *Tab. 9, Fig. 76*), which cut each other along straight line :g:`AD` above center :g:`V` of circle or ellipse :g:`AGD`; 
+   It is to be shown in this following figure that the prism whose opposite bases are triangles :g:`AI3`, :g:`DF6`, together with that prism whose opposite bases are triangles :g:`LYI`, :g:`EFZ`, minus 
+   four times the pyramid whose base is :g:`KXM` and vertex :g:`V`, with that prism likewise removed whose base is triangle :g:`AL9` and one side is straight line :g:`AD`, is equal to the two portions of the cylinder :g:`L98ESG` and :g:`L7ESG`.
+
+Let a cylinder be divided by two planes so that sections :g:`A98D`, :g:`AGD` are segments of ellipses or circles\ :margin:`*Tab. 9, Fig. 76*`, which cut each other along straight line :g:`AD` above center :g:`V` of circle or ellipse :g:`AGD`; 
 and having bisected :g:`AD` at :g:`T`, let :g:`TV` be joined, which we extend on both sides so that it meets circle or ellipse :g:`AGD` at points :g:`C`, :g:`G`; thence having taken :g:`GS` equal to :g:`CT`, through points :g:`V`, :g:`S`, and :g:`G` let parallels to straight line :g:`AD` be drawn, 
 such as :g:`VM℞`, :g:`LSE`, and :g:`HG`, which produced on both sides meet the two joined lines :g:`AL`, :g:`DE` extended at points :g:`I`, and :g:`F`; then draw :g:`G8` a side of the cylinder, and from points :g:`I`, :g:`F` lines :g:`I3`, :g:`F6` parallel to the same side :g:`G8`, meeting 
 the line passing through :g:`8` parallel to :g:`IGF` at points :g:`3`, :g:`6`: moreover having joined lines :g:`3A`, :g:`6D`, :g:`8T`, let us extend through lines :g:`3I`, :g:`IA` a plane cutting the portion of the cylinder intercepted between the proposed segments, and let it make on its convex surface, lying before our eyes, 

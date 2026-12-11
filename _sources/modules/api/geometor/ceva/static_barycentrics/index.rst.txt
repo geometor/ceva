@@ -68,6 +68,10 @@ Functions
    geometor.ceva.static_barycentrics.construct_isotomic_conjugate
    geometor.ceva.static_barycentrics.construct_cevian_menelaus_harmonic
    geometor.ceva.static_barycentrics.verify_spread_ceva
+   geometor.ceva.static_barycentrics.prove_ceva_converse_identity
+   geometor.ceva.static_barycentrics.construct_cevian_chord_division
+   geometor.ceva.static_barycentrics.construct_incenter_static_weights
+   geometor.ceva.static_barycentrics.construct_converse_of_ceva_inscribed_conic
 
 
 Module Contents
@@ -342,5 +346,64 @@ Module Contents
    :param vertices: Rational vertex coordinates ``(A, B, C)``.
 
    :returns: Verified :class:`SpreadCevaResult` over :math:`\mathbb{Q}`.
+
+
+.. py:function:: prove_ceva_converse_identity() -> dict[str, sympy.Expr]
+
+   Prove the Converse of Ceva's Theorem (*Liber Secundus, Prop. I Corollarium*) universally.
+
+   Over arbitrary symbolic vertex coordinates :math:`A=(x_A, y_A), B=(x_B, y_B), C=(x_C, y_C)`
+   and positive symbolic segment ratios :math:`r_1 = \overline{AF}/\overline{FB}`,
+   :math:`r_2 = \overline{BD}/\overline{DC}`, :math:`r_3 = \frac{1}{r_1 r_2} = \overline{CE}/\overline{EA}`
+   satisfying :math:`r_1 r_2 r_3 = 1`, computes the intersection :math:`P = AD \cap BE`
+   and verifies identically that :math:`P` lies on the third cevian :math:`CF`.
+
+   :returns: Dictionary of zero residuals (``converse_product_minus_one``, ``third_cevian_collinearity``).
+
+
+.. py:function:: construct_cevian_chord_division(u: int | sympy.Rational = 24, v: int | sympy.Rational = 28, w: int | sympy.Rational = 21, vertices: tuple[tuple[int, int], tuple[int, int], tuple[int, int]] = HERONIAN_VERTICES) -> geometor.model.Model
+
+   Construct Ceva's *Liber Primus, Prop. XXI* cevian-chord division in :class:`~geometor.model.Model`.
+
+   Places weights ``(u, v, w)`` at ``(A, B, C)`` with side fulcrums ``D ∈ BC``, ``E ∈ CA``,
+   ``F ∈ AB``, joins chord ``EF`` between two cevian feet, and intersects ``L = AD ∩ EF``.
+   By suspending double weight ``2u`` at ``A``, Ceva proves in two static steps that:
+
+   1. :math:`\overline{EL} : \overline{LF} = (u + v) : (u + w)` (ratio of endpoint weights).
+   2. :math:`\overline{AL} : \overline{LD} = (v + w) : 2u`, half of :math:`\overline{AP} : \overline{PD}`.
+
+   :param u: Exact rational weight at ``A``.
+   :param v: Exact rational weight at ``B``.
+   :param w: Exact rational weight at ``C``.
+   :param vertices: Rational vertex coordinates ``(A, B, C)``.
+
+   :returns: Verified :class:`~geometor.model.Model` with ``auto_intersect=False`` and zero floats.
+
+
+.. py:function:: construct_incenter_static_weights() -> geometor.model.Model
+
+   Construct Ceva's *Liber II, Prop. XVI* angle-bisector incenter on the ``(13, 14, 15)`` triangle.
+
+   Assigns exact side-length weights ``(a, b, c) = (14, 15, 13)`` at vertices ``(A, B, C)`` of
+   :data:`HERONIAN_VERTICES` (so by *Euclid* VI.3 the static fulcrums ``D, E, F`` are the angle-bisector
+   feet), intersects ``AD ∩ BE`` at the exact integer Incenter ``I = (6, 4)``, proves ``I ∈ CF``,
+   and verifies that the incircle of rational radius ``r = 4`` touches ``BC, CA, AB`` orthogonally
+   at ``(6, 0)``, ``(46/5, 32/5)``, and ``(30/13, 72/13)``.
+
+   :returns: Verified :class:`~geometor.model.Model` with ``auto_intersect=False`` and zero floats.
+
+
+.. py:function:: construct_converse_of_ceva_inscribed_conic() -> geometor.model.Model
+
+   Construct Ceva's *Liber II, Prop. I* inscribed ellipse concurrency in :class:`~geometor.model.Model`.
+
+   Applies a non-diagonal exact rational affine shear :math:`(x, y) \mapsto (x + \tfrac{1}{2}y, 2y)`
+   to the Heronian :math:`(13, 14, 15)` triangle and its Gergonne circle-tangency points
+   ``(6, 0)``, ``(46/5, 32/5)``, ``(30/13, 72/13)``. Under the affine map the incircle becomes a
+   true non-circular inscribed ellipse centered at ``(8, 8)``, the contact points ``D', E', F'``
+   satisfy the exact Converse of Ceva ratio product ``= 1``, and ``A'D', B'E', C'F'`` concur at the
+   sheared Gergonne center ``(24 : 28 : 21)``.
+
+   :returns: Verified :class:`~geometor.model.Model` with ``auto_intersect=False`` and zero floats.
 
 

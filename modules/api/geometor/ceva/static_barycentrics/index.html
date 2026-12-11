@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/ceva_codex.css?v=bd145ad9" />
@@ -193,6 +193,18 @@
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ceva.static_barycentrics.verify_spread_ceva" title="geometor.ceva.static_barycentrics.verify_spread_ceva"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_spread_ceva</span></code></a>([u, v, w, vertices]) → SpreadCevaResult</p></td>
         <td><p>Verify Rational Trigonometry <strong>Spread Ceva's Theorem</strong> with zero square roots.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ceva.static_barycentrics.prove_ceva_converse_identity" title="geometor.ceva.static_barycentrics.prove_ceva_converse_identity"><code class="xref py py-obj docutils literal notranslate"><span class="pre">prove_ceva_converse_identity</span></code></a>() → dict[str, sympy.Expr]</p></td>
+        <td><p>Prove the Converse of Ceva's Theorem (<em>Liber Secundus, Prop. I Corollarium</em>) universally.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ceva.static_barycentrics.construct_cevian_chord_division" title="geometor.ceva.static_barycentrics.construct_cevian_chord_division"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_cevian_chord_division</span></code></a>([u, v, w, vertices]) → geometor.model.Model</p></td>
+        <td><p>Construct Ceva's <em>Liber Primus, Prop. XXI</em> cevian-chord division in <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ceva.static_barycentrics.construct_incenter_static_weights" title="geometor.ceva.static_barycentrics.construct_incenter_static_weights"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_incenter_static_weights</span></code></a>() → geometor.model.Model</p></td>
+        <td><p>Construct Ceva's <em>Liber II, Prop. XVI</em> angle-bisector incenter on the <code class="docutils literal notranslate"><span class="pre">(13,</span> <span class="pre">14,</span> <span class="pre">15)</span></code> triangle.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ceva.static_barycentrics.construct_converse_of_ceva_inscribed_conic" title="geometor.ceva.static_barycentrics.construct_converse_of_ceva_inscribed_conic"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_converse_of_ceva_inscribed_conic</span></code></a>() → geometor.model.Model</p></td>
+        <td><p>Construct Ceva's <em>Liber II, Prop. I</em> inscribed ellipse concurrency in <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code>.</p></td>
         </tr>
         </tbody>
         </table>
@@ -544,6 +556,81 @@
         </dl>
         </dd></dl>
 
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.static_barycentrics.prove_ceva_converse_identity">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.static_barycentrics.</span></span><span class="sig-name descname"><span class="pre">prove_ceva_converse_identity</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Expr</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ceva.static_barycentrics.prove_ceva_converse_identity" title="Link to this definition">¶</a></dt>
+        <dd><p>Prove the Converse of Ceva’s Theorem (<em>Liber Secundus, Prop. I Corollarium</em>) universally.</p>
+        <p>Over arbitrary symbolic vertex coordinates <span class="math notranslate nohighlight">\(A=(x_A, y_A), B=(x_B, y_B), C=(x_C, y_C)\)</span>
+        and positive symbolic segment ratios <span class="math notranslate nohighlight">\(r_1 = \overline{AF}/\overline{FB}\)</span>,
+        <span class="math notranslate nohighlight">\(r_2 = \overline{BD}/\overline{DC}\)</span>, <span class="math notranslate nohighlight">\(r_3 = \frac{1}{r_1 r_2} = \overline{CE}/\overline{EA}\)</span>
+        satisfying <span class="math notranslate nohighlight">\(r_1 r_2 r_3 = 1\)</span>, computes the intersection <span class="math notranslate nohighlight">\(P = AD \cap BE\)</span>
+        and verifies identically that <span class="math notranslate nohighlight">\(P\)</span> lies on the third cevian <span class="math notranslate nohighlight">\(CF\)</span>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Returns<span class="colon">:</span></dt>
+        <dd class="field-odd"><p>Dictionary of zero residuals (<code class="docutils literal notranslate"><span class="pre">converse_product_minus_one</span></code>, <code class="docutils literal notranslate"><span class="pre">third_cevian_collinearity</span></code>).</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.static_barycentrics.construct_cevian_chord_division">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.static_barycentrics.</span></span><span class="sig-name descname"><span class="pre">construct_cevian_chord_division</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">u</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Rational</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">24</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Rational</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">28</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">w</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Rational</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">21</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertices</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">HERONIAN_VERTICES</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">geometor.model.Model</span></span></span><a class="headerlink" href="#geometor.ceva.static_barycentrics.construct_cevian_chord_division" title="Link to this definition">¶</a></dt>
+        <dd><p>Construct Ceva’s <em>Liber Primus, Prop. XXI</em> cevian-chord division in <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code>.</p>
+        <p>Places weights <code class="docutils literal notranslate"><span class="pre">(u,</span> <span class="pre">v,</span> <span class="pre">w)</span></code> at <code class="docutils literal notranslate"><span class="pre">(A,</span> <span class="pre">B,</span> <span class="pre">C)</span></code> with side fulcrums <code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">∈</span> <span class="pre">BC</span></code>, <code class="docutils literal notranslate"><span class="pre">E</span> <span class="pre">∈</span> <span class="pre">CA</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">F</span> <span class="pre">∈</span> <span class="pre">AB</span></code>, joins chord <code class="docutils literal notranslate"><span class="pre">EF</span></code> between two cevian feet, and intersects <code class="docutils literal notranslate"><span class="pre">L</span> <span class="pre">=</span> <span class="pre">AD</span> <span class="pre">∩</span> <span class="pre">EF</span></code>.
+        By suspending double weight <code class="docutils literal notranslate"><span class="pre">2u</span></code> at <code class="docutils literal notranslate"><span class="pre">A</span></code>, Ceva proves in two static steps that:</p>
+        <ol class="arabic simple">
+        <li><p><span class="math notranslate nohighlight">\(\overline{EL} : \overline{LF} = (u + v) : (u + w)\)</span> (ratio of endpoint weights).</p></li>
+        <li><p><span class="math notranslate nohighlight">\(\overline{AL} : \overline{LD} = (v + w) : 2u\)</span>, half of <span class="math notranslate nohighlight">\(\overline{AP} : \overline{PD}\)</span>.</p></li>
+        </ol>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>u</strong> – Exact rational weight at <code class="docutils literal notranslate"><span class="pre">A</span></code>.</p></li>
+        <li><p><strong>v</strong> – Exact rational weight at <code class="docutils literal notranslate"><span class="pre">B</span></code>.</p></li>
+        <li><p><strong>w</strong> – Exact rational weight at <code class="docutils literal notranslate"><span class="pre">C</span></code>.</p></li>
+        <li><p><strong>vertices</strong> – Rational vertex coordinates <code class="docutils literal notranslate"><span class="pre">(A,</span> <span class="pre">B,</span> <span class="pre">C)</span></code>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Verified <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code> with <code class="docutils literal notranslate"><span class="pre">auto_intersect=False</span></code> and zero floats.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.static_barycentrics.construct_incenter_static_weights">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.static_barycentrics.</span></span><span class="sig-name descname"><span class="pre">construct_incenter_static_weights</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">geometor.model.Model</span></span></span><a class="headerlink" href="#geometor.ceva.static_barycentrics.construct_incenter_static_weights" title="Link to this definition">¶</a></dt>
+        <dd><p>Construct Ceva’s <em>Liber II, Prop. XVI</em> angle-bisector incenter on the <code class="docutils literal notranslate"><span class="pre">(13,</span> <span class="pre">14,</span> <span class="pre">15)</span></code> triangle.</p>
+        <p>Assigns exact side-length weights <code class="docutils literal notranslate"><span class="pre">(a,</span> <span class="pre">b,</span> <span class="pre">c)</span> <span class="pre">=</span> <span class="pre">(14,</span> <span class="pre">15,</span> <span class="pre">13)</span></code> at vertices <code class="docutils literal notranslate"><span class="pre">(A,</span> <span class="pre">B,</span> <span class="pre">C)</span></code> of
+        <a class="reference internal" href="#geometor.ceva.static_barycentrics.HERONIAN_VERTICES" title="geometor.ceva.static_barycentrics.HERONIAN_VERTICES"><code class="xref py py-data docutils literal notranslate"><span class="pre">HERONIAN_VERTICES</span></code></a> (so by <em>Euclid</em> VI.3 the static fulcrums <code class="docutils literal notranslate"><span class="pre">D,</span> <span class="pre">E,</span> <span class="pre">F</span></code> are the angle-bisector
+        feet), intersects <code class="docutils literal notranslate"><span class="pre">AD</span> <span class="pre">∩</span> <span class="pre">BE</span></code> at the exact integer Incenter <code class="docutils literal notranslate"><span class="pre">I</span> <span class="pre">=</span> <span class="pre">(6,</span> <span class="pre">4)</span></code>, proves <code class="docutils literal notranslate"><span class="pre">I</span> <span class="pre">∈</span> <span class="pre">CF</span></code>,
+        and verifies that the incircle of rational radius <code class="docutils literal notranslate"><span class="pre">r</span> <span class="pre">=</span> <span class="pre">4</span></code> touches <code class="docutils literal notranslate"><span class="pre">BC,</span> <span class="pre">CA,</span> <span class="pre">AB</span></code> orthogonally
+        at <code class="docutils literal notranslate"><span class="pre">(6,</span> <span class="pre">0)</span></code>, <code class="docutils literal notranslate"><span class="pre">(46/5,</span> <span class="pre">32/5)</span></code>, and <code class="docutils literal notranslate"><span class="pre">(30/13,</span> <span class="pre">72/13)</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Returns<span class="colon">:</span></dt>
+        <dd class="field-odd"><p>Verified <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code> with <code class="docutils literal notranslate"><span class="pre">auto_intersect=False</span></code> and zero floats.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.static_barycentrics.construct_converse_of_ceva_inscribed_conic">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.static_barycentrics.</span></span><span class="sig-name descname"><span class="pre">construct_converse_of_ceva_inscribed_conic</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">geometor.model.Model</span></span></span><a class="headerlink" href="#geometor.ceva.static_barycentrics.construct_converse_of_ceva_inscribed_conic" title="Link to this definition">¶</a></dt>
+        <dd><p>Construct Ceva’s <em>Liber II, Prop. I</em> inscribed ellipse concurrency in <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code>.</p>
+        <p>Applies a non-diagonal exact rational affine shear <span class="math notranslate nohighlight">\((x, y) \mapsto (x + \tfrac{1}{2}y, 2y)\)</span>
+        to the Heronian <span class="math notranslate nohighlight">\((13, 14, 15)\)</span> triangle and its Gergonne circle-tangency points
+        <code class="docutils literal notranslate"><span class="pre">(6,</span> <span class="pre">0)</span></code>, <code class="docutils literal notranslate"><span class="pre">(46/5,</span> <span class="pre">32/5)</span></code>, <code class="docutils literal notranslate"><span class="pre">(30/13,</span> <span class="pre">72/13)</span></code>. Under the affine map the incircle becomes a
+        true non-circular inscribed ellipse centered at <code class="docutils literal notranslate"><span class="pre">(8,</span> <span class="pre">8)</span></code>, the contact points <code class="docutils literal notranslate"><span class="pre">D',</span> <span class="pre">E',</span> <span class="pre">F'</span></code>
+        satisfy the exact Converse of Ceva ratio product <code class="docutils literal notranslate"><span class="pre">=</span> <span class="pre">1</span></code>, and <code class="docutils literal notranslate"><span class="pre">A'D',</span> <span class="pre">B'E',</span> <span class="pre">C'F'</span></code> concur at the
+        sheared Gergonne center <code class="docutils literal notranslate"><span class="pre">(24</span> <span class="pre">:</span> <span class="pre">28</span> <span class="pre">:</span> <span class="pre">21)</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Returns<span class="colon">:</span></dt>
+        <dd class="field-odd"><p>Verified <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code> with <code class="docutils literal notranslate"><span class="pre">auto_intersect=False</span></code> and zero floats.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
         </section>
         </section>
 
@@ -654,7 +741,7 @@
   <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>

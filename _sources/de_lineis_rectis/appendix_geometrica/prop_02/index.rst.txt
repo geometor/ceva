@@ -6,14 +6,16 @@
 :folio: 0080
 :folios: 0080, 0081
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Constructs rectilinear quadratures for circular lunes and mixed curvilinear spaces using Euclid XII.2 on the ratio of circular areas to squared radii.
-:subtitle: Theorem II
+:excerpt: Applying Euclid XII.2 on the ratio of circular areas to squared radii, we equate circular lunes and mixed curvilinear figures to rectilinear areas.
+:subtitle: Rectilinear Quadrature of Circular Lunes
 
 .. _appendix-geometrica-prop-02:
 .. _appendix-geometrica-prop-02-en:
 
 Proposition II
 ==============
+
+.. rubric:: Theorem II
 
 .. picture:: 0117.g69.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 69: Appendix Prop. II Case I
@@ -28,9 +30,9 @@ Proposition II
     or be so cut that it has to the semicircumference of the same circle the same ratio as the square of the radius of the supposed circle to that of the straight line which we drew from the assumed point;
     and likewise from the same point let a line be drawn to the other extremity of the arc made: by these straight lines a certain rectilinear space will be produced, and together with those two arcs another mixed curvilinear space, which will be equal to the former.
 
-Let there be circle :g:`ABC`, whose diameter is :g:`AC` and its center :g:`D`, from which let a line be erected at right angles above :g:`AC`; then from point :g:`B`, which ought to lie on the intersection of the circumference, let :g:`BA`, :g:`BC` be drawn,
+\ :margin:`Tab. 8, Figs. 69 & 70` Let there be circle :g:`ABC`, whose diameter is :g:`AC` and its center :g:`D`, from which let a line be erected at right angles above :g:`AC`; then from point :g:`B`, which ought to lie on the intersection of the circumference, let :g:`BA`, :g:`BC` be drawn,
 and with center :g:`B` and radius either of :g:`BA`, :g:`BC` let arc :g:`CGA` be described; and any other point :g:`E` being taken, let :g:`EA` be joined, at whose radius, with center made at :g:`E`, let us understand arc :g:`AKCH` to be described,
-which has to the semicircumference of the same circle the same ratio as the square on :g:`DA` to the square on :g:`EA`, and finally :g:`EH` being joined, I say that the rectilinear space :g:`ABFE` is equal to either space, namely to lune :g:`GK` and to part :g:`FCH` of the circle.
+(:ref:`Euclid XII.2 <euclid:xii.2>`, :just:`XII.2`) which has to the semicircumference of the same circle the same ratio as the square on :g:`DA` to the square on :g:`EA`, and finally :g:`EH` being joined, I say that the rectilinear space :g:`ABFE` is equal to either space, namely to lune :g:`GK` and to part :g:`FCH` of the circle.
 But first it must be shown that the spaces themselves are formed. Let :g:`CE` be joined; and because we took points :g:`B` and :g:`E` on the perpendicular :g:`DBE` erected from the center to diameter :g:`AC`,
 it is manifest that the said arcs :g:`AGC`, :g:`AKCH` pass through the two ends :g:`C` and :g:`A` of the said diameter; next, because triangle :g:`DEA` is right-angled at :g:`D`, and in the first case side :g:`DA` is greater than side :g:`DE`, while in the second less than it,
 the square on :g:`EA` will have to the square on :g:`AD` in the first case a lesser ratio, but in the second a greater ratio, than angle :g:`BDA` to angle :g:`DEA`, namely than two right angles to angle :g:`CEA`;

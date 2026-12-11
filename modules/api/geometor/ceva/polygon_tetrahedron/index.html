@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/ceva_codex.css?v=bd145ad9" />
@@ -184,6 +184,15 @@
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ceva.polygon_tetrahedron.verify_appendix_invariants" title="geometor.ceva.polygon_tetrahedron.verify_appendix_invariants"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_appendix_invariants</span></code></a>() → dict[str, sympy.Expr]</p></td>
         <td><p>Verify key quadrature, cubature, and centroid propositions in <em>Appendix Geometrica</em>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ceva.polygon_tetrahedron.verify_parabola_three_tangent_triad" title="geometor.ceva.polygon_tetrahedron.verify_parabola_three_tangent_triad"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_parabola_three_tangent_triad</span></code></a>() → dict[str, sympy.Expr]</p></td>
+        <td><p>Verify Ceva's parabolic triad (<em>Liber Secundus, Props. X, XI &amp; XII</em>) universally.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.ceva.polygon_tetrahedron.construct_parabola_three_tangent_triad" title="geometor.ceva.polygon_tetrahedron.construct_parabola_three_tangent_triad"><code class="xref py py-obj docutils literal notranslate"><span class="pre">construct_parabola_three_tangent_triad</span></code></a>([t1, t2, t3]) → geometor.model.Model</p></td>
+        <td><p>Construct Ceva's <em>Liber II, Props. X–XII</em> parabolic tangent triad in <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.ceva.polygon_tetrahedron.verify_double_lune_quadrature" title="geometor.ceva.polygon_tetrahedron.verify_double_lune_quadrature"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_double_lune_quadrature</span></code></a>([leg_a, leg_b]) → dict[str, sympy.Expr]</p></td>
+        <td><p>Verify Ceva's generalized Double Lune of Hippocrates (<em>Appendix Geometrica, Prop. V</em>).</p></td>
         </tr>
         </tbody>
         </table>
@@ -464,6 +473,80 @@
         </dl>
         </dd></dl>
 
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.polygon_tetrahedron.verify_parabola_three_tangent_triad">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.polygon_tetrahedron.</span></span><span class="sig-name descname"><span class="pre">verify_parabola_three_tangent_triad</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Expr</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ceva.polygon_tetrahedron.verify_parabola_three_tangent_triad" title="Link to this definition">¶</a></dt>
+        <dd><p>Verify Ceva’s parabolic triad (<em>Liber Secundus, Props. X, XI &amp; XII</em>) universally.</p>
+        <p>Over arbitrary strictly ordered symbolic tangency parameters <span class="math notranslate nohighlight">\(t_1 &lt; t_2 &lt; t_3\)</span> on
+        the parabola <span class="math notranslate nohighlight">\(y = x^2\)</span> with contact points <span class="math notranslate nohighlight">\(A=(t_1, t_1^2)\)</span>, <span class="math notranslate nohighlight">\(E=(t_2, t_2^2)\)</span>,
+        and <span class="math notranslate nohighlight">\(C=(t_3, t_3^2)\)</span>, defines the circumscribed tangent triangle
+        <span class="math notranslate nohighlight">\(G = \left(\frac{t_1+t_3}{2}, t_1 t_3\right)\)</span>,
+        <span class="math notranslate nohighlight">\(F = \left(\frac{t_1+t_2}{2}, t_1 t_2\right)\)</span>,
+        <span class="math notranslate nohighlight">\(D = \left(\frac{t_2+t_3}{2}, t_2 t_3\right)\)</span>, secant intersection
+        <span class="math notranslate nohighlight">\(B = GE \cap AC\)</span>, and Brianchon concurrence <span class="math notranslate nohighlight">\(H = AD \cap FC\)</span>. Verifies:</p>
+        <ol class="arabic simple">
+        <li><p><strong>Prop. X (Squared Segment Ratio)</strong>: <span class="math notranslate nohighlight">\(\frac{\overline{AB}}{\overline{BC}} - \left(\frac{\overline{FE}}{\overline{ED}}\right)^2 = 0\)</span>.</p></li>
+        <li><p><strong>Prop. XI (Brianchon Concurrency)</strong>: <span class="math notranslate nohighlight">\(H \in GEB\)</span> identically (zero signed areas).</p></li>
+        <li><p><strong>Prop. XII (Cubic Triangle Area Law)</strong>: <span class="math notranslate nohighlight">\(\frac{[\triangle FHA]}{[\triangle DHC]} - \left(\frac{\overline{FE}}{\overline{ED}}\right)^3 = 0\)</span>.</p></li>
+        </ol>
+        <dl class="field-list simple">
+        <dt class="field-odd">Returns<span class="colon">:</span></dt>
+        <dd class="field-odd"><p>Dictionary of simplified symbolic residuals (every value identically <code class="docutils literal notranslate"><span class="pre">0</span></code>).</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.polygon_tetrahedron.construct_parabola_three_tangent_triad">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.polygon_tetrahedron.</span></span><span class="sig-name descname"><span class="pre">construct_parabola_three_tangent_triad</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">t1</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Rational</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t2</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Rational</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t3</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">sympy.Rational</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">3</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">geometor.model.Model</span></span></span><a class="headerlink" href="#geometor.ceva.polygon_tetrahedron.construct_parabola_three_tangent_triad" title="Link to this definition">¶</a></dt>
+        <dd><p>Construct Ceva’s <em>Liber II, Props. X–XII</em> parabolic tangent triad in <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code>.</p>
+        <p>Evaluates three rational tangents to <span class="math notranslate nohighlight">\(y = x^2\)</span> at distinct parameters
+        <code class="docutils literal notranslate"><span class="pre">t1</span> <span class="pre">&lt;</span> <span class="pre">t2</span> <span class="pre">&lt;</span> <span class="pre">t3</span></code> (default <code class="docutils literal notranslate"><span class="pre">0,</span> <span class="pre">1,</span> <span class="pre">3</span></code>), constructs the tangent triangle <code class="docutils literal notranslate"><span class="pre">G,</span> <span class="pre">F,</span> <span class="pre">D</span></code> and
+        contact points <code class="docutils literal notranslate"><span class="pre">A,</span> <span class="pre">E,</span> <span class="pre">C</span></code>, intersects <code class="docutils literal notranslate"><span class="pre">B</span> <span class="pre">=</span> <span class="pre">GE</span> <span class="pre">∩</span> <span class="pre">AC</span></code> and <code class="docutils literal notranslate"><span class="pre">H</span> <span class="pre">=</span> <span class="pre">AD</span> <span class="pre">∩</span> <span class="pre">FC</span></code>, and
+        deductively demonstrates:</p>
+        <ol class="arabic simple">
+        <li><p><strong>Prop. X</strong>: <span class="math notranslate nohighlight">\(\overline{AB} : \overline{BC} = (\overline{FE} : \overline{ED})^2\)</span>.</p></li>
+        <li><p><strong>Prop. XI</strong>: Brianchon concurrency <code class="docutils literal notranslate"><span class="pre">H</span> <span class="pre">∈</span> <span class="pre">GE</span></code> (<cite>G, E, H, B</cite> collinear).</p></li>
+        <li><p><strong>Prop. XII</strong>: Cubic area theorem <span class="math notranslate nohighlight">\([\triangle FHA] : [\triangle DHC] = (\overline{FE} : \overline{ED})^3\)</span>.</p></li>
+        </ol>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>t1</strong> – First rational parameter on <span class="math notranslate nohighlight">\(y = x^2\)</span>.</p></li>
+        <li><p><strong>t2</strong> – Second rational parameter on <span class="math notranslate nohighlight">\(y = x^2\)</span>.</p></li>
+        <li><p><strong>t3</strong> – Third rational parameter on <span class="math notranslate nohighlight">\(y = x^2\)</span>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Verified <code class="xref py py-class docutils literal notranslate"><span class="pre">Model</span></code> with <code class="docutils literal notranslate"><span class="pre">auto_intersect=False</span></code> and zero floats.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.ceva.polygon_tetrahedron.verify_double_lune_quadrature">
+        <span class="sig-prename descclassname"><span class="pre">geometor.ceva.polygon_tetrahedron.</span></span><span class="sig-name descname"><span class="pre">verify_double_lune_quadrature</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">leg_a</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="../static_barycentrics/index.html#geometor.ceva.static_barycentrics.SymScalar" title="geometor.ceva.static_barycentrics.SymScalar"><span class="pre">geometor.ceva.static_barycentrics.SymScalar</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">leg_b</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="../static_barycentrics/index.html#geometor.ceva.static_barycentrics.SymScalar" title="geometor.ceva.static_barycentrics.SymScalar"><span class="pre">geometor.ceva.static_barycentrics.SymScalar</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Expr</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.ceva.polygon_tetrahedron.verify_double_lune_quadrature" title="Link to this definition">¶</a></dt>
+        <dd><p>Verify Ceva’s generalized Double Lune of Hippocrates (<em>Appendix Geometrica, Prop. V</em>).</p>
+        <p>For any right triangle with perpendicular legs <span class="math notranslate nohighlight">\(a, b &gt; 0\)</span> and hypotenuse
+        <span class="math notranslate nohighlight">\(c = \sqrt{a^2 + b^2}\)</span> (<cite>Euclid I.47</cite>), constructs outward semicircles upon
+        <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> and subtracts the circular segments cut off by the circumscribing
+        semicircle upon hypotenuse <span class="math notranslate nohighlight">\(c\)</span>. Proves that every <span class="math notranslate nohighlight">\(\pi\)</span> term cancels identically:</p>
+        <div class="math notranslate nohighlight">
+        \[\operatorname{Area}(\text{Lune}_a) + \operatorname{Area}(\text{Lune}_b)
+        = \frac{1}{2} a b = [\triangle ABC].\]</div>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>leg_a</strong> – Optional exact positive rational leg <code class="docutils literal notranslate"><span class="pre">a</span></code> (defaults to symbolic positive <code class="docutils literal notranslate"><span class="pre">a</span></code>).</p></li>
+        <li><p><strong>leg_b</strong> – Optional exact positive rational leg <code class="docutils literal notranslate"><span class="pre">b</span></code> (defaults to symbolic positive <code class="docutils literal notranslate"><span class="pre">b</span></code>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Dictionary containing <code class="docutils literal notranslate"><span class="pre">area_sum_lunes</span></code>, <code class="docutils literal notranslate"><span class="pre">area_triangle</span></code>, and zero <code class="docutils literal notranslate"><span class="pre">quadrature_residual</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
         </section>
         </section>
 
@@ -574,7 +657,7 @@
   <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>

@@ -1,19 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" viewBox="0 0 940 440" role="img" aria-label="Ceva Liber Secundus Odd Pentagon Concurrency and Lemma I Circumscribed Ellipse Projection">
+<svg xmlns="http://www.w3.org/2000/svg" class="geometor-svg euclid-graphic" data-coord-space="math" viewBox="0 0 940 440" width="940" height="440" role="img" aria-label="Ceva Liber Secundus Odd Pentagon Concurrency and Lemma I Circumscribed Ellipse Projection">
   <defs>
-    <marker id="geom-tick-1" viewBox="-2 -6 4 12" refX="0" refY="0" markerWidth="4" markerHeight="12" orient="auto">
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
     </marker>
-    <marker id="geom-tick-2" viewBox="-4 -6 8 12" refX="0" refY="0" markerWidth="8" markerHeight="12" orient="auto">
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
       <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
     </marker>
-    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto">
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
       <line x1="-3.4" y1="-4.5" x2="-3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
       <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
       <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
     </marker>
   </defs>
-  <g id="elements">
+  <g data-layer="graphics" id="graphics">
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon class="geom-polygon" points="105.00,360.00 309.00,360.00 385.50,207.00 232.50,79.50 54.00,207.00" fill="#0284c7" fill-opacity="0.07" stroke="none" data-ref="pentagon"/>
+  </g>
+  <g data-layer="elements" id="elements">
     <path class="geom-line" d="M 105.00 360.00 L 207.00 360.00 L 309.00 360.00" fill="none" data-ref="pentagon" stroke-width="2.00"/>
     <path class="geom-line" d="M 105.00 360.00 L 210.48 254.52 L 315.95 149.05" fill="none" data-ref="cev0" stroke="#d97706" stroke-width="1.65"/>
     <path class="geom-line" d="M 309.00 360.00 L 347.25 283.50 L 385.50 207.00" fill="none" data-ref="pentagon" stroke-width="2.00"/>
@@ -42,12 +47,7 @@
     <path class="geom-line" d="M 706.13 372.36 L 762.74 345.38 L 819.34 318.39" fill="none" data-ref="ellipseE" stroke-width="1.70"/>
     <path class="geom-line" d="M 732.47 181.62 L 747.86 263.37 L 763.25 345.13" fill="none" data-ref="projCyl" stroke="#94a3b8" stroke-width="1.10" stroke-dasharray="4 3"/>
   </g>
-  <g id="graphics">
-  </g>
-  <g id="highlights">
-    <polygon class="geom-polygon" points="105.00,360.00 309.00,360.00 385.50,207.00 232.50,79.50 54.00,207.00" fill="#0284c7" fill-opacity="0.07" stroke="none" data-ref="pentagon"/>
-  </g>
-  <g id="points">
+  <g data-layer="points" id="points">
     <circle class="geom-point" cx="105.00" cy="360.00" r="3.60" data-ref="V0"/>
     <circle class="geom-point" cx="315.95" cy="149.05" r="3.20" fill="#0284c7" data-ref="Q0"/>
     <circle class="geom-point" cx="309.00" cy="360.00" r="3.60" data-ref="V1"/>
@@ -70,21 +70,21 @@
     <circle class="geom-point" cx="732.47" cy="181.62" r="2.90" fill="#0284c7" data-ref="circleC"/>
     <circle class="geom-point" cx="763.25" cy="345.13" r="3.10" fill="#7c3aed" data-ref="ellipseE"/>
   </g>
-  <g id="labels">
-    <text class="geom-label" x="105.00" y="376.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="V0">V_0</text>
-    <text class="geom-label" x="329.95" y="141.05" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 12px;" data-ref="Q0">Q_0</text>
-    <text class="geom-label" x="325.00" y="374.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="V1">V_1</text>
-    <text class="geom-label" x="103.50" y="150.50" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 12px;" data-ref="Q1">Q_1</text>
-    <text class="geom-label" x="403.50" y="207.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="V2">V_2</text>
-    <text class="geom-label" x="67.83" y="301.48" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 12px;" data-ref="Q2">Q_2</text>
-    <text class="geom-label" x="232.50" y="63.50" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="V3">V_3</text>
-    <text class="geom-label" x="192.43" y="376.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 12px;" data-ref="Q3">Q_3</text>
-    <text class="geom-label" x="36.00" y="207.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="V4">V_4</text>
-    <text class="geom-label" x="354.14" y="309.71" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 12px;" data-ref="Q4">Q_4</text>
-    <text class="geom-label" x="221.00" y="248.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 14px;" data-ref="P">P</text>
-    <text class="geom-label" x="235.00" y="32.00" text-anchor="middle" style="font-size: 13px; opacity: 0.86;">Liber Secundus: Odd (2m+1)-gon Ceva Concurrency</text>
-    <text class="geom-label" x="235.00" y="406.00" text-anchor="middle" style="font-size: 13px; opacity: 0.86;">Cyclic Opposite-Side Product = (5/6)*(2)*(13/10)*(3/4)*(8/13) = 1</text>
-    <text class="geom-label" x="695.00" y="32.00" text-anchor="middle" style="font-size: 13px; opacity: 0.86;">Lib. II Lemma I: Borelli-Serenus Cylindrical Section</text>
-    <text class="geom-label" x="695.00" y="406.00" text-anchor="middle" style="font-size: 13px; opacity: 0.86;">Tab. 4, Figs. 32-35 — Affine Projection Preserves Contact Ratios = 1</text>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="105.00" y="376.00" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 13px;" data-ref="V0">V_0</text>
+    <text class="geom-label" x="329.95" y="141.05" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 12px;" data-ref="Q0">Q_0</text>
+    <text class="geom-label" x="325.00" y="374.00" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 13px;" data-ref="V1">V_1</text>
+    <text class="geom-label" x="103.50" y="150.50" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 12px;" data-ref="Q1">Q_1</text>
+    <text class="geom-label" x="403.50" y="207.00" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 13px;" data-ref="V2">V_2</text>
+    <text class="geom-label" x="67.83" y="301.48" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 12px;" data-ref="Q2">Q_2</text>
+    <text class="geom-label" x="232.50" y="63.50" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 13px;" data-ref="V3">V_3</text>
+    <text class="geom-label" x="192.43" y="376.00" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 12px;" data-ref="Q3">Q_3</text>
+    <text class="geom-label" x="36.00" y="207.00" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 13px;" data-ref="V4">V_4</text>
+    <text class="geom-label" x="354.14" y="309.71" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 12px;" data-ref="Q4">Q_4</text>
+    <text class="geom-label" x="221.00" y="248.00" text-anchor="middle" dominant-baseline="central" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="700" style="font-style: normal; font-weight: 700; font-size: 14px;" data-ref="P">P</text>
+    <text class="geom-label" x="235.00" y="32.00" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="600" style="font-style: normal; font-size: 13px; opacity: 0.86;">Liber Secundus: Odd (2m+1)-gon Ceva Concurrency</text>
+    <text class="geom-label" x="235.00" y="406.00" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="600" style="font-style: normal; font-size: 13px; opacity: 0.86;">Cyclic Opposite-Side Product = (5/6)*(2)*(13/10)*(3/4)*(8/13) = 1</text>
+    <text class="geom-label" x="695.00" y="32.00" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="600" style="font-style: normal; font-size: 13px; opacity: 0.86;">Lib. II Lemma I: Borelli-Serenus Cylindrical Section</text>
+    <text class="geom-label" x="695.00" y="406.00" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-style="normal" font-weight="600" style="font-style: normal; font-size: 13px; opacity: 0.86;">Tab. 4, Figs. 32-35 — Affine Projection Preserves Contact Ratios = 1</text>
   </g>
 </svg>

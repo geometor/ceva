@@ -22,8 +22,9 @@ Propositio V
 
    Si in quodam semicirculo inscribatur quodlibet triangulum rectangulum; descriptis verò duobus semicirculis, quorum diametri sint latera circa angulum rectum inscripti trianguli, ita vt eorum peripheriae extra circulum cadant; quod inter conuexam, & concauam peripheriam interijcitur, spatium aequale erit inscripto triangulo.
 
-Sit semicirculus :g:`ABC`, & inscriptum triangulum rectangulum sit :g:`ABC` [#f_0083_m1]_; describantur semicirculi :g:`BCD`, :g:`ABE`; dico triangulum :g:`ABC` duobus meniscis :g:`E`, :g:`D` simul sumptis aequale esse. Nam semicirculus :g:`ABC` super hypothenusam :g:`AC` descriptus, duobus alijs semicirculis aequalis est, dempto propterea communi spatio, reliquum triangulum :g:`ABC` aequabitur composito ex duobus reliquis meniscis :g:`E`, :g:`D`, quod &c.
+Sit semicirculus :g:`ABC`, & inscriptum triangulum rectangulum sit :g:`ABC`\ :margin:`tab. 8. fig. 72.`; describantur semicirculi :g:`BCD`, :g:`ABE`; dico triangulum :g:`ABC` duobus meniscis :g:`E`, :g:`D` simul sumptis aequale esse. Nam semicirculus :g:`ABC` super hypothenusam :g:`AC` descriptus, duobus alijs semicirculis aequalis est, dempto propterea communi spatio, :eq:`reliquum triangulum ABC aequabitur duobus meniscis E, D <0117.g72:luneE = luneD>`, quod &c.
 
-----
+.. assertion:: Appendix Prop. V
+   :equal: 0117.g72:luneE = luneD
 
-.. [#f_0083_m1] *Marginalis*: tab. 8. fig. 72.
+   Duae lunulae :g:`E`, :g:`D` simul sumptae triangulo rectangulo :g:`ABC` (:just:`47. 1. <euclid:i.47>`) aequantur.

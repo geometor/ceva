@@ -6,14 +6,16 @@
 :folio: 0058
 :folios: 0058, 0059, 0060
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Uses static balance on midpoint transversals and an exterior vertex ray to deduce exact parallelism between opposite chord and base segments.
-:subtitle: Theorem VI
+:excerpt: Using static balance along midpoint transversals and an exterior ray from the apex, we prove exact parallelism between opposite chord and base segments.
+:subtitle: Parallelism via Midpoints and Exterior Vertex Line
 
 .. _liber-secundus-prop-06:
 .. _liber-secundus-prop-06-en:
 
 Proposition VI
 ==============
+
+.. rubric:: Theorem VI
 
 .. picture:: 0111.g42.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula V Fig. 42: Prop. VI
@@ -23,7 +25,7 @@ Proposition VI
    If the sides and base of a triangle be bisected, and from the section of the base two indefinite straight lines be drawn through the divisions of the sides; then, through the vertex of the triangle, outside it, another straight line be drawn 
    cutting those lines which we drew from the said point of the base; finally from the two points of those divisions to the angles adjacent to the base, and toward the same parts, two other lines be drawn, these will be parallel to one another.
 
-Let there be triangle :g:`DAG`, whose sides :g:`DA`, :g:`AG` and base :g:`DG` are bisected at points :g:`E`, :g:`K`, :g:`F`; and with :g:`FE`, :g:`FK` joined let them be produced indefinitely; and let straight line :g:`BAH` be drawn both ways through vertex :g:`A`, 
+\ :margin:`Tab. 5, Fig. 42` Let there be triangle :g:`DAG`, whose sides :g:`DA`, :g:`AG` and base :g:`DG` are bisected at points :g:`E`, :g:`K`, :g:`F`; and with :g:`FE`, :g:`FK` joined let them be produced indefinitely; and let straight line :g:`BAH` be drawn both ways through vertex :g:`A`, 
 cutting the aforesaid indefinite lines however it may at points :g:`B`, :g:`H`, yet so that it lies wholly outside triangle :g:`AGD`, and let :g:`BD`, :g:`HG` be joined; I say that these are parallel to one another. 
 For either :g:`BH` and :g:`DG` are parallel to one another, or not; if they are parallel, let :g:`EK` be joined, which will be parallel to :g:`DG`, and therefore also to straight line :g:`BHA`. Wherefore since :g:`DG` is to :g:`EK` as :g:`DA` is to :g:`AE`, 
 or as :g:`AD` to :g:`DE`, or :g:`BF` to :g:`FE` by the supposed parallels; and as :g:`BF` to :g:`FE`, so :g:`BH` to :g:`EK`; :g:`DG` will have the same ratio to :g:`EK` as :g:`BH` has to the same :g:`EK`; 

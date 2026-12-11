@@ -6,14 +6,16 @@
 :folio: 0071
 :folios: 0071, 0072, 0073, 0074
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Exhaustively resolves fifteen inverse ratio cases for two reciprocally inscribed triangles, showcasing how Ceva's five Elements compose across multi-triangle networks.
-:subtitle: Problem III
+:excerpt: We resolve fifteen inverse ratio problems for two reciprocally inscribed triangles, demonstrating how our five Elements interlock across nested networks.
+:subtitle: Fifteen Cases of Reciprocally Inscribed Triangles
 
 .. _liber-secundus-prop-19:
 .. _liber-secundus-prop-19-en:
 
 Proposition XIX
 ===============
+
+.. rubric:: Problem III
 
 .. picture:: 0117.g63.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula IX Fig. 63: Prop. XIX Case I
@@ -31,7 +33,7 @@ Proposition XIX
 
    Let two triangles be so fitted together that reciprocally the vertex of one ends on the base of the other, and thus their sides intersect: in such a figure I distinguish six ratios of lines, from which, any four being given, let it be proposed to find the remaining two.
 
-There are fifteen cases of this problem; for so many are the binary combinations of six.
+\ :margin:`Tab. 8, Figs. 63–66` There are fifteen cases of this problem; for so many are the binary combinations of six.
 
 **I.** Let the four ratios :g:`GE` to :g:`EF`, :g:`AB` to :g:`BC`, :g:`AH` to :g:`HE`, and :g:`BD` to :g:`DF` be known; and let the two remaining :g:`GH` to :g:`HB` and :g:`FD` to :g:`DB` be sought. 
 Let the two straight lines :g:`HD`, :g:`BE` be joined, cutting one another at :g:`I`. Since in the Third Element, whose center is :g:`I` and weights :g:`A`; :g:`H`–:g:`A`; :g:`D`–:g:`C`; :g:`C`, the three ratios :g:`AH` to :g:`HE`, :g:`ED` to :g:`DC`, and :g:`AB` to :g:`BC` are given, 

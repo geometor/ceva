@@ -24,7 +24,7 @@ Propositio XII
 
 Huius problematis sunt decem casus; nàm numerus quinque resoluitur in decem numeros binarios; ducto siquidem 5 in 4 fit 20, cuius medietas est 10.
 
-Sint primùm datae tres rationes :g:`AF` ad :g:`FE`, vt 3 ad 4, :g:`BG` ad :g:`GE` aequalitatis, [#f_0035_m1]_ & :g:`CD` ad :g:`DE`, vt 5 ad 4, debemus reliquas duas inuestigare, hoc est :g:`FG` ad :g:`GD`, & :g:`AB` ad :g:`BC`; & quia in hoc casu tantùm non debet :g:`AC` esse parallela :g:`FD`, ducamus à puncto :g:`A` parallelam :g:`AHI`.
+Sint primùm datae tres rationes :g:`AF` ad :g:`FE`, vt 3 ad 4, :g:`BG` ad :g:`GE` aequalitatis,\ :margin:`tab. 2. fig. 15.` & :g:`CD` ad :g:`DE`, vt 5 ad 4, debemus reliquas duas inuestigare, hoc est :g:`FG` ad :g:`GD`, & :g:`AB` ad :g:`BC`; & quia in hoc casu tantùm non debet :g:`AC` esse parallela :g:`FD`, ducamus à puncto :g:`A` parallelam :g:`AHI`.
 
 Quoniam :g:`BG` ad :g:`GH` componitur ex ratione :g:`BG` ad :g:`GE`, & :g:`GE` ad :g:`GH`; estque :g:`GE` ad :g:`GH`, vt :g:`EF` ad :g:`FA`; erit :g:`BG` ad :g:`GH` composita ex rationibus :g:`BG` ad :g:`GE`, & :g:`EF` ad :g:`FA`, videlicet ex rationibus 4 ad 4, & 4 ad 3; & ideò :g:`BG` ad :g:`GH` erit vt 4 ad 3; & diuidendo, :g:`BH` ad :g:`HG`, vt 1 ad 3; sed :g:`HG` ad :g:`HE` est vt 3 ad 7; ergo ex aequali :g:`BH` ad :g:`HE` erit vt 1 ad 7. Rursus :g:`CD` ad :g:`DI` componitur ex proportionibus :g:`CD` ad :g:`DE` ad :g:`DI`; sed :g:`ED` ad :g:`DI` est vt :g:`EF` ad :g:`FA`; ergo :g:`CD` ad :g:`DI` composita est ex rationibus :g:`CD` ad :g:`DE`, & :g:`EF` ad :g:`FA`, imò ex rationibus 5 ad 4, & 4 ad 3; :g:`CD` ad :g:`DI` est vt 5 ad 3; & diuidendo, :g:`CI` ad :g:`ID`, vt 2 ad 3; :g:`ID` verò ad :g:`IE`, hoc est :g:`AF` ad :g:`FE`, vt 3 ad 7; igitur ex aequali, vt :g:`CI` ad :g:`IE`, ita 2 ad 7; cum igitur in figura primi elementi, cuius vertex :g:`C`, & centrum :g:`H`, datae sint duae rationes :g:`CI` ad :g:`IE`, vt 2 ad 7, & :g:`BH` ad :g:`HE`, vt 1 ad 7; etiam duae reliquae palàm fient, hoc est :g:`IH` ad :g:`HA`, vt 7 ad 9, & :g:`CB` ad :g:`BA` aequalitatis; vt verò :g:`IH` ad :g:`HA`, ita :g:`DG` ad :g:`GF`; ergo dedimus reliquas duas rationes :g:`FG` ad :g:`GD`, vt 9 ad 7, & :g:`CB` ad :g:`BA`, vt 1 ad 1, videlicet aequalitatis.
 
@@ -36,7 +36,7 @@ Rursus :g:`EB` ad :g:`EG`, hoc est pondus :g:`G` ad :g:`B` componitur ex proport
 
 III. Quòd si datae tres rationes fuerint :g:`AF` ad :g:`FE`, vt 7 ad 4, :g:`AB` ad :g:`BC`, vt 2 ad 4, & :g:`FG` ad :g:`GD`, vt 5 ad 11, eodem prorsus modo ostendemus :g:`CD` ad :g:`DE`, vt 3 ad 2, & :g:`BG` ad :g:`GE`, vt 5 ad 3.
 
-IV. Dentur tres rationes :g:`BG` ad :g:`GE`, vt 8 ad 15; :g:`CD` ad :g:`DE`, vt 5 ad 7; & :g:`FG` ad :g:`GD`, vt 12 ad 11; debemus reliquas duas patefacere, hoc est :g:`AF` ad :g:`FE`, & :g:`AB` ad :g:`BC`. [#f_0036_m1]_
+IV. Dentur tres rationes :g:`BG` ad :g:`GE`, vt 8 ad 15; :g:`CD` ad :g:`DE`, vt 5 ad 7; & :g:`FG` ad :g:`GD`, vt 12 ad 11; debemus reliquas duas patefacere, hoc est :g:`AF` ad :g:`FE`, & :g:`AB` ad :g:`BC`.\ :margin:`tab. 1. fig. 6.`
 
 Recta :g:`AC` ad :g:`AB`, pondus videlicet :g:`B` ad :g:`C`, componitur ex rationibus ponderum :g:`B` ad :g:`G` ad :g:`F` ad :g:`C`, rectarum scilicet :g:`EG` ad :g:`EB`, :g:`FD` ad :g:`FG`, & :g:`CE` ad :g:`ED`; imò ex rationibus 15 ad 23 ad 12 ad 7; ergo :g:`AC` ad :g:`AB` est vt 15 ad 7, diuidendo verò est :g:`CB` ad :g:`BA`, vt 8 ad 7. Iam datis tribus proportionibus :g:`ED` ad :g:`DC`, vt 7 ad 5; :g:`FG` ad :g:`GD`, vt 12 ad 11; & :g:`CB` ad :g:`BA`, vt 8 ad 7; eo modo quo vsi sumus in prima parte secundi casus huius problematis, deprehendemus :g:`AF` ad :g:`FE` esse vt 3 ad 8.
 
@@ -55,9 +55,3 @@ IX. Proponantur tres rationes :g:`CD` ad :g:`DE`, vt 4 ad 5; :g:`EG` ad :g:`GB`,
 Similiter, quia :g:`FD` ad :g:`GF`, hoc est graue :g:`G` ad :g:`D`, componitur ex rationibus grauium :g:`G` ad :g:`B` ad :g:`C` ad :g:`D`, rectarum videlicet :g:`EB` ad :g:`EG`, :g:`AC` ad :g:`AB`, :g:`ED` ad :g:`EC`; seu ex rationibus 16 ad 11 ad 5 ad 9; erit :g:`FD` ad :g:`GF`, vt 16 ad 9; at diuidendo erit :g:`DG` ad :g:`GF`, vt 7 ad 9.
 
 X. Quod si denique dentur tres rationes :g:`AF` ad :g:`FE`, vt 4 ad 5; :g:`EG` ad :g:`GB`, vt 11 ad 5; & :g:`CB` ad :g:`BA`, vt 5 ad 6; eodem ratiocinio manifestabimus :g:`CD` ad :g:`DE`, vt 1 ad 6; & :g:`FG` ad :g:`GD`, vt 7 ad 9, quae &c.
-
-----
-
-.. [#f_0035_m1] *Marginalis (1678, p. 18)*: tab. 2. fig. 15.
-
-.. [#f_0036_m1] *Marginalis (1678, p. 19)*: tab. 1. fig. 6.

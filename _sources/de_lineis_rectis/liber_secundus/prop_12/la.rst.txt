@@ -24,4 +24,10 @@ Recta :g:`FD` contingat parabolam :g:`AEC` in :g:`E`, secet autem duas contingen
 SCHOLIVM.
 ~~~~~~~~~
 
-*Illud etiam sciendum est, quod si in elemento secundo, cuius centrum* :g:`H`, *& grauia suspensa sunt* :g:`GAC`, *duae tantum rationes* *cognoscantur ex illis sex, de quibus iam egimus, praecipuè in problemate septimo primi libri, reliquas quatuor non solum dabimus, verùm etiam omnes alias in superiori figura conspicuas, & hoc quidem ex sexto, septimo, nono, & decimo probl. lib. 1.*
+.. enunciation::
+
+   Illud etiam sciendum est, quod si in elemento secundo, cuius centrum :g:`H`, & grauia suspensa sunt :g:`GAC`, duae tantum rationes
+
+.. enunciation::
+
+   cognoscantur ex illis sex, de quibus iam egimus, praecipuè in problemate septimo primi libri, reliquas quatuor non solum dabimus, verùm etiam omnes alias in superiori figura conspicuas, & hoc quidem ex sexto, septimo, nono, & decimo probl. lib. 1.

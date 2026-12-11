@@ -2,11 +2,12 @@
 :order: 2
 :canonical_id: statica_prolegomena_dedicatio
 :title: Dedication
+:subtitle: Dedicatory Epistle to Duke Ferdinando Carlo Gonzaga
 :breadcrumb_title: Dedication
 :folio: 0012
 :folios: 0012, 0013, 0014
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Ceva's dedicatory epistle to Duke Ferdinando Carlo Gonzaga of Mantua, presenting his geometric discovery and anticipating his lifelong appointment as ducal mathematician.
+:excerpt: To the Most Serene Ferdinando Carlo, Duke of Mantua and Monferrato: I humbly dedicate these geometric fruits born of leisure and long devotion to your serene house.
 
 .. _statica-prolegomena-dedicatio:
 .. _statica-prolegomena-dedicatio-en:

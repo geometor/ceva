@@ -6,16 +6,18 @@
 :folio: 0065
 :folios: 0065, 0066
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Crowns Ceva's parabolic triad with the cubic area law: two sub-triangles formed by three parabola tangents stand in the triplicate ratio of the tangent segments.
+:excerpt: From three parabola tangents we deduce our triplicate law: two sub-triangles stand to one another in the cube of the ratio of their tangent segments.
 :card_image: de_lineis_rectis/liber_secundus/prop_10/0113.g50.svg
 :media_style: vector
-:subtitle: Theorem XI
+:subtitle: Cubic Area Ratio on Three Parabola Tangents
 
 .. _liber-secundus-prop-12:
 .. _liber-secundus-prop-12-en:
 
 Proposition XII
 ===============
+
+.. rubric:: Theorem XI
 
 .. enunciation::
 

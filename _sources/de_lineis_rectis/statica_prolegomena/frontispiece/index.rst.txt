@@ -2,11 +2,12 @@
 :order: 1
 :canonical_id: statica_prolegomena_frontispiece
 :title: Title Page
+:subtitle: 1678 Milan Editio Princeps Title Page & BNCF Witness Binding
 :breadcrumb_title: Title Page
 :folio: 0010
 :folios: 0010
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Bibliographic witness of Ludovico Monza's 1678 Milan title page announcing De lineis rectis se invicem secantibus statica constructio under the patronage of Duke Ferdinando Carlo Gonzaga.
+:excerpt: Title page of the 1678 Milan editio princeps (Ex Typographia Ludovici Montiae, BNCF CFMAGL 1.7.137) announcing De lineis rectis se invicem secantibus statica constructio.
 
 .. _statica-prolegomena-frontispiece:
 .. _statica-prolegomena-frontispiece-en:

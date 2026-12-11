@@ -6,14 +6,16 @@
 :folio: 0047
 :folios: 0047, 0048
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Bridges planar statics and solid geometry by proving spatial concurrency and coplanarity criteria for skew quadrilaterals whose sides are divided proportionally.
-:subtitle: Theorem XI
+:excerpt: Ascending from the plane into solid space, we prove concurrency and coplanarity laws for skew spatial quadrilaterals whose opposite sides are cut proportionally.
+:subtitle: Concurrency and Coplanarity in Skew Quadrilaterals
 
 .. _liber-primus-prop-22:
 .. _liber-primus-prop-22-en:
 
 Proposition XXII
 ================
+
+.. rubric:: Theorem XI
 
 .. picture:: 0107.g25.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula III Fig. 25: Prop. XXII
@@ -31,7 +33,7 @@ Proposition XXII
    for this to be established, it will be necessary to suspend from the points :g:`A`, :g:`B`, :g:`C`, :g:`D` the heavy bodies :g:`L`, :g:`M`, :g:`N`, :g:`K`, 
    so that :g:`GI` to :g:`IE` be as the two heavy bodies :g:`KN` to the two :g:`LM`; and :g:`HI` to :g:`IF` as the two :g:`MN` to the two :g:`LK`, which we shall perform thus.
 
-(`Tab. 3, Figs. 25–27`) Let it be made as :g:`BF` to :g:`FC`, so heavy body :g:`N` to :g:`M`; 
+\ :margin:`Tab. 3, Figs. 25–27` Let it be made as :g:`BF` to :g:`FC`, so heavy body :g:`N` to :g:`M`; 
 as :g:`AG` to :g:`GB`, so :g:`M` to :g:`L`; and as :g:`DH` to :g:`HA`, so :g:`L` to :g:`K`. Weight :g:`N` to :g:`K` is compounded of the ratios of the heavy bodies :g:`N` to :g:`M` to :g:`L` to :g:`K`, 
 namely of the ratios of the straight lines :g:`BF` to :g:`FC`, :g:`AG` to :g:`GB`, and :g:`DH` to :g:`HA`; but of the same is compounded :g:`DE` to :g:`EC`; therefore as :g:`DE` to :g:`EC`, so :g:`N` to :g:`K`. Since therefore :g:`E` is the center of balance-beam :g:`CD`, that is, of heavy bodies :g:`N`, :g:`K`, 
 and :g:`G` the center of heavy bodies :g:`LM`, the center of all the heavy bodies :g:`KN`, :g:`LM` will lie on balance-beam :g:`GE`; and by the same reason, since :g:`H` is the center of heavy bodies :g:`LK`, and :g:`F` is the center of heavy bodies :g:`MN`, 

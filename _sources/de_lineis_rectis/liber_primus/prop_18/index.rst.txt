@@ -6,8 +6,8 @@
 :folio: 0043
 :folios: 0043
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: First pyramid theorem of Element IV: establishes the Euclidean solid and area proportion determining the central transversal ratio in the crossed-line configuration.
-:subtitle: Theorem VIII
+:excerpt: In our Fourth Element of crossed lines, we establish the first Euclidean pyramid and area proportion determining the central transversal ratio.
+:subtitle: First Pyramid Ratio of Element IV
 
 .. _liber-primus-prop-18:
 .. _liber-primus-prop-18-en:
@@ -15,12 +15,16 @@
 Proposition XVIII
 =================
 
+.. rubric:: Theorem VIII
+
 .. picture:: 0105.g20.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula II Fig. 20: Prop. XVIII
 
-*With the same figure of the Fourth Element posited, let lines* :g:`EA`, :g:`FC` *be drawn moreover; I say that* :g:`GF` *to* :g:`GE` *is as the pyramid whose base is triangle* :g:`FDC`, *and altitude* :g:`AB`, *to the pyramid whose base is triangle* :g:`ADE` *and altitude* :g:`CB`.
+.. enunciation::
 
-Compounded is the proportion of straight line :g:`GF` to :g:`GE`, namely that of weight :g:`E` to :g:`F`, of the ratios of heavy bodies :g:`E` to :g:`C`, :g:`C` to :g:`A`, and :g:`A` to :g:`F`, namely of straight lines :g:`CD` to :g:`DE`, :g:`AB` to :g:`BC`, and :g:`FD` to :g:`DA`,
+   With the same figure of the Fourth Element posited, let lines :g:`EA`, :g:`FC` be drawn moreover; I say that :g:`GF` to :g:`GE` is as the pyramid whose base is triangle :g:`FDC`, and altitude :g:`AB`, to the pyramid whose base is triangle :g:`ADE` and altitude :g:`CB`.
+
+\ :margin:`Tab. 2, Fig. 20` Compounded is the proportion of straight line :g:`GF` to :g:`GE`, namely that of weight :g:`E` to :g:`F`, of the ratios of heavy bodies :g:`E` to :g:`C`, :g:`C` to :g:`A`, and :g:`A` to :g:`F`, namely of straight lines :g:`CD` to :g:`DE`, :g:`AB` to :g:`BC`, and :g:`FD` to :g:`DA`,
 or of the same taken perturbedly, namely from :g:`CD` to :g:`DE`, :g:`FD` to :g:`DA`, and :g:`AB` to :g:`BC`, that is, from the ratios of triangle :g:`FDC` to triangle :g:`EDA`, and from straight line :g:`AB` to :g:`BC`;
 but from the same ratios is compounded the pyramid whose base is triangle :g:`FDC`, and altitude :g:`AB`, to the pyramid whose base is triangle :g:`ADE` and altitude :g:`BC`; therefore as the former pyramid to the latter, so :g:`GF` to :g:`GE`, which &c.
 

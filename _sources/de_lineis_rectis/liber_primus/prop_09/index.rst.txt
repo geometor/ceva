@@ -6,10 +6,10 @@
 :folio: 0030
 :folios: 0030, 0031, 0032
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Exhaustively solves all fifteen pairwise inverse ratio cases of Element II (Ceva's interior triangle), demonstrating the algorithmic completeness of the three-weight static method.
+:excerpt: We systematically solve all fifteen combinatorial cases of our Second Element, recovering the remaining segment ratios from any given pair by direct static composition.
 :card_image: de_lineis_rectis/liber_primus/prop_02/0103.g5.svg
 :media_style: vector
-:subtitle: Problem VII
+:subtitle: Fifteen Combinatorial Cases of Element II
 
 .. _liber-primus-prop-09:
 .. _liber-primus-prop-09-en:
@@ -17,12 +17,14 @@
 Proposition IX
 ==============
 
+.. rubric:: Problem VII
+
 .. enunciation::
 
    The figure of the Second Element being set out, and the weights understood as suspended in the same way, given any two of the six ratios :g:`ED` to :g:`DA`, :g:`AB` to :g:`BC`, :g:`CK` to :g:`KE`, :g:`KF` to :g:`FA`, 
    :g:`DF` to :g:`FC`, and :g:`EF` to :g:`FB`, it is required to investigate the remaining four.
 
-There are fifteen cases of this problem; for multiplying 6 by 5 makes the product 30, whose half is 15, namely the number of pairs derived from six.
+\ :margin:`Tab. 1, Fig. 5` There are fifteen cases of this problem; for multiplying 6 by 5 makes the product 30, whose half is 15, namely the number of pairs derived from six.
 
 **I.** First, let two ratios be given: :g:`ED` to :g:`DA` as 6 to 7, and :g:`AB` to :g:`BC` as 8 to 9; and let those we must exhibit be :g:`EF` to :g:`FB`, :g:`DF` to :g:`FC`, :g:`KF` to :g:`FA`, and :g:`EK` to :g:`KC`.
 

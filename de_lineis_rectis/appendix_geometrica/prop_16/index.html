@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=5ad1dc3a" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../../_static/ceva_codex.css?v=bd145ad9" />
@@ -119,69 +119,69 @@
           </div>
         </div>
       </header>
-      <div class="content body book-content folio-book-page" role="main">
+      <div class="content body book-content folio-book-page has-margin-rail has-margin-notes" role="main">
         <section class="level-1" id="proposition-xvi">
         <span id="appendix-geometrica-prop-16-en"></span><span id="appendix-geometrica-prop-16"></span><h1>Proposition XVI<a class="headerlink" href="#proposition-xvi" title="Link to this heading">¶</a></h1>
-        <p class="book-page-subtitle">Theorem XVI</p>
+        <p class="book-page-subtitle">Center of Gravity of an Infinite Hyperbolic Plane</p>
+        <p class="rubric">Theorem XVI</p>
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" role="img" aria-label="Ceva 1678 Tabula X Fig. 83: Appendix Prop. XVI Hyperbolic Solid" width="460" height="260" data-graphic-id="0121.g83">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 280" width="870" height="280" data-coord-space="pixel" data-graphic-id="0121.g83" data-folio="0121" data-graphic="g83" role="img" aria-label="Ceva 1678 Tabula X Fig. 83: Appendix Prop. XVI Hyperbolic Solid">
           <defs>
-            <marker id="geom-tick-1" viewBox="-2 -6 4 12" refX="0" refY="0" markerWidth="4" markerHeight="12" orient="auto">
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
               <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
             </marker>
-            <marker id="geom-tick-2" viewBox="-4 -6 8 12" refX="0" refY="0" markerWidth="8" markerHeight="12" orient="auto">
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
               <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
               <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
             </marker>
-            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto">
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
               <line x1="-3.4" y1="-4.5" x2="-3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
               <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
               <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
             </marker>
           </defs>
-          <g id="elements">
-            <path d="M 95.00 28.00 L 133.50 28.00 L 172.00 28.00" data-ref="top_edge" class="geom-line" fill="none" stroke="var(--geom-primary, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
-            <path d="M 95.00 28.00 L 95.00 125.00 L 95.00 222.00" data-ref="GB" class="geom-line" fill="none" stroke="var(--geom-primary, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
-            <path d="M 95.00 222.00 L 133.50 222.00 L 172.00 222.00" data-ref="bot_edge" class="geom-line" fill="none" stroke="var(--geom-primary, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
-            <path d="M 145.00 28.00 L 145.00 125.00 L 145.00 222.00" data-ref="EA" class="geom-line" fill="none" stroke="var(--geom-primary, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
-            <path d="M 95.00 125.00 L 260.00 125.00 L 425.00 125.00" data-ref="GC" class="geom-line" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="1.90" stroke-linecap="round"/>
-            <path d="M 171.80 28.00 L 172.37 30.00 L 172.96 32.00 L 173.57 34.00 L 174.21 36.00 L 174.89 38.00 L 175.59 40.00 L 176.33 42.00 L 177.10 44.00 L 177.91 46.00 L 178.77 48.00 L 179.67 50.00 L 180.62 52.00 L 181.62 54.00 L 182.68 56.00 L 183.81 58.00 L 185.00 60.00 L 186.27 62.00 L 187.62 64.00 L 189.07 66.00 L 190.61 68.00 L 192.27 70.00 L 194.06 72.00 L 195.98 74.00 L 198.06 76.00 L 200.32 78.00 L 202.78 80.00 L 205.47 82.00 L 208.41 84.00 L 211.67 86.00 L 215.27 88.00 L 219.29 90.00 L 223.79 92.00 L 228.87 94.00 L 234.66 96.00 L 241.30 98.00 L 249.00 100.00 L 258.04 102.00 L 268.81 104.00 L 281.84 106.00 L 297.94 108.00" data-ref="hyp_top" fill="none" stroke="var(--geom-secondary, #0284c7)" stroke-width="2.10" stroke-linecap="round"/>
-            <path d="M 171.80 222.00 L 172.37 220.00 L 172.96 218.00 L 173.57 216.00 L 174.21 214.00 L 174.89 212.00 L 175.59 210.00 L 176.33 208.00 L 177.10 206.00 L 177.91 204.00 L 178.77 202.00 L 179.67 200.00 L 180.62 198.00 L 181.62 196.00 L 182.68 194.00 L 183.81 192.00 L 185.00 190.00 L 186.27 188.00 L 187.62 186.00 L 189.07 184.00 L 190.61 182.00 L 192.27 180.00 L 194.06 178.00 L 195.98 176.00 L 198.06 174.00 L 200.32 172.00 L 202.78 170.00 L 205.47 168.00 L 208.41 166.00 L 211.67 164.00 L 215.27 162.00 L 219.29 160.00 L 223.79 158.00 L 228.87 156.00 L 234.66 154.00 L 241.30 152.00 L 249.00 150.00 L 258.04 148.00 L 268.81 146.00 L 281.84 144.00 L 297.94 142.00" data-ref="hyp_bot" fill="none" stroke="var(--geom-secondary, #0284c7)" stroke-width="2.10" stroke-linecap="round"/>
-            <path d="M 145.00 125.00 L 172.08 149.00 L 199.17 173.00" data-ref="DM" class="geom-line" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="1.90" stroke-linecap="round"/>
+          <g data-layer="graphics" id="graphics">
           </g>
-          <g id="graphics">
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <circle cx="274.89" cy="127.61" r="7.50" data-ref="D" fill="none" stroke="var(--geom-accent, #d97706)" stroke-width="1.2" opacity="0.55"/>
           </g>
-          <g id="highlights" style="pointer-events: none;">
-            <circle cx="145.00" cy="125.00" r="8.50" data-ref="D" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="1.2" opacity="0.55"/>
+          <g data-layer="elements" id="elements">
+            <path d="M 209.85 17.25 L 259.93 16.71 L 310.02 16.17" data-ref="topedge" class="geom-line" fill="none" stroke="var(--geom-fg, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
+            <path d="M 209.85 17.25 L 209.85 128.31 L 209.85 239.37" data-ref="/ G B /" class="geom-line" fill="none" stroke="var(--geom-fg, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
+            <path d="M 209.85 239.37 L 259.93 238.83 L 310.02 238.29" data-ref="botedge" class="geom-line" fill="none" stroke="var(--geom-fg, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
+            <path d="M 274.89 16.55 L 274.89 127.61 L 274.89 238.67" data-ref="/ E A /" class="geom-line" fill="none" stroke="var(--geom-fg, currentColor)" stroke-width="2.00" stroke-linecap="round"/>
+            <path d="M 209.85 128.31 L 424.50 126.00 L 639.15 123.69" data-ref="/ G C /" class="geom-line" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="1.90" stroke-linecap="round"/>
+            <path d="M 309.76 16.18 L 310.50 18.46 L 311.27 20.74 L 312.06 23.02 L 312.89 25.30 L 313.78 27.58 L 314.69 29.86 L 315.65 32.14 L 316.65 34.42 L 317.71 36.70 L 318.83 38.98 L 320.00 41.26 L 321.23 43.53 L 322.53 45.81 L 323.91 48.08 L 325.38 50.36 L 326.93 52.63 L 328.58 54.90 L 330.34 57.17 L 332.22 59.44 L 334.23 61.71 L 336.39 63.98 L 338.72 66.24 L 341.21 68.50 L 343.92 70.77 L 346.86 73.02 L 350.06 75.28 L 353.56 77.53 L 357.38 79.78 L 361.63 82.02 L 366.31 84.26 L 371.54 86.50 L 377.39 88.72 L 384.00 90.94 L 391.53 93.15 L 400.17 95.35 L 410.19 97.53 L 421.95 99.69 L 435.96 101.83 L 452.91 103.94 L 473.86 106.00" data-ref="hyptop" fill="none" stroke="var(--geom-secondary, #0284c7)" stroke-width="2.10" stroke-linecap="round"/>
+            <path d="M 309.76 238.29 L 310.50 235.99 L 311.27 233.70 L 312.06 231.40 L 312.89 229.10 L 313.78 226.80 L 314.69 224.50 L 315.65 222.20 L 316.65 219.90 L 317.71 217.60 L 318.83 215.30 L 320.00 212.99 L 321.23 210.69 L 322.53 208.39 L 323.91 206.08 L 325.38 203.78 L 326.93 201.47 L 328.58 199.16 L 330.34 196.85 L 332.22 194.54 L 334.23 192.23 L 336.39 189.92 L 338.72 187.60 L 341.21 185.29 L 343.92 182.97 L 346.86 180.65 L 350.06 178.32 L 353.56 175.99 L 357.38 173.66 L 361.63 171.33 L 366.31 168.99 L 371.54 166.64 L 377.39 164.29 L 384.00 161.93 L 391.53 159.56 L 400.17 157.17 L 410.19 154.78 L 421.95 152.36 L 435.96 149.92 L 452.91 147.45 L 473.86 144.93" data-ref="hypbot" fill="none" stroke="var(--geom-secondary, #0284c7)" stroke-width="2.10" stroke-linecap="round"/>
+            <path d="M 274.89 127.61 L 310.13 154.71 L 345.36 181.81" data-ref="/ D M /" class="geom-line" fill="none" stroke="var(--geom-highlight, #d97706)" stroke-width="1.90" stroke-linecap="round"/>
           </g>
-          <g id="points">
-            <circle cx="95.00" cy="125.00" r="3.50" data-ref="G" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-            <circle cx="145.00" cy="28.00" r="3.50" data-ref="E" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-            <circle cx="172.00" cy="28.00" r="3.50" data-ref="F" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-            <circle cx="95.00" cy="222.00" r="3.50" data-ref="B" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-            <circle cx="145.00" cy="222.00" r="3.50" data-ref="A" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-            <circle cx="199.17" cy="173.00" r="3.50" data-ref="M" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-            <circle cx="425.00" cy="125.00" r="3.50" data-ref="C" class="geom-point" fill="var(--geom-point-fill, #ffffff)" stroke="var(--geom-primary, currentColor)" stroke-width="1.8"/>
-            <circle cx="145.00" cy="125.00" r="4.00" data-ref="D" class="geom-point" fill="var(--geom-highlight, #d97706)" stroke="var(--geom-highlight, #d97706)" stroke-width="1.8"/>
+          <g data-layer="points" id="points">
+            <circle cx="209.85" cy="128.31" r="3.50" data-ref="G" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+            <circle cx="274.89" cy="16.55" r="3.50" data-ref="E" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+            <circle cx="310.02" cy="16.17" r="3.50" data-ref="F" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+            <circle cx="209.85" cy="239.37" r="3.50" data-ref="B" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+            <circle cx="274.89" cy="238.67" r="3.50" data-ref="A" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+            <circle cx="345.36" cy="181.81" r="3.50" data-ref="M" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+            <circle cx="639.15" cy="123.69" r="3.50" data-ref="C" class="geom-point" fill="var(--geom-bg, #ffffff)" stroke="var(--geom-fg, currentColor)" stroke-width="1.6"/>
+            <circle cx="274.89" cy="127.61" r="3.50" data-ref="D" class="geom-point" fill="var(--geom-accent, #d97706)" stroke="var(--geom-accent, #d97706)" stroke-width="1.6"/>
           </g>
-          <g id="labels">
-            <text x="81.00" y="129.00" data-ref="G" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">G</text>
-            <text x="131.00" y="42.00" data-ref="E" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">E</text>
-            <text x="186.00" y="32.00" data-ref="F" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">F</text>
-            <text x="81.00" y="226.00" data-ref="B" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">B</text>
-            <text x="145.00" y="240.00" data-ref="A" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">A</text>
-            <text x="211.17" y="185.00" data-ref="M" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">M</text>
-            <text x="425.00" y="143.00" data-ref="C" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-text, currentColor)">C</text>
-            <text x="133.00" y="139.00" data-ref="D" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" font-weight="600" fill="var(--geom-highlight, #d97706)">D</text>
+          <g data-layer="labels" id="labels">
+            <text x="191.63" y="132.89" data-ref="G" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="18" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">G</text>
+            <text x="256.68" y="32.58" data-ref="E" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="18" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">E</text>
+            <text x="328.23" y="20.75" data-ref="F" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="18" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">F</text>
+            <text x="191.63" y="243.95" data-ref="B" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="18" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">B</text>
+            <text x="274.89" y="259.28" data-ref="A" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="18" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">A</text>
+            <text x="360.97" y="195.55" data-ref="M" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="18" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">M</text>
+            <text x="639.15" y="144.30" data-ref="C" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="18" font-style="normal" font-weight="700" fill="var(--geom-fg, currentColor)">C</text>
+            <text x="259.28" y="143.64" data-ref="D" class="geom-label" text-anchor="middle" font-family="'Fira Sans Condensed', 'Fira Sans', sans-serif" font-size="18" font-style="normal" font-weight="700" fill="var(--geom-accent, #d97706)">D</text>
           </g>
         </svg>
         </figure>
         <div class="enunciation">Let <span class="geom-ref" data-ref="AMCE" title="AMCE">AMCE</span> be a half-section through axis <span class="geom-ref" data-ref="AE" title="AE">AE</span> of the aforesaid solid, and let rectangle <span class="geom-ref" data-ref="BE" title="BE">BE</span> be applied to <span class="geom-ref" data-ref="AE" title="AE">AE</span> so that <span class="geom-ref" data-ref="BA" title="BA">BA</span> is equal to semi-axis <span class="geom-ref" data-ref="DM" title="DM">DM</span> of the opposite sections; it is to be shown that point <span class="geom-ref" data-ref="D" title="D">D</span> is the center of gravity of plane <span class="geom-ref" data-ref="BECMA" title="BECMA">BECMA</span>, even though of infinite length toward <span class="geom-ref" data-ref="C" title="C">C</span>, with rectangle <span class="geom-ref" data-ref="AF" title="AF">AF</span> removed.</div>
-        <p>Since I showed in the preceding proposition that the infinitely wide round solid generated by the revolution of plane <span class="geom-ref" data-ref="FKC" title="FKC">FKC</span> about axis <span class="geom-ref" data-ref="FC" title="FC">FC</span> is equal to the cylinder generated by the revolution of rectangle <span class="geom-ref" data-ref="ZR" title="ZR">ZR</span> about axis <span class="geom-ref" data-ref="✠Z" title="✠Z">Z</span>, together with cylinder <span class="geom-ref" data-ref="GI" title="GI">GI</span>, whose axis is <span class="geom-ref" data-ref="FC" title="FC">FC</span> (margin: <em>Tab. 10, Fig. 83</em>),
-        and <span class="geom-ref" data-ref="CD" title="CD">CD</span> is to <span class="geom-ref" data-ref="CF" title="CF">CF</span> in length as <span class="geom-ref" data-ref="DM" title="DM">DM</span> is to <span class="geom-ref" data-ref="MN" title="MN">MN</span>, or to <span class="geom-ref" data-ref="XZ" title="XZ">XZ</span>, in power; if a cylinder be conceived whose altitude is <span class="geom-ref" data-ref="CF" title="CF">CF</span> and base radius <span class="geom-ref" data-ref="DM" title="DM">DM</span>, this will be equal to the aforesaid cylinder whose axis is <span class="geom-ref" data-ref="✠Z" title="✠Z">Z</span>;
+        <p>Since I showed in the preceding proposition that the infinitely wide round solid generated by the revolution of plane <span class="geom-ref" data-ref="FKC" title="FKC">FKC</span> about axis <span class="geom-ref" data-ref="FC" title="FC">FC</span> is equal to the cylinder generated by the revolution of rectangle <span class="geom-ref" data-ref="ZR" title="ZR">ZR</span> about axis <span class="geom-ref" data-ref="✠Z" title="✠Z">✠Z</span>, together with cylinder <span class="geom-ref" data-ref="GI" title="GI">GI</span>, whose axis is <span class="geom-ref" data-ref="FC" title="FC">FC</span><span class="margin-note-wrap" data-margin-id="mn-1"><button type="button" class="margin-toggle" aria-expanded="false" aria-controls="mn-1" aria-label="Toggle marginal note" title="Tab. 10, Fig. 83">◦</button><span class="margin-note" id="mn-1" role="note"><em>Tab. 10, Fig. 83</em></span></span>,
+        and <span class="geom-ref" data-ref="CD" title="CD">CD</span> is to <span class="geom-ref" data-ref="CF" title="CF">CF</span> in length as <span class="geom-ref" data-ref="DM" title="DM">DM</span> is to <span class="geom-ref" data-ref="MN" title="MN">MN</span>, or to <span class="geom-ref" data-ref="XZ" title="XZ">XZ</span>, in power; if a cylinder be conceived whose altitude is <span class="geom-ref" data-ref="CF" title="CF">CF</span> and base radius <span class="geom-ref" data-ref="DM" title="DM">DM</span>, this will be equal to the aforesaid cylinder whose axis is <span class="geom-ref" data-ref="✠Z" title="✠Z">✠Z</span>;
         and therefore it is evident that this conceived cylinder is equal to the solid <span class="geom-ref" data-ref="FKCE" title="FKCE">FKCE</span> of infinite width, once there is removed from it cylinder <span class="geom-ref" data-ref="GI" title="GI">GI</span>, namely that which is made from the revolution of rectangle <span class="geom-ref" data-ref="CL" title="CL">CL</span> about axis <span class="geom-ref" data-ref="FC" title="FC">FC</span>; that is, in the present figure also, it is clear that the cylinder generated by the revolution of rectangle <span class="geom-ref" data-ref="BE" title="BE">BE</span> about axis <span class="geom-ref" data-ref="AE" title="AE">AE</span> is equal to the round solid of infinite width
-        produced from the revolution of plane <span class="geom-ref" data-ref="EFCMA" title="EFCMA">EFCMA</span> about the same axis <span class="geom-ref" data-ref="EA" title="EA">EA</span>, provided however that from this solid be removed the cylinder whose half-rectangle at the axis is <span class="geom-ref" data-ref="AF" title="AF">AF</span>. Therefore the moment of rectangle <span class="geom-ref" data-ref="BE" title="BE">BE</span> will be equal to the moment of plane <span class="geom-ref" data-ref="FCM" title="FCM">FCM</span> of infinite length toward <span class="geom-ref" data-ref="C" title="C">C</span>
-        (margin: <em>from the beautiful Lemma 31 of Torricelli in De dimensione parabolae</em>), if the entire plane <span class="geom-ref" data-ref="EBAMCFE" title="EBAMCFE">EBAMCFE</span> be balanced upon straight line <span class="geom-ref" data-ref="EA" title="EA">EA</span>, and rectangle <span class="geom-ref" data-ref="AF" title="AF">AF</span> be conceived as of no weight.
+        produced from the revolution of plane <span class="geom-ref" data-ref="EFCMA" title="EFCMA">EFCMA</span> about the same axis <span class="geom-ref" data-ref="EA" title="EA">EA</span>, provided however that from this solid be removed the cylinder whose half-rectangle at the axis is <span class="geom-ref" data-ref="AF" title="AF">AF</span>. Therefore the moment of rectangle <span class="geom-ref" data-ref="BE" title="BE">BE</span> will be equal to the moment of plane <span class="geom-ref" data-ref="FCM" title="FCM">FCM</span> of infinite length toward <span class="geom-ref" data-ref="C" title="C">C</span><span class="margin-note-wrap" data-margin-id="mn-2"><button type="button" class="margin-toggle" aria-expanded="false" aria-controls="mn-2" aria-label="Toggle marginal note" title="from the beautiful Lemma 31 of Torricelli in De dimensione parabolae">◦</button><span class="margin-note" id="mn-2" role="note"><em>from the beautiful Lemma 31 of Torricelli in De dimensione parabolae</em></span></span>, if the entire plane <span class="geom-ref" data-ref="EBAMCFE" title="EBAMCFE">EBAMCFE</span> be balanced upon straight line <span class="geom-ref" data-ref="EA" title="EA">EA</span>, and rectangle <span class="geom-ref" data-ref="AF" title="AF">AF</span> be conceived as of no weight.
         Therefore, the center of gravity of the aforesaid two planes thus constituted as of one magnitude will be in the finite line <span class="geom-ref" data-ref="EA" title="EA">EA</span>, and therefore (although it may seem incredible),
         since this magnitude has a center of gravity, that center will also be in the diameter <span class="geom-ref" data-ref="GC" title="GC">GC</span> of the same plane magnitude; wherefore it is found at <span class="geom-ref" data-ref="D" title="D">D</span>, the common intersection of lines <span class="geom-ref" data-ref="AE" title="AE">AE</span> and <span class="geom-ref" data-ref="GC" title="GC">GC</span>, which was to be demonstrated.</p>
         <div class="toctree-wrapper compound">
@@ -325,7 +325,7 @@
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script src="../../../_static/js/search_highlight.js"></script>
 
 </body>

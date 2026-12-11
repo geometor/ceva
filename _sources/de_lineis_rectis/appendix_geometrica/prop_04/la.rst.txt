@@ -22,8 +22,9 @@ Propositio IV
 
    Si in vno oppositorum semicirculorum eiusdem circuli duo inscripti quadrati latera applicentur, fiatque in reliquo semicirculo arcus, cuius dicta latera sint radij; triangulum rectangulum isosceles, quod ab istis applicatis & diametro constituitur, spatio inter conuexam, & concauam peripheriam interiecto aequale erit.
 
-Sit circulus :g:`ABCD <circle_AC>`, atque :g:`AB`, :g:`BC` sint latera inscripti quadrati semicirculo :g:`ABC` applicata, itaut ex his, & diametro :g:`AC` constet triangulum :g:`ABC` rectangulum isosceles [#f_0082_m1]_; tùm verò centro :g:`B`, interuallo :g:`BA`, vel ipsi aequali :g:`BC` arcus :g:`ADC <arc_ADC>` describatur intra alium semicirculum :g:`ADC <arc_ADC>`. Dico triangulum :g:`ABC` aequale esse menisco :g:`D`, ei nimirum spatio, quod inter concauam peripheriam suppositi circuli, & conuexam descripti arcus interijcitur. Est enim ostensum in secunda huius propositione, quod quadrans :g:`BAC` sit aequalis semicirculo :g:`ACD <circle_AC>`; si igitur auferatur commune spatium remanebit triangulum :g:`ABC` aequale menisco :g:`D`, quod &c.
+Sit circulus :g:`ABCD <circle_AC>`, atque :g:`AB`, :g:`BC` sint latera inscripti quadrati semicirculo :g:`ABC` applicata, itaut ex his, & diametro :g:`AC` constet triangulum :g:`ABC` rectangulum isosceles\ :margin:`tab. 8. fig. 71.`; tùm verò centro :g:`B`, interuallo :g:`BA`, vel ipsi aequali :g:`BC` arcus :g:`ADC <arc_ADC>` describatur intra alium semicirculum :g:`ADC <arc_ADC>`. Dico triangulum :g:`ABC` aequale esse menisco :g:`D`, ei nimirum spatio, quod inter concauam peripheriam suppositi circuli, & conuexam descripti arcus interijcitur. Est enim ostensum in secunda huius propositione, quod quadrans :g:`BAC` sit aequalis semicirculo :g:`ACD <circle_AC>`; si igitur auferatur commune spatium :eq:`remanebit triangulum ABC aequale menisco D <0117.g71:D = < A B C >>`, quod &c.
 
-----
+.. assertion:: Appendix Prop. IV
+   :equal: 0117.g71:D = < A B C >
 
-.. [#f_0082_m1] *Marginalis*: tab. 8. fig. 71.
+   Lunula :g:`D` triangulo rectangulo isosceli :g:`ABC` aequalis est.

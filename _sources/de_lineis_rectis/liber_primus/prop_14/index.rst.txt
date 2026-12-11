@@ -6,10 +6,10 @@
 :folio: 0039
 :folios: 0039
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Dual pyramid theorem of Element III: establishes the complementary Euclidean solid and area proportion governing the interior cevian segment ratio.
+:excerpt: We pair Proposition XIII with the complementary pyramid and area proportion governing the interior cevian segment in our Third Element.
 :card_image: de_lineis_rectis/liber_primus/prop_13/0105.g16.svg
 :media_style: vector
-:subtitle: Theorem V
+:subtitle: Dual Pyramid Theorem of Element III
 
 .. _liber-primus-prop-14:
 .. _liber-primus-prop-14-en:
@@ -17,7 +17,11 @@
 Proposition XIV
 ===============
 
-*With the same things remaining, I say that* :g:`CB` *to* :g:`BA` *is as the pyramid whose base is triangle* :g:`FEC` *and altitude* :g:`GD`, *to the pyramid whose base is triangle* :g:`AED` *and altitude* :g:`GF`.
+.. rubric:: Theorem V
+
+.. enunciation::
+
+   With the same things remaining, I say that :g:`CB` to :g:`BA` is as the pyramid whose base is triangle :g:`FEC` and altitude :g:`GD`, to the pyramid whose base is triangle :g:`AED` and altitude :g:`GF`.
 
 Straight line :g:`CB` to :g:`BA`, namely weight :g:`A` to :g:`C`, is compounded of the ratios of weights :g:`A` to :g:`F`, :g:`F` to :g:`D`, and :g:`D` to :g:`C`, namely of straight lines :g:`EF` to :g:`EA`, :g:`GD` to :g:`GF`, and :g:`EC` to :g:`ED`, 
 or of the same taken in permuted order, that is, of the ratios :g:`EF` to :g:`EA`, :g:`EC` to :g:`ED`, and :g:`GD` to :g:`GF`; but from the former two is compounded the ratio of triangle :g:`FEC` to triangle :g:`DEA`, as we said in the preceding theorem; 

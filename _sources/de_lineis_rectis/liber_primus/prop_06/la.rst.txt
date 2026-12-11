@@ -21,13 +21,15 @@ Lemma III et Propositio VI
 .. picture:: 0103.g9.svg
    :alt: Calibrated interactive SVG — Ceva 1678 Tabula I Fig. 9: Prop. VI Collinear Balance
 
-Sit [#f_0024_m1]_ B centrum grauitatis ponderum A C. Dico pondus B, aggregatum videlicet grauium A C ponderantium in B esse ad pondus C, vt AC ad BA. Quoniam B est centrum grauitatis ponderum A C, erit A ad C, vt CB ad BA, ergo componendo erit pondus B ad C, vt CA ad BA, quod &c.
+Sit\ :margin:`tab. 1. fig. 9.` B centrum grauitatis ponderum A C. Dico pondus B, aggregatum videlicet grauium A C ponderantium in B esse ad pondus C, vt AC ad BA. Quoniam B est centrum grauitatis ponderum A C, erit A ad C, vt CB ad BA, ergo componendo erit pondus B ad C, vt CA ad BA, quod &c.
 
-*Exposita primi elementi figura* :g:`A` :g:`E` :g:`C` :g:`F`, *intelligantur in* :g:`A` :g:`E` :g:`C` *pondera disposita* :g:`A` :g:`E` :g:`C` *eo modo, quo ibi exposita fuere pondera G I H, ita vt* :g:`D` *sit centrum grauitatis ponderum* :g:`A` :g:`E`; :g:`B` *ponderum* :g:`A` :g:`C`, :g:`F` *omnium; erunt itaque quatuor rationes AB ad BC, AD ad DE, EF ad FB, & CF ad FD, quarum duae quaelibet si secundùm numeros dentur, reliquas duas inuestigabimus.*
+.. enunciation::
+
+   Exposita primi elementi figura :g:`A` :g:`E` :g:`C` :g:`F`, intelligantur in :g:`A` :g:`E` :g:`C` pondera disposita :g:`A` :g:`E` :g:`C` eo modo, quo ibi exposita fuere pondera G I H, ita vt :g:`D` sit centrum grauitatis ponderum :g:`A` :g:`E`; :g:`B` ponderum :g:`A` :g:`C`, :g:`F` omnium; erunt itaque quatuor rationes AB ad BC, AD ad DE, EF ad FB, & CF ad FD, quarum duae quaelibet si secundùm numeros dentur, reliquas duas inuestigabimus.
 
 Huius problematis sunt sex casus; etenim (vt ex arte combinatoria) ductis quatuor (quot videlicet rationes sunt datae) in tria, numerum scilicet vnitate deficientem exurgit 12, cuius medietas 6 praebet nobis numerum binariorum in quos distribui potest praedictus numerus 4.
 
-Dentur [#f_0025_m1]_ igitur primò duae rationes EF ad FB, & CF ad FD, prior sit vt 2 ad 1, altera autem vt 3 ad 2; debemus modo manifestare reliquas duas rationes CB ad BA, & ED ad DA.
+Dentur\ :margin:`tab. 1. fig. 4.` igitur primò duae rationes EF ad FB, & CF ad FD, prior sit vt 2 ad 1, altera autem vt 3 ad 2; debemus modo manifestare reliquas duas rationes CB ad BA, & ED ad DA.
 
 Quoniam pondus :g:`B` (aggregatum videlicet ex :g:`A` :g:`C`) ad :g:`C` est (ex praemisso tertio lemmate) vt recta AC ad AB: componitur verò ratio ponderis :g:`B` ad :g:`C` ex rationibus ponderum :g:`B` ad :g:`F`, & :g:`F` ad :g:`C`: vt verò :g:`B` ad :g:`F`, ita EF ad EB, & vt :g:`F` ad :g:`C`, ita DC ad DF; erit ratio AC ad AB composita ex rationibus EF ad EB, & DC ad DF: quoniam verò EF ad FB est vt 2 ad 1, componendo autem, indè per conuersionem rationis, & conuertendo, EF ad EB est vt 2 ad 3, fuitque etiam CF ad FD, vt 3 ad 2, & componendo CD ad FD, vt 5 ad 2; erit recta AC ad AB composita ex rationibus 2 ad 3, & 5 ad 2, seu ex his, 2 ad 3, & 3 ad :math:`1\tfrac{1}{5}`; hoc est eadem AC ad AB, vt 2 ad :math:`1\tfrac{1}{5}`, seu vt 10 ad 6; quare diuidendo erit CB ad BA, vt 4 ad 6, seu vt 2 ad 3. Eadem ratione, quia pondus :g:`D` ad :g:`E`, componitur ex rationibus ponderum :g:`D` ad :g:`F`, & :g:`F` ad :g:`E`, rectarum vid. CF ad CD, atque EB ad BF; idem pondus :g:`D` ad :g:`E`, hoc est AE ad DA componetur ex rationibus 3 ad 5, & 3 ad 1: ex his verò rationibus componitur illa 3 ad :math:`1\tfrac{2}{3}`, hoc est 9 ad 5; ergo AE ad DA est vt 9 ad 5, sed diuidendo ED ad DA erit vt 4 ad 5, est ergo CB ad BA, vt 2 ad 3, & ED ad DA, vt 4 ad 5, quod erat faciendum.
 
@@ -51,20 +53,16 @@ VI. & vltimo. Quòd si datae proportiones fuerint CB ad BA, vt 2 ad 1, & EF ad F
 
 **SCHOLIVM.**
 
-*Quoties autem problema fuerit impossibile ex ipsa operatione dignoscetur; si enim data fuerit ratio DF ad FC aequalitatis, & similiter BF ad FE aequalitatis, dico esse impossibilem quaestionem. Cum enim pondus* :g:`C` *ad* :g:`B`, *hoc est recta AB ad AC componatur ex rationibus ponderum* :g:`C` *ad* :g:`F`, *&* :g:`F` *ad* :g:`B`, *rectarum videlicet DF ad DC, & EB ad EF, hoc est rationum 1 ad 2, & 2 ad 1 erit pars AB ad totum AC, vt 1 ad 1 pars aequalis toti, quod est absurdum. Hoc aut non dissimile absurdum semper sequitur quoties quaestio proposita est impossibilis.*
+*Quoties autem problema fuerit impossibile ex ipsa operatione dignoscetur; si enim data fuerit ratio DF ad FC aequalitatis, & similiter BF ad FE aequalitatis, dico esse impossibilem quaestionem. Cum enim pondus* :g:`C` *ad* :g:`B`, *hoc est recta AB ad AC componatur ex rationibus ponderum* :g:`C` *ad* :g:`F`, *&* :g:`F` *ad* :g:`B`, *rectarum videlicet DF ad DC, & EB ad EF, hoc est rationum 1 ad 2, & 2 ad 1 erit pars AB ad totum AC, vt 1 ad 1 pars aequalis toti, quod est absurdum. Hoc aut non dissimile absurdum semper se-*
 
-*Huius propositionis primam partem, seu casum primum, cuius titulum transmiseram amico meo, nulla adiecta, aut indicata solutione, demonstrauit geometricè nobilis adolescens multitudine linguarum, artium, & scientiarum varietate conspicuus Petrus Paulus Carauaggius Petri Pauli filius praeceptoris sui. Eius demonstrationem appono, quae methodum hanc staticam geometrica in luce collocabit.*
+.. enunciation::
 
-*Sit EF ad FB, vt 2 ad 1, & CF ad FD, vt 3 ad 2; dico ED ad DA esse vt 4 ad 5, & CB ad BA, vt 2 ad 3.*
+   quitur quoties quaestio proposita est impossibilis.
 
-Ducatur [#f_0027_m1]_ :g:`GH` paralella :g:`EC`. Quoniam :g:`EC` ad GF, est vt CD ad DF, videlicet vt 5 ad 2, & :g:`EC` ad FH, vt 15 ad 5, erit :g:`EC` ad :g:`GH`, vt 15 ad 11; pariterque :g:`AE` ad AG, & :g:`AC` ad AH, vt 15 ad 11; igitur quarum partium :g:`AE` est 15, erit GE 4, similiterque quarum partium :g:`AC` est 15, erit HC 4; cum itaque sit GE ad ED, vt CF ad CD, videlicet vt 3 ad 5; si vt 3 ad 5 ita fiat 4 ad alium numerum, prodibit numerus :math:`\tfrac{20}{3}` pro ED, cuius residuum ex EA 15 erit :math:`\tfrac{25}{3}`; erit igitur ED ad DA, vt 4 ad 5.
+   Huius propositionis primam partem, seu casum primum, cuius titulum transmiseram amico meo, nulla adiecta, aut indicata solutione, demonstrauit geometricè nobilis adolescens multitudine linguarum, artium, & scientiarum varietate conspicuus Petrus Paulus Carauaggius Petri Pauli filius praeceptoris sui. Eius demonstrationem appono, quae methodum hanc staticam geometrica in luce collocabit.
+
+   Sit EF ad FB, vt 2 ad 1, & CF ad FD, vt 3 ad 2; dico ED ad DA esse vt 4 ad 5, & CB ad BA, vt 2 ad 3.
+
+Ducatur\ :margin:`tab. 1. fig. 9 [corrected in contemporary ink to: 10].` :g:`GH` paralella :g:`EC`. Quoniam :g:`EC` ad GF, est vt CD ad DF, videlicet vt 5 ad 2, & :g:`EC` ad FH, vt 15 ad 5, erit :g:`EC` ad :g:`GH`, vt 15 ad 11; pariterque :g:`AE` ad AG, & :g:`AC` ad AH, vt 15 ad 11; igitur quarum partium :g:`AE` est 15, erit GE 4, similiterque quarum partium :g:`AC` est 15, erit HC 4; cum itaque sit GE ad ED, vt CF ad CD, videlicet vt 3 ad 5; si vt 3 ad 5 ita fiat 4 ad alium numerum, prodibit numerus :math:`\tfrac{20}{3}` pro ED, cuius residuum ex EA 15 erit :math:`\tfrac{25}{3}`; erit igitur ED ad DA, vt 4 ad 5.
 
 Similiter quoniam, quarum partium :g:`AC` est 15, CH est 4, estque CH ad CB, vt 2 ad 3; erit CB 6, & BA 9: quare CB ad BA erit vt 2 ad 3.
-
-----
-
-.. [#f_0024_m1] *Marginalis (1678, p. 7)*: tab. 1. fig. 9.
-
-.. [#f_0025_m1] *Marginalis (1678, p. 8)*: tab. 1. fig. 4.
-
-.. [#f_0027_m1] *Marginalis (1678, p. 10)*: tab. 1. fig. 9 [corrected in contemporary ink to: 10].
